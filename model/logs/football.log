@@ -1,17 +1,25 @@
-football run Fri Nov 27 2026 06:33 PM ET: nfl-next (schedule 20 15 * * 5)
-== nfl-next
+football run Sat Nov 28 2026 04:41 PM ET: cfb-run (schedule 10 14 * * 6)
+== cfb-run
 [nflverse refresh] ok in 1s
-[run] ok in 364s
+[fetch_cfb.py] ok in 20s
+    1825 games on file; 67 fetched
+[parse_cfb.py] ok in 20s
+    1786 games {2025: 934, 2026: 852} 0.5291153415453528 232827 plays 98005 targets 112794 passes 116159 rushes
+    target parse rate 0.9361098871625894 rec tie 0.6815876740982603
+[weather_cfb.py] ok in 7s
+    Week 13: 20 forecasts, 1 indoor, 13 unavailable
+week 13 already has saved forecasts but its simulation cache is not here: sim skipped so games that have started keep their original forecasts
+[season.py] ok in 72s
+    WR/CB: week 12, 16 games, 193 receivers -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/wrcb.json
+    Team vs position: 2026 thru wk 11, 2025 thru wk 18 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/teampos.json
+    NFL reviews: 168 of 168 finished games (0 fetched) -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/nflrev.json
     Fantasy: 2026 week 12, 2 slate(s), 209 players, 0.82 MB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/fantasy.json
-    CFB leaders: 133 players, 138 FBS defenses, through week 13 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 133 KB
-    CFB: week 13 current, 489 in-scope games across 14 weeks, 121 with our pick, 187 teams, 260 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
+    CFB leaders: 130 players, 138 FBS defenses, through week 13 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 133 KB
+    CFB: week 13 current, 490 in-scope games across 14 weeks, 121 with our pick, 186 teams, 261 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
     UCL: 144 fixtures (72 final, 72 box scores), 36 in the table, 3 analysed matchdays
     Team logos: nba 30, nhl 32, cfb 187, ucl 36
     Hub: Week 12 is current. 168 final, 10 with a Game Book, 12 with lines, 82 early. 18 reports. 702 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 12; player stats through week 12; weekly rosters through week 12
     Data freshness CFB: OK - games final through week 13; player stats through week 13
-    Data freshness NBA: STALE - games final through 2026-11-25; 270/270 with box scores; 270/270 with shot charts; forecasts never graded: 2026-11-26
-       done in 84s
-    Report: output/nfl_20261129_report.html
-    Hub: output/hub/index.html
+    Data freshness NBA: STALE - games final through 2026-11-27; 281/281 with box scores; 281/281 with shot charts; forecasts never graded: 2026-11-26, 2026-11-27
 hub copied to the site

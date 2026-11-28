@@ -1,179 +1,88 @@
 {
  "TTU": {
-  "temp": 49,
-  "wind": "5 mph",
-  "dir": "S",
-  "rain": 0,
-  "short": "Mostly Clear",
-  "temp_end": 43,
-  "wind_end": "5 mph",
-  "rain_end": 0
- },
- "IOWA": {
-  "temp": 39,
-  "wind": "10 mph",
-  "dir": "NW",
-  "rain": 0,
-  "short": "Mostly Sunny",
-  "temp_end": 44,
-  "wind_end": "10 mph",
-  "rain_end": 0
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "MISS": {
-  "temp": 45,
-  "wind": "10 mph",
-  "dir": "W",
-  "rain": 0,
-  "short": "Sunny",
-  "temp_end": 52,
-  "wind_end": "10 mph",
-  "rain_end": 1
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "IOWA": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "FSU": {
-  "temp": 56,
-  "wind": "10 mph",
-  "dir": "W",
-  "rain": 0,
-  "short": "Partly Sunny",
-  "temp_end": 54,
-  "wind_end": "5 mph",
-  "rain_end": 0
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "TA&M": {
-  "temp": 57,
-  "wind": "5 mph",
-  "dir": "S",
-  "rain": 0,
-  "short": "Mostly Clear",
-  "temp_end": 51,
-  "wind_end": "5 mph",
-  "rain_end": 0
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "WIS": {
-  "temp": 39,
-  "wind": "10 mph",
-  "dir": "W",
-  "rain": 0,
-  "short": "Mostly Clear",
-  "temp_end": 35,
-  "wind_end": "5 mph",
-  "rain_end": 0
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "UTAH": {
-  "temp": 48,
-  "wind": "2 mph",
-  "dir": "SE",
-  "rain": 6,
-  "short": "Mostly Cloudy",
-  "temp_end": 46,
-  "wind_end": "3 mph",
-  "rain_end": 6
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "SYR": {
   "indoor": true
  },
  "MIA": {
-  "temp": 71,
-  "wind": "5 mph",
-  "dir": "N",
-  "rain": 0,
-  "short": "Mostly Cloudy",
-  "temp_end": 72,
-  "wind_end": "5 mph",
-  "rain_end": 0
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "UK": {
-  "temp": 46,
-  "wind": "10 mph",
-  "dir": "SW",
-  "rain": 0,
-  "short": "Mostly Sunny",
-  "temp_end": 50,
-  "wind_end": "10 mph",
-  "rain_end": 0
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "OSU": {
-  "temp": 42,
-  "wind": "12 mph",
-  "dir": "SW",
-  "rain": 0,
-  "short": "Mostly Sunny",
-  "temp_end": 45,
-  "wind_end": "10 mph",
-  "rain_end": 0
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "UNC": {
-  "temp": 58,
-  "wind": "8 mph",
-  "dir": "SW",
-  "rain": 0,
-  "short": "Sunny",
-  "temp_end": 62,
-  "wind_end": "6 mph",
-  "rain_end": 0
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "NU": {
-  "temp": 47,
-  "wind": "10 mph",
-  "dir": "SW",
-  "rain": 2,
-  "short": "Mostly Sunny",
-  "temp_end": 51,
-  "wind_end": "10 mph",
-  "rain_end": 0
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "ARK": {
-  "temp": 58,
-  "wind": "5 mph",
-  "dir": "S",
-  "rain": 0,
-  "short": "Partly Sunny",
-  "temp_end": 61,
-  "wind_end": "10 mph",
-  "rain_end": 0
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "COLO": {
-  "temp": 44,
-  "wind": "24 mph",
+  "temp": 48,
+  "wind": "29 mph",
   "dir": "NNW",
-  "rain": 70,
-  "short": "Rain Showers Likely",
+  "rain": 59,
+  "short": "Slight Chance T-storms",
   "temp_end": 37,
-  "wind_end": "20 mph",
-  "rain_end": 70
+  "wind_end": "16 mph",
+  "rain_end": 73
  },
  "ISU": {
-  "temp": 51,
-  "wind": "5 mph",
+  "temp": 55,
+  "wind": "6 mph",
   "dir": "W",
-  "rain": 8,
+  "rain": 1,
   "short": "Mostly Sunny",
-  "temp_end": 50,
-  "wind_end": "3 mph",
-  "rain_end": 8
- },
- "CLEM": {
-  "temp": 62,
-  "wind": "9 mph",
-  "dir": "SW",
-  "rain": 0,
-  "short": "Sunny",
-  "temp_end": 56,
-  "wind_end": "7 mph",
-  "rain_end": 0
+  "temp_end": 52,
+  "wind_end": "5 mph",
+  "rain_end": 3
  },
  "VT": {
   "temp": 53,
-  "wind": "8 mph",
+  "wind": "7 mph",
   "dir": "W",
   "rain": 0,
   "short": "Sunny",
-  "temp_end": 49,
+  "temp_end": 47,
   "wind_end": "6 mph",
   "rain_end": 0
  },
+ "CLEM": {
+  "temp": 61,
+  "wind": "9 mph",
+  "dir": "WSW",
+  "rain": 0,
+  "short": "Sunny",
+  "temp_end": 55,
+  "wind_end": "7 mph",
+  "rain_end": 0
+ },
  "UGA": {
-  "temp": 60,
+  "temp": 61,
   "wind": "10 mph",
   "dir": "W",
   "rain": 0,
@@ -189,147 +98,147 @@
   "rain": 0,
   "short": "Sunny",
   "temp_end": 54,
-  "wind_end": "5 mph",
+  "wind_end": "3 mph",
   "rain_end": 0
  },
  "UCLA": {
-  "temp": 73,
-  "wind": "5 mph",
-  "dir": "S",
+  "temp": 74,
+  "wind": "0 mph",
+  "dir": "",
   "rain": 0,
   "short": "Partly Sunny",
-  "temp_end": 74,
+  "temp_end": 75,
   "wind_end": "5 mph",
   "rain_end": 0
  },
  "BYU": {
-  "temp": 50,
-  "wind": "5 mph",
-  "dir": "WNW",
-  "rain": 15,
-  "short": "Slight Chance Light Rain",
-  "temp_end": 49,
-  "wind_end": "6 mph",
-  "rain_end": 15
+  "temp": 48,
+  "wind": "10 mph",
+  "dir": "NNW",
+  "rain": 0,
+  "short": "Sunny",
+  "temp_end": 47,
+  "wind_end": "10 mph",
+  "rain_end": 0
  },
  "STAN": {
-  "temp": 67,
+  "temp": 68,
   "wind": "2 mph",
   "dir": "ENE",
   "rain": 0,
   "short": "Partly Sunny",
-  "temp_end": 69,
-  "wind_end": "3 mph",
+  "temp_end": 68,
+  "wind_end": "2 mph",
   "rain_end": 0
  },
  "MD": {
-  "temp": 57,
-  "wind": "7 mph",
-  "dir": "W",
-  "rain": 0,
-  "short": "Sunny",
-  "temp_end": 52,
-  "wind_end": "1 mph",
-  "rain_end": 0
- },
- "MIZ": {
-  "temp": 53,
-  "wind": "2 mph",
-  "dir": "S",
-  "rain": 2,
-  "short": "Partly Sunny",
-  "temp_end": 48,
-  "wind_end": "3 mph",
-  "rain_end": 19
- },
- "RUTG": {
-  "temp": 54,
+  "temp": 55,
   "wind": "10 mph",
   "dir": "W",
   "rain": 0,
   "short": "Mostly Sunny",
-  "temp_end": 49,
-  "wind_end": "10 mph",
+  "temp_end": 51,
+  "wind_end": "6 mph",
   "rain_end": 0
  },
- "OKST": {
-  "temp": 58,
-  "wind": "8 mph",
-  "dir": "SSE",
+ "MIZ": {
+  "temp": 56,
+  "wind": "3 mph",
+  "dir": "S",
   "rain": 0,
   "short": "Mostly Cloudy",
   "temp_end": 51,
   "wind_end": "3 mph",
+  "rain_end": 10
+ },
+ "RUTG": {
+  "temp": 49,
+  "wind": "10 mph",
+  "dir": "W",
+  "rain": 1,
+  "short": "Partly Sunny",
+  "temp_end": 46,
+  "wind_end": "10 mph",
   "rain_end": 1
  },
- "VAN": {
-  "temp": 52,
-  "wind": "5 mph",
-  "dir": "SSW",
+ "OKST": {
+  "temp": 61,
+  "wind": "10 mph",
+  "dir": "SSE",
   "rain": 0,
+  "short": "Cloudy",
+  "temp_end": 54,
+  "wind_end": "8 mph",
+  "rain_end": 2
+ },
+ "VAN": {
+  "temp": 53,
+  "wind": "5 mph",
+  "dir": "S",
+  "rain": 2,
   "short": "Mostly Cloudy",
-  "temp_end": 47,
+  "temp_end": 49,
   "wind_end": "5 mph",
-  "rain_end": 0
+  "rain_end": 2
  },
  "IU": {
   "temp": 44,
   "wind": "5 mph",
   "dir": "SSW",
-  "rain": 2,
-  "short": "Partly Cloudy",
-  "temp_end": 40,
+  "rain": 0,
+  "short": "Mostly Cloudy",
+  "temp_end": 41,
   "wind_end": "3 mph",
-  "rain_end": 2
+  "rain_end": 0
  },
  "ALA": {
-  "temp": 53,
+  "temp": 52,
   "wind": "5 mph",
   "dir": "S",
   "rain": 0,
   "short": "Mostly Clear",
-  "temp_end": 47,
+  "temp_end": 48,
   "wind_end": "5 mph",
   "rain_end": 0
  },
  "ORE": {
-  "temp": 49,
+  "temp": 50,
   "wind": "3 mph",
-  "dir": "N",
-  "rain": 14,
+  "dir": "NNW",
+  "rain": 3,
   "short": "Cloudy",
   "temp_end": 48,
   "wind_end": "2 mph",
-  "rain_end": 14
+  "rain_end": 2
  },
  "CAL": {
-  "temp": 63,
-  "wind": "2 mph",
+  "temp": 62,
+  "wind": "5 mph",
   "dir": "ENE",
   "rain": 0,
-  "short": "Mostly Sunny",
-  "temp_end": 56,
+  "short": "Sunny",
+  "temp_end": 55,
   "wind_end": "2 mph",
   "rain_end": 0
  },
  "ARIZ": {
-  "temp": 64,
-  "wind": "3 mph",
-  "dir": "WNW",
+  "temp": 62,
+  "wind": "2 mph",
+  "dir": "W",
   "rain": 0,
-  "short": "Partly Cloudy",
-  "temp_end": 56,
+  "short": "Mostly Cloudy",
+  "temp_end": 57,
   "wind_end": "2 mph",
   "rain_end": 0
  },
  "HOU": {
-  "temp": 68,
+  "temp": 67,
   "wind": "10 mph",
   "dir": "S",
   "rain": 0,
-  "short": "Mostly Cloudy",
-  "temp_end": 67,
+  "short": "Partly Cloudy",
+  "temp_end": 68,
   "wind_end": "10 mph",
-  "rain_end": 0
+  "rain_end": 1
  }
 }
