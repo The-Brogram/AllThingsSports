@@ -382,6 +382,109 @@
      "00-0040242": 0.95
     }
    }
+  },
+  "20261126": {
+   "notes": {
+    "CHI_": "RB Roschon Johnson (ankle) and CB Kyler Gordon (shoulder) were ruled out Nov 25 (ESPN; NFL injury report). The run's ESPN feed missed both, so Johnson was wrongly modeled. Bears inactives also included QB Case Keenum (emergency third QB), CB Isaac Yiadom, DT Jayden Loving, G Jordan McFadden and S Elijah Hicks (concussion) (ESPN, Nov 26).",
+    "DET_": "Lions inactives: LB DJ Wonnum (back), S Chuck Clark (hamstring), CB Ennis Rakestraw Jr. (shoulder), LB Tyrus Wheat and CB Keith Abney II; DT Skyler Gill-Howard went on IR Nov 25 (ESPN, Nov 26). No offensive skill players were out.",
+    "PHI_": "Joe Milton III starts (Jalen Hurts on IR; the depth chart agrees). LB Arnold Ebiketie (oblique) and CB Jonathan Jones (ankle) are out; Will Shipley and Smael Mondon Jr. have no designation (ESPN, Nov 25). In-game: Dallas Goedert (shoulder) was ruled out and Saquon Barkley had a stinger (ESPN, Nov 26).",
+    "DAL_": "TE Jake Ferguson (knee), WR Jonathan Mingo (ankle), G Tyler Booker (ankle) and S P.J. Locke (concussion) are out; S Jalen Thompson (hamstring) is active (ESPN, Nov 25-26).",
+    "BUF": "WR Skyler Bell and CB Christian Benford (groin) are inactive (ESPN, Nov 26, about 6:53 PM ET). The run's ESPN feed missed Bell, so his targets go mostly to depth receivers. TE Dalton Kincaid (thumb/ankle), DT T.J. Sanders and LB Dorian Williams were questionable and are active.",
+    "KC_": "Kenneth Walker III (groin) is out for a third straight game, and Emmett Johnson leads the backfield again (ESPN, Nov 25). TE Noah Gray (ribs) and DT Peter Woods (neck) were questionable and are active. Garrett Nussmeier is inactive as the emergency third QB (ESPN, Nov 26)."
+   },
+   "hold_rushing": [],
+   "out": {
+    "CHI": [
+     "00-0039021",
+     "00-0038111"
+    ],
+    "DAL": [
+     "00-0040007"
+    ],
+    "BUF": [
+     "00-0041443",
+     "00-0037288"
+    ]
+   },
+   "play": {
+    "BUF": {
+     "00-0038933": 0.95
+    },
+    "KC": {
+     "00-0036637": 0.95
+    }
+   }
+  },
+  "20261129": {
+   "notes": {
+    "LAC": "Justin Herbert (concussion) is OUT; DJ Uiagalelei makes his first NFL start with Jake Browning backing up (Jim Harbaugh, Nov 27; NFL.com). RB Keaton Mitchell (knee) is out, WR Brenen Thompson (hamstring) doubtful, TE David Njoku (shoulder) questionable (NFL.com final report). Uiagalelei has no NFL starts, so the passing numbers rest on very little.",
+    "SF": "Brock Purdy (ankle) is OUT; Mac Jones starts (Kyle Shanahan, Nov 27; 49ers.com, NFL.com). WR Jordan Watkins (groin) is out; Mike Evans (Achilles) is questionable. Christian McCaffrey has no designation.",
+    "ARI": "Carson Beck (back) is OUT; Josh Johnson starts again (Mike LaFleur, Nov 27; Arizona Sports). TE Hunter Long (ankle) is questionable. Gardner Minshew is on IR.",
+    "JAX": "RB Bhayshul Tuten (ankle/foot) and WR Parker Washington (shoulder) are OUT (NFL.com final report). Chris Rodriguez Jr. leads the backfield; Washington's targets go to Brian Thomas Jr., Jakobi Meyers and Brenton Strange.",
+    "WAS": "Jacory Croskey-Merritt returned from IR in Week 11 (42% of snaps, 13 carries) alongside Rachaad White (ESPN, Nov 24), so the backfield split is still settling and Commanders rushing lines stay held. Stefon Diggs missed practice for personal reasons early in the week but carries no game designation; CB Amik Robertson (ankle) is the only Commander out (NFL.com final report).",
+    "NE_": "Tommy DeVito starts; Drake Maye (fractured right fibula) is out (NFL.com final report). WR A.J. Brown (hamstring) is out (ESPN reports he went on IR Nov 28) and WR Romeo Doubs (shoulder) is out.",
+    "IND_": "Anthony Richardson starts (AP preview, Nov 25). RB Seth McGowan (hamstring) and TE Will Mallory (hamstring) are out (NFL.com final report), so DJ Giddens backs up Jonathan Taylor.",
+    "BAL_": "Jacoby Brissett starts (Lamar Jackson and Tyler Huntley on IR). Derrick Henry (concussion) practiced fully Thursday and the Ravens expect him to play (ESPN, Nov 25; NFL.com).",
+    "SEA_": "Sam Darnold starts after full practices Wednesday and Thursday (ESPN, Nov 27). Drew Lock (elbow) was limited and Jaxon Smith-Njigba (ankle) limited.",
+    "MIN_": "Kirk Cousins starts (AP preview, Nov 26). WR Jordan Addison (thumb) and LT Christian Darrisaw (shoulder) are OUT (NFL.com final report).",
+    "TEN_": "Tony Pollard missed Thursday's practice but has no game designation on the final report (NFL.com). Cam Ward starts.",
+    "HOU_": "WR Kayshon Boutte (hip), TE Brevin Jordan (finger/foot) and DE Danielle Hunter (hamstring) are OUT (NFL.com final report). Woody Marks and Marvin Harrison Jr. have no designation.",
+    "LV_": "Brock Bowers (ankle) is questionable for Sunday night (NFL.com final report). Check inactives about 6:50 PM ET.",
+    "CLE_": "Deshaun Watson starts (AP preview, Nov 25). WR Denzel Boston (quad) is questionable and ESPN calls him a long shot to play (Nov 29).",
+    "NO_": "TE Juwan Johnson (hamstring/wrist) is OUT; Tyler Shough starts (NFL.com final report). WR Tee Higgins (hamstring) is questionable for Cincinnati.",
+    "ATL_": "WRs Zachariah Branch and Jahan Dotson (both hamstring) are OUT (NFL.com final report).",
+    "NYJ_": "WR Omar Cooper Jr. (ankle/groin) is OUT (NFL.com final report).",
+    "MIA_": "WR Jared Wayne (quad) is OUT (NFL.com final report)."
+   },
+   "hold_rushing": [
+    "WAS"
+   ],
+   "out": {
+    "NE": [
+     "00-0039851",
+     "00-0035676",
+     "00-0037816"
+    ],
+    "IND": [
+     "00-0041125",
+     "00-0038394"
+    ],
+    "LAC": [
+     "00-0038454"
+    ],
+    "JAX": [
+     "00-0040719",
+     "00-0038606"
+    ],
+    "NO": [
+     "00-0036040"
+    ],
+    "NYJ": [
+     "00-0041511"
+    ],
+    "ATL": [
+     "00-0041044",
+     "00-0037741"
+    ],
+    "MIN": [
+     "00-0038994"
+    ],
+    "HOU": [
+     "00-0038608",
+     "00-0036556"
+    ],
+    "MIA": [
+     "00-0038728"
+    ],
+    "SF": [
+     "00-0040172"
+    ]
+   },
+   "qb": {
+    "LAC": "00-0040464",
+    "SF": "00-0036972",
+    "ARI": "00-0026300"
+   }
   }
  }
 }

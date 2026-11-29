@@ -862,6 +862,8 @@ def render_game(gm, c, R, cal):
     inj_rows = []
     for t in (a, h):
         for x in s["inj"].get(t, []):
+            # the feed sometimes leaves a field empty (NaN); show it blank instead of failing the page
+            x = {k: (v if isinstance(v, str) or k == "play_p" else "") for k, v in x.items()}
             inj_rows.append([t, e(x["name"]), x["pos"], e(x["status"]), e(x["injury"]), e(x["practice"].replace(" in Practice", "").replace(" Participation", "")), pc(x["play_p"]), x["updated"]])
     gid = f"{a}-{h}".lower()
 

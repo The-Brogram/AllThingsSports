@@ -340,6 +340,17 @@ def build(hub):
             L.append(g)
         days[k] = sorted(L, key=lambda x: x["t"])
     sk, gl, tl = leaders(ND.season_stats(), teams)
+    # NHL.com tags a goalie with the last team he played for, so a traded goalie who has not played for his new team
+    # shows his old one. ESPN's game rosters are current: the latest game a goalie is listed for sets his team.
+    cur = {}
+    for k in sorted(days):
+        for g in days[k]:
+            gd = (det.get(g["id"]) or {}).get("goalies") or {}
+            for side, s_ in (("home", "h"), ("away", "a")):
+                for p in gd.get(side) or []:
+                    cur[p["n"]] = g[s_]["ab"]
+    for r in gl:
+        r["tm"] = cur.get(r["n"], r["tm"])
     # one set of goal totals on every page: NHL.com's, which leave out the shootout winner's extra goal (ESPN's standings count it)
     by = {t["ab"]: t for t in tl}
     for C in stand:
