@@ -40,9 +40,9 @@
     "properties": {
         "units": "us",
         "forecastGenerator": "HourlyForecastGenerator",
-        "generatedAt": "2026-11-29T16:46:43+00:00",
-        "updateTime": "2026-11-29T08:26:35+00:00",
-        "validTimes": "2026-11-29T02:00:00+00:00/P7DT23H",
+        "generatedAt": "2026-11-29T21:26:08+00:00",
+        "updateTime": "2026-11-29T20:06:41+00:00",
+        "validTimes": "2026-11-29T14:00:00+00:00/P7DT11H",
         "elevation": {
             "unitCode": "wmoUnit:m",
             "value": 3.048
@@ -51,23 +51,23 @@
             {
                 "number": 1,
                 "name": "",
-                "startTime": "2026-11-29T11:00:00-05:00",
-                "endTime": "2026-11-29T12:00:00-05:00",
+                "startTime": "2026-11-29T16:00:00-05:00",
+                "endTime": "2026-11-29T17:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 78,
+                "temperature": 80,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 2
+                    "value": 10
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 21.11111111111111
+                    "value": 22.77777777777778
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 76
+                    "value": 79
                 },
                 "windSpeed": "7 mph",
                 "windDirection": "SE",
@@ -78,150 +78,15 @@
             {
                 "number": 2,
                 "name": "",
-                "startTime": "2026-11-29T12:00:00-05:00",
-                "endTime": "2026-11-29T13:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 79,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 3
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 21.666666666666668
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 77
-                },
-                "windSpeed": "8 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 3,
-                "name": "",
-                "startTime": "2026-11-29T13:00:00-05:00",
-                "endTime": "2026-11-29T14:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 80,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 4
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 22.22222222222222
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 77
-                },
-                "windSpeed": "9 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 4,
-                "name": "",
-                "startTime": "2026-11-29T14:00:00-05:00",
-                "endTime": "2026-11-29T15:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 80,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 4
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 22.22222222222222
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 77
-                },
-                "windSpeed": "8 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 5,
-                "name": "",
-                "startTime": "2026-11-29T15:00:00-05:00",
-                "endTime": "2026-11-29T16:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 80,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 4
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 79
-                },
-                "windSpeed": "7 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 6,
-                "name": "",
-                "startTime": "2026-11-29T16:00:00-05:00",
-                "endTime": "2026-11-29T17:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 80,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 6
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 79
-                },
-                "windSpeed": "6 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 7,
-                "name": "",
                 "startTime": "2026-11-29T17:00:00-05:00",
                 "endTime": "2026-11-29T18:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 79,
+                "temperature": 80,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 5
+                    "value": 11
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -229,7 +94,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 82
+                    "value": 79
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "SE",
@@ -238,7 +103,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 8,
+                "number": 3,
                 "name": "",
                 "startTime": "2026-11-29T18:00:00-05:00",
                 "endTime": "2026-11-29T19:00:00-05:00",
@@ -248,7 +113,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 4
+                    "value": 12
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -265,7 +130,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 9,
+                "number": 4,
                 "name": "",
                 "startTime": "2026-11-29T19:00:00-05:00",
                 "endTime": "2026-11-29T20:00:00-05:00",
@@ -275,24 +140,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 8
+                    "value": 13
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
+                    "value": 23.333333333333332
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 85
+                    "value": 88
                 },
-                "windSpeed": "2 mph",
-                "windDirection": "SE",
+                "windSpeed": "3 mph",
+                "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 10,
+                "number": 5,
                 "name": "",
                 "startTime": "2026-11-29T20:00:00-05:00",
                 "endTime": "2026-11-29T21:00:00-05:00",
@@ -302,191 +167,29 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 8
+                    "value": 13
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
+                    "value": 23.333333333333332
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 88
+                    "value": 90
                 },
-                "windSpeed": "2 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 11,
+                "number": 6,
                 "name": "",
                 "startTime": "2026-11-29T21:00:00-05:00",
                 "endTime": "2026-11-29T22:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 76,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 9
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 94
-                },
-                "windSpeed": "2 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 12,
-                "name": "",
-                "startTime": "2026-11-29T22:00:00-05:00",
-                "endTime": "2026-11-29T23:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 76,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 7
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 94
-                },
-                "windSpeed": "2 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 13,
-                "name": "",
-                "startTime": "2026-11-29T23:00:00-05:00",
-                "endTime": "2026-11-30T00:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 76,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 6
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 94
-                },
-                "windSpeed": "2 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 14,
-                "name": "",
-                "startTime": "2026-11-30T00:00:00-05:00",
-                "endTime": "2026-11-30T01:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 75,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 6
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 97
-                },
-                "windSpeed": "2 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 15,
-                "name": "",
-                "startTime": "2026-11-30T01:00:00-05:00",
-                "endTime": "2026-11-30T02:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 75,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 6
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 97
-                },
-                "windSpeed": "2 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 16,
-                "name": "",
-                "startTime": "2026-11-30T02:00:00-05:00",
-                "endTime": "2026-11-30T03:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 75,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 8
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 97
-                },
-                "windSpeed": "2 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 17,
-                "name": "",
-                "startTime": "2026-11-30T03:00:00-05:00",
-                "endTime": "2026-11-30T04:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 75,
+                "temperature": 77,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -499,6 +202,168 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
+                    "value": 90
+                },
+                "windSpeed": "2 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
+                "shortForecast": "Mostly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 7,
+                "name": "",
+                "startTime": "2026-11-29T22:00:00-05:00",
+                "endTime": "2026-11-29T23:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 76,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 14
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.333333333333332
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 94
+                },
+                "windSpeed": "2 mph",
+                "windDirection": "SE",
+                "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
+                "shortForecast": "Mostly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 8,
+                "name": "",
+                "startTime": "2026-11-29T23:00:00-05:00",
+                "endTime": "2026-11-30T00:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 76,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 15
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.333333333333332
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 94
+                },
+                "windSpeed": "2 mph",
+                "windDirection": "SE",
+                "icon": "https://api.weather.gov/icons/land/night/tsra_sct,20?size=small",
+                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "detailedForecast": ""
+            },
+            {
+                "number": 9,
+                "name": "",
+                "startTime": "2026-11-30T00:00:00-05:00",
+                "endTime": "2026-11-30T01:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 75,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 16
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.333333333333332
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 97
+                },
+                "windSpeed": "2 mph",
+                "windDirection": "SE",
+                "icon": "https://api.weather.gov/icons/land/night/tsra_sct,20?size=small",
+                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "detailedForecast": ""
+            },
+            {
+                "number": 10,
+                "name": "",
+                "startTime": "2026-11-30T01:00:00-05:00",
+                "endTime": "2026-11-30T02:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 75,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 19
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.333333333333332
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 97
+                },
+                "windSpeed": "2 mph",
+                "windDirection": "SE",
+                "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small",
+                "shortForecast": "Slight Chance Rain Showers",
+                "detailedForecast": ""
+            },
+            {
+                "number": 11,
+                "name": "",
+                "startTime": "2026-11-30T02:00:00-05:00",
+                "endTime": "2026-11-30T03:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 75,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 13
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.333333333333332
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 97
+                },
+                "windSpeed": "2 mph",
+                "windDirection": "SE",
+                "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
+                "shortForecast": "Mostly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 12,
+                "name": "",
+                "startTime": "2026-11-30T03:00:00-05:00",
+                "endTime": "2026-11-30T04:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 75,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 8
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.333333333333332
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
                     "value": 97
                 },
                 "windSpeed": "2 mph",
@@ -508,7 +373,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 18,
+                "number": 13,
                 "name": "",
                 "startTime": "2026-11-30T04:00:00-05:00",
                 "endTime": "2026-11-30T05:00:00-05:00",
@@ -518,105 +383,105 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 9
+                    "value": 5
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
+                    "value": 23.333333333333332
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 97
+                    "value": 100
                 },
-                "windSpeed": "2 mph",
-                "windDirection": "S",
+                "windSpeed": "3 mph",
+                "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 19,
+                "number": 14,
                 "name": "",
                 "startTime": "2026-11-30T05:00:00-05:00",
                 "endTime": "2026-11-30T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 75,
+                "temperature": 74,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 13
+                    "value": 8
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
+                    "value": 23.333333333333332
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 94
+                    "value": 100
                 },
-                "windSpeed": "2 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "S",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 20,
+                "number": 15,
                 "name": "",
                 "startTime": "2026-11-30T06:00:00-05:00",
                 "endTime": "2026-11-30T07:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 75,
+                "temperature": 74,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 10
+                    "value": 21
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
+                    "value": 23.333333333333332
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 94
+                    "value": 100
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
+                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
+                "shortForecast": "Slight Chance Rain Showers",
                 "detailedForecast": ""
             },
             {
-                "number": 21,
+                "number": 16,
                 "name": "",
                 "startTime": "2026-11-30T07:00:00-05:00",
                 "endTime": "2026-11-30T08:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 75,
+                "temperature": 74,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 10
+                    "value": 37
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
+                    "value": 23.333333333333332
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 94
+                    "value": 100
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
+                "icon": "https://api.weather.gov/icons/land/day/rain_showers,40?size=small",
+                "shortForecast": "Chance Rain Showers",
                 "detailedForecast": ""
             },
             {
-                "number": 22,
+                "number": 17,
                 "name": "",
                 "startTime": "2026-11-30T08:00:00-05:00",
                 "endTime": "2026-11-30T09:00:00-05:00",
@@ -626,7 +491,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 13
+                    "value": 25
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -638,57 +503,30 @@
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
+                "icon": "https://api.weather.gov/icons/land/day/rain_showers,30?size=small",
+                "shortForecast": "Chance Rain Showers",
                 "detailedForecast": ""
             },
             {
-                "number": 23,
+                "number": 18,
                 "name": "",
                 "startTime": "2026-11-30T09:00:00-05:00",
                 "endTime": "2026-11-30T10:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 78,
+                "temperature": 79,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 16
+                    "value": 21
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
                     "value": 91
-                },
-                "windSpeed": "3 mph",
-                "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
-                "detailedForecast": ""
-            },
-            {
-                "number": 24,
-                "name": "",
-                "startTime": "2026-11-30T10:00:00-05:00",
-                "endTime": "2026-11-30T11:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 80,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 18
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 85
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "S",
@@ -697,21 +535,48 @@
                 "detailedForecast": ""
             },
             {
-                "number": 25,
+                "number": 19,
                 "name": "",
-                "startTime": "2026-11-30T11:00:00-05:00",
-                "endTime": "2026-11-30T12:00:00-05:00",
+                "startTime": "2026-11-30T10:00:00-05:00",
+                "endTime": "2026-11-30T11:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 81,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 47
+                    "value": 20
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 85
+                },
+                "windSpeed": "6 mph",
+                "windDirection": "S",
+                "icon": "https://api.weather.gov/icons/land/day/tsra,20?size=small",
+                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "detailedForecast": ""
+            },
+            {
+                "number": 20,
+                "name": "",
+                "startTime": "2026-11-30T11:00:00-05:00",
+                "endTime": "2026-11-30T12:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 82,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 18
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
@@ -719,12 +584,12 @@
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,50?size=small",
-                "shortForecast": "Chance Rain Showers",
+                "icon": "https://api.weather.gov/icons/land/day/tsra,20?size=small",
+                "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 26,
+                "number": 21,
                 "name": "",
                 "startTime": "2026-11-30T12:00:00-05:00",
                 "endTime": "2026-11-30T13:00:00-05:00",
@@ -734,24 +599,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 30
+                    "value": 18
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 79
+                    "value": 82
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,30?size=small",
-                "shortForecast": "Chance Rain Showers",
+                "icon": "https://api.weather.gov/icons/land/day/tsra_sct,20?size=small",
+                "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 27,
+                "number": 22,
                 "name": "",
                 "startTime": "2026-11-30T13:00:00-05:00",
                 "endTime": "2026-11-30T14:00:00-05:00",
@@ -761,27 +626,54 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 10
+                    "value": 24
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 79
+                    "value": 82
                 },
                 "windSpeed": "6 mph",
-                "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
+                "windDirection": "SW",
+                "icon": "https://api.weather.gov/icons/land/day/tsra,20?size=small",
+                "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 28,
+                "number": 23,
                 "name": "",
                 "startTime": "2026-11-30T14:00:00-05:00",
                 "endTime": "2026-11-30T15:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 83,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 27
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 24.444444444444443
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 80
+                },
+                "windSpeed": "6 mph",
+                "windDirection": "SW",
+                "icon": "https://api.weather.gov/icons/land/day/tsra,30?size=small",
+                "shortForecast": "Chance Showers And Thunderstorms",
+                "detailedForecast": ""
+            },
+            {
+                "number": 24,
+                "name": "",
+                "startTime": "2026-11-30T15:00:00-05:00",
+                "endTime": "2026-11-30T16:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 82,
                 "temperatureUnit": "F",
@@ -792,47 +684,20 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 79
-                },
-                "windSpeed": "5 mph",
-                "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
-                "detailedForecast": ""
-            },
-            {
-                "number": 29,
-                "name": "",
-                "startTime": "2026-11-30T15:00:00-05:00",
-                "endTime": "2026-11-30T16:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 83,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 38
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
                     "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 80
+                    "value": 82
                 },
                 "windSpeed": "5 mph",
-                "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/tsra,40?size=small",
-                "shortForecast": "Chance Showers And Thunderstorms",
+                "windDirection": "SW",
+                "icon": "https://api.weather.gov/icons/land/day/tsra_sct,20?size=small",
+                "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 30,
+                "number": 25,
                 "name": "",
                 "startTime": "2026-11-30T16:00:00-05:00",
                 "endTime": "2026-11-30T17:00:00-05:00",
@@ -842,61 +707,61 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 31
+                    "value": 13
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 79
-                },
-                "windSpeed": "5 mph",
-                "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,30?size=small",
-                "shortForecast": "Chance Rain Showers",
-                "detailedForecast": ""
-            },
-            {
-                "number": 31,
-                "name": "",
-                "startTime": "2026-11-30T17:00:00-05:00",
-                "endTime": "2026-11-30T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 81,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 7
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
                     "value": 82
                 },
-                "windSpeed": "3 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "SW",
                 "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 32,
+                "number": 26,
                 "name": "",
-                "startTime": "2026-11-30T18:00:00-05:00",
-                "endTime": "2026-11-30T19:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 80,
+                "startTime": "2026-11-30T17:00:00-05:00",
+                "endTime": "2026-11-30T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 82,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 4
+                    "value": 12
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 24.444444444444443
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 82
+                },
+                "windSpeed": "3 mph",
+                "windDirection": "S",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+                "shortForecast": "Partly Sunny",
+                "detailedForecast": ""
+            },
+            {
+                "number": 27,
+                "name": "",
+                "startTime": "2026-11-30T18:00:00-05:00",
+                "endTime": "2026-11-30T19:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 79,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 9
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -904,16 +769,16 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 85
+                    "value": 88
                 },
                 "windSpeed": "2 mph",
-                "windDirection": "N",
+                "windDirection": "S",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 33,
+                "number": 28,
                 "name": "",
                 "startTime": "2026-11-30T19:00:00-05:00",
                 "endTime": "2026-11-30T20:00:00-05:00",
@@ -923,7 +788,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 3
+                    "value": 2
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -934,13 +799,13 @@
                     "value": 91
                 },
                 "windSpeed": "2 mph",
-                "windDirection": "NE",
+                "windDirection": "SW",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 34,
+                "number": 29,
                 "name": "",
                 "startTime": "2026-11-30T20:00:00-05:00",
                 "endTime": "2026-11-30T21:00:00-05:00",
@@ -950,7 +815,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 3
+                    "value": 2
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -960,24 +825,24 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 91
                 },
-                "windSpeed": "2 mph",
-                "windDirection": "NE",
+                "windSpeed": "1 mph",
+                "windDirection": "NW",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 35,
+                "number": 30,
                 "name": "",
                 "startTime": "2026-11-30T21:00:00-05:00",
                 "endTime": "2026-11-30T22:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 78,
+                "temperature": 77,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 3
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -985,16 +850,16 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 91
+                    "value": 94
                 },
-                "windSpeed": "2 mph",
-                "windDirection": "NE",
+                "windSpeed": "1 mph",
+                "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 36,
+                "number": 31,
                 "name": "",
                 "startTime": "2026-11-30T22:00:00-05:00",
                 "endTime": "2026-11-30T23:00:00-05:00",
@@ -1004,24 +869,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 3
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 90
+                    "value": 94
                 },
                 "windSpeed": "1 mph",
-                "windDirection": "E",
+                "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 37,
+                "number": 32,
                 "name": "",
                 "startTime": "2026-11-30T23:00:00-05:00",
                 "endTime": "2026-12-01T00:00:00-05:00",
@@ -1031,7 +896,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 3
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -1042,13 +907,13 @@
                     "value": 94
                 },
                 "windSpeed": "1 mph",
-                "windDirection": "E",
+                "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 38,
+                "number": 33,
                 "name": "",
                 "startTime": "2026-12-01T00:00:00-05:00",
                 "endTime": "2026-12-01T01:00:00-05:00",
@@ -1058,7 +923,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 3
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -1069,13 +934,13 @@
                     "value": 94
                 },
                 "windSpeed": "1 mph",
-                "windDirection": "E",
+                "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 39,
+                "number": 34,
                 "name": "",
                 "startTime": "2026-12-01T01:00:00-05:00",
                 "endTime": "2026-12-01T02:00:00-05:00",
@@ -1085,7 +950,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 8
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -1096,54 +961,27 @@
                     "value": 97
                 },
                 "windSpeed": "1 mph",
-                "windDirection": "E",
+                "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 40,
+                "number": 35,
                 "name": "",
                 "startTime": "2026-12-01T02:00:00-05:00",
                 "endTime": "2026-12-01T03:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 74,
+                "temperature": 75,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 8
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
                     "value": 23.333333333333332
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 100
-                },
-                "windSpeed": "1 mph",
-                "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": ""
-            },
-            {
-                "number": 41,
-                "name": "",
-                "startTime": "2026-12-01T03:00:00-05:00",
-                "endTime": "2026-12-01T04:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 74,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 8
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
@@ -1156,7 +994,34 @@
                 "detailedForecast": ""
             },
             {
-                "number": 42,
+                "number": 36,
+                "name": "",
+                "startTime": "2026-12-01T03:00:00-05:00",
+                "endTime": "2026-12-01T04:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 75,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 9
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.333333333333332
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 97
+                },
+                "windSpeed": "2 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
+                "shortForecast": "Mostly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 37,
                 "name": "",
                 "startTime": "2026-12-01T04:00:00-05:00",
                 "endTime": "2026-12-01T05:00:00-05:00",
@@ -1166,7 +1031,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 8
+                    "value": 1
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -1176,51 +1041,51 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 97
                 },
-                "windSpeed": "1 mph",
+                "windSpeed": "2 mph",
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 43,
+                "number": 38,
                 "name": "",
                 "startTime": "2026-12-01T05:00:00-05:00",
                 "endTime": "2026-12-01T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 73,
+                "temperature": 74,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 8
+                    "value": 0
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
+                    "value": 23.333333333333332
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
                     "value": 100
                 },
-                "windSpeed": "1 mph",
-                "windDirection": "N",
+                "windSpeed": "2 mph",
+                "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 44,
+                "number": 39,
                 "name": "",
                 "startTime": "2026-12-01T06:00:00-05:00",
                 "endTime": "2026-12-01T07:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 73,
+                "temperature": 74,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 8
+                    "value": 5
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -1228,16 +1093,16 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 100
+                    "value": 97
                 },
-                "windSpeed": "1 mph",
+                "windSpeed": "2 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 45,
+                "number": 40,
                 "name": "",
                 "startTime": "2026-12-01T07:00:00-05:00",
                 "endTime": "2026-12-01T08:00:00-05:00",
@@ -1251,20 +1116,20 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
+                    "value": 23.333333333333332
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 97
+                    "value": 100
                 },
-                "windSpeed": "1 mph",
+                "windSpeed": "2 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 46,
+                "number": 41,
                 "name": "",
                 "startTime": "2026-12-01T08:00:00-05:00",
                 "endTime": "2026-12-01T09:00:00-05:00",
@@ -1278,20 +1143,20 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 97
+                    "value": 100
                 },
-                "windSpeed": "1 mph",
+                "windSpeed": "2 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 47,
+                "number": 42,
                 "name": "",
                 "startTime": "2026-12-01T09:00:00-05:00",
                 "endTime": "2026-12-01T10:00:00-05:00",
@@ -1305,11 +1170,11 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 90
+                    "value": 97
                 },
                 "windSpeed": "2 mph",
                 "windDirection": "NE",
@@ -1318,7 +1183,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 48,
+                "number": 43,
                 "name": "",
                 "startTime": "2026-12-01T10:00:00-05:00",
                 "endTime": "2026-12-01T11:00:00-05:00",
@@ -1332,20 +1197,20 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 88
+                    "value": 91
                 },
-                "windSpeed": "2 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 49,
+                "number": 44,
                 "name": "",
                 "startTime": "2026-12-01T11:00:00-05:00",
                 "endTime": "2026-12-01T12:00:00-05:00",
@@ -1359,25 +1224,25 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 85
+                    "value": 88
                 },
-                "windSpeed": "2 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/ovc?size=small",
-                "shortForecast": "Cloudy",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+                "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 50,
+                "number": 45,
                 "name": "",
                 "startTime": "2026-12-01T12:00:00-05:00",
                 "endTime": "2026-12-01T13:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 82,
+                "temperature": 81,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -1386,47 +1251,47 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 79
+                    "value": 85
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/ovc?size=small",
-                "shortForecast": "Cloudy",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+                "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 51,
+                "number": 46,
                 "name": "",
                 "startTime": "2026-12-01T13:00:00-05:00",
                 "endTime": "2026-12-01T14:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 82,
+                "temperature": 81,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 26
+                    "value": 36
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 79
+                    "value": 85
                 },
                 "windSpeed": "3 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/tsra,30?size=small",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/day/tsra,40?size=small",
                 "shortForecast": "Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 52,
+                "number": 47,
                 "name": "",
                 "startTime": "2026-12-01T14:00:00-05:00",
                 "endTime": "2026-12-01T15:00:00-05:00",
@@ -1436,24 +1301,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 26
+                    "value": 36
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 79
+                    "value": 82
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/tsra,30?size=small",
+                "icon": "https://api.weather.gov/icons/land/day/tsra,40?size=small",
                 "shortForecast": "Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 53,
+                "number": 48,
                 "name": "",
                 "startTime": "2026-12-01T15:00:00-05:00",
                 "endTime": "2026-12-01T16:00:00-05:00",
@@ -1463,24 +1328,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 26
+                    "value": 36
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 79
+                    "value": 82
                 },
                 "windSpeed": "3 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/tsra,30?size=small",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/day/tsra,40?size=small",
                 "shortForecast": "Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 54,
+                "number": 49,
                 "name": "",
                 "startTime": "2026-12-01T16:00:00-05:00",
                 "endTime": "2026-12-01T17:00:00-05:00",
@@ -1490,24 +1355,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 26
+                    "value": 36
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 82
+                    "value": 85
                 },
                 "windSpeed": "3 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/tsra,30?size=small",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/day/tsra,40?size=small",
                 "shortForecast": "Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 55,
+                "number": 50,
                 "name": "",
                 "startTime": "2026-12-01T17:00:00-05:00",
                 "endTime": "2026-12-01T18:00:00-05:00",
@@ -1517,24 +1382,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 26
+                    "value": 36
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 85
+                    "value": 88
                 },
                 "windSpeed": "3 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/tsra,30?size=small",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/day/tsra,40?size=small",
                 "shortForecast": "Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 56,
+                "number": 51,
                 "name": "",
                 "startTime": "2026-12-01T18:00:00-05:00",
                 "endTime": "2026-12-01T19:00:00-05:00",
@@ -1544,7 +1409,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 26
+                    "value": 36
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -1554,14 +1419,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 88
                 },
-                "windSpeed": "3 mph",
+                "windSpeed": "2 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,30?size=small",
+                "icon": "https://api.weather.gov/icons/land/night/tsra,40?size=small",
                 "shortForecast": "Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 57,
+                "number": 52,
                 "name": "",
                 "startTime": "2026-12-01T19:00:00-05:00",
                 "endTime": "2026-12-01T20:00:00-05:00",
@@ -1571,7 +1436,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 12
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -1581,14 +1446,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 91
                 },
-                "windSpeed": "3 mph",
+                "windSpeed": "2 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "icon": "https://api.weather.gov/icons/land/night/ovc?size=small",
+                "shortForecast": "Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 58,
+                "number": 53,
                 "name": "",
                 "startTime": "2026-12-01T20:00:00-05:00",
                 "endTime": "2026-12-01T21:00:00-05:00",
@@ -1598,7 +1463,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 12
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -1608,14 +1473,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 94
                 },
-                "windSpeed": "3 mph",
+                "windSpeed": "2 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "icon": "https://api.weather.gov/icons/land/night/ovc?size=small",
+                "shortForecast": "Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 59,
+                "number": 54,
                 "name": "",
                 "startTime": "2026-12-01T21:00:00-05:00",
                 "endTime": "2026-12-01T22:00:00-05:00",
@@ -1625,24 +1490,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 12
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 90
+                    "value": 94
                 },
-                "windSpeed": "2 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "icon": "https://api.weather.gov/icons/land/night/ovc?size=small",
+                "shortForecast": "Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 60,
+                "number": 55,
                 "name": "",
                 "startTime": "2026-12-01T22:00:00-05:00",
                 "endTime": "2026-12-01T23:00:00-05:00",
@@ -1652,24 +1517,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 12
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 90
+                    "value": 94
                 },
-                "windSpeed": "2 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "icon": "https://api.weather.gov/icons/land/night/ovc?size=small",
+                "shortForecast": "Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 61,
+                "number": 56,
                 "name": "",
                 "startTime": "2026-12-01T23:00:00-05:00",
                 "endTime": "2026-12-02T00:00:00-05:00",
@@ -1679,24 +1544,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 12
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 90
+                    "value": 94
                 },
-                "windSpeed": "2 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "icon": "https://api.weather.gov/icons/land/night/ovc?size=small",
+                "shortForecast": "Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 62,
+                "number": 57,
                 "name": "",
                 "startTime": "2026-12-02T00:00:00-05:00",
                 "endTime": "2026-12-02T01:00:00-05:00",
@@ -1706,24 +1571,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 12
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 94
+                    "value": 97
                 },
-                "windSpeed": "2 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "icon": "https://api.weather.gov/icons/land/night/ovc?size=small",
+                "shortForecast": "Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 63,
+                "number": 58,
                 "name": "",
                 "startTime": "2026-12-02T01:00:00-05:00",
                 "endTime": "2026-12-02T02:00:00-05:00",
@@ -1733,24 +1598,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 17
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 94
+                    "value": 97
                 },
-                "windSpeed": "2 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small",
+                "shortForecast": "Slight Chance Rain Showers",
                 "detailedForecast": ""
             },
             {
-                "number": 64,
+                "number": 59,
                 "name": "",
                 "startTime": "2026-12-02T02:00:00-05:00",
                 "endTime": "2026-12-02T03:00:00-05:00",
@@ -1760,24 +1625,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 17
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 94
+                    "value": 97
                 },
-                "windSpeed": "2 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small",
+                "shortForecast": "Slight Chance Rain Showers",
                 "detailedForecast": ""
             },
             {
-                "number": 65,
+                "number": 60,
                 "name": "",
                 "startTime": "2026-12-02T03:00:00-05:00",
                 "endTime": "2026-12-02T04:00:00-05:00",
@@ -1787,24 +1652,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 17
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
+                    "value": 23.333333333333332
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 94
+                    "value": 97
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small",
+                "shortForecast": "Slight Chance Rain Showers",
                 "detailedForecast": ""
             },
             {
-                "number": 66,
+                "number": 61,
                 "name": "",
                 "startTime": "2026-12-02T04:00:00-05:00",
                 "endTime": "2026-12-02T05:00:00-05:00",
@@ -1814,24 +1679,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 17
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
+                    "value": 23.333333333333332
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 94
+                    "value": 97
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small",
+                "shortForecast": "Slight Chance Rain Showers",
                 "detailedForecast": ""
             },
             {
-                "number": 67,
+                "number": 62,
                 "name": "",
                 "startTime": "2026-12-02T05:00:00-05:00",
                 "endTime": "2026-12-02T06:00:00-05:00",
@@ -1841,38 +1706,11 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 17
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 97
-                },
-                "windSpeed": "3 mph",
-                "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
-                "detailedForecast": ""
-            },
-            {
-                "number": 68,
-                "name": "",
-                "startTime": "2026-12-02T06:00:00-05:00",
-                "endTime": "2026-12-02T07:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 73,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 18
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
+                    "value": 23.333333333333332
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
@@ -1880,26 +1718,53 @@
                 },
                 "windSpeed": "3 mph",
                 "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/day/tsra,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "icon": "https://api.weather.gov/icons/land/night/rain_showers,20?size=small",
+                "shortForecast": "Slight Chance Rain Showers",
                 "detailedForecast": ""
             },
             {
-                "number": 69,
+                "number": 63,
                 "name": "",
-                "startTime": "2026-12-02T07:00:00-05:00",
-                "endTime": "2026-12-02T08:00:00-05:00",
+                "startTime": "2026-12-02T06:00:00-05:00",
+                "endTime": "2026-12-02T07:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 74,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 11
+                    "value": 17
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 22.77777777777778
+                    "value": 23.333333333333332
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 100
+                },
+                "windSpeed": "3 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
+                "shortForecast": "Slight Chance Rain Showers",
+                "detailedForecast": ""
+            },
+            {
+                "number": 64,
+                "name": "",
+                "startTime": "2026-12-02T07:00:00-05:00",
+                "endTime": "2026-12-02T08:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 75,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 7
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.333333333333332
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
@@ -1912,7 +1777,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 70,
+                "number": 65,
                 "name": "",
                 "startTime": "2026-12-02T08:00:00-05:00",
                 "endTime": "2026-12-02T09:00:00-05:00",
@@ -1922,7 +1787,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 11
+                    "value": 7
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -1932,14 +1797,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 94
                 },
-                "windSpeed": "5 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 71,
+                "number": 66,
                 "name": "",
                 "startTime": "2026-12-02T09:00:00-05:00",
                 "endTime": "2026-12-02T10:00:00-05:00",
@@ -1949,15 +1814,15 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 11
+                    "value": 7
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 88
+                    "value": 91
                 },
                 "windSpeed": "5 mph",
                 "windDirection": "NE",
@@ -1966,7 +1831,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 72,
+                "number": 67,
                 "name": "",
                 "startTime": "2026-12-02T10:00:00-05:00",
                 "endTime": "2026-12-02T11:00:00-05:00",
@@ -1976,7 +1841,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 11
+                    "value": 7
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -1986,14 +1851,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 85
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-                "shortForecast": "Partly Sunny",
+                "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 73,
+                "number": 68,
                 "name": "",
                 "startTime": "2026-12-02T11:00:00-05:00",
                 "endTime": "2026-12-02T12:00:00-05:00",
@@ -2003,7 +1868,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 11
+                    "value": 7
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2014,13 +1879,13 @@
                     "value": 82
                 },
                 "windSpeed": "6 mph",
-                "windDirection": "NE",
+                "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
-                "shortForecast": "Partly Sunny",
+                "shortForecast": "Mostly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 74,
+                "number": 69,
                 "name": "",
                 "startTime": "2026-12-02T12:00:00-05:00",
                 "endTime": "2026-12-02T13:00:00-05:00",
@@ -2030,7 +1895,34 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 11
+                    "value": 7
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.88888888888889
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 79
+                },
+                "windSpeed": "6 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+                "shortForecast": "Partly Sunny",
+                "detailedForecast": ""
+            },
+            {
+                "number": 70,
+                "name": "",
+                "startTime": "2026-12-02T13:00:00-05:00",
+                "endTime": "2026-12-02T14:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 82,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 5
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2047,34 +1939,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 75,
-                "name": "",
-                "startTime": "2026-12-02T13:00:00-05:00",
-                "endTime": "2026-12-02T14:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 82,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 6
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 79
-                },
-                "windSpeed": "7 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": ""
-            },
-            {
-                "number": 76,
+                "number": 71,
                 "name": "",
                 "startTime": "2026-12-02T14:00:00-05:00",
                 "endTime": "2026-12-02T15:00:00-05:00",
@@ -2084,7 +1949,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 6
+                    "value": 5
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2094,14 +1959,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 77
                 },
-                "windSpeed": "7 mph",
+                "windSpeed": "8 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
-                "shortForecast": "Mostly Sunny",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+                "shortForecast": "Partly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 77,
+                "number": 72,
                 "name": "",
                 "startTime": "2026-12-02T15:00:00-05:00",
                 "endTime": "2026-12-02T16:00:00-05:00",
@@ -2111,15 +1976,15 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 6
+                    "value": 5
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 77
+                    "value": 80
                 },
                 "windSpeed": "8 mph",
                 "windDirection": "E",
@@ -2128,44 +1993,71 @@
                 "detailedForecast": ""
             },
             {
-                "number": 78,
+                "number": 73,
                 "name": "",
                 "startTime": "2026-12-02T16:00:00-05:00",
                 "endTime": "2026-12-02T17:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 82,
+                "temperature": 83,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 6
+                    "value": 5
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 79
+                    "value": 80
                 },
                 "windSpeed": "8 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/few?size=small",
-                "shortForecast": "Sunny",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+                "shortForecast": "Mostly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 79,
+                "number": 74,
                 "name": "",
                 "startTime": "2026-12-02T17:00:00-05:00",
                 "endTime": "2026-12-02T18:00:00-05:00",
                 "isDaytime": true,
+                "temperature": 83,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 5
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 24.444444444444443
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 80
+                },
+                "windSpeed": "8 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": ""
+            },
+            {
+                "number": 75,
+                "name": "",
+                "startTime": "2026-12-02T18:00:00-05:00",
+                "endTime": "2026-12-02T19:00:00-05:00",
+                "isDaytime": false,
                 "temperature": 81,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 6
+                    "value": 5
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2175,33 +2067,6 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 82
                 },
-                "windSpeed": "8 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/few?size=small",
-                "shortForecast": "Sunny",
-                "detailedForecast": ""
-            },
-            {
-                "number": 80,
-                "name": "",
-                "startTime": "2026-12-02T18:00:00-05:00",
-                "endTime": "2026-12-02T19:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 80,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 6
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 85
-                },
                 "windSpeed": "7 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/night/few?size=small",
@@ -2209,7 +2074,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 81,
+                "number": 76,
                 "name": "",
                 "startTime": "2026-12-02T19:00:00-05:00",
                 "endTime": "2026-12-02T20:00:00-05:00",
@@ -2219,7 +2084,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 9
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2236,7 +2101,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 82,
+                "number": 77,
                 "name": "",
                 "startTime": "2026-12-02T20:00:00-05:00",
                 "endTime": "2026-12-02T21:00:00-05:00",
@@ -2246,7 +2111,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 9
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2263,17 +2128,44 @@
                 "detailedForecast": ""
             },
             {
-                "number": 83,
+                "number": 78,
                 "name": "",
                 "startTime": "2026-12-02T21:00:00-05:00",
                 "endTime": "2026-12-02T22:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 79,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 6
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.88888888888889
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 88
+                },
+                "windSpeed": "6 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": ""
+            },
+            {
+                "number": 79,
+                "name": "",
+                "startTime": "2026-12-02T22:00:00-05:00",
+                "endTime": "2026-12-02T23:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 78,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 9
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2290,17 +2182,17 @@
                 "detailedForecast": ""
             },
             {
-                "number": 84,
+                "number": 80,
                 "name": "",
-                "startTime": "2026-12-02T22:00:00-05:00",
-                "endTime": "2026-12-02T23:00:00-05:00",
+                "startTime": "2026-12-02T23:00:00-05:00",
+                "endTime": "2026-12-03T00:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 77,
+                "temperature": 78,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 9
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2308,7 +2200,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 94
+                    "value": 91
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "NE",
@@ -2317,34 +2209,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 85,
-                "name": "",
-                "startTime": "2026-12-02T23:00:00-05:00",
-                "endTime": "2026-12-03T00:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 77,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 9
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 94
-                },
-                "windSpeed": "6 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": ""
-            },
-            {
-                "number": 86,
+                "number": 81,
                 "name": "",
                 "startTime": "2026-12-03T00:00:00-05:00",
                 "endTime": "2026-12-03T01:00:00-05:00",
@@ -2354,7 +2219,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 9
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2371,7 +2236,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 87,
+                "number": 82,
                 "name": "",
                 "startTime": "2026-12-03T01:00:00-05:00",
                 "endTime": "2026-12-03T02:00:00-05:00",
@@ -2381,7 +2246,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 9
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2398,17 +2263,17 @@
                 "detailedForecast": ""
             },
             {
-                "number": 88,
+                "number": 83,
                 "name": "",
                 "startTime": "2026-12-03T02:00:00-05:00",
                 "endTime": "2026-12-03T03:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 76,
+                "temperature": 77,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 9
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2416,7 +2281,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 97
+                    "value": 94
                 },
                 "windSpeed": "6 mph",
                 "windDirection": "E",
@@ -2425,7 +2290,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 89,
+                "number": 84,
                 "name": "",
                 "startTime": "2026-12-03T03:00:00-05:00",
                 "endTime": "2026-12-03T04:00:00-05:00",
@@ -2435,7 +2300,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 9
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2445,24 +2310,24 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 94
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "7 mph",
                 "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/night/few?size=small",
                 "shortForecast": "Mostly Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 90,
+                "number": 85,
                 "name": "",
                 "startTime": "2026-12-03T04:00:00-05:00",
                 "endTime": "2026-12-03T05:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 75,
+                "temperature": 76,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 9
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2470,26 +2335,26 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 97
+                    "value": 94
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "7 mph",
                 "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/night/few?size=small",
                 "shortForecast": "Mostly Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 91,
+                "number": 86,
                 "name": "",
                 "startTime": "2026-12-03T05:00:00-05:00",
                 "endTime": "2026-12-03T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 75,
+                "temperature": 76,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 9
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2497,16 +2362,16 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 97
+                    "value": 94
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "7 mph",
                 "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/night/few?size=small",
                 "shortForecast": "Mostly Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 92,
+                "number": 87,
                 "name": "",
                 "startTime": "2026-12-03T06:00:00-05:00",
                 "endTime": "2026-12-03T07:00:00-05:00",
@@ -2516,7 +2381,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 9
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2526,14 +2391,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 97
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "7 mph",
                 "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/day/few?size=small",
                 "shortForecast": "Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 93,
+                "number": 88,
                 "name": "",
                 "startTime": "2026-12-03T07:00:00-05:00",
                 "endTime": "2026-12-03T08:00:00-05:00",
@@ -2560,7 +2425,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 94,
+                "number": 89,
                 "name": "",
                 "startTime": "2026-12-03T08:00:00-05:00",
                 "endTime": "2026-12-03T09:00:00-05:00",
@@ -2574,11 +2439,11 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 88
+                    "value": 91
                 },
                 "windSpeed": "8 mph",
                 "windDirection": "E",
@@ -2587,7 +2452,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 95,
+                "number": 90,
                 "name": "",
                 "startTime": "2026-12-03T09:00:00-05:00",
                 "endTime": "2026-12-03T10:00:00-05:00",
@@ -2607,14 +2472,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 85
                 },
-                "windSpeed": "9 mph",
+                "windSpeed": "10 mph",
                 "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/day/few?size=small",
                 "shortForecast": "Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 96,
+                "number": 91,
                 "name": "",
                 "startTime": "2026-12-03T10:00:00-05:00",
                 "endTime": "2026-12-03T11:00:00-05:00",
@@ -2628,20 +2493,20 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 79
+                    "value": 82
                 },
-                "windSpeed": "10 mph",
+                "windSpeed": "12 mph",
                 "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/day/few?size=small",
                 "shortForecast": "Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 97,
+                "number": 92,
                 "name": "",
                 "startTime": "2026-12-03T11:00:00-05:00",
                 "endTime": "2026-12-03T12:00:00-05:00",
@@ -2655,20 +2520,20 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 77
+                    "value": 80
                 },
-                "windSpeed": "12 mph",
+                "windSpeed": "13 mph",
                 "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/day/few?size=small",
                 "shortForecast": "Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 98,
+                "number": 93,
                 "name": "",
                 "startTime": "2026-12-03T12:00:00-05:00",
                 "endTime": "2026-12-03T13:00:00-05:00",
@@ -2682,11 +2547,11 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 77
+                    "value": 80
                 },
                 "windSpeed": "13 mph",
                 "windDirection": "E",
@@ -2695,7 +2560,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 99,
+                "number": 94,
                 "name": "",
                 "startTime": "2026-12-03T13:00:00-05:00",
                 "endTime": "2026-12-03T14:00:00-05:00",
@@ -2705,15 +2570,15 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 5
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 77
+                    "value": 80
                 },
                 "windSpeed": "13 mph",
                 "windDirection": "E",
@@ -2722,7 +2587,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 100,
+                "number": 95,
                 "name": "",
                 "startTime": "2026-12-03T14:00:00-05:00",
                 "endTime": "2026-12-03T15:00:00-05:00",
@@ -2732,15 +2597,15 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 5
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 77
+                    "value": 80
                 },
                 "windSpeed": "13 mph",
                 "windDirection": "E",
@@ -2749,7 +2614,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 101,
+                "number": 96,
                 "name": "",
                 "startTime": "2026-12-03T15:00:00-05:00",
                 "endTime": "2026-12-03T16:00:00-05:00",
@@ -2759,7 +2624,34 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 5
+                    "value": 6
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 24.444444444444443
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 80
+                },
+                "windSpeed": "13 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+                "shortForecast": "Sunny",
+                "detailedForecast": ""
+            },
+            {
+                "number": 97,
+                "name": "",
+                "startTime": "2026-12-03T16:00:00-05:00",
+                "endTime": "2026-12-03T17:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 83,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2776,34 +2668,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 102,
-                "name": "",
-                "startTime": "2026-12-03T16:00:00-05:00",
-                "endTime": "2026-12-03T17:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 83,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 5
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 24.444444444444443
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 80
-                },
-                "windSpeed": "10 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/few?size=small",
-                "shortForecast": "Sunny",
-                "detailedForecast": ""
-            },
-            {
-                "number": 103,
+                "number": 98,
                 "name": "",
                 "startTime": "2026-12-03T17:00:00-05:00",
                 "endTime": "2026-12-03T18:00:00-05:00",
@@ -2813,7 +2678,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 5
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -2830,7 +2695,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 104,
+                "number": 99,
                 "name": "",
                 "startTime": "2026-12-03T18:00:00-05:00",
                 "endTime": "2026-12-03T19:00:00-05:00",
@@ -2840,15 +2705,150 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 5
+                    "value": 6
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 82
+                    "value": 85
+                },
+                "windSpeed": "10 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": ""
+            },
+            {
+                "number": 100,
+                "name": "",
+                "startTime": "2026-12-03T19:00:00-05:00",
+                "endTime": "2026-12-03T20:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 80,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 11
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 24.444444444444443
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 88
+                },
+                "windSpeed": "9 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": ""
+            },
+            {
+                "number": 101,
+                "name": "",
+                "startTime": "2026-12-03T20:00:00-05:00",
+                "endTime": "2026-12-03T21:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 80,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 11
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 24.444444444444443
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 88
+                },
+                "windSpeed": "9 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": ""
+            },
+            {
+                "number": 102,
+                "name": "",
+                "startTime": "2026-12-03T21:00:00-05:00",
+                "endTime": "2026-12-03T22:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 79,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 11
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 24.444444444444443
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 91
+                },
+                "windSpeed": "9 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": ""
+            },
+            {
+                "number": 103,
+                "name": "",
+                "startTime": "2026-12-03T22:00:00-05:00",
+                "endTime": "2026-12-03T23:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 79,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 11
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 24.444444444444443
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 91
+                },
+                "windSpeed": "9 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": ""
+            },
+            {
+                "number": 104,
+                "name": "",
+                "startTime": "2026-12-03T23:00:00-05:00",
+                "endTime": "2026-12-04T00:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 79,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 11
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 24.444444444444443
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 91
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "E",
@@ -2859,141 +2859,6 @@
             {
                 "number": 105,
                 "name": "",
-                "startTime": "2026-12-03T19:00:00-05:00",
-                "endTime": "2026-12-03T20:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 80,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 6
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 85
-                },
-                "windSpeed": "9 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": ""
-            },
-            {
-                "number": 106,
-                "name": "",
-                "startTime": "2026-12-03T20:00:00-05:00",
-                "endTime": "2026-12-03T21:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 80,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 6
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 85
-                },
-                "windSpeed": "9 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": ""
-            },
-            {
-                "number": 107,
-                "name": "",
-                "startTime": "2026-12-03T21:00:00-05:00",
-                "endTime": "2026-12-03T22:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 79,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 6
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 88
-                },
-                "windSpeed": "9 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": ""
-            },
-            {
-                "number": 108,
-                "name": "",
-                "startTime": "2026-12-03T22:00:00-05:00",
-                "endTime": "2026-12-03T23:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 79,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 6
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 88
-                },
-                "windSpeed": "9 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": ""
-            },
-            {
-                "number": 109,
-                "name": "",
-                "startTime": "2026-12-03T23:00:00-05:00",
-                "endTime": "2026-12-04T00:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 79,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 6
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 88
-                },
-                "windSpeed": "9 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": ""
-            },
-            {
-                "number": 110,
-                "name": "",
                 "startTime": "2026-12-04T00:00:00-05:00",
                 "endTime": "2026-12-04T01:00:00-05:00",
                 "isDaytime": false,
@@ -3002,7 +2867,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 6
+                    "value": 11
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3019,7 +2884,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 111,
+                "number": 106,
                 "name": "",
                 "startTime": "2026-12-04T01:00:00-05:00",
                 "endTime": "2026-12-04T02:00:00-05:00",
@@ -3041,12 +2906,12 @@
                 },
                 "windSpeed": "8 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
-                "shortForecast": "Partly Cloudy",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 112,
+                "number": 107,
                 "name": "",
                 "startTime": "2026-12-04T02:00:00-05:00",
                 "endTime": "2026-12-04T03:00:00-05:00",
@@ -3068,12 +2933,12 @@
                 },
                 "windSpeed": "8 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
-                "shortForecast": "Partly Cloudy",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 113,
+                "number": 108,
                 "name": "",
                 "startTime": "2026-12-04T03:00:00-05:00",
                 "endTime": "2026-12-04T04:00:00-05:00",
@@ -3087,20 +2952,20 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 90
+                    "value": 94
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
-                "shortForecast": "Partly Cloudy",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 114,
+                "number": 109,
                 "name": "",
                 "startTime": "2026-12-04T04:00:00-05:00",
                 "endTime": "2026-12-04T05:00:00-05:00",
@@ -3114,20 +2979,20 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 90
+                    "value": 94
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
-                "shortForecast": "Partly Cloudy",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 115,
+                "number": 110,
                 "name": "",
                 "startTime": "2026-12-04T05:00:00-05:00",
                 "endTime": "2026-12-04T06:00:00-05:00",
@@ -3141,20 +3006,20 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 90
+                    "value": 94
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
-                "shortForecast": "Partly Cloudy",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=small",
+                "shortForecast": "Mostly Clear",
                 "detailedForecast": ""
             },
             {
-                "number": 116,
+                "number": 111,
                 "name": "",
                 "startTime": "2026-12-04T06:00:00-05:00",
                 "endTime": "2026-12-04T07:00:00-05:00",
@@ -3168,20 +3033,20 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 90
+                    "value": 94
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
-                "shortForecast": "Mostly Sunny",
+                "icon": "https://api.weather.gov/icons/land/day/few?size=small",
+                "shortForecast": "Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 117,
+                "number": 112,
                 "name": "",
                 "startTime": "2026-12-04T07:00:00-05:00",
                 "endTime": "2026-12-04T08:00:00-05:00",
@@ -3191,24 +3056,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 15
+                    "value": 13
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 90
+                    "value": 94
                 },
                 "windSpeed": "9 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+                "shortForecast": "Mostly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 118,
+                "number": 113,
                 "name": "",
                 "startTime": "2026-12-04T08:00:00-05:00",
                 "endTime": "2026-12-04T09:00:00-05:00",
@@ -3218,7 +3083,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 15
+                    "value": 13
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3230,12 +3095,12 @@
                 },
                 "windSpeed": "10 mph",
                 "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+                "shortForecast": "Mostly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 119,
+                "number": 114,
                 "name": "",
                 "startTime": "2026-12-04T09:00:00-05:00",
                 "endTime": "2026-12-04T10:00:00-05:00",
@@ -3245,24 +3110,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 15
+                    "value": 13
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 85
+                    "value": 88
                 },
                 "windSpeed": "10 mph",
                 "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+                "shortForecast": "Mostly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 120,
+                "number": 115,
                 "name": "",
                 "startTime": "2026-12-04T10:00:00-05:00",
                 "endTime": "2026-12-04T11:00:00-05:00",
@@ -3272,7 +3137,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 15
+                    "value": 13
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3284,12 +3149,12 @@
                 },
                 "windSpeed": "12 mph",
                 "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+                "shortForecast": "Mostly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 121,
+                "number": 116,
                 "name": "",
                 "startTime": "2026-12-04T11:00:00-05:00",
                 "endTime": "2026-12-04T12:00:00-05:00",
@@ -3299,7 +3164,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 15
+                    "value": 13
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3311,12 +3176,12 @@
                 },
                 "windSpeed": "13 mph",
                 "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+                "shortForecast": "Mostly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 122,
+                "number": 117,
                 "name": "",
                 "startTime": "2026-12-04T12:00:00-05:00",
                 "endTime": "2026-12-04T13:00:00-05:00",
@@ -3326,7 +3191,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 15
+                    "value": 13
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3338,12 +3203,12 @@
                 },
                 "windSpeed": "13 mph",
                 "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=small",
+                "shortForecast": "Mostly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 123,
+                "number": 118,
                 "name": "",
                 "startTime": "2026-12-04T13:00:00-05:00",
                 "endTime": "2026-12-04T14:00:00-05:00",
@@ -3353,7 +3218,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 17
+                    "value": 16
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3370,48 +3235,21 @@
                 "detailedForecast": ""
             },
             {
-                "number": 124,
+                "number": 119,
                 "name": "",
                 "startTime": "2026-12-04T14:00:00-05:00",
                 "endTime": "2026-12-04T15:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 84,
+                "temperature": 83,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 17
+                    "value": 16
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
                     "value": 24.444444444444443
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 77
-                },
-                "windSpeed": "13 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/tsra_hi,20?size=small",
-                "shortForecast": "Slight Chance Showers And Thunderstorms",
-                "detailedForecast": ""
-            },
-            {
-                "number": 125,
-                "name": "",
-                "startTime": "2026-12-04T15:00:00-05:00",
-                "endTime": "2026-12-04T16:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 84,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 17
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 25
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
@@ -3424,17 +3262,17 @@
                 "detailedForecast": ""
             },
             {
-                "number": 126,
+                "number": 120,
                 "name": "",
-                "startTime": "2026-12-04T16:00:00-05:00",
-                "endTime": "2026-12-04T17:00:00-05:00",
+                "startTime": "2026-12-04T15:00:00-05:00",
+                "endTime": "2026-12-04T16:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 84,
+                "temperature": 83,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 17
+                    "value": 16
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3442,7 +3280,7 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 80
+                    "value": 82
                 },
                 "windSpeed": "10 mph",
                 "windDirection": "SE",
@@ -3451,17 +3289,17 @@
                 "detailedForecast": ""
             },
             {
-                "number": 127,
+                "number": 121,
                 "name": "",
-                "startTime": "2026-12-04T17:00:00-05:00",
-                "endTime": "2026-12-04T18:00:00-05:00",
+                "startTime": "2026-12-04T16:00:00-05:00",
+                "endTime": "2026-12-04T17:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 83,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 17
+                    "value": 16
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3478,7 +3316,34 @@
                 "detailedForecast": ""
             },
             {
-                "number": 128,
+                "number": 122,
+                "name": "",
+                "startTime": "2026-12-04T17:00:00-05:00",
+                "endTime": "2026-12-04T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 83,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 16
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 25
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 82
+                },
+                "windSpeed": "8 mph",
+                "windDirection": "SE",
+                "icon": "https://api.weather.gov/icons/land/day/tsra_hi,20?size=small",
+                "shortForecast": "Slight Chance Showers And Thunderstorms",
+                "detailedForecast": ""
+            },
+            {
+                "number": 123,
                 "name": "",
                 "startTime": "2026-12-04T18:00:00-05:00",
                 "endTime": "2026-12-04T19:00:00-05:00",
@@ -3488,7 +3353,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 17
+                    "value": 16
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3498,14 +3363,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 82
                 },
-                "windSpeed": "8 mph",
+                "windSpeed": "7 mph",
                 "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 129,
+                "number": 124,
                 "name": "",
                 "startTime": "2026-12-04T19:00:00-05:00",
                 "endTime": "2026-12-04T20:00:00-05:00",
@@ -3525,14 +3390,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 85
                 },
-                "windSpeed": "7 mph",
+                "windSpeed": "6 mph",
                 "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 130,
+                "number": 125,
                 "name": "",
                 "startTime": "2026-12-04T20:00:00-05:00",
                 "endTime": "2026-12-04T21:00:00-05:00",
@@ -3552,14 +3417,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 88
                 },
-                "windSpeed": "7 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 131,
+                "number": 126,
                 "name": "",
                 "startTime": "2026-12-04T21:00:00-05:00",
                 "endTime": "2026-12-04T22:00:00-05:00",
@@ -3579,14 +3444,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 91
                 },
-                "windSpeed": "7 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 132,
+                "number": 127,
                 "name": "",
                 "startTime": "2026-12-04T22:00:00-05:00",
                 "endTime": "2026-12-04T23:00:00-05:00",
@@ -3606,14 +3471,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 94
                 },
-                "windSpeed": "7 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 133,
+                "number": 128,
                 "name": "",
                 "startTime": "2026-12-04T23:00:00-05:00",
                 "endTime": "2026-12-05T00:00:00-05:00",
@@ -3633,14 +3498,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 94
                 },
-                "windSpeed": "7 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 134,
+                "number": 129,
                 "name": "",
                 "startTime": "2026-12-05T00:00:00-05:00",
                 "endTime": "2026-12-05T01:00:00-05:00",
@@ -3654,20 +3519,20 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 94
+                    "value": 97
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 135,
+                "number": 130,
                 "name": "",
                 "startTime": "2026-12-05T01:00:00-05:00",
                 "endTime": "2026-12-05T02:00:00-05:00",
@@ -3677,24 +3542,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 20
+                    "value": 22
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 94
+                    "value": 97
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 136,
+                "number": 131,
                 "name": "",
                 "startTime": "2026-12-05T02:00:00-05:00",
                 "endTime": "2026-12-05T03:00:00-05:00",
@@ -3704,7 +3569,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 20
+                    "value": 22
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3714,14 +3579,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 94
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 137,
+                "number": 132,
                 "name": "",
                 "startTime": "2026-12-05T03:00:00-05:00",
                 "endTime": "2026-12-05T04:00:00-05:00",
@@ -3731,24 +3596,24 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 20
+                    "value": 22
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 94
+                    "value": 97
                 },
-                "windSpeed": "5 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 138,
+                "number": 133,
                 "name": "",
                 "startTime": "2026-12-05T04:00:00-05:00",
                 "endTime": "2026-12-05T05:00:00-05:00",
@@ -3758,7 +3623,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 20
+                    "value": 22
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3768,14 +3633,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 94
                 },
-                "windSpeed": "5 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 139,
+                "number": 134,
                 "name": "",
                 "startTime": "2026-12-05T05:00:00-05:00",
                 "endTime": "2026-12-05T06:00:00-05:00",
@@ -3785,7 +3650,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 20
+                    "value": 22
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3795,41 +3660,41 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 94
                 },
-                "windSpeed": "5 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/night/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 140,
+                "number": 135,
                 "name": "",
                 "startTime": "2026-12-05T06:00:00-05:00",
                 "endTime": "2026-12-05T07:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 75,
+                "temperature": 76,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 20
+                    "value": 22
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
                     "value": 97
                 },
-                "windSpeed": "5 mph",
+                "windSpeed": "2 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/day/tsra_hi,20?size=small",
                 "shortForecast": "Slight Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 141,
+                "number": 136,
                 "name": "",
                 "startTime": "2026-12-05T07:00:00-05:00",
                 "endTime": "2026-12-05T08:00:00-05:00",
@@ -3839,88 +3704,115 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 11
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.333333333333332
+                    "value": 23.88888888888889
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 97
+                },
+                "windSpeed": "2 mph",
+                "windDirection": "SE",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+                "shortForecast": "Partly Sunny",
+                "detailedForecast": ""
+            },
+            {
+                "number": 137,
+                "name": "",
+                "startTime": "2026-12-05T08:00:00-05:00",
+                "endTime": "2026-12-05T09:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 77,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 11
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.88888888888889
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
                     "value": 94
                 },
-                "windSpeed": "5 mph",
+                "windSpeed": "2 mph",
                 "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+                "shortForecast": "Partly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 142,
+                "number": 138,
                 "name": "",
-                "startTime": "2026-12-05T08:00:00-05:00",
-                "endTime": "2026-12-05T09:00:00-05:00",
+                "startTime": "2026-12-05T09:00:00-05:00",
+                "endTime": "2026-12-05T10:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 78,
+                "temperature": 79,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 11
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
                     "value": 91
                 },
-                "windSpeed": "5 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
+                "windSpeed": "2 mph",
+                "windDirection": "S",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+                "shortForecast": "Partly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 143,
+                "number": 139,
                 "name": "",
-                "startTime": "2026-12-05T09:00:00-05:00",
-                "endTime": "2026-12-05T10:00:00-05:00",
+                "startTime": "2026-12-05T10:00:00-05:00",
+                "endTime": "2026-12-05T11:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 80,
+                "temperature": 81,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 11
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": 23.88888888888889
+                    "value": 24.444444444444443
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
                     "value": 85
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+                "shortForecast": "Partly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 144,
+                "number": 140,
                 "name": "",
-                "startTime": "2026-12-05T10:00:00-05:00",
-                "endTime": "2026-12-05T11:00:00-05:00",
+                "startTime": "2026-12-05T11:00:00-05:00",
+                "endTime": "2026-12-05T12:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 82,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 11
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3930,41 +3822,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 82
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+                "shortForecast": "Partly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 145,
-                "name": "",
-                "startTime": "2026-12-05T11:00:00-05:00",
-                "endTime": "2026-12-05T12:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 83,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 18
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 24.444444444444443
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 80
-                },
-                "windSpeed": "6 mph",
-                "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
-                "detailedForecast": ""
-            },
-            {
-                "number": 146,
+                "number": 141,
                 "name": "",
                 "startTime": "2026-12-05T12:00:00-05:00",
                 "endTime": "2026-12-05T13:00:00-05:00",
@@ -3974,7 +3839,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 11
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -3984,14 +3849,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 80
                 },
-                "windSpeed": "7 mph",
+                "windSpeed": "6 mph",
                 "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/rain_showers,20?size=small",
-                "shortForecast": "Slight Chance Rain Showers",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=small",
+                "shortForecast": "Partly Sunny",
                 "detailedForecast": ""
             },
             {
-                "number": 147,
+                "number": 142,
                 "name": "",
                 "startTime": "2026-12-05T13:00:00-05:00",
                 "endTime": "2026-12-05T14:00:00-05:00",
@@ -4001,7 +3866,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 28
+                    "value": 30
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -4011,14 +3876,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 80
                 },
-                "windSpeed": "7 mph",
+                "windSpeed": "6 mph",
                 "windDirection": "S",
                 "icon": "https://api.weather.gov/icons/land/day/tsra_sct,30?size=small",
                 "shortForecast": "Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 148,
+                "number": 143,
                 "name": "",
                 "startTime": "2026-12-05T14:00:00-05:00",
                 "endTime": "2026-12-05T15:00:00-05:00",
@@ -4028,7 +3893,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 28
+                    "value": 30
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -4038,14 +3903,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 80
                 },
-                "windSpeed": "7 mph",
+                "windSpeed": "6 mph",
                 "windDirection": "S",
                 "icon": "https://api.weather.gov/icons/land/day/tsra_sct,30?size=small",
                 "shortForecast": "Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 149,
+                "number": 144,
                 "name": "",
                 "startTime": "2026-12-05T15:00:00-05:00",
                 "endTime": "2026-12-05T16:00:00-05:00",
@@ -4055,7 +3920,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 28
+                    "value": 30
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -4065,24 +3930,51 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 80
                 },
-                "windSpeed": "7 mph",
+                "windSpeed": "6 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/day/tsra_sct,30?size=small",
                 "shortForecast": "Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 150,
+                "number": 145,
                 "name": "",
                 "startTime": "2026-12-05T16:00:00-05:00",
                 "endTime": "2026-12-05T17:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 83,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 30
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 24.444444444444443
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 80
+                },
+                "windSpeed": "5 mph",
+                "windDirection": "SE",
+                "icon": "https://api.weather.gov/icons/land/day/tsra_sct,30?size=small",
+                "shortForecast": "Chance Showers And Thunderstorms",
+                "detailedForecast": ""
+            },
+            {
+                "number": 146,
+                "name": "",
+                "startTime": "2026-12-05T17:00:00-05:00",
+                "endTime": "2026-12-05T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 82,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 28
+                    "value": 30
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -4092,41 +3984,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 82
                 },
-                "windSpeed": "6 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/day/tsra_sct,30?size=small",
                 "shortForecast": "Chance Showers And Thunderstorms",
                 "detailedForecast": ""
             },
             {
-                "number": 151,
-                "name": "",
-                "startTime": "2026-12-05T17:00:00-05:00",
-                "endTime": "2026-12-05T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 81,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 28
-                },
-                "dewpoint": {
-                    "unitCode": "wmoUnit:degC",
-                    "value": 24.444444444444443
-                },
-                "relativeHumidity": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 85
-                },
-                "windSpeed": "5 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/tsra_sct,30?size=small",
-                "shortForecast": "Chance Showers And Thunderstorms",
-                "detailedForecast": ""
-            },
-            {
-                "number": 152,
+                "number": 147,
                 "name": "",
                 "startTime": "2026-12-05T18:00:00-05:00",
                 "endTime": "2026-12-05T19:00:00-05:00",
@@ -4136,7 +4001,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 28
+                    "value": 30
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -4153,7 +4018,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 153,
+                "number": 148,
                 "name": "",
                 "startTime": "2026-12-05T19:00:00-05:00",
                 "endTime": "2026-12-05T20:00:00-05:00",
@@ -4163,7 +4028,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 14
+                    "value": 11
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -4180,7 +4045,7 @@
                 "detailedForecast": ""
             },
             {
-                "number": 154,
+                "number": 149,
                 "name": "",
                 "startTime": "2026-12-05T20:00:00-05:00",
                 "endTime": "2026-12-05T21:00:00-05:00",
@@ -4190,7 +4055,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 14
+                    "value": 11
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -4200,14 +4065,14 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 91
                 },
-                "windSpeed": "1 mph",
-                "windDirection": "SE",
+                "windSpeed": "2 mph",
+                "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
                 "shortForecast": "Partly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 155,
+                "number": 150,
                 "name": "",
                 "startTime": "2026-12-05T21:00:00-05:00",
                 "endTime": "2026-12-05T22:00:00-05:00",
@@ -4217,7 +4082,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 14
+                    "value": 11
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -4228,13 +4093,13 @@
                     "value": 91
                 },
                 "windSpeed": "1 mph",
-                "windDirection": "SE",
+                "windDirection": "E",
                 "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
                 "shortForecast": "Partly Cloudy",
                 "detailedForecast": ""
             },
             {
-                "number": 156,
+                "number": 151,
                 "name": "",
                 "startTime": "2026-12-05T22:00:00-05:00",
                 "endTime": "2026-12-05T23:00:00-05:00",
@@ -4244,7 +4109,7 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 14
+                    "value": 11
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
@@ -4255,7 +4120,142 @@
                     "value": 94
                 },
                 "windSpeed": "1 mph",
-                "windDirection": "SE",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 152,
+                "name": "",
+                "startTime": "2026-12-05T23:00:00-05:00",
+                "endTime": "2026-12-06T00:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 76,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 11
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.88888888888889
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 97
+                },
+                "windSpeed": "1 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 153,
+                "name": "",
+                "startTime": "2026-12-06T00:00:00-05:00",
+                "endTime": "2026-12-06T01:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 76,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 11
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.333333333333332
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 94
+                },
+                "windSpeed": "0 mph",
+                "windDirection": "",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 154,
+                "name": "",
+                "startTime": "2026-12-06T01:00:00-05:00",
+                "endTime": "2026-12-06T02:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 75,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 6
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.333333333333332
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 97
+                },
+                "windSpeed": "0 mph",
+                "windDirection": "",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 155,
+                "name": "",
+                "startTime": "2026-12-06T02:00:00-05:00",
+                "endTime": "2026-12-06T03:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 75,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 6
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 23.333333333333332
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 97
+                },
+                "windSpeed": "0 mph",
+                "windDirection": "",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": ""
+            },
+            {
+                "number": 156,
+                "name": "",
+                "startTime": "2026-12-06T03:00:00-05:00",
+                "endTime": "2026-12-06T04:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 74,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 6
+                },
+                "dewpoint": {
+                    "unitCode": "wmoUnit:degC",
+                    "value": 22.77777777777778
+                },
+                "relativeHumidity": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 97
+                },
+                "windSpeed": "1 mph",
+                "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/night/sct?size=small",
                 "shortForecast": "Partly Cloudy",
                 "detailedForecast": ""
