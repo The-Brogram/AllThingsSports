@@ -1,0 +1,19 @@
+date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
+20261130,401873094,CAR@TB,prop,Baker Mayfield,3052587.0,Total Rushing Yards (incl. overtime),under,16.5,,0.569857400401253,0.04604787659172915,True
+20261130,401873094,CAR@TB,prop,Baker Mayfield,3052587.0,Total Passing Yards (incl. overtime),under,201.5,,0.5643721470623893,0.040562623252865415,False
+20261130,401873094,CAR@TB,prop,Bucky Irving,4596448.0,Total Rushing Yards (incl. overtime),under,83.5,,0.5630758339907836,0.03926631018125981,False
+20261130,401873094,CAR@TB,prop,Bucky Irving,4596448.0,Total Receiving Yards (incl. overtime),under,17.5,,0.5583371516639255,0.034527627854401666,True
+20261130,401873094,CAR@TB,prop,Tommy Tremble,4372780.0,Total Receiving Yards (incl. overtime),under,21.5,,0.5570154460683353,0.03320592225881147,True
+20261130,401873094,CAR@TB,prop,Jalen Coker,4695883.0,Total Receiving Yards (incl. overtime),under,46.5,,0.5466063175471785,0.02279679373765464,True
+20261130,401873094,CAR@TB,prop,Chris Godwin Jr.,3116165.0,Total Receiving Yards (incl. overtime),over,24.5,,0.5432831328935094,0.019473609083985544,False
+20261130,401873094,CAR@TB,prop,Kenny Gainwell,4371733.0,Total Rushing Yards (incl. overtime),over,20.5,,0.5343471518123253,0.010537628002801447,False
+20261130,401873094,CAR@TB,prop,Chuba Hubbard,4241416.0,Total Receiving Yards (incl. overtime),under,18.5,,0.5310637962926328,0.007254272483108948,True
+20261130,401873094,CAR@TB,prop,Darren Waller,2576925.0,Total Receiving Yards (incl. overtime),under,28.5,,0.5241664536985644,0.0003569298890405692,False
+20261130,401873094,CAR@TB,prop,Emeka Egbuka,4567750.0,Total Receiving Yards (incl. overtime),under,40.5,,0.5223736915533697,-0.0014358322561541792,False
+20261130,401873094,CAR@TB,prop,Tetairoa McMillan,4685472.0,Total Receiving Yards (incl. overtime),under,57.5,,0.5205735759368935,-0.0032359478726303736,False
+20261130,401873094,CAR@TB,prop,Ted Hurst III,5220680.0,Total Receiving Yards (incl. overtime),over,22.5,,0.5201780923857132,-0.003631431423810616,False
+20261130,401873094,CAR@TB,prop,Bryce Young,4685720.0,Total Passing Yards (incl. overtime),under,237.5,,0.5173759415918804,-0.006433582217643452,False
+20261130,401873094,CAR@TB,prop,Chuba Hubbard,4241416.0,Total Rushing Yards (incl. overtime),under,66.5,,0.5110368964488754,-0.012772627360648436,False
+20261130,401873094,CAR@TB,prop,Kenny Gainwell,4371733.0,Total Receiving Yards (incl. overtime),under,16.5,,0.5086264027411165,-0.015183121068407357,False
+20261130,401873094,CAR@TB,prop,Cade Otton,4243331.0,Total Receiving Yards (incl. overtime),over,25.5,,0.5086264027411165,-0.015183121068407357,False
+20261130,401873094,CAR@TB,game,,,CAR moneyline,,,155.0,,-0.0020575000000000454,True
