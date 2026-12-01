@@ -367,7 +367,122 @@ def build(hub):
         out["record"] = rec
     os.makedirs(hub, exist_ok=True)
     json.dump(out, open(os.path.join(hub, "nhl.json"), "w"), separators=(",", ":"))
-    return {"nhl.json": os.path.abspath(os.path.join(hub, "nhl.json"))}
+    files = {"nhl.json": os.path.abspath(os.path.join(hub, "nhl.json"))}
+    try:  # the Previous weeks page; a problem here must not stop the main NHL page
+        files.update(past_weeks(hub, teams))
+    except Exception as ex:  # noqa: BLE001
+        print("NHL previous weeks skipped:", repr(ex))
+    return files
+
+
+SEASON_START = "2026-09-29"   # 2026-27 opening night (ESPN regular season)
+NEW_SUMMARIES = 150            # finished-game summaries fetched per build at most (each is cached for good in data/final/)
+
+
+def _day_games(day, today):
+    """Finished NHL regular-season and playoff games on one ET date: from data/final/day_<date>.json once a past day is
+    complete, otherwise from ESPN's scoreboard."""
+    f = os.path.join(ND.D, "final", f"day_{day}.json")
+    if os.path.exists(f):
+        return json.load(open(f))
+    raw = ND.get(f"{ND.SITE}/scoreboard?dates={day.replace('-', '')}&limit=100")
+    if raw is None or "events" not in raw:  # ESPN did not answer: show nothing for the day and try again next build
+        return []
+    evs = [e for e in raw["events"] if e.get("season", {}).get("type") in (2, 3)
+           and all(ND.ab(c["team"]["abbreviation"]) in ND.CLUBS for c in e["competitions"][0]["competitors"])]
+    L, done = [], True
+    for e in evs:
+        st = e["status"]["type"]
+        if st.get("state") != "post":
+            done = False
+            continue
+        c = e["competitions"][0]
+        t = {x["homeAway"]: x for x in c["competitors"]}
+        L.append({"id": e["id"], "home": ND.ab(t["home"]["team"]["abbreviation"]), "away": ND.ab(t["away"]["team"]["abbreviation"]),
+                  "hs": int(t["home"].get("score") or 0), "as_": int(t["away"].get("score") or 0), "detail": st.get("shortDetail") or "Final"})
+    if done and day < today:  # every game on a past day is final: keep it for good
+        os.makedirs(os.path.dirname(f), exist_ok=True)
+        json.dump(L, open(f, "w"), separators=(",", ":"))
+    return L
+
+
+def _review(g, sm):
+    """What the post-game review needs from a cached ESPN summary: DraftKings closing line, shots, leaders and the goals."""
+    pc = (sm.get("pickcenter") or [None])[0] or {}
+    num = lambda v: None if v is None else float(v)
+    g["ml_h"], g["ml_a"] = num((pc.get("homeTeamOdds") or {}).get("moneyLine")), num((pc.get("awayTeamOdds") or {}).get("moneyLine"))
+    g["spread_home"], g["total"] = num(pc.get("spread")), num(pc.get("overUnder"))
+    g["book"] = ((pc.get("provider") or {}).get("name") or "DraftKings").replace("Draft Kings", "DraftKings")
+    ids = {}
+    for t in (sm.get("boxscore") or {}).get("teams", []):
+        ab = ND.ab(t["team"]["abbreviation"])
+        ids[t["team"].get("id")] = ab
+        st = {x.get("label", x["name"]): x.get("displayValue") for x in t.get("statistics", [])}
+        g.setdefault("sog", {})[ab] = st.get("Shots")
+    lead = []
+    for t in sm.get("leaders") or []:
+        rows = []
+        for c in t.get("leaders") or []:
+            for x in (c.get("leaders") or [])[:1]:
+                nm = (x.get("athlete") or {}).get("displayName")
+                if nm and x.get("displayValue"):
+                    rows.append(dict(cat=c.get("displayName") or c.get("name"), name=nm, line=x["displayValue"]))
+        if rows:
+            lead.append(dict(team=ND.ab((t.get("team") or {}).get("abbreviation")), rows=rows))
+    g["leaders"] = sorted(lead, key=lambda z: z["team"] != g["home"])
+    goals = []
+    for p in sm.get("plays") or []:
+        if not p.get("scoringPlay"):
+            continue
+        who = {"scorer": [], "assister": []}
+        for x in p.get("participants") or []:
+            if x.get("type") in who:
+                who[x["type"]].append((x.get("athlete") or {}).get("displayName"))
+        txt = p.get("text") or ""
+        goals.append({"per": (p.get("period") or {}).get("displayValue", ""), "clk": (p.get("clock") or {}).get("displayValue", ""),
+                      "tm": ids.get((p.get("team") or {}).get("id"), ""), "n": (who["scorer"] or [""])[0], "a": who["assister"],
+                      "sc": f"{p.get('awayScore')}-{p.get('homeScore')}",
+                      "pp": "PPG" in txt or "Power Play" in txt, "sh": "SHG" in txt or "Shorthanded" in txt, "en": "Empty Net" in txt or "ENG" in txt,
+                      "so": (p.get("period") or {}).get("displayValue") == "SO"})
+    g["goals"] = goals
+
+
+def past_weeks(hub, teams=None):
+    """nhlw.json: every finished game this season with what a post-game review needs (score, closing line, shots, leaders,
+    goals with assists), for the Previous weeks page. Weeks run Monday to Sunday, counted from the week of opening night."""
+    today = f"{ND.et_now():%Y-%m-%d}"
+    d, out, new = datetime.strptime(SEASON_START, "%Y-%m-%d"), [], 0
+    while f"{d:%Y-%m-%d}" <= today:
+        day = f"{d:%Y-%m-%d}"
+        for g in _day_games(day, today):
+            g = dict(g, sport="nhl", date=day)
+            have = os.path.exists(os.path.join(ND.D, "final", f"{g['id']}.json"))
+            if have or new < NEW_SUMMARIES:
+                sm = ND.summary(g["id"], final=True)
+                new += not have
+                if sm and sm.get("boxscore"):
+                    _review(g, sm)
+            hs, as_ = g["hs"], g["as_"]
+            g["winner"] = g["home"] if hs > as_ else g["away"]
+            if g.get("spread_home") is not None:   # the puck line: the home team's line, negative = favored
+                ats = hs - as_ + g["spread_home"]
+                g["cover"] = None if ats == 0 else (g["home"] if ats > 0 else g["away"])
+            if g.get("total") is not None:
+                g["ou"] = "push" if hs + as_ == g["total"] else ("over" if hs + as_ > g["total"] else "under")
+            out.append(g)
+        d += timedelta(days=1)
+    if not out:
+        return {}
+    d0 = datetime.strptime(out[0]["date"], "%Y-%m-%d")
+    wk0 = d0 - timedelta(days=d0.weekday())
+    for g in out:
+        g["wk"] = (datetime.strptime(g["date"], "%Y-%m-%d") - wk0).days // 7 + 1
+    f = os.path.join(hub, "nhlw.json")
+    tm = {k: {"name": v.get("name"), "nick": v.get("nick")} for k, v in (teams or {}).items()}
+    json.dump(dict(start=f"{wk0:%Y-%m-%d}", season="2026-27", teams=tm, games=out), open(f, "w"), separators=(",", ":"))
+    miss = sum("leaders" not in g for g in out)
+    print(f"NHL previous weeks: {len(out)} finished games" + (f" ({miss} still waiting for their review)" if miss else ""))
+    return {"nhlw.json": os.path.abspath(f)}
 
 
 if __name__ == "__main__":

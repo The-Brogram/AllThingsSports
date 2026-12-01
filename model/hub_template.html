@@ -1043,6 +1043,7 @@ h2,.phero h2,.cashtop h2,.cfhead h2{font-weight:600;font-size:clamp(24px,3vw,30p
   <!-- NHL -->
   <details class="sport nhl" id="sp-nhl" open><summary class="sh"><i></i>NHL<small>2026-27</small><span class="chev" aria-hidden="true"></span></summary>
     <div class="spl"><button data-v="nhl"><span class="ic">▦</span>Games</button>
+    <button data-v="nhl-weeks"><span class="ic">▥</span>Previous weeks</button>
     <button data-v="nhl-standings"><span class="ic">▤</span>Standings</button>
     <button data-v="nhl-teams"><span class="ic">◉</span>Teams</button>
     <button data-v="nhl-leaders"><span class="ic">◎</span>Stat leaders</button>
@@ -1084,6 +1085,7 @@ h2,.phero h2,.cashtop h2,.cfhead h2{font-weight:600;font-size:clamp(24px,3vw,30p
 <section id="v-nba" hidden></section>
 <section id="v-nba-record" hidden></section>
 <section id="v-nba-weeks" hidden></section>
+<section id="v-nhl-weeks" hidden></section>
 <section id="v-nba-leaders" hidden></section>
 <!-- NHL -->
 <section id="v-nhl" class="nhv" hidden></section>
@@ -1134,8 +1136,8 @@ $('#live').lastChild.textContent=`${wname(D.week)} · now`;
 $('#upd').textContent=`Updated ${D.built} ET`;
 
 /* ---- views ---- */
-const VIEWS=['home','weeks','cash','tracker','compare','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about'];let cur=D.week;
-const VNAME={home:'Home',about:'About','nba-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
+const VIEWS=['home','weeks','cash','tracker','compare','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about'];let cur=D.week;
+const VNAME={home:'Home',about:'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
 function menu(o){document.body.classList.toggle('menu',o);$('#menu').setAttribute('aria-expanded',String(o))}
 /* ---- Top navigation: sports across the top; inside every sport the same tabs in the same order (Games · Picks · Teams · Players · Track record), shown when that sport has them ---- */
 const NAV=[
@@ -1143,7 +1145,7 @@ const NAV=[
  {k:'nfl',n:'NFL',tabs:[{n:'Games',v:['weeks']},{n:'Picks',v:['cash-nfl']},{n:'Teams',v:['compare']},{n:'Standings',v:['nfl-standings','nfl-race','nfl-leaders'],subs:[['Divisions','nfl-standings'],['Playoff race','nfl-race'],['Leaders','nfl-leaders']]},{n:'Players',v:['players','wrcb','teampos'],subs:[['Player lookup','players'],['WR / CB matchups','wrcb'],['Team vs position','teampos']]},{n:'Track record',v:['record']}]},
  {k:'cfb',n:'College',tabs:[{n:'Games',v:['cfb-weeks']},{n:'Picks',v:['cash-cfb']},{n:'Players',v:['cfb-leaders','cfb-teampos'],subs:[['Season leaders','cfb-leaders'],['Team vs position','cfb-teampos']]},{n:'Track record',v:['cfb-record']}]},
  {k:'nba',n:'NBA',tabs:[{n:'Games',v:['nba','nba-weeks'],subs:[['Tonight','nba'],['Previous weeks','nba-weeks']]},{n:'Picks',v:['cash-nba']},{n:'Players',v:['nba-leaders']},{n:'Track record',v:['nba-record']}]},
- {k:'nhl',n:'NHL',tabs:[{n:'Games',v:['nhl']},{n:'Teams',v:['nhl-standings','nhl-teams'],subs:[['Standings','nhl-standings'],['Teams','nhl-teams']]},{n:'Players',v:['nhl-leaders']},{n:'Track record',v:['nhl-record']}]},
+ {k:'nhl',n:'NHL',tabs:[{n:'Games',v:['nhl','nhl-weeks'],subs:[['Tonight','nhl'],['Previous weeks','nhl-weeks']]},{n:'Teams',v:['nhl-standings','nhl-teams'],subs:[['Standings','nhl-standings'],['Teams','nhl-teams']]},{n:'Players',v:['nhl-leaders']},{n:'Track record',v:['nhl-record']}]},
  {k:'ucl',n:'Champions League',tabs:[{n:'Games',v:['ucl-md']},{n:'Teams',v:['ucl']},{n:'Track record',v:['ucl-record']}]},
  {k:'fantasy',n:'Fantasy',tabs:[{n:'NFL',v:['fantasy']}],soon:'More sports are on the way.'},
  {k:'about',n:'About',v:['about'],hide:true},
@@ -1777,6 +1779,7 @@ function route(){const h=location.hash.slice(1)||(window.HUBSTART||''),m=h.match
   else if(/^fantasy(-sit|-acc|-sos|-cmp)?$/.test(h)){show('fantasy');fantasy(h.slice(8)||'rank')}
   else if(/^cfb(-week-\d+|-game-\d+)?$/.test(h)){show('cfb-weeks');const cw=h.match(/^cfb-week-(\d+)$/),cg=h.match(/^cfb-game-(\d+)$/);cfbweeks(cw?+cw[1]:null,cg?cg[1]:null)}
   else if(/^nba(-game-\d+)?$/.test(h)){show('nba');const ng=h.match(/^nba-game-(\d+)$/);nbtonight(ng?ng[1]:null)}
+  else if(/^nhl-week(s|-\d+)$/.test(h)){show('nhl-weeks');nhlweeks(h==='nhl-weeks'?null:+h.slice(9))}
   else if(/^nhl(-[\w-]+)?$/.test(h)){NHL.route(h)}
   else if(/^nba-week(s|-\d+)$/.test(h)){show('nba-weeks');nbaweeks(h==='nba-weeks'?null:+h.slice(9))}
   else if(h==='ucl'){show('ucl');uclhome()}else if(/^ucl-md(-[\w-]+)?$/.test(h)){show('ucl-md');uclmd(h.slice(7))}else if(/^ucl-match-\d+$/.test(h)){show('ucl-md');uclmatch(h.slice(10))}else if(h==='ucl-record'){show('ucl-record');uclrecord()}
@@ -1801,8 +1804,8 @@ function revhtml(r){const am=a=>a==null?'':(a>0?'+':'')+a,W=r.winner,L=W===r.hom
    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:6px 0 12px">
     ${t('Final',W?`${esc(W)} ${ws}, ${esc(L)} ${ls}`:`${esc(r.away)} ${r.as_}, ${esc(r.home)} ${r.hs}`,esc(r.detail||'Final'))}
     ${t('Winner’s price',W?(wml==null?'–':am(wml)):'Tie',W?(wml==null?'No moneyline on file':`${esc(W)} to win${wml<0?' as the favorite':' as the underdog'}`):'')}
-    ${t('Against the spread',wl==null||!W?'–':(r.cover===W?'Covered':r.cover==null?'Push':'Did not cover'),wl==null||!W?'No spread on file':`${esc(W)} ${wl>0?'+':''}${wl===0?'pick’em':wl}${r.cover&&r.cover!==W?` · ${esc(r.cover)} covered`:''}`)}
-    ${t('Total',r.ou?r.ou[0].toUpperCase()+r.ou.slice(1):'–',r.total==null?'No total on file':`${r.hs+r.as_} points against ${r.total}`)}</div>
+    ${t(r.sport==='nhl'?'Puck line':'Against the spread',wl==null||!W?'–':(r.cover===W?'Covered':r.cover==null?'Push':'Did not cover'),wl==null||!W?'No spread on file':`${esc(W)} ${wl>0?'+':''}${wl===0?'pick’em':wl}${r.cover&&r.cover!==W?` · ${esc(r.cover)} covered`:''}`)}
+    ${t('Total',r.ou?r.ou[0].toUpperCase()+r.ou.slice(1):'–',r.total==null?'No total on file':`${r.hs+r.as_} ${r.sport==='nhl'?'goals':'points'} against ${r.total}`)}</div>
    ${(r.leaders||[]).filter(x=>x.rows.length).map(x=>`<h5 style="font:800 14px var(--d,var(--disp));text-transform:uppercase;margin:12px 0 4px">${esc(x.team)} leaders</h5><div class="tw"><table><thead><tr><th style="text-align:left">Player</th><th style="text-align:left">Category</th><th style="text-align:left">Line</th></tr></thead><tbody>${x.rows.map(y=>`<tr><td style="text-align:left"><b>${esc(y.name)}</b></td><td style="text-align:left">${esc(y.cat)}</td><td style="text-align:left;white-space:normal">${esc(y.line)}</td></tr>`).join('')}</tbody></table></div>`).join('')}
    <p class="note">Score, closing line${r.book?` (${esc(r.book)})`:''} and each team's statistical leaders from ESPN, written automatically a few minutes after the final.</p></section>`}
 function revtab(root,key){const r=revget(key);if(!r||root.querySelector('[data-rev]'))return;const bar=root.querySelector('.gtabs'),art=root.querySelector('.game');
@@ -2611,8 +2614,8 @@ function nbdraw(gid){const T=NB.tonight;if(!T){$('#v-nba').innerHTML='<p class="
   const g0=gid&&T.games.find(g=>g.id===gid);
   $('#v-nba').innerHTML=`<div class="cfhead"><div><div class="eyebrow"><span>NBA · ${NB.season}</span><span class="upd">Updated ${esc(T.built)} ET</span></div><h2>${g0?esc(nbt(g0.away).short)+' at '+esc(nbt(g0.home).short):NS.day==='y'?'Yesterday':'Today'}</h2>${!g0&&NS.day==='y'?'':`<p class="note">${nbday(T.date)} · ${T.games.length} games · ${T.n.toLocaleString()} sims per game</p>`}</div></div>
   ${g0?nbgame(g0):`<div class="cashsp nbday" role="tablist" aria-label="Day">${[['y','Yesterday'],['t','Today']].map(([k,l])=>`<button role="tab" data-nday="${k}" aria-selected="${(NS.day==='y'?'y':'t')===k}">${l}</button>`).join('')}</div>
-   ${NS.day==='y'?'<div id="nby"><p class="note">Loading yesterday’s results…</p></div>':`<div class="grid">${T.games.map(nbcard).join('')}</div><div id="nbtop"></div>`}`}`;
-  if(!g0){document.querySelectorAll('[data-nday]').forEach(b=>b.onclick=()=>{NS.day=b.dataset.nday;nbdraw()});if(NS.day==='y')nbyest(T.date);else nbtop()}
+   ${NS.day==='y'?'<div id="nby"><p class="note">Loading yesterday’s results…</p></div>':`<div class="grid">${T.games.map(nbcard).join('')}</div>`}`}`;
+  if(!g0){document.querySelectorAll('[data-nday]').forEach(b=>b.onclick=()=>{NS.day=b.dataset.nday;nbdraw()});if(NS.day==='y')nbyest(T.date)}
   document.querySelectorAll('[data-ng]').forEach(b=>b.onclick=()=>{NS.gt='pl';location.hash='nba-game-'+b.dataset.ng})}
 function nbcard(g){const A=nbt(g.away),H=nbt(g.home),fin=g.state==='post',live=g.state==='in',fav=g.ph>=.5?g.home:g.away,pw=Math.max(g.ph,1-g.ph);
   const row=(ab,T,pts,side)=>{const won=fin&&(side==='a'?+g.as_>+g.hs:+g.hs>+g.as_);return`<div class="tr ${!fin&&fav===ab?'fav':''} ${fin&&won?'won':''} ${fin&&!won?'lost':''}"><b>${slg('nba',ab)}${ab}</b><span class="nm">${esc(T.short||T.name)}<small>${esc(T.rec||'')}</small></span><span class="pt">${pts??''}</span></div>`};
@@ -2889,16 +2892,17 @@ let NBW=null,NBWP=null;const NW={wk:null,q:'',day:null,open:null};
 function nbaweeks(wk){const box=$('#v-nba-weeks');if(!box.dataset.ready){box.dataset.ready=1;box.innerHTML='<p class="note">Loading the season…</p>'}
   NBWP=NBWP||fetch('nbw.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});
   Promise.all([NBWP,nbload()]).then(([j])=>{NBW=j;const last=Math.max(...j.games.map(g=>g.wk));NW.wk=wk&&wk<=last?wk:(NW.wk||last);nbwdraw()}).catch(e=>{box.innerHTML=`<p class="empty">Past games did not load (${esc(e.message)}).</p>`})}
-function nbwdraw(){const box=$('#v-nba-weeks'),A=NBW.games,weeks=[...new Set(A.map(g=>g.wk))].sort((a,b)=>a-b),d0=new Date(NBW.start+'T12:00:00'),day=s=>new Date(s+'T12:00:00');
-  const wlab=w=>{const a=new Date(d0);a.setDate(a.getDate()+7*(w-1));return a.toLocaleDateString('en-US',{month:'short',day:'numeric'})},tn=t=>(NB.teams[t]||{}).short||t,full=t=>((NB.teams[t]||{}).name||t).toLowerCase();
+function pwdraw(C){const box=C.box,NW=C.st,NBW=C.data,A=NBW.games,weeks=[...new Set(A.map(g=>g.wk))].sort((a,b)=>a-b),d0=new Date(NBW.start+'T12:00:00'),day=s=>new Date(s+'T12:00:00');
+  const wlab=w=>{const a=new Date(d0);a.setDate(a.getDate()+7*(w-1));return a.toLocaleDateString('en-US',{month:'short',day:'numeric'})},tn=C.tn,full=C.full;
   const q=NW.q.trim().toLowerCase(),hit=g=>!q||q.split(/\s+/).every(w=>[g.home,g.away].some(t=>t.toLowerCase()===w||full(t).includes(w))||day(g.date).toLocaleDateString('en-US',{month:'long',day:'numeric'}).toLowerCase().includes(w)||g.date.includes(w));
   const L=q?A.filter(hit).slice().reverse().slice(0,60):A.filter(g=>g.wk===NW.wk);
   /* one game as a score box: logos, teams, final score (winner bright), result against the line; opens the post-game review */
-  const gbox=g=>{const hw=+g.hs>+g.as_,t=(ab,sc,w)=>`<div class="nwt${w?' w':''}">${slg('nba',ab,'nwl')}<b>${esc(ab)}</b><span>${esc(tn(ab))}</span><em>${sc}</em></div>`;
-    const foot=[g.cover?`${esc(g.cover)} covered`:g.spread_home!=null?'Push':'',g.ou?(g.ou==='push'?'Total push':g.ou[0].toUpperCase()+g.ou.slice(1)+(g.total!=null?' '+g.total:'')):''].filter(Boolean).join(' · ');
+  const gbox=g=>{const hw=+g.hs>+g.as_,t=(ab,sc,w)=>`<div class="nwt${w?' w':''}">${slg(C.sp,ab,'nwl')}<b>${esc(ab)}</b><span>${esc(tn(ab))}</span><em>${sc}</em></div>`;
+    const ln=g.spread_home==null?'':g.cover===g.home?g.spread_home:-g.spread_home,fl=v=>v===''?'':(v>0?'+':'')+v;
+    const foot=[g.cover?(C.sp==='nhl'?`${esc(g.cover)} ${fl(ln)} covered`:`${esc(g.cover)} covered`):g.spread_home!=null?'Push':'',g.ou?(g.ou==='push'?'Total push':g.ou[0].toUpperCase()+g.ou.slice(1)+(g.total!=null?' '+g.total:'')):''].filter(Boolean).join(' · ');
     return`<button class="nwg${NW.open===g.id?' on':''}" data-nwg="${g.id}" aria-expanded="${NW.open===g.id}" aria-label="${esc(tn(g.away))} ${g.as_}, ${esc(tn(g.home))} ${g.hs}, ${esc(g.detail||'Final')}">
       <small class="nws">${esc(g.detail||'Final')}</small>${t(g.away,g.as_,!hw)}${t(g.home,g.hs,hw)}${foot?`<small class="nwf">${foot}</small>`:''}</button>`};
-  const grid=G=>{const o=G.find(g=>g.id===NW.open);return`<div class="nwgrid">${G.map(gbox).join('')}</div>${o?`<div class="nwrev">${revhtml(o)}</div>`:''}`};
+  const grid=G=>{const o=G.find(g=>g.id===NW.open);return`<div class="nwgrid">${G.map(gbox).join('')}</div>${o?`<div class="nwrev">${revhtml(o)}${C.extra?C.extra(o):''}</div>`:''}`};
   let body;
   if(q){const days=[...new Set(L.map(g=>g.date))];
     body=`<p class="note">${L.length} game${L.length===1?'':'s'} match “${esc(NW.q)}”, newest first${L.length===60?' (first 60 shown)':''}.</p>`+
@@ -2908,17 +2912,27 @@ function nbwdraw(){const box=$('#v-nba-weeks'),A=NBW.games,weeks=[...new Set(A.m
     const has=D.filter(d=>d.n);if(!D.some(d=>d.k===NW.day&&d.n))NW.day=has.length?has[has.length-1].k:null;
     body=`<div class="utabs nwd" role="tablist" aria-label="Day of the week">${D.map(d=>`<button role="tab" data-nwd="${d.k}" aria-selected="${d.k===NW.day}"${d.n?'':' disabled'}>${d.x.toLocaleDateString('en-US',{weekday:'short'})}<small>${d.x.toLocaleDateString('en-US',{month:'short',day:'numeric'})} · ${d.n?d.n+' game'+(d.n===1?'':'s'):'no games'}</small></button>`).join('')}</div>`+
       (NW.day?`<div class="day">${day(NW.day).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}<small>${L.filter(g=>g.date===NW.day).length} games</small></div>${grid(L.filter(g=>g.date===NW.day))}`:'<p class="empty">No games this week.</p>')}
-  box.innerHTML=`<div class="pl-head"><h2>Previous weeks</h2><span class="note">NBA ${esc(NB.season||'')} · ${A.length} finished games · weeks run Monday to Sunday</span></div>
+  box.innerHTML=`<div class="pl-head"><h2>Previous weeks</h2><span class="note">${esc(C.label)} · ${A.length} finished games · weeks run Monday to Sunday</span></div>
    <div class="search"><input id="pwq" type="search" value="${esc(NW.q)}" placeholder="Search a game: team, city or date (e.g. Lakers, PHI BOS, Nov 4)" aria-label="Search games"></div>
    ${q?'':`<div class="wstrip pww" role="group" aria-label="Week">${weeks.map(w=>`<button data-pw-wk="${w}" aria-pressed="${w===NW.wk}">W${w}<small>${wlab(w)}</small></button>`).join('')}</div>`}
    ${body}
-   <p class="note">Tap a game for its post-game review: the winner and their price, whether they covered, the total, and each team's leaders. Lines are DraftKings' closing numbers.</p>`;
-  box.querySelectorAll('[data-pw-wk]').forEach(b=>b.onclick=()=>{NW.wk=+b.dataset.pwWk;NW.day=null;NW.open=null;history.replaceState(null,'',location.pathname+location.search+'#nba-week-'+NW.wk);nbwdraw()});
-  box.querySelectorAll('[data-nwd]').forEach(b=>b.onclick=()=>{NW.day=b.dataset.nwd;NW.open=null;nbwdraw()});
-  box.querySelectorAll('[data-nwg]').forEach(b=>b.onclick=()=>{NW.open=NW.open===b.dataset.nwg?null:b.dataset.nwg;nbwdraw();const r=box.querySelector('.nwrev');if(r)r.scrollIntoView({behavior:'smooth',block:'nearest'})});
+   <p class="note">Tap a game for its post-game review: the winner and their price, whether they covered${C.sp==='nhl'?' the puck line':''}, the total${C.sp==='nhl'?', every goal with its assists':''} and each team's leaders. Lines are DraftKings' closing numbers.</p>`;
+  box.querySelectorAll('[data-pw-wk]').forEach(b=>b.onclick=()=>{NW.wk=+b.dataset.pwWk;NW.day=null;NW.open=null;history.replaceState(null,'',location.pathname+location.search+'#'+C.sp+'-week-'+NW.wk);pwdraw(C)});
+  box.querySelectorAll('[data-nwd]').forEach(b=>b.onclick=()=>{NW.day=b.dataset.nwd;NW.open=null;pwdraw(C)});
+  box.querySelectorAll('[data-nwg]').forEach(b=>b.onclick=()=>{NW.open=NW.open===b.dataset.nwg?null:b.dataset.nwg;pwdraw(C);const r=box.querySelector('.nwrev');if(r)r.scrollIntoView({behavior:'smooth',block:'nearest'})});
   const sel=box.querySelector('.pww [aria-pressed=true]');if(sel){const s=box.querySelector('.pww');s.scrollLeft=sel.offsetLeft-s.offsetLeft-(s.clientWidth-sel.offsetWidth)/2}
   const sd=box.querySelector('.nwd [aria-selected=true]');if(sd){const s=box.querySelector('.nwd');s.scrollLeft=sd.offsetLeft-s.offsetLeft-(s.clientWidth-sd.offsetWidth)/2}
-  const qi=$('#pwq');qi.oninput=()=>{clearTimeout(qi._t);qi._t=setTimeout(()=>{NW.q=qi.value;NW.open=null;nbwdraw();const n=$('#pwq');n.focus();n.setSelectionRange(n.value.length,n.value.length)},250)}}
+  const qi=$('#pwq');qi.oninput=()=>{clearTimeout(qi._t);qi._t=setTimeout(()=>{NW.q=qi.value;NW.open=null;pwdraw(C);const n=$('#pwq');n.focus();n.setSelectionRange(n.value.length,n.value.length)},250)}}
+function nbwdraw(){pwdraw({box:$('#v-nba-weeks'),st:NW,data:NBW,sp:'nba',label:'NBA '+(NB.season||''),tn:t=>(NB.teams[t]||{}).short||t,full:t=>((NB.teams[t]||{}).name||t).toLowerCase()})}
+/* NHL previous weeks: nhlw.json (every finished game this season, built by nhl/hub_nhl.py), same layout as the NBA's */
+let NHW=null,NHWP=null;const NHWS={wk:null,q:'',day:null,open:null};
+function nhlweeks(wk){const box=$('#v-nhl-weeks');if(!box.dataset.ready){box.dataset.ready=1;box.innerHTML='<p class="note">Loading the season…</p>'}
+  NHWP=NHWP||fetch('nhlw.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});
+  NHWP.then(j=>{NHW=j;const last=Math.max(...j.games.map(g=>g.wk));NHWS.wk=wk&&wk<=last?wk:(NHWS.wk||last);nhwdraw()}).catch(e=>{NHWP=null;box.innerHTML=`<p class="empty">Past games did not load (${esc(e.message)}).</p>`})}
+function nhwgoals(g){const L=g.goals||[];if(!L.length)return'';const tag=x=>[x.pp&&'power play',x.sh&&'shorthanded',x.en&&'empty net'].filter(Boolean).join(', ');
+  const sog=g.sog?`<p class="note">Shots on goal: ${esc(g.away)} ${esc(g.sog[g.away]??'–')}, ${esc(g.home)} ${esc(g.sog[g.home]??'–')}.</p>`:'';
+  return`<section class="mblock"><h4>Scoring summary</h4><div class="tw"><table><thead><tr><th style="text-align:left">Period</th><th style="text-align:left">Time</th><th style="text-align:left">Team</th><th style="text-align:left">Goal</th><th style="text-align:left">Assists</th><th>Score</th></tr></thead><tbody>${L.map(x=>`<tr><td style="text-align:left">${esc(x.per)}</td><td style="text-align:left">${esc(x.clk)}</td><td style="text-align:left"><b>${esc(x.tm)}</b></td><td style="text-align:left;white-space:normal"><b>${esc(x.n)}</b>${tag(x)?` <small style="color:var(--mut)">(${tag(x)})</small>`:''}</td><td style="text-align:left;white-space:normal">${x.so?'Shootout':x.a&&x.a.length?esc(x.a.join(', ')):'Unassisted'}</td><td style="white-space:nowrap">${(([a,h])=>`${esc(g.away)} ${a}–${h} ${esc(g.home)}`)(String(x.sc).split('-'))}</td></tr>`).join('')}</tbody></table></div>${sog}</section>`}
+function nhwdraw(){const tm=t=>(NHW.teams||{})[t]||{};pwdraw({box:$('#v-nhl-weeks'),st:NHWS,data:NHW,sp:'nhl',label:'NHL '+(NHW.season||''),tn:t=>tm(t).nick||t,full:t=>(tm(t).name||t).toLowerCase(),extra:nhwgoals})}
 function nbarecord(){const box=$('#v-nba-record');if(!box.dataset.ready){box.dataset.ready=1;box.innerHTML=`<p class="note">Loading…</p>`}
   nbwrap('#v-nba-record',()=>{const R=NB.record,bt=R.bt,days=R.days;
     const sum=k=>{const o={};for(const d of days)for(const b of d.bands){o[b.band]=o[b.band]||{n:0,h:0};o[b.band].n+=b.n;o[b.band].h+=b.hits}return o},S=sum();

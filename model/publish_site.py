@@ -44,7 +44,7 @@ MARK = {"model": ["output/predictions_*.csv", "output/track_record.csv", "output
         "nba": ["nba/output/predictions_*.csv", "nba/output/review_*.json"],
         "nhl": ["nhl/output/slate_*.json", "nhl/output/review_*.json"]}
 STAMP = {"model": "output/cloud_model.json", "nba": "nba/output/cloud_stamp.json", "nhl": "nhl/output/cloud_stamp.json"}
-NHL_HUB = ("nhl.json",)
+NHL_HUB = ("nhl.json", "nhlw.json")
 NBA_HUB = ("nba.json", "nbap.json", "nbl.json", "nblh.json", "nbm.json", "nbw.json", "heads.json")
 IGNORE = "\n".join(["__pycache__/", "*.pyc", "*.part", "*.tmp", ".DS_Store", "model/output/hub/", "model/data/slate_*.pkl", "model/cfb/data/*.pkl", "model/cfb/data/games/", "model/nhl/data/raw/"]
                    + ["model/data/" + v for v in VOLATILE]) + "\n"
