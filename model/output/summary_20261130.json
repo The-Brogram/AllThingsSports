@@ -1,7 +1,7 @@
 {
  "date": "20261130",
  "week": 12,
- "built": "2026-11-30 17:41",
+ "built": "2026-11-30 21:05",
  "games": [
   {
    "id": "car-tb",
@@ -19,79 +19,37 @@
     {
      "player": "Chuba Hubbard",
      "team": "CAR",
-     "outcome": "40+ rushing yds",
-     "prob": 0.7860359659020427
-    },
-    {
-     "player": "Chris Godwin Jr.",
-     "team": "TB",
-     "outcome": "10+ receiving yds",
-     "prob": 0.7830022230189314
-    },
-    {
-     "player": "Cade Otton",
-     "team": "TB",
-     "outcome": "10+ receiving yds",
-     "prob": 0.7754627291214125
-    },
-    {
-     "player": "Tetairoa McMillan",
-     "team": "CAR",
-     "outcome": "30+ receiving yds",
-     "prob": 0.769571896758367
-    },
-    {
-     "player": "Emeka Egbuka",
-     "team": "TB",
-     "outcome": "20+ receiving yds",
-     "prob": 0.7389783893259735
-    },
-    {
-     "player": "Darren Waller",
-     "team": "CAR",
-     "outcome": "10+ receiving yds",
-     "prob": 0.7369948579493615
-    },
-    {
-     "player": "Bryce Young",
-     "team": "CAR",
-     "outcome": "190+ passing yds",
-     "prob": 0.7366639753504074
-    },
-    {
-     "player": "Ted Hurst III",
-     "team": "TB",
-     "outcome": "10+ receiving yds",
-     "prob": 0.7221987600431545
-    },
-    {
-     "player": "Jalen Coker",
-     "team": "CAR",
-     "outcome": "20+ receiving yds",
-     "prob": 0.7210131334264899
+     "outcome": "50+ rushing yds",
+     "prob": 0.7621490030297438
     },
     {
      "player": "Bucky Irving",
      "team": "TB",
      "outcome": "50+ rushing yds",
-     "prob": 0.7138324389194564
+     "prob": 0.7196820106582454
+    },
+    {
+     "player": "Ted Hurst III",
+     "team": "TB",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7196191791371548
     }
    ],
    "td": [
     {
      "player": "Bucky Irving",
      "team": "TB",
-     "prob": 0.627431695864653
+     "prob": 0.6226254539243087
     },
     {
      "player": "Chuba Hubbard",
      "team": "CAR",
-     "prob": 0.5156900963242586
+     "prob": 0.5391728410096417
     },
     {
      "player": "Kenny Gainwell",
      "team": "TB",
-     "prob": 0.26360227468079206
+     "prob": 0.2676302904141369
     }
    ]
   }

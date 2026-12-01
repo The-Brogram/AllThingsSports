@@ -497,6 +497,21 @@
     "SF": "00-0036972",
     "ARI": "00-0026300"
    }
+  },
+  "20261130": {
+   "notes": {
+    "CAR": "Bryce Young starts (no designation). RB AJ Dillon was waived Monday to make room for LB Thomas Incoom, activated from IR (NBC Sports, Rotowire, Nov 30). RB Jonathon Brooks (groin): Rotowire and beat writer Mike Kaye say he stays on IR and is out, but a PFT inactives post said he is dressed, so Carolina's backup RB role is not settled. Inactives: QB Haynes King (3rd QB), CB Marco Wilson, LB Bobby Okereke, C Sam Hecht, OLB Patrick Jones II, DT TeRah Edwards (Buccaneers.com).",
+    "TB_": "Baker Mayfield starts (full practice, no designation). Inactive: S Antoine Winfield Jr., LB SirVocea Dennis, DL DeMonte Capehart, G Trevor Keegan, G Billy Schrauth, QB Easton Stick (3rd QB) (Buccaneers.com, Nov 30). WR Tez Johnson (illness, questionable) is not on the inactive list; WR Jalen McMillan stays on IR."
+   },
+   "out": {
+    "CAR": [
+     "00-0036265"
+    ],
+    "TB": [
+     "00-0036411",
+     "00-0039049"
+    ]
+   }
   }
  }
 }
