@@ -1,17 +1,37 @@
-football run Mon Nov 30 2026 11:17 PM ET: nfl-today (schedule 55 13 * * 1)
-== nfl-today
-[nflverse refresh] ok in 2s
-[run today] ok in 114s
+football run Mon Nov 30 2026 11:39 PM ET: nfl-review (schedule 15 14 * * 1,2)
+== nfl-review
+[review] FAILED in 2s
+    sync: no site repository
+    -> fetch_data.py results
+       done in 1s
+    Final scores are in but player stats have not posted yet for: 20261130 (rerun review later)
+    
+    No finished slate with saved forecasts to review.
+nothing to review (or stats not posted): refreshing the hub instead
+[hub refresh] ok in 67s
+    Team vs position: 2026 thru wk 12, 2025 thru wk 18 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/teampos.json
+    NFL reviews: 179 of 179 finished games (1 fetched) -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/nflrev.json
     Fantasy: 2026 week 12, 3 slate(s), 223 players, 0.88 MB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/fantasy.json
     CFB leaders: 137 players, 138 FBS defenses, through week 13 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 139 KB
     CFB: week 13 current, 491 in-scope games across 14 weeks, 121 with our pick, 186 teams, 263 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
     UCL: 144 fixtures (72 final, 72 box scores), 36 in the table, 3 analysed matchdays
     Team logos: nba 30, nhl 32, cfb 187, ucl 36
-    Hub: Week 12 is current. 178 final, 1 with a Game Book, 12 with lines, 81 early. 19 reports. 701 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Hub: Week 13 is current. 179 final, 0 with a Game Book, 12 with lines, 81 early. 19 reports. 701 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 12; player stats through week 12; weekly rosters through week 12
     Data freshness CFB: OK - games final through week 13; player stats through week 13
     Data freshness NBA: STALE - games final through 2026-11-30; 297/297 with box scores; 297/297 with shot charts; forecasts never graded: 2026-11-26
        done in 65s
-    Report: output/nfl_20261130_report.html
-    Hub: output/hub/index.html
+[checkpoint] ok in 6s
+    Most likely tier (highest 70%+ line per player): 526 calls, predicted 75.7%, hit 77.6% (±3.0%, 90%).
+    
+    Closing line value, first-run picks (positive = market moved toward us):
+                    n   mean  share_positive
+    kind flagged                            
+    game False     29 -0.016           0.345
+         True      28 -0.088           0.214
+    prop False    397  0.008           0.305
+         True     321  0.006           0.274
+    
+    Value-tier props: mean CLV +0.01 on 397 picks, 30% moved our way. That does not yet support trusting the Value tier.
+       done in 6s
 hub copied to the site
