@@ -1017,6 +1017,31 @@ h2,.phero h2,.cashtop h2,.cfhead h2{font-weight:600;font-size:clamp(24px,3vw,30p
 .top .wrap,.ftin,.ftfine{max-width:calc(1240px - var(--gut) - var(--gutr))}
 @media (max-width:959px){.lgrp{grid-template-columns:minmax(0,1fr)!important}.lgrp>div{min-width:0;max-width:100%}}
 .ustat .nhpendbox b{font:600 11px var(--mono)!important;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin-bottom:4px}
+/* ---- program switcher (2026-12-01): TheBrogram is two programs, sports and investing; the brand opens a menu to pick one ---- */
+.prog{position:relative;flex:none}
+.tb .prog .brand{border:0;background:none;cursor:pointer;color:var(--fg);padding:6px 8px 6px 4px;margin-left:-4px;border-radius:9px;height:auto}
+.tb .prog .brand:hover,.tb .prog .brand[aria-expanded=true]{background:var(--pan2)}
+.tb .prog .brand:focus-visible,.progm a:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
+.progc{width:9px;height:9px;margin-left:7px;flex:none;border-right:1.6px solid var(--mut);border-bottom:1.6px solid var(--mut);transform:translateY(-2px) rotate(45deg);transition:transform .15s}
+.brand[aria-expanded=true] .progc{transform:translateY(2px) rotate(-135deg)}
+.progm{position:absolute;top:calc(100% + 8px);left:-4px;width:min(300px,calc(100vw - 32px));background:var(--pan);border:1px solid var(--line2);border-radius:12px;padding:6px;box-shadow:0 18px 40px rgba(0,0,0,.45);z-index:40}
+.progm>small{display:block;font:600 10.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);padding:8px 10px 6px}
+.progm a{display:grid;grid-template-columns:30px minmax(0,1fr) auto;align-items:center;gap:10px;padding:10px;border-radius:9px;text-decoration:none;color:var(--fg)}
+.progm a:hover{background:var(--pan2)}
+.progm a[aria-current=true]{background:var(--pan2);box-shadow:inset 0 0 0 1px var(--line2)}
+.progm .pi{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font:600 14px var(--mono)}
+.progm .pi.sp{background:var(--grn-d);color:var(--grn)}.progm .pi.iv{background:rgba(107,140,255,.14);color:var(--pa)}
+.progm b{display:block;font:600 14px var(--body)}.progm span.d{display:block;font-size:12.5px;color:var(--mut);margin-top:2px}
+.progm em{font:600 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;font-style:normal;color:var(--pa);border:1px solid rgba(107,140,255,.35);border-radius:5px;padding:2px 5px}
+.progm .ck{color:var(--grn);font-size:13px}
+body.inv .tbs,body.inv .tbt,body.inv #foot{visibility:hidden}
+@media (max-width:959px){body.inv .tb .brand b{display:inline}body.inv .tb .brand::before{margin-right:9px}}
+.ivp{max-width:720px;padding-block:40px 24px}
+.ivp h1{font:600 clamp(30px,5vw,44px)/1.08 var(--disp);letter-spacing:-.02em;margin:10px 0 14px;text-wrap:balance}
+.ivp .lead{color:var(--mut);font-size:16px;max-width:60ch}
+.ivp .ivb{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.ivp .ivb a{text-decoration:none;font:500 14px var(--body);padding:9px 14px;border-radius:9px;border:1px solid var(--line2);color:var(--fg)}
+.ivp .ivb a:hover{background:var(--pan2)}
 </style>
 <div class="shell">
 <aside id="side" aria-label="Sections">
@@ -1062,7 +1087,10 @@ h2,.phero h2,.cashtop h2,.cfhead h2{font-weight:600;font-size:clamp(24px,3vw,30p
 </aside>
 <div class="scrim" id="scrim"></div>
 <div class="content">
-<header class="tb" id="tb"><div class="tbr tbr1"><a class="brand" href="#home" aria-label="AllThingsSports home"><span>AllThings</span><b>Sports</b></a><div class="tbs" id="tbs" role="navigation" aria-label="Sports"></div></div><div class="tbr tbt" id="tbt" role="navigation" aria-label="Sections"></div></header>
+<header class="tb" id="tb"><div class="tbr tbr1"><div class="prog" id="prog"><button type="button" class="brand" id="progb" aria-haspopup="true" aria-expanded="false" aria-controls="progm" aria-label="Switch program: AllThingsSports"><span>AllThings</span><b>Sports</b><i class="progc" aria-hidden="true"></i></button>
+<div class="progm" id="progm" hidden><small>TheBrogram</small>
+<a href="#home" data-prog="sports"><span class="pi sp" aria-hidden="true">%</span><span><b>AllThingsSports</b><span class="d">Predictions, picks and the bet tracker</span></span><span class="ck" aria-hidden="true"></span></a>
+<a href="#investing" data-prog="investing"><span class="pi iv" aria-hidden="true">$</span><span><b>Investing</b><span class="d">Market research and portfolios</span></span><em>Soon</em></a></div></div><div class="tbs" id="tbs" role="navigation" aria-label="Sports"></div></div><div class="tbr tbt" id="tbt" role="navigation" aria-label="Sections"></div></header>
 <div class="mbar"><button id="menu" aria-controls="side" aria-expanded="false"><span aria-hidden="true">☰</span> Menu</button><span id="mtitle">NFL · Weeks</span></div>
 <header class="top"><div class="wrap"><div class="eyebrow"><span>AllThingsSports · NFL 2026</span><span class="live" id="live"><i></i><span></span></span><span class="upd" id="upd"></span></div>
 <h1 id="htitle">Week</h1><p id="sub"></p>
@@ -1101,6 +1129,7 @@ h2,.phero h2,.cashtop h2,.cfhead h2{font-weight:600;font-size:clamp(24px,3vw,30p
 <section id="v-ucl-md" hidden></section>
 <section id="v-ucl-record" hidden></section>
 <section id="v-about" hidden></section>
+<section id="v-investing" hidden></section>
 </main>
 <footer class="sitef" id="foot"></footer>
 </div></div>
@@ -1140,8 +1169,8 @@ $('#live').lastChild.textContent=`${wname(D.week)} · now`;
 $('#upd').textContent=`Updated ${D.built} ET`;
 
 /* ---- views ---- */
-const VIEWS=['home','weeks','cash','tracker','compare','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about'];let cur=D.week;
-const VNAME={home:'Home',about:'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
+const VIEWS=['home','weeks','cash','tracker','compare','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing'];let cur=D.week;
+const VNAME={home:'Home',about:'About',investing:'Investing','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
 function menu(o){document.body.classList.toggle('menu',o);$('#menu').setAttribute('aria-expanded',String(o))}
 /* ---- Top navigation: sports across the top; inside every sport the same tabs in the same order (Games · Picks · Teams · Players · Track record), shown when that sport has them ---- */
 const NAV=[
@@ -1153,6 +1182,7 @@ const NAV=[
  {k:'ucl',n:'Champions League',tabs:[{n:'Games',v:['ucl-md']},{n:'Teams',v:['ucl']},{n:'Track record',v:['ucl-record']}]},
  {k:'fantasy',n:'Fantasy',tabs:[{n:'NFL',v:['fantasy']}],soon:'More sports are on the way.'},
  {k:'about',n:'About',v:['about'],hide:true},
+ {k:'investing',n:'Investing',v:['investing'],hide:true},
  {k:'tracker',n:'Bet Tracker',right:true,tabs:[{n:'Overview',v:['tracker']},{n:'All bets',v:['tracker-bets']},{n:'Parlay builder',v:['tracker-build']}]}];
 const navto=v=>v==='weeks'?'week-'+cur:v==='cfb-weeks'?(typeof CS!=='undefined'&&CS.wk?'cfb-week-'+CS.wk:'cfb'):v;
 const navfirst=s=>s.tabs?navto(s.tabs[0].v[0]):navto(s.v[0]);
@@ -1168,7 +1198,8 @@ function navsync(v){const key=navkey(v);let S=NAV[0],T=null;
   const a=$('#tbs [aria-current=true]');if(a&&a.scrollIntoView&&innerWidth<960)a.scrollIntoView({block:'nearest',inline:'center'});
   const PF={nfl:'nfl/',cfb:'college-football/',nba:'nba/',nhl:'nhl/',ucl:'champions-league/',fantasy:'fantasy/'};
   if(SITEPATH){try{const want=new URL(PF[S.k]||'',ROOTURL).pathname,have=location.pathname.replace(/index\.html$/,'');if(want!==have)history.replaceState(null,'',want+location.search+location.hash)}catch(e){}}
-  document.title=(S.k==='home'?'AllThingsSports · Sports predictions, picks and a free bet tracker':S.n+(T?' '+(T.n===T.n.toUpperCase()?T.n:T.n.toLowerCase()):'')+' · AllThingsSports')}
+  progsync(S.k==='investing');
+  document.title=(S.k==='home'?'AllThingsSports · Sports predictions, picks and a free bet tracker':S.n+(T?' '+(T.n===T.n.toUpperCase()?T.n:T.n.toLowerCase()):'')+' · AllThingsSports');if(S.k==='investing')document.title='Investing · TheBrogram'}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||a.target)return;const h=a.getAttribute('href');if(h.length<2)return;e.preventDefault();if(location.hash===h)route();else location.hash=h.slice(1)});
 /* ---- the slate as a slim list beside an open game (NBA, NHL, college, Champions League; wide screens only) ---- */
 function railrows(h){let m;
@@ -1807,9 +1838,24 @@ function live(evs){let n=0;(evs||[]).forEach(e=>{const g=G[e.id];if(!g)return;co
 return{route,rail,live};
 })();
 /* ===================== end NHL ===================== */
+/* ---- program switcher: the brand opens a menu of TheBrogram's two programs ---- */
+function progsync(inv){document.body.classList.toggle('inv',inv);const b=$('#progb');if(!b)return;
+  b.innerHTML=(inv?'<b>Investing</b>':'<span>AllThings</span><b>Sports</b>')+'<i class="progc" aria-hidden="true"></i>';
+  b.setAttribute('aria-label','Switch program: '+(inv?'Investing':'AllThingsSports'));
+  document.querySelectorAll('#progm a').forEach(a=>{const on=(a.dataset.prog==='investing')===inv;a.setAttribute('aria-current',String(on));const c=a.querySelector('.ck');if(c)c.textContent=on?'✓':''})}
+function progopen(o){const b=$('#progb'),m=$('#progm');if(!b)return;m.hidden=!o;b.setAttribute('aria-expanded',String(o));if(o){const a=m.querySelector('[aria-current=true]')||m.querySelector('a');a&&a.focus()}}
+$('#progb').addEventListener('click',e=>{e.stopPropagation();progopen($('#progm').hidden)});
+document.addEventListener('click',e=>{if(!e.target.closest('#prog'))progopen(false);else if(e.target.closest('#progm a'))setTimeout(()=>progopen(false),0)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#progm').hidden){progopen(false);$('#progb').focus()}
+  if((e.key==='ArrowDown'||e.key==='ArrowUp')&&!$('#progm').hidden){const L=[...document.querySelectorAll('#progm a')],i=L.indexOf(document.activeElement);e.preventDefault();L[(i+(e.key==='ArrowDown'?1:-1)+L.length)%L.length].focus()}});
+function investing(){$('#v-investing').innerHTML=`<div class="ivp"><div class="eyebrow"><span>TheBrogram · Investing</span></div><h1>Investing is on the way.</h1>
+ <p class="lead">TheBrogram is becoming two programs in one place: AllThingsSports for sports predictions, and an investing side for market research. The investing side isn't built here yet. When it is, it will open from this menu.</p>
+ <p class="note">For information only. Nothing here will place a trade or tell you what to buy.</p>
+ <div class="ivb"><a href="#home">Back to AllThingsSports</a></div></div>`}
 function route(){const h=location.hash.slice(1)||(window.HUBSTART||''),m=h.match(/^week-(\d+)$/),p=h.match(/^player-([\w-]+)$/),gm=h.match(/^game-([\w-]+)$/),gg=gm&&G.find(x=>slug(x.id)===gm[1]);
   if(h===''||h==='home'){show('home');home()}
   else if(h==='about'){show('about');about()}
+  else if(h==='investing'){show('investing');investing()}
   else if(gg){cur=gg.week;show('weeks');week(cur,gg.id)}
   else if(/^cash(-bets|-build)?$/.test(h)){location.replace('#tracker'+h.slice(4));return}
   else if(/^cash-(nfl|cfb|nba)$/.test(h)){show('cash');cash(h.slice(5))}
