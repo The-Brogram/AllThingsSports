@@ -366,13 +366,126 @@ def build(hub):
     if rec:
         out["record"] = rec
     os.makedirs(hub, exist_ok=True)
-    json.dump(out, open(os.path.join(hub, "nhl.json"), "w"), separators=(",", ":"))
-    files = {"nhl.json": os.path.abspath(os.path.join(hub, "nhl.json"))}
+    files = {}
     try:  # the Previous weeks page; a problem here must not stop the main NHL page
         files.update(past_weeks(hub, teams))
     except Exception as ex:  # noqa: BLE001
         print("NHL previous weeks skipped:", repr(ex))
+    try:  # game-page context: head-to-head since 2021-22, home/road splits and last-10 form
+        out["ctx"] = context(days, SEASON_GAMES)
+    except Exception as ex:  # noqa: BLE001
+        print("NHL game context skipped:", repr(ex))
+    json.dump(out, open(os.path.join(hub, "nhl.json"), "w"), separators=(",", ":"))
+    files["nhl.json"] = os.path.abspath(os.path.join(hub, "nhl.json"))
     return files
+
+
+SEASON_GAMES = []   # this season's finished games, filled by past_weeks()
+
+
+def all_games(season_games):
+    """Every finished game since 2021-22 in one list: the model's history file (data/history.csv.gz, through its last
+    update) plus this season's finals from nhlw.json. Shootout games count the deciding goal in the final score, as the
+    books do for totals; goals for/against below leave it out, as the NHL does."""
+    import csv
+    import gzip
+    rows, seen = [], set()
+    f = os.path.join(ND.D, "history.csv.gz")
+    if os.path.exists(f):
+        for r in csv.DictReader(gzip.open(f, "rt")):
+            fl = lambda k: float(r[k]) if r.get(k) not in (None, "") else None
+            d = r["detail"] or "Final"
+            rows.append({"id": r["id"], "date": f"{ND.to_et(r['date'][:16]):%Y-%m-%d}", "season": int(r["season"]), "po": r["stype"] == "3",
+                         "home": ND.ab(r["home"]), "away": ND.ab(r["away"]), "hs": int(float(r["hs"])), "as_": int(float(r["as"])),
+                         "ext": "SO" if "SO" in d else ("OT" if "OT" in d else ""), "spread_home": fl("spread"), "total": fl("ou"),
+                         "ml_h": fl("hml"), "ml_a": fl("aml")})
+            seen.add(r["id"])
+    byid = {r["id"]: r for r in rows}
+    for g in season_games:
+        ppg = {t: sum(1 for x in g.get("goals") or [] if x.get("pp") and x.get("tm") == t) for t in (g["home"], g["away"])} if "goals" in g else None
+        if g["id"] in seen:  # already in the history file: add this season's shots and power-play goals
+            byid[g["id"]].update(sog=g.get("sog"), ppg=ppg)
+            continue
+        d = g.get("detail") or "Final"
+        rows.append({"id": g["id"], "date": g["date"], "season": 2027, "po": False, "home": g["home"], "away": g["away"],
+                     "hs": g["hs"], "as_": g["as_"], "ext": "SO" if "SO" in d else ("OT" if "OT" in d else ""),
+                     "spread_home": g.get("spread_home"), "total": g.get("total"), "ml_h": g.get("ml_h"), "ml_a": g.get("ml_a"),
+                     "sog": g.get("sog"), "ppg": ppg})
+    rows.sort(key=lambda r: (r["date"], r["id"]))
+    return rows
+
+
+def _side(r, t):
+    """One game from team t's point of view."""
+    home = r["home"] == t
+    gf, ga = (r["hs"], r["as_"]) if home else (r["as_"], r["hs"])
+    won = gf > ga
+    gf_ns, ga_ns = gf - (1 if r["ext"] == "SO" and won else 0), ga - (1 if r["ext"] == "SO" and not won else 0)
+    line = None if r["spread_home"] is None else (r["spread_home"] if home else -r["spread_home"])
+    ml = r["ml_h"] if home else r["ml_a"]
+    x = {"date": r["date"], "opp": r["away"] if home else r["home"], "home": home, "gf": gf_ns, "ga": ga_ns, "fs": gf, "fa": ga, "won": won, "ext": r["ext"],
+         "line": line, "ml": ml, "cover": None if line is None or gf - ga + line == 0 else gf - ga + line > 0,
+         "ou": None if r["total"] is None else ("push" if gf + ga == r["total"] else "over" if gf + ga > r["total"] else "under"),
+         "fav": None if r["ml_h"] is None or r["ml_a"] is None or r["ml_h"] == r["ml_a"] else (ml < (r["ml_a"] if home else r["ml_h"]))}
+    if r.get("sog"):
+        sf, sa = r["sog"].get(t), r["sog"].get(x["opp"])
+        x["sf"], x["sa"] = (int(sf) if sf not in (None, "") else None), (int(sa) if sa not in (None, "") else None)
+    if r.get("ppg") is not None:
+        x["ppg"], x["ppga"] = r["ppg"].get(t, 0), r["ppg"].get(x["opp"], 0)
+    return x
+
+
+def _summ(L):
+    """Totals for a list of one team's games (from _side)."""
+    n = len(L)
+    if not n:
+        return {"n": 0}
+    avg = lambda k: (lambda v: round(sum(v) / len(v), 2) if v else None)([x[k] for x in L if x.get(k) is not None])
+    cnt = lambda f: sum(1 for x in L if f(x))
+    w, otl = cnt(lambda x: x["won"]), cnt(lambda x: not x["won"] and x["ext"])
+    return {"n": n, "w": w, "l": n - w - otl, "otl": otl, "pp": round((2 * w + otl) / (2 * n), 3),
+            "rw": cnt(lambda x: x["won"] and not x["ext"]), "xw": cnt(lambda x: x["won"] and x["ext"]), "ext": cnt(lambda x: x["ext"]),
+            "gf": avg("gf"), "ga": avg("ga"), "sf": avg("sf"), "sa": avg("sa"), "ppg": avg("ppg"), "ppga": avg("ppga"),
+            "cov": [cnt(lambda x: x["cover"] is True), cnt(lambda x: x["cover"] is False)],
+            "ou": [cnt(lambda x: x["ou"] == "over"), cnt(lambda x: x["ou"] == "under"), cnt(lambda x: x["ou"] == "push")],
+            "fav": [cnt(lambda x: x["fav"] is True), cnt(lambda x: x["fav"] is True and x["won"])],
+            "dog": [cnt(lambda x: x["fav"] is False), cnt(lambda x: x["fav"] is False and x["won"])],
+            "form": "".join("W" if x["won"] else ("O" if x["ext"] else "L") for x in L[-10:])}
+
+
+def context(days, season_games):
+    """For every game on the NHL page: head-to-head since 2021-22, each team's home and road splits this season, and its
+    last 10 games. Facts only, for reading: the model does not use any of this."""
+    G = all_games(season_games)
+    reg = [r for r in G if r["season"] == 2027 and not r["po"]]
+    teams = {t for L in days.values() for g in L for t in (g["h"]["ab"], g["a"]["ab"])}
+    split = {}
+    for t in teams:
+        mine = [_side(r, t) for r in reg if t in (r["home"], r["away"])]
+        hm, rd = [x for x in mine if x["home"]], [x for x in mine if not x["home"]]
+        split[t] = {"home": _summ(hm), "road": _summ(rd), "all": _summ(mine), "l10": _summ(mine[-10:]),
+                    "l10home": _summ(hm[-10:]), "l10road": _summ(rd[-10:]),
+                    "last": [{k: x[k] for k in ("date", "opp", "home", "fs", "fa", "won", "ext", "line", "cover", "ou")} for x in mine[-10:]]}
+    h2h = {}
+    for L in days.values():
+        for g in L:
+            h, a = g["h"]["ab"], g["a"]["ab"]
+            key = "-".join(sorted((h, a)))
+            if key in h2h:
+                continue
+            M = [r for r in G if {r["home"], r["away"]} == {h, a}]
+            if not M:
+                h2h[key] = {"n": 0}
+                continue
+            sh, sa = [_side(r, h) for r in M], [_side(r, a) for r in M]
+            tot = [r["hs"] + r["as_"] for r in M]
+            h2h[key] = {"n": len(M), "since": M[0]["date"], "t": [h, a], "rec": {h: _summ(sh), a: _summ(sa)},
+                        "at": {h: _summ([x for x in sh if x["home"]]), a: _summ([x for x in sa if x["home"]])},
+                        "avgtot": round(sum(tot) / len(tot), 2), "ext": sum(1 for r in M if r["ext"]),
+                        "po": sum(1 for r in M if r["po"]),
+                        "games": [{"date": r["date"], "home": r["home"], "away": r["away"], "hs": r["hs"], "as_": r["as_"], "ext": r["ext"], "po": r["po"],
+                                   "spread_home": r["spread_home"], "total": r["total"], "ml_h": r["ml_h"], "ml_a": r["ml_a"]} for r in M[::-1][:12]]}
+    return {"split": split, "h2h": h2h, "span": f"2021-22 to {G[-1]['date']}" if G else ""}
 
 
 SEASON_START = "2026-09-29"   # 2026-27 opening night (ESPN regular season)
@@ -439,10 +552,11 @@ def _review(g, sm):
             if x.get("type") in who:
                 who[x["type"]].append((x.get("athlete") or {}).get("displayName"))
         txt = p.get("text") or ""
+        sg = ((p.get("strength") or {}).get("text") if isinstance(p.get("strength"), dict) else p.get("strength")) or ""
         goals.append({"per": (p.get("period") or {}).get("displayValue", ""), "clk": (p.get("clock") or {}).get("displayValue", ""),
                       "tm": ids.get((p.get("team") or {}).get("id"), ""), "n": (who["scorer"] or [""])[0], "a": who["assister"],
                       "sc": f"{p.get('awayScore')}-{p.get('homeScore')}",
-                      "pp": "PPG" in txt or "Power Play" in txt, "sh": "SHG" in txt or "Shorthanded" in txt, "en": "Empty Net" in txt or "ENG" in txt,
+                      "pp": sg == "Power Play", "sh": sg == "Shorthanded", "en": sg == "Empty Net",
                       "so": (p.get("period") or {}).get("displayValue") == "SO"})
     g["goals"] = goals
 
@@ -477,6 +591,7 @@ def past_weeks(hub, teams=None):
     wk0 = d0 - timedelta(days=d0.weekday())
     for g in out:
         g["wk"] = (datetime.strptime(g["date"], "%Y-%m-%d") - wk0).days // 7 + 1
+    SEASON_GAMES[:] = out
     f = os.path.join(hub, "nhlw.json")
     tm = {k: {"name": v.get("name"), "nick": v.get("nick")} for k, v in (teams or {}).items()}
     json.dump(dict(start=f"{wk0:%Y-%m-%d}", season="2026-27", teams=tm, games=out), open(f, "w"), separators=(",", ":"))

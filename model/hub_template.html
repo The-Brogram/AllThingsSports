@@ -647,6 +647,10 @@ body.noscroll{overflow:hidden}
 /* ===================== NHL (nhl.json, built by nhl/hub_nhl.py) ===================== */
 .sport.nhl .sh i{background:#4cc3d9;box-shadow:0 0 0 3px rgba(14,116,144,.16)}
 /* left = away team (blue), right = home team (orange); the shared urow/uteams classes are positional */
+.nhctx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin:8px 0 4px}.nhctx>div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:0}
+.nhctx small{display:block;font:600 10px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}.nhctx b{display:block;font:600 20px var(--disp);margin-top:2px;color:var(--hi)}.nhctx span{font-size:12.5px;color:var(--mut)}
+.nhl10{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px}
+.nhv .urow .x small{color:var(--mut);font-size:11px}
 .nhv{--uh:#5b8cff;--uh2:rgba(91,140,255,.2);--ua:#e8743a;--ua2:rgba(232,116,58,.18);--ug:#16a34a;--ur:#dc2626;--uy:#eab308;--ud:#8b949a}
 /* date rail: reuses .wstrip; a day with no games stays clickable but muted */
 .nhrail{margin-block:14px 0;padding-bottom:6px}.nhrail button{min-width:84px}.nhrail button b{font:600 18px/1 var(--disp)}
@@ -1589,21 +1593,59 @@ function ntSide(g,D){const A=g.a,H=g.h,a=ST[A.ab],b=ST[H.ab],ta=D.team?.[A.ab],t
   if(a&&b)h+=`${ug('Standings')}${urow('Points',`${a.gp} and ${b.gp} games`,a.pts,b.pts,'hi')}${urow('Points %','points per available point',a.pp,b.pp,'hi',v=>(v*100).toFixed(1)+'%',1)}${urow('Regulation wins','first standings tiebreak',a.rw,b.rw,'hi')}${urow('Goal difference','',a.gd,b.gd,'hi',v=>(v>0?'+':'')+v)}${urow('Goals for per game','',a.gp?a.gf/a.gp:null,b.gp?b.gf/b.gp:null,'hi',f2)}${urow('Goals against per game','',a.gp?a.ga/a.gp:null,b.gp?b.ga/b.gp:null,'lo',f2)}`;
   if(ta&&tb&&!fin)h+=`${ug('Season rates (ESPN team stats)')}${urow('Shots per game','',ta['Shots per Game'],tb['Shots per Game'],'hi',f1)}${urow('Shots against per game','',ta['Shots Against per Game'],tb['Shots Against per Game'],'lo',f1)}${urow('Power play','',ta['Power Play Percentage'],tb['Power Play Percentage'],'hi',v=>f1(v)+'%',40)}${urow('Penalty kill','',ta['Penalty Kill Percentage'],tb['Penalty Kill Percentage'],'hi',v=>f1(v)+'%',100)}${urow('Power-play goals','',ta['Power Play Goals'],tb['Power Play Goals'],'hi')}${urow('Shorthanded goals','',ta['Short Handed Goals'],tb['Short Handed Goals'],'hi')}${urow('Penalty minutes','',ta['Penalty Minutes'],tb['Penalty Minutes'],'lo')}`;
   if(ta&&tb&&fin)h+=`${ug('This game')}${urow('Shots','',ta.Shots,tb.Shots,'hi')}${urow('Hits','',ta.Hits,tb.Hits,null)}${urow('Blocked shots','',ta['Blocked Shots'],tb['Blocked Shots'],null)}${urow('Faceoff wins','',ta['Faceoff Win Percent'],tb['Faceoff Win Percent'],'hi',v=>f1(v)+'%',100)}${urow('Power play',`${esc(ta['Power Play Goals'])}/${esc(ta['Power Play Opportunities'])} and ${esc(tb['Power Play Goals'])}/${esc(tb['Power Play Opportunities'])}`,ta['Power Play Percentage'],tb['Power Play Percentage'],'hi',v=>f1(v)+'%',100)}${urow('Giveaways','',ta.Giveaways,tb.Giveaways,'lo')}${urow('Takeaways','',ta.Takeaways,tb.Takeaways,'hi')}${urow('Penalty minutes','',ta['Penalty Minutes'],tb['Penalty Minutes'],'lo')}`;
+  const sa=SPL(A.ab),sb=SPL(H.ab);if(sa&&sb&&!fin)h+=`${ug('Last 10 games')}${cmpRows(sa.l10,sb.l10)}`;
   const M=hasM(g)?g.m:null;
   h+=`${ug('Model and rest')}${utrow('Model expected goals',M&&M.xa!=null?f1(M.xa):pend('pending'),M&&M.xh!=null?f1(M.xh):pend('pending'))}${g.st==='pre'?utrow('Rest',b2b(g,'a')?'2nd of back-to-back':'–',b2b(g,'h')?'2nd of back-to-back':'–'):''}</div>
    <p class="note">${g.st==='pre'?'Rest is context only: the back-to-back effect is a tracked lead, not proven, and it does not change any chance shown. ':''}${a&&b?'':'Standings are not on file for one of these teams. '}</p>`;
+  if(sa&&sb&&!fin){const lt=(t,x)=>`<div style="min-width:0"><h4 class="ush" style="margin-top:4px">${esc(T(t).nick)} · last 10</h4><div class="utb"><table><thead><tr><th>Date</th><th>Opponent</th><th class="n">Score</th><th>Result</th><th>Puck line</th><th>Total</th></tr></thead><tbody>${x.last.slice().reverse().map(r=>`<tr><td>${esc(dshort(r.date))}</td><td>${r.home?'vs':'at'} ${esc(r.opp)}</td><td class="n">${r.fs}–${r.fa}</td><td>${r.won?'W'+(r.ext?' '+r.ext:''):r.ext==='SO'?'SOL':r.ext?'OTL':'L'}</td><td>${r.cover==null?'–':(r.cover?'Covered':'No')} ${r.line==null?'':`<small>${r.line>0?'+':''}${r.line}</small>`}</td><td>${r.ou?r.ou[0].toUpperCase()+r.ou.slice(1):'–'}</td></tr>`).join('')}</tbody></table></div></div>`;
+    h+=`<h3 class="ush">Last 10 games, game by game</h3><div class="nhl10">${lt(A.ab,sa)}${lt(H.ab,sb)}</div>`+ctxNote()}
   return h}
 
-function ntHist(g,D){const s=D.series;let h=`<h3 class="ush">This season <small>${s&&s.sum?esc(s.sum):''}</small></h3>`;
+/* ---------- game-page context (nhl.json ctx, built by nhl/hub_nhl.py context()): facts for reading, the model does not use them ---------- */
+const CX=()=>N.ctx||{},SPL=ab=>(CX().split||{})[ab];
+const rec3=x=>x&&x.n?`${x.w}-${x.l}-${x.otl}`:'–';
+const ofn=(a,b)=>b?`${a} of ${b}`:'–';
+const covT=x=>x&&x.n?`${x.cov[0]}-${x.cov[1]}`:'–',ouT=x=>x&&x.n?`${x.ou[0]}-${x.ou[1]}${x.ou[2]?'-'+x.ou[2]:''}`:'–';
+const formS=s=>s?`<span class="uff" style="justify-content:inherit">${[...s].map(c=>`<span class="ures ${c==='W'?'W':c==='O'?'D':'L'}" title="${c==='W'?'Won':c==='O'?'Lost in overtime or a shootout':'Lost in regulation'}">${c==='O'?'O':c}</span>`).join('')}</span>`:'–';
+const pctv=v=>v==null?'–':(v*100).toFixed(1)+'%';
+const ctxNote=()=>`<p class="note">Facts for reading, not predictions: the model does not use them. Goals leave out shootout deciders, as the NHL counts them; puck line and totals use the final score as the books settle it. Lines are DraftKings' closing numbers. Records are W-L-OTL; in the form strip O is an overtime or shootout loss.</p>`;
+/* rows comparing two summaries (left team, right team) */
+function cmpRows(a,b){if(!a||!b||!a.n||!b.n)return utrow('Games','–','–');
+  return`${utrow('Record',`${rec3(a)} <small>(${a.n})</small>`,`${rec3(b)} <small>(${b.n})</small>`)}${urow('Points %','',a.pp,b.pp,'hi',v=>(v*100).toFixed(1)+'%',1)}
+   ${urow('Regulation wins','',a.rw,b.rw,'hi')}${urow('Goals for per game','',a.gf,b.gf,'hi',f2)}${urow('Goals against per game','',a.ga,b.ga,'lo',f2)}
+   ${a.sf!=null&&b.sf!=null?urow('Shots for per game','',a.sf,b.sf,'hi',f1)+urow('Shots against per game','',a.sa,b.sa,'lo',f1):''}
+   ${a.ppg!=null&&b.ppg!=null?urow('Power-play goals per game','',a.ppg,b.ppg,'hi',f2)+urow('Power-play goals allowed per game','',a.ppga,b.ppga,'lo',f2):''}
+   ${urow('Went past regulation','share of games',a.ext/a.n,b.ext/b.n,null,v=>(v*100).toFixed(0)+'%',1)}
+   ${utrow('Puck line (covered-not)',covT(a),covT(b))}${utrow('Over-under vs closing total',ouT(a),ouT(b))}
+   ${utrow('As the favorite (won)',ofn(a.fav[1],a.fav[0]),ofn(b.fav[1],b.fav[0]))}${utrow('As the underdog (won)',ofn(a.dog[1],a.dog[0]),ofn(b.dog[1],b.dog[0]))}
+   ${utrow('Form, oldest to newest',formS(a.form),formS(b.form))}`}
+
+function ntHist(g,D){const A=g.a.ab,H=g.h.ab,X=(CX().h2h||{})[[A,H].sort().join('-')],s=D.series;let h='';
+  if(X&&X.n){const ra=X.rec[A],rh=X.rec[H],ah=X.at[H],aa=X.at[A],road=ra.n-(aa.n||0);
+    const lead=rh.w===ra.w?'Even':`${esc(T(rh.w>ra.w?H:A).nick)} lead`;
+    h+=`<h3 class="ush">Head to head since 2021-22 <small>${X.n} meetings${X.po?`, ${X.po} in the playoffs`:''} · ${esc(CX().span||'')}</small></h3>
+    <div class="nhctx">${[[`${esc(T(A).nick)} record`,rec3(ra),`${esc(T(H).nick)} ${rec3(rh)}`],['Series',lead,rh.w===ra.w?`${rh.w} wins each`:`${Math.max(rh.w,ra.w)} wins to ${Math.min(rh.w,ra.w)}`],
+      [`At ${esc(T(H).nick)} (tonight)`,`${esc(H)} ${rec3(ah)}`,`${ah.n} games in tonight's building`],[`At ${esc(T(A).nick)}`,`${esc(A)} ${rec3(aa)}`,`${aa.n} games`],
+      ['Goals per game',f2(X.avgtot),'both teams combined, shootout goal included'],['Past regulation',`${X.ext} of ${X.n}`,pctv(X.ext/X.n)],
+      ['Puck line',`${esc(H)} ${covT(rh)}`,'covered-not, from '+esc(H)+"'s side"],['Over-under',ouT(rh),'over-under-push vs the closing total']].map(([k,v,sub])=>`<div><small>${k}</small><b>${v}</b><span>${sub}</span></div>`).join('')}</div>
+    <h3 class="ush">Recent meetings <small>newest first${X.n>12?', last 12':''}</small></h3>
+    <div class="utb"><table><thead><tr><th>Date</th><th>Matchup</th><th class="n">Score</th><th>Winner</th><th class="n">Closing price</th><th>Puck line</th><th>Total</th></tr></thead><tbody>${X.games.map(x=>{const w=x.hs>x.as_?x.home:x.away,ex=x.ext?' '+x.ext:'';
+      const pl=x.spread_home==null?'–':(m=>m===0?'Push':`${esc(m>0?x.home:x.away)} ${(m>0?x.spread_home:-x.spread_home)>0?'+':''}${m>0?x.spread_home:-x.spread_home} covered`)(x.hs-x.as_+x.spread_home);
+      const tt=x.total==null?'–':`${x.hs+x.as_>x.total?'Over':x.hs+x.as_<x.total?'Under':'Push'} ${x.total}`;
+      return`<tr><td>${esc(dshort(x.date))} ${x.date.slice(0,4)}${x.po?' <small>playoffs</small>':''}</td><td>${esc(x.away)} at ${esc(x.home)}</td><td class="n">${x.as_}–${x.hs}${ex}</td><td><b>${esc(w)}</b></td><td class="n">${x.ml_a==null?'–':`${odd(x.ml_a)} / ${odd(x.ml_h)}`}</td><td>${pl}</td><td>${tt}</td></tr>`}).join('')}</tbody></table></div>
+    <p class="note">Score is away–home. Closing price is away / home.</p>`}
+  else h+=`<p class="empty">These teams have not met since 2021-22.</p>`;
+  h+=`<h3 class="ush">This season <small>${s&&s.sum?esc(s.sum):''}</small></h3>`;
   if(s&&s.games&&s.games.length){h+=`<div class="utb"><table><thead><tr><th>Date</th><th>Matchup</th><th class="n">Score</th><th>Result</th></tr></thead><tbody>${s.games.map(x=>{const aw=(x.c||[]).find(c=>c[1]==='away'),hm=(x.c||[]).find(c=>c[1]==='home');if(!aw||!hm)return'';const done=/Final/.test(x.det);return`<tr><td>${esc(dshort(x.d))}</td><td>${esc(aw[0])} at ${esc(hm[0])}</td><td class="n">${done?`${esc(aw[2])}–${esc(hm[2])}`:'–'}</td><td>${done?`${esc((aw[3]?aw:hm)[0])} won · ${esc(x.det)}`:'<i>upcoming</i>'}</td></tr>`}).join('')}</tbody></table></div>`}
   else h+='<p class="empty">They have not met yet this season.</p>';
-  return h}
+  return h+ctxNote()}
 
-function ntHA(g){const A=g.a,H=g.h,a=ST[A.ab],b=ST[H.ab];if(!a||!b)return'<p class="empty">Home and road records are not on file for this game.</p>';
-  const sp=r=>{if(!r)return null;const[w,l,o]=String(r).split('-').map(Number);return w+l+o?{pp:(2*w+o)/(2*(w+l+o))}:null};const ar=sp(a.away),hr=sp(b.home);
-  return`<p class="note">How each side does in tonight's setting: ${esc(T(A.ab).nick)} on the road, ${esc(T(H.ab).nick)} at home.</p><div class="utape">${ug('Tonight\'s setting')}
-   ${utrow('Record (W-L-OTL)',`${esc(a.away||'–')} on the road`,`${esc(b.home||'–')} at home`)}${urow('Points %','',ar?ar.pp:null,hr?hr.pp:null,'hi',v=>(v*100).toFixed(1)+'%',1)}
-   ${ug('The other split')}${utrow('Record (W-L-OTL)',`${esc(a.home||'–')} at home`,`${esc(b.away||'–')} on the road`)}</div>`}
+function ntHA(g){const A=g.a.ab,H=g.h.ab,a=SPL(A),b=SPL(H);
+  if(!a||!b)return'<p class="empty">Home and road numbers are not on file for this game.</p>';
+  return`<p class="note">This season, regular season. ${esc(T(A).nick)} on the left, ${esc(T(H).nick)} on the right. The darker bar and bold number mark the better side.</p>
+   <div class="utape">${ug(`Tonight's setting: ${esc(T(A).nick)} on the road, ${esc(T(H).nick)} at home`)}${cmpRows(a.road,b.home)}</div>
+   <h3 class="ush">Last 10 in tonight's setting</h3><div class="utape">${cmpRows(a.l10road,b.l10home)}</div>
+   <h3 class="ush">The other split <small>${esc(T(A).nick)} at home, ${esc(T(H).nick)} on the road</small></h3><div class="utape">${cmpRows(a.home,b.road)}</div>`+ctxNote()}
 
 /* props: likelihood first, DraftKings price and edge beside it; "most likely" order hides prices longer than -400 */
 const PMK={goal:'Goals',ast:'Assists',pts:'Points',sog:'Shots on goal',saves:'Goalie saves'};
