@@ -56,6 +56,7 @@ on:
     - cron: "*/15 0-6 * * *"      # every night 7 PM to 2 AM ET: NBA, weeknight football
     - cron: "*/15 17-23 * * 6,0"  # Saturday and Sunday noon to 7 PM ET: college and NFL afternoons
     - cron: "5 15,20 * * 1-5"     # weekday catch-up at 10 AM and 3 PM ET (holiday or early games)
+    - cron: "*/10 16-22 * * 2,3"  # Tuesday and Wednesday 11 AM to 6 PM ET: Champions League matches, every 10 minutes
   workflow_dispatch:
 permissions:
   contents: write
@@ -70,10 +71,10 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 cloud_scores.py .
       - run: |
-          if [ -n "$(git status --porcelain scores.json reviews.json)" ]; then
+          if [ -n "$(git status --porcelain scores.json reviews.json ucl.json uclh.json model/ucl)" ]; then
             git config user.name "scores-bot"
             git config user.email "scores-bot@users.noreply.github.com"
-            git add scores.json reviews.json
+            git add scores.json reviews.json ucl.json uclh.json model/ucl
             git commit -m "scores"
             for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
           fi

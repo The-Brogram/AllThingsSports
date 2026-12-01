@@ -17,6 +17,7 @@ import sys
 import time
 from collections import defaultdict
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SOCCER = os.path.join(os.path.dirname(ROOT), "soccer", "web")
@@ -42,11 +43,34 @@ def get(url):
         return None
 
 
+STAMPS = os.path.join(CACHE, "stamps.json")
+
+
+def _stamps():
+    try:
+        return json.load(open(STAMPS))
+    except (OSError, ValueError):
+        return {}
+
+
+def fetched_at(name):
+    """When a cache file was last fetched from ESPN. Kept in stamps.json, not the file's modified time:
+    a fresh GitHub checkout gives every file the checkout time, which made week-old results look new."""
+    return _stamps().get(name, 0)
+
+
+def _stamp(name):
+    s = _stamps()
+    s[name] = round(time.time())
+    os.makedirs(CACHE, exist_ok=True)
+    json.dump(s, open(STAMPS, "w"), separators=(",", ":"), sort_keys=True)
+
+
 def kept(name, max_age, make):
     """A compact result kept in ucl/cache. max_age None = keep for good. If a refresh fails, the kept copy is used."""
     path = os.path.join(CACHE, name)
     have = os.path.exists(path)
-    if have and (max_age is None or time.time() - os.path.getmtime(path) < max_age):
+    if have and (max_age is None or time.time() - fetched_at(name) < max_age):
         return json.load(open(path))
     try:
         data = make()
@@ -59,8 +83,8 @@ def kept(name, max_age, make):
     txt = json.dumps(data, separators=(",", ":"), ensure_ascii=False)
     if not have or open(path).read() != txt:
         open(path, "w").write(txt)
-    else:
-        os.utime(path)
+    if max_age is not None:
+        _stamp(name)
     return data
 
 
@@ -86,8 +110,24 @@ def stage(day):
     return None, lab
 
 
+def live_window():
+    """True while a match is on, about to start or just ended without a final on file: then results refresh every minute."""
+    try:
+        fx = json.load(open(os.path.join(CACHE, "fixtures.json")))
+    except (OSError, ValueError):
+        return True
+    now = datetime.now(timezone.utc)
+    for f in fx:
+        if f.get("fin"):
+            continue
+        ko = datetime.fromisoformat(f["date"].replace("Z", "+00:00"))
+        if -6 * 3600 < (ko - now).total_seconds() < 15 * 60:  # kicks off within 15 minutes, or kicked off in the last 6 hours and not final
+            return True
+    return False
+
+
 def fixtures():
-    return kept("fixtures.json", 1800, _fixtures) or []
+    return kept("fixtures.json", 60 if live_window() else 1800, _fixtures) or []
 
 
 def _fixtures():
@@ -125,7 +165,7 @@ def _fixtures():
 
 
 def table():
-    return kept("table.json", 1800, _table) or []
+    return kept("table.json", 60 if live_window() else 1800, _table) or []
 
 
 def _table():
@@ -306,6 +346,7 @@ def model_pages():
 
 def build(hub):
     os.makedirs(CACHE, exist_ok=True)
+    os.makedirs(hub, exist_ok=True)
     fx = fixtures()
     if not fx:
         print("UCL: no fixtures from ESPN; keeping the last pages")
@@ -333,7 +374,7 @@ def build(hub):
     for d in mod["days"]:
         for m in d["matches"]:
             picks[m["id"]] = d["day"]
-    data = {"built": datetime.now().strftime("%Y-%m-%d %H:%M"), "season": "2026-27", "table": tab, "fx": fx,
+    data = {"built": datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d %H:%M"), "season": "2026-27", "table": tab, "fx": fx,
             "teams": {tid: {"name": names.get(tid, tid), "ucl": teams.get(tid, {}), "players": players.get(tid, [])[:30],
                             "games": sched.get(tid, [])} for tid in ids},
             "model": mod["days"]}

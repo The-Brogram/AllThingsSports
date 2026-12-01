@@ -1201,8 +1201,11 @@ function show(v){const was=VIEWS.find(x=>!$('#v-'+x).hidden);VIEWS.forEach(x=>$(
 let UCL=null,UCLP=null,UCLH=null,UCLHP=null,UTAB='over';const UDAY={};
 function uclload(box,fn){if(UCL)return fn();if(!box.innerHTML)box.innerHTML='<p class="note">Loading…</p>';
   UCLP=UCLP||fetch('ucl.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});
-  UCLP.then(j=>{if(!UCL){UCL=j;UCL.byId={};j.fx.forEach(f=>UCL.byId[f.id]=f);UCL.mod={};(j.model||[]).forEach(d=>d.matches.forEach(m=>UCL.mod[m.id]={d,m}));UCL.rank={};j.table.forEach(r=>UCL.rank[r.id]=r)}fn()})
+  UCLP.then(j=>{if(!UCL){UCL=j;UCL.byId={};j.fx.forEach(f=>UCL.byId[f.id]=f);UCL.mod={};(j.model||[]).forEach(d=>d.matches.forEach(m=>UCL.mod[m.id]={d,m}));UCL.rank={};j.table.forEach(r=>UCL.rank[r.id]=r);if(SCORES)uclApply(SCORES.ucl)}fn()})
    .catch(e=>{UCLP=null;box.innerHTML=`<p class="empty">The Champions League pages did not load (${esc(e.message)}).</p>`})}
+/* live scores and finals from ESPN (every 2 minutes in the browser) or scores.json: newer than ucl.json until the next rebuild */
+function uclApply(L){if(!UCL||!L)return 0;let n=0;for(const s of L){const f=UCL.byId[s.id];if(!f||f.fin||s.state==='pre'||s.hs==null)continue;
+  const det=s.final?'FT':(s.detail||'Live');if(f.hs!==s.hs||f.as!==s.as_||f.st!==s.state||f.fin!==s.final||f.detail!==det){f.hs=s.hs;f.as=s.as_;f.st=s.state;f.fin=s.final;f.detail=det;n++}}return n}
 function uhist(fn){UCLHP=UCLHP||fetch('uclh.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});UCLHP.then(j=>{UCLH=j;fn()}).catch(e=>{UCLHP=null;fn(e)})}
 const ush=n=>String(n||'').replace('Paris Saint-Germain','PSG').replace('Manchester United','Man United').replace('Manchester City','Man City').replace('Feyenoord Rotterdam','Feyenoord').replace('Internazionale','Inter').replace('Slovan Bratislava','Slovan').replace('Shakhtar Donetsk','Shakhtar').replace('Atlético Madrid','Atlético').replace('Bayern Munich','Bayern').replace('VfB Stuttgart','Stuttgart').replace('Aston Villa','Villa').replace('LASK Linz','LASK').replace('AS Roma','Roma').replace('Borussia Dortmund','Dortmund').replace('Bayer Leverkusen','Leverkusen').replace('Borussia Mönchengladbach','Gladbach').replace('Eintracht Frankfurt','Frankfurt').replace('Tottenham Hotspur','Tottenham').replace('Newcastle United','Newcastle').replace('Sporting CP','Sporting');
 const ulg={E0:'Premier League',SP1:'LaLiga',D1:'Bundesliga',I1:'Serie A',F1:'Ligue 1',N1:'Eredivisie',P1:'Primeira Liga',T1:'Süper Lig'};
@@ -1788,6 +1791,7 @@ function scoresApply(){const S=SCORES;if(!S)return 0;let n=0;
     if(s.final&&s.hs!=null){g.sh=s.hs;g.sa=s.as_;g.status='final';g.live=0;g.right=s.hs===s.as_?null:(g.ph>=.5)===(s.hs>s.as_);g.fast=1;n++}
     else if(s.state==='in'&&s.hs!=null){if(!g.live||g.lsh!==s.hs||g.lsa!==s.as_||g.ldet!==s.detail)n++;g.live=1;g.lsh=s.hs;g.lsa=s.as_;g.ldet=s.detail}}
   if(typeof CF!=='undefined'&&CF)for(const s of S.cfb||[]){const g=CF.games.find(x=>x.id===s.id);if(!g||g.done)continue;if(s.final&&s.hs!=null){g.done=true;g.live=false;g.sh=s.hs;g.sa=s.as_;if(g.pick&&s.hs!==s.as_)g.right=(s.hs>s.as_?g.h:g.a)===g.pick;n++}else if(s.state==='in'){if(!g.live||g.lsa!==s.as_||g.lsh!==s.hs)n++;g.live=true;g.lsa=s.as_;g.lsh=s.hs;g.ldet=s.detail}}
+  n+=uclApply(S.ucl);
   if(typeof NB!=='undefined'&&NB&&NB.tonight)for(const s of S.nba||[]){const g=NB.tonight.games.find(x=>x.id===s.id);if(!g||g.state==='post')continue;if(s.hs!=null&&(s.final||s.state==='in')){g.hs=s.hs;g.as_=s.as_;const st=s.final?'post':'in';if(g.state!==st)n++;g.state=st}}
   return n}
 /* live scores: straight from ESPN's public scoreboards in the visitor's browser every 2 minutes (ESPN allows this); scores.json (GitHub, a few times a day) is the fallback where ESPN can't be reached, e.g. inside Claude */
@@ -1798,10 +1802,10 @@ let LIVEAT=0;
 function scoreset(j,src){if(!j)return;SCORES=j;let n=scoresApply();const u=document.querySelector('#upd');if(u){u.textContent=u.textContent.replace(/ · scores.*$/,'')+' · scores '+(src==='live'?'live ':'')+new Date(j.updated).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})}
   if(n){const h=location.hash.slice(1);if(!/^(cash|home)?$/.test(h)&&!h.startsWith('cash')&&!h.startsWith('tracker'))route()}}
 function livescores(){if(document.hidden)return;const g=p=>_fetch(ESPN+p,{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({})),et=new Date(Date.now()-5*36e5),ymd=d=>d.toISOString().slice(0,10).replaceAll('-',''),y=new Date(+et-864e5);
-  Promise.all([g('football/nfl/scoreboard'),g('football/college-football/scoreboard?groups=80&limit=300'),g('basketball/nba/scoreboard?dates='+ymd(y)),g('basketball/nba/scoreboard?dates='+ymd(et)),g('hockey/nhl/scoreboard?dates='+ymd(et)),g('hockey/nhl/scoreboard?dates='+ymd(y))]).then(([n,c,b1,b2,h1,h2])=>{
-    const any=[n,c,b1,b2,h1].some(d=>(d.events||[]).length);if(!any)return;LIVEAT=Date.now();
+  Promise.all([g('football/nfl/scoreboard'),g('football/college-football/scoreboard?groups=80&limit=300'),g('basketball/nba/scoreboard?dates='+ymd(y)),g('basketball/nba/scoreboard?dates='+ymd(et)),g('hockey/nhl/scoreboard?dates='+ymd(et)),g('hockey/nhl/scoreboard?dates='+ymd(y)),g('soccer/uefa.champions/scoreboard?dates='+ymd(y)),g('soccer/uefa.champions/scoreboard?dates='+ymd(et))]).then(([n,c,b1,b2,h1,h2,u1,u2])=>{
+    const any=[n,c,b1,b2,h1,u1,u2].some(d=>(d.events||[]).length);if(!any)return;LIVEAT=Date.now();
     const nh=(typeof NHL!=='undefined'&&NHL.live)?NHL.live([...(h1.events||[]),...(h2.events||[])]):0;
-    scoreset({updated:new Date().toISOString(),nfl:espnconv(n,NFLFIX),cfb:espnconv(c),nba:[...espnconv(b1),...espnconv(b2)]},'live');
+    scoreset({updated:new Date().toISOString(),nfl:espnconv(n,NFLFIX),cfb:espnconv(c),nba:[...espnconv(b1),...espnconv(b2)],ucl:[...espnconv(u1),...espnconv(u2)]},'live');
     if(nh&&/^nhl/.test(location.hash.slice(1)))route()})}
 fetch('scores.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&!LIVEAT)scoreset(j)}).catch(()=>{});
 livescores();setInterval(livescores,120000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-LIVEAT>60000)livescores()});

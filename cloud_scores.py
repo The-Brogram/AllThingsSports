@@ -1,8 +1,10 @@
 """Live scores and finals for the hub, light enough to run every few minutes on GitHub's servers (no installs, no project data).
 
 Run: python3 cloud_scores.py [output folder, default docs]   -> <folder>/scores.json
-Reads ESPN's public scoreboards for the NFL, college football (FBS) and the NBA (yesterday and today, Eastern time).
+Reads ESPN's public scoreboards for the NFL, college football (FBS), the NBA and the Champions League (yesterday and today).
 The hub page loads scores.json when it opens and overlays live scores and finals on games its own data does not have yet.
+When a Champions League match has gone final since ucl.json was built, it also rebuilds ucl.json (score, table, box score,
+player stats) with model/hub_ucl.py, which needs nothing beyond Python and curl.
 """
 import json
 import os
@@ -100,6 +102,27 @@ def reviews(out, res):
     print(f"reviews: {n} new, {sum(not isinstance(v, str) for v in keep.values())} on file")
 
 
+def ucl_rebuild(out, live):
+    """Rebuild the Champions League pages when ESPN shows a final that ucl.json does not have yet (box score, table, leaders)."""
+    f, code = os.path.join(out, "ucl.json"), os.path.join(out, "model", "hub_ucl.py")
+    if not os.path.exists(code):
+        return
+    try:
+        fx = json.load(open(f))["fx"]
+    except (OSError, ValueError, KeyError):
+        fx = []
+    have = {x["id"]: x.get("fin") for x in fx}
+    new = [g for g in live if g["final"] and not have.get(g["id"])]
+    # catch-up: a match that kicked off 2.5+ hours ago (within ten days) and is still not final in ucl.json
+    now = datetime.now(timezone.utc)
+    late = [x for x in fx if not x.get("fin") and timedelta(hours=2.5) < now - datetime.fromisoformat(x["date"].replace("Z", "+00:00")) < timedelta(days=10)]
+    if not new and not late:
+        return
+    new += late
+    r = subprocess.run([sys.executable, code, out], capture_output=True, text=True, timeout=240)
+    print("ucl rebuild:", len(new), "new final(s);", (r.stdout.strip().splitlines() or [r.stderr.strip()[-300:]])[0])
+
+
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else "docs"
     et = datetime.now(timezone.utc) - timedelta(hours=5)
@@ -108,12 +131,17 @@ def main():
         nba += games(get(f"{API}/basketball/nba/scoreboard?dates={d:%Y%m%d}"))
     res = dict(updated=datetime.now(timezone.utc).isoformat(timespec="seconds"), nfl=games(get(f"{API}/football/nfl/scoreboard"), NFL_FIX),
                cfb=games(get(f"{API}/football/college-football/scoreboard?groups=80&limit=300")), nba=nba)
+    ucl = []
+    for d in (et - timedelta(days=1), et):
+        ucl += games(get(f"{API}/soccer/uefa.champions/scoreboard?dates={d:%Y%m%d}"))
+    res["ucl"] = ucl
     os.makedirs(out, exist_ok=True)
     reviews(out, res)
+    ucl_rebuild(out, ucl)
     f = os.path.join(out, "scores.json")
     try:  # leave the file alone when nothing but the timestamp would change, so GitHub only records real changes
         old = json.load(open(f))
-        if all(old.get(k) == res[k] for k in ("nfl", "cfb", "nba")):
+        if all(old.get(k) == res[k] for k in ("nfl", "cfb", "nba", "ucl")):
             print("scores: no change")
             return
     except (OSError, ValueError):
