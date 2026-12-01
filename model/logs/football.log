@@ -1,7 +1,17 @@
-football run Mon Nov 30 2026 04:31 AM ET: nfl-odds (schedule 5 1 * * 1)
-== nfl-odds
-[odds] ok in 2s
-    sync: no site repository
-    -> odds.py [20261130]
-    odds snapshot 2026-11-30T09:31Z: 1695 lines logged to /home/runner/work/AllThingsSports/AllThingsSports/model/output/odds_log.csv
-       done in 2s
+football run Mon Nov 30 2026 11:17 PM ET: nfl-today (schedule 55 13 * * 1)
+== nfl-today
+[nflverse refresh] ok in 2s
+[run today] ok in 114s
+    Fantasy: 2026 week 12, 3 slate(s), 223 players, 0.88 MB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/fantasy.json
+    CFB leaders: 137 players, 138 FBS defenses, through week 13 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 139 KB
+    CFB: week 13 current, 491 in-scope games across 14 weeks, 121 with our pick, 186 teams, 263 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
+    UCL: 144 fixtures (72 final, 72 box scores), 36 in the table, 3 analysed matchdays
+    Team logos: nba 30, nhl 32, cfb 187, ucl 36
+    Hub: Week 12 is current. 178 final, 1 with a Game Book, 12 with lines, 81 early. 19 reports. 701 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Data freshness NFL: OK - games final through week 12; player stats through week 12; weekly rosters through week 12
+    Data freshness CFB: OK - games final through week 13; player stats through week 13
+    Data freshness NBA: STALE - games final through 2026-11-30; 297/297 with box scores; 297/297 with shot charts; forecasts never graded: 2026-11-26
+       done in 65s
+    Report: output/nfl_20261130_report.html
+    Hub: output/hub/index.html
+hub copied to the site
