@@ -191,15 +191,39 @@ PLAYER_KEYS = {"totalGoals": "g", "goalAssists": "a", "totalShots": "sh", "shots
                "redCards": "rc", "saves": "sv", "foulsCommitted": "fc", "foulsSuffered": "fs"}
 
 
+def events(d):
+    """Goals (scorer, assist, penalty, own goal) and red cards in match order, from ESPN's summary header.
+    Own goals are listed under the team ESPN credits with the goal."""
+    out = []
+    for x in ((d.get("header") or {}).get("competitions") or [{}])[0].get("details") or []:
+        ppl = [(p.get("athlete") or {}).get("displayName") for p in x.get("participants") or []]
+        if x.get("scoringPlay"):
+            k = "og" if x.get("ownGoal") else "pen" if x.get("penaltyKick") else "g"
+        elif x.get("redCard"):
+            k = "rc"
+        else:
+            continue
+        e = {"k": k, "t": (x.get("team") or {}).get("id"), "m": (x.get("clock") or {}).get("displayValue", ""),
+             "n": ppl[0] if ppl else ""}
+        if k == "g" and len(ppl) > 1 and ppl[1]:
+            e["a"] = ppl[1]
+        if x.get("shootout"):
+            e["so"] = 1
+        out.append(e)
+    return out
+
+
 def box(fx):
     """Team and player stats for one finished match (ESPN summary, cached for good once the match is final)."""
     path = os.path.join(CACHE, "box", fx["id"] + ".json")
     if os.path.exists(path):
-        return json.load(open(path))
+        kept_box = json.load(open(path))
+        if "ev" in kept_box:  # boxes saved before goals and red cards were kept are fetched once more
+            return kept_box
     d = get(SITE + f"uefa.champions/summary?event={fx['id']}")
     if not d or "boxscore" not in d:
         return None
-    out = {"t": {}, "p": {}}
+    out = {"t": {}, "p": {}, "ev": events(d)}
     for t in d["boxscore"].get("teams", []):
         out["t"][t["team"]["id"]] = {TEAM_KEYS[s["name"]]: num(s.get("displayValue")) for s in t.get("statistics", []) if s["name"] in TEAM_KEYS}
     for r in d.get("rosters", []):
@@ -364,6 +388,7 @@ def build(hub):
         b = boxes.get(f["id"])
         if b and f["fin"]:
             f["bx"] = {"h": b["t"].get(f["h"]["id"], {}), "a": b["t"].get(f["a"]["id"], {})}
+            f["ev"] = [dict(e, s="h" if e["t"] == f["h"]["id"] else "a") for e in b.get("ev") or [] if e["t"] in (f["h"]["id"], f["a"]["id"])]
     teams, players = split_ucl(fx, boxes)
     tab = table()
     ids = sorted({f[s]["id"] for f in fx for s in "ha"})
