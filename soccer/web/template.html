@@ -1,0 +1,360 @@
+<title>__TITLE__</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: matchday programme — fixture rail on top, then a mirrored tale-of-the-tape spine (home left, away right). */
+:root {
+  --bg: #f3f5f4; --surface: #ffffff; --ink: #14201c; --muted: #5d6b66; --line: #d9e0dd;
+  --home: #c4511a; --home-soft: #f6dccd; --away: #1f5fa8; --away-soft: #d5e3f4; --draw: #8a948f;
+  --good: #1e7a4c; --warn: #a86a00;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --body: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1614; --surface: #17201d; --ink: #e6ece9; --muted: #93a19b; --line: #2a3632;
+  --home: #f08a4b; --home-soft: #4a2b1a; --away: #6ea7ea; --away-soft: #1c3350; --draw: #6f7a75;
+  --good: #4cc38a; --warn: #e0a83a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1614; --surface: #17201d; --ink: #e6ece9; --muted: #93a19b; --line: #2a3632;
+  --home: #f08a4b; --home-soft: #4a2b1a; --away: #6ea7ea; --away-soft: #1c3350; --draw: #6f7a75;
+  --good: #4cc38a; --warn: #e0a83a; color-scheme: dark }
+
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.5 }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface) }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+.num { font-family: var(--mono); font-variant-numeric: tabular-nums }
+
+/* fixture rail */
+.rail { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line) }
+.rail .wrap { display: flex; gap: 8px; overflow-x: auto; padding-block: 10px; scrollbar-width: thin }
+.fx { flex: 0 0 auto; display: grid; gap: 1px; text-align: left; border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+  border-radius: 6px; padding: 6px 10px; cursor: pointer; font: inherit }
+.fx b { font-family: var(--display); font-weight: 600; font-size: 16px; letter-spacing: .01em; white-space: nowrap }
+.fx span { font-size: 11px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase }
+.fx[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--bg) }
+.fx[aria-pressed="true"] span { color: inherit; opacity: .75 }
+.fx:focus-visible, button:focus-visible { outline: 2px solid var(--away); outline-offset: 2px }
+
+/* masthead */
+.mast { padding-block: 28px 8px }
+.eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted) }
+.teams { display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 16px; margin-top: 10px }
+.team h1 { font-family: var(--display); font-weight: 700; font-size: clamp(30px, 6vw, 56px); line-height: .95; margin: 0; text-wrap: balance; letter-spacing: -.01em }
+.team.home { text-align: left } .team.away { text-align: right }
+.team.home h1 { color: var(--home) } .team.away h1 { color: var(--away) }
+.team .meta { font-size: 13px; color: var(--muted); margin-top: 6px }
+.xg { font-family: var(--display); font-size: clamp(40px, 8vw, 72px); font-weight: 600; line-height: 1; text-align: center; white-space: nowrap }
+.xg small { display: block; font-family: var(--body); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin-top: 4px }
+.xg .dash { color: var(--muted); padding-inline: 6px }
+.fixline { margin-top: 14px; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 18px }
+
+/* probability strip */
+.probs { margin-top: 20px; display: grid; gap: 8px }
+.strip { display: flex; height: 40px; border-radius: 6px; overflow: hidden; font-family: var(--mono); font-size: 13px; font-weight: 500 }
+.strip div { display: flex; align-items: center; padding-inline: 10px; min-width: 0; white-space: nowrap; overflow: hidden }
+.strip .h { background: var(--home); color: #fff; justify-content: flex-start }
+.strip .d { background: var(--draw); color: #fff; justify-content: center }
+.strip .a { background: var(--away); color: #fff; justify-content: flex-end }
+.mini { display: grid; grid-template-columns: 110px 1fr; gap: 4px 12px; align-items: center; font-size: 12px; color: var(--muted) }
+.mini .bar { display: flex; height: 8px; border-radius: 4px; overflow: hidden }
+.mini .bar i { display: block } .mini .bar .h { background: var(--home) } .mini .bar .d { background: var(--draw) } .mini .bar .a { background: var(--away) }
+.mini .lab { display: flex; justify-content: space-between; gap: 8px }
+
+/* underdog */
+.pick { margin-top: 18px; display: grid; grid-template-columns: auto 1fr auto; gap: 6px 16px; align-items: center; background: var(--surface);
+  border: 1px solid var(--line); border-left: 4px solid var(--warn); border-radius: 8px; padding: 12px 16px }
+.pick .k { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--warn); font-weight: 600 }
+.pick b { font-family: var(--display); font-size: 24px; font-weight: 700; line-height: 1.05 }
+.pick p { grid-column: 1 / -1; margin: 0; font-size: 14px; color: var(--muted); max-width: 90ch }
+.pick button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 6px; padding: 6px 12px; cursor: pointer }
+.dog { margin-top: 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 1px; background: var(--line);
+  border: 1px solid var(--line); border-radius: 8px; overflow: hidden }
+.dog > div { background: var(--surface); padding: 10px 12px; min-width: 0 }
+.dog .t { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted) }
+.dog .v { font-family: var(--display); font-size: 26px; font-weight: 600; line-height: 1.1 }
+.dog .s { font-size: 12px; color: var(--muted) }
+.dog .who { background: var(--bg) }
+.dog .who .v { font-size: 22px }
+.badge { display: inline-block; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; background: var(--warn); color: var(--bg); border-radius: 3px; padding: 1px 6px; margin-left: 6px; vertical-align: 3px; font-family: var(--body); font-weight: 600 }
+.fx i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--warn); margin-left: 6px; vertical-align: 2px }
+@media (max-width: 720px) { .pick { grid-template-columns: 1fr } }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px }
+.chip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 4px 12px; font-size: 13px }
+.chip b { font-family: var(--mono); font-weight: 500 }
+
+/* section */
+section { padding-block: 26px 4px }
+h2 { font-family: var(--display); font-weight: 600; font-size: 24px; letter-spacing: .02em; text-transform: uppercase; margin: 0 0 4px; display: flex; align-items: baseline; gap: 12px }
+h2 small { font-family: var(--body); text-transform: none; letter-spacing: 0; font-size: 13px; font-weight: 400; color: var(--muted) }
+
+/* tale of the tape */
+.tape { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden }
+.grp { padding: 8px 14px 4px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); background: var(--bg); border-top: 1px solid var(--line) }
+.grp:first-child { border-top: 0 }
+.row { display: grid; grid-template-columns: 1fr minmax(120px, 210px) 1fr; align-items: center; gap: 10px; padding: 7px 14px; border-top: 1px solid var(--line) }
+.grp + .row { border-top: 0 }
+.row .lbl { text-align: center; font-size: 13px; color: var(--muted); line-height: 1.25 }
+.row .lbl em { display: block; font-style: normal; font-size: 11px; opacity: .8 }
+.side { display: flex; align-items: center; gap: 8px; min-width: 0 }
+.side.h { flex-direction: row-reverse }
+.side .v { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: 14px; min-width: 48px; white-space: nowrap }
+.side.h .v { text-align: right } .side.a .v { text-align: left }
+.side .track { flex: 1; height: 10px; display: flex; min-width: 0 }
+.side.h .track { justify-content: flex-end }
+.side .fill { height: 100%; border-radius: 2px }
+.side.h .fill { background: var(--home-soft) } .side.a .fill { background: var(--away-soft) }
+.side.win.h .fill { background: var(--home) } .side.win.a .fill { background: var(--away) }
+.side.win .v { font-weight: 600 }
+.side .txt { font-size: 13px; white-space: normal }
+.side.h .txt { text-align: right }
+
+/* two-column blocks */
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px; min-width: 0 }
+.panel h3 { font-family: var(--display); font-size: 20px; font-weight: 600; margin: 0 0 8px }
+.panel.home h3 { color: var(--home) } .panel.away h3 { color: var(--away) }
+.tbl { overflow-x: auto }
+table { border-collapse: collapse; width: 100%; font-size: 13px }
+th { text-align: left; font-weight: 500; color: var(--muted); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; padding: 4px 6px; border-bottom: 1px solid var(--line); white-space: nowrap }
+td { padding: 6px; border-bottom: 1px solid var(--line); white-space: nowrap }
+td.n, th.n { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums }
+tr:last-child td { border-bottom: 0 }
+.pname { font-weight: 500 }
+.tag { display: inline-block; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; padding: 1px 6px; border-radius: 3px; margin-left: 6px; vertical-align: 1px }
+.tag.pen { background: var(--ink); color: var(--bg) }
+.tag.doubt { border: 1px solid var(--warn); color: var(--warn) }
+.res { display: inline-block; width: 20px; text-align: center; border-radius: 3px; font-family: var(--mono); font-size: 12px; color: #fff }
+.res.W { background: var(--good) } .res.D { background: var(--draw) } .res.L { background: #b3403a }
+.hint { font-size: 12px; color: var(--muted); margin-top: 8px }
+
+.notes { display: grid; gap: 12px }
+.note { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; max-width: 100%; min-width: 0 }
+.note h4 { margin: 0 0 4px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600 }
+.note p { margin: 0; max-width: 78ch }
+.note.trap { border-left: 3px solid var(--warn) }
+
+.cs { display: flex; flex-wrap: wrap; gap: 8px }
+.cs div { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; text-align: center }
+.cs b { display: block; font-family: var(--display); font-size: 22px; font-weight: 600; line-height: 1.1 }
+.cs span { font-family: var(--mono); font-size: 12px; color: var(--muted) }
+
+footer { padding-block: 32px 40px; font-size: 12px; color: var(--muted) }
+footer p { max-width: 90ch; margin: 0 0 6px }
+
+@media (max-width: 720px) {
+  .duo { grid-template-columns: 1fr }
+  .teams { grid-template-columns: 1fr 1fr; }
+  .xg { grid-column: 1 / -1; grid-row: 2 }
+  .row { grid-template-columns: 1fr 1fr; gap: 2px 10px; padding: 8px 12px }
+  .row .lbl { grid-column: 1 / -1; grid-row: 1 }
+  .side .v { min-width: 40px; font-size: 13px }
+  .mini { grid-template-columns: 1fr }
+}
+@media (prefers-reduced-motion: no-preference) { .fill, .strip div { transition: width .35s ease } }
+</style>
+
+<nav class="rail" aria-label="Fixtures"><div class="wrap" id="rail"></div></nav>
+<div class="wrap" id="pick"></div>
+<main class="wrap" id="app"></main>
+<footer class="wrap">
+  <p>Model: opponent-adjusted domestic xG (football-data.co.uk) plus a shots-based xG proxy, blended 40/60 with de-vigged DraftKings and Bet365 1X2 and totals, then 100,000 Dixon-Coles simulations per match. Player numbers come from ESPN box scores for 219 competitive matches in 2026-27. Hit rates count only starts with 60+ minutes.</p>
+  <p>Lineups are projected from previews published before kickoff and are not official. Penalty takers are judgment calls. Model estimates, not certainties.</p>
+</footer>
+
+<script>
+const PAGE = __DATA__;
+const DATA = Array.isArray(PAGE) ? PAGE : PAGE.matches;
+const PICK = Array.isArray(PAGE) ? null : PAGE.pick;
+const DAY = Array.isArray(PAGE) ? "Tuesday 3 November 2026" : PAGE.date;
+const pct = x => x == null ? "–" : Math.round(x * 100) + "%";
+const fx = (x, d = 2) => x == null ? "–" : Number(x).toFixed(d);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+const short = n => n.replace("Paris Saint-Germain", "PSG").replace("Manchester United", "Man United").replace("Feyenoord Rotterdam", "Feyenoord")
+  .replace("Internazionale", "Inter").replace("Slovan Bratislava", "Slovan").replace("Shakhtar Donetsk", "Shakhtar").replace("Atlético Madrid", "Atlético")
+  .replace("Bayern Munich", "Bayern").replace("VfB Stuttgart", "Stuttgart").replace("Aston Villa", "Villa").replace("LASK Linz", "LASK").replace("AS Roma", "Roma");
+const token = m => (short(m.home.name).slice(0, 3) + "-" + short(m.away.name).slice(0, 3)).toLowerCase().normalize("NFKD").replace(/[^a-z-]/g, "");
+const ord = n => n + (["th", "st", "nd", "rd"][(n % 100 > 10 && n % 100 < 14) ? 0 : (n % 10 < 4 ? n % 10 : 0)] || "th");
+const leagueName = { E0: "Premier League", SP1: "LaLiga", D1: "Bundesliga", I1: "Serie A", F1: "Ligue 1", N1: "Eredivisie", P1: "Primeira Liga", T1: "Süper Lig" };
+
+function parseForm(s) { const m = /(\d+)-(\d+)-(\d+)/.exec(s || ""); return m ? { w: +m[1], d: +m[2], l: +m[3], pts: 3 * m[1] + +m[2], n: +m[1] + +m[2] + +m[3] } : null }
+
+// one mirrored row. better: "hi" | "lo" | null
+function row(label, sub, hv, av, better, fmt = v => fx(v), scaleMax) {
+  const ok = hv != null && av != null;
+  const max = scaleMax ?? (Math.max(Math.abs(hv || 0), Math.abs(av || 0)) * 1.1 || 1);
+  let hw = "", aw = "";
+  if (ok && better) {
+    if (hv !== av) { const hb = better === "hi" ? hv > av : hv < av; hw = hb ? "win" : ""; aw = hb ? "" : "win" }
+  }
+  const bar = v => v == null ? "" : `<span class="fill" style="width:${Math.max(2, Math.min(100, 100 * Math.abs(v) / max))}%"></span>`;
+  return `<div class="row">
+    <div class="side h ${hw}"><span class="v">${hv == null ? "n/a" : fmt(hv)}</span><span class="track">${bar(hv)}</span></div>
+    <div class="lbl">${label}${sub ? `<em>${sub}</em>` : ""}</div>
+    <div class="side a ${aw}"><span class="v">${av == null ? "n/a" : fmt(av)}</span><span class="track">${bar(av)}</span></div>
+  </div>`;
+}
+function textRow(label, ht, at) {
+  return `<div class="row"><div class="side h"><span class="txt">${ht}</span></div><div class="lbl">${label}</div><div class="side a"><span class="txt">${at}</span></div></div>`;
+}
+const grp = t => `<div class="grp">${t}</div>`;
+
+function render(i) {
+  const m = DATA[i], H = m.home, A = m.away, p = m.p;
+  document.querySelectorAll(".fx").forEach((b, j) => b.setAttribute("aria-pressed", j === i ? "true" : "false"));
+  const fH = parseForm(H.form10), fA = parseForm(A.form10), uH = parseForm(H.form_ucl), uA = parseForm(A.form_ucl);
+  const ml = m.dk.ml;
+  const app = document.getElementById("app");
+  app.innerHTML = `
+  <header class="mast">
+    <div class="eyebrow">Champions League · League phase, Matchday 4 · ${esc(DAY.replace(/ 2026$/, ""))} · ${esc(m.ko)} ET</div>
+    <div class="teams">
+      <div class="team home"><h1>${esc(H.name)}</h1><div class="meta">${ord(H.rank)} in the table · ${H.pts} pts · GD ${esc(H.gd)}</div></div>
+      <div class="xg num">${fx(H.lam)}<span class="dash">–</span>${fx(A.lam)}<small>Expected goals</small></div>
+      <div class="team away"><h1>${esc(A.name)}</h1><div class="meta">${ord(A.rank)} in the table · ${A.pts} pts · GD ${esc(A.gd)}</div></div>
+    </div>
+    <div class="fixline"><span>${esc(m.venue)}${m.neutral ? " (neutral venue)" : ""}</span><span>Referee: ${esc(m.ref)}</span><span>DraftKings: ${esc(ml[0])} / ${esc(ml[1])} / ${esc(ml[2])} · O/U ${m.dk.total[0]} (${esc(m.dk.total[1])}/${esc(m.dk.total[2])})</span></div>
+    <div class="probs">
+      <div class="strip" role="img" aria-label="Win probabilities: ${esc(H.name)} ${pct(p.H)}, draw ${pct(p.D)}, ${esc(A.name)} ${pct(p.A)}">
+        <div class="h" style="width:${p.H * 100}%">${short(H.name)} ${pct(p.H)}</div>
+        <div class="d" style="width:${p.D * 100}%">Draw ${pct(p.D)}</div>
+        <div class="a" style="width:${p.A * 100}%">${pct(p.A)} ${short(A.name)}</div>
+      </div>
+      <div class="mini">
+        ${[["My model", p.mH, p.mD, p.mA], ["Market (no-vig)", p.kH, p.kD, p.kA]].map(([l, h, d, a]) => `
+          <span>${l}</span>
+          <div><div class="bar"><i class="h" style="width:${h * 100}%"></i><i class="d" style="width:${d * 100}%"></i><i class="a" style="width:${a * 100}%"></i></div>
+          <div class="lab num"><span>${pct(h)}</span><span>${pct(d)}</span><span>${pct(a)}</span></div></div>`).join("")}
+      </div>
+    </div>
+    <div class="chips">
+      <span class="chip">Over 1.5 <b>${pct(p.o15)}</b></span><span class="chip">Over 2.5 <b>${pct(p.o25)}</b></span>
+      <span class="chip">Over 3.5 <b>${pct(p.o35)}</b></span><span class="chip">Both score <b>${pct(p.btts)}</b></span>
+      <span class="chip">Corners over 9.5 <b>${pct(p.cor95)}</b></span><span class="chip">Yellows over 3.5 <b>${pct(p.yc35)}</b></span>
+    </div>
+
+  ${m.dog ? (() => { const d = m.dog, T = d.side === "H" ? H : A, isPick = PICK && PICK.eid === m.id;
+    return `<div class="dog" aria-label="Underdog">
+      <div class="who"><div class="t">Underdog</div><div class="v">${esc(short(T.name))}${isPick ? '<span class="badge">Top pick</span>' : ""}</div><div class="s">DraftKings ${esc(d.price)}</div></div>
+      <div><div class="t">Win</div><div class="v num">${pct(d.win)}</div><div class="s">model ${pct(d.model)} · market ${pct(d.mkt)}</div></div>
+      <div><div class="t">Win or draw</div><div class="v num">${pct(d.dc)}</div><div class="s">the +0.5 line</div></div>
+      <div><div class="t">Draw no bet</div><div class="v num">${pct(d.dnb)}</div><div class="s">stake back on a draw</div></div>
+      <div><div class="t">Edge vs market</div><div class="v num">${d.win - d.mkt >= 0 ? "+" : ""}${Math.round((d.win - d.mkt) * 100)} pts</div><div class="s">final win % minus no-vig</div></div>
+    </div>` })() : ""}
+  </header>
+  <section aria-labelledby="tape-h">
+    <h2 id="tape-h">Side by side <small>darker bar marks the edge on each line</small></h2>
+    <div class="tape">
+      ${grp("Tonight's projection (model)")}
+      ${row("Expected goals", "blend of model and market", H.lam, A.lam, "hi")}
+      ${row("Independent model xG", "before looking at prices", H.lam_model, A.lam_model, "hi")}
+      ${row("Market xG", "fitted to DraftKings + Bet365", H.lam_mkt, A.lam_mkt, "hi")}
+      ${row("Chance to score", "team over 0.5", H.to05, A.to05, "hi", pct, 1)}
+      ${row("Chance to score 2+", "team over 1.5", H.to15, A.to15, "hi", pct, 1)}
+      ${row("Expected shots", "", H.exp_sh, A.exp_sh, "hi", v => fx(v, 1))}
+      ${row("Expected shots on target", "", H.exp_sot, A.exp_sot, "hi", v => fx(v, 1))}
+      ${row("Expected corners", "", H.exp_cor, A.exp_cor, "hi", v => fx(v, 1))}
+      ${row("Expected yellow cards", "", H.exp_yc, A.exp_yc, null, v => fx(v, 1))}
+      ${row("Keeper saves expected", `${esc(H.gk || "backup")} · ${esc(A.gk || "backup")}`, H.exp_saves, A.exp_saves, null, v => fx(v, 1))}
+
+      ${grp("Attack")}
+      ${row("Domestic xG per match", `${leagueName[H.dom.league] || "no xG feed"} · ${leagueName[A.dom.league] || "no xG feed"}`, H.dom.xgf, A.dom.xgf, "hi")}
+      ${row("Domestic goals per match", "", H.dom.gf, A.dom.gf, "hi")}
+      ${row("Attack vs own league", "opponent-adjusted, 1.00 = league average", H.dom.att, A.dom.att, "hi")}
+      ${row("Shots per match", "all competitions", H.sh, A.sh, "hi", v => fx(v, 1))}
+      ${row("Shots on target per match", "", H.sot, A.sot, "hi", v => fx(v, 1))}
+      ${row("Proxy xG per match", "from shots and shots on target", H.pxg, A.pxg, "hi")}
+      ${row("Chance quality", "proxy xG per shot", H.pxg / H.sh, A.pxg / A.sh, "hi", v => fx(v, 3))}
+
+      ${grp("Defence")}
+      ${row("Domestic xG against", "", H.dom.xga, A.dom.xga, "lo")}
+      ${row("Domestic goals against", "", H.dom.ga, A.dom.ga, "lo")}
+      ${row("Defence vs own league", "opponent-adjusted, below 1.00 is better", H.dom.de, A.dom.de, "lo")}
+      ${row("Shots conceded", "", H.sha, A.sha, "lo", v => fx(v, 1))}
+      ${row("Shots on target conceded", "", H.sota, A.sota, "lo", v => fx(v, 1))}
+      ${row("Proxy xG against", "", H.pxga, A.pxga, "lo")}
+
+      ${grp("Style")}
+      ${row("Possession", "", H.poss, A.poss, null, v => fx(v, 0) + "%", 100)}
+      ${row("Corners won", "", H.cor, A.cor, "hi", v => fx(v, 1))}
+      ${row("Corners conceded", "", H.cora, A.cora, "lo", v => fx(v, 1))}
+      ${row("Fouls committed", "", H.fouls, A.fouls, null, v => fx(v, 1))}
+      ${row("Yellow cards", "per match", H.yc, A.yc, null)}
+
+      ${grp("Form and table")}
+      ${row("UCL table position", "1st–8th go to the round of 16", H.rank, A.rank, "lo", v => ord(v), 36)}
+      ${row("UCL points", "3 games", H.pts, A.pts, "hi", v => v, 9)}
+      ${uH && uA ? row("UCL record", `${esc(H.form_ucl.split(" (")[0])} · ${esc(A.form_ucl.split(" (")[0])}`, uH.pts, uA.pts, "hi", v => v + " pts", 9) : ""}
+      ${fH && fA ? row("Last 10, all competitions", `${esc(H.form10.split(" (")[0])} · ${esc(A.form10.split(" (")[0])}`, fH.pts / fH.n, fA.pts / fA.n, "hi", v => fx(v, 1) + " ppg", 3) : ""}
+      ${textRow("Last 5", esc(H.form5), esc(A.form5))}
+      ${textRow("Domestic league", esc(H.form_dom), esc(A.form_dom))}
+      ${row("Rest days", "since last match", H.rest, A.rest, null, v => v)}
+    </div>
+  </section>
+
+  <section aria-labelledby="ucl-h">
+    <h2 id="ucl-h">Champions League so far <small>proxy xG from shots</small></h2>
+    <div class="duo">${[H, A].map((t, k) => `
+      <div class="panel ${k ? "away" : "home"}"><h3>${esc(t.name)}</h3><div class="tbl"><table>
+        <thead><tr><th></th><th>Opponent</th><th class="n">Score</th><th class="n">xG</th><th class="n">Shots</th></tr></thead>
+        <tbody>${t.ucl.map(u => { const r = u.gf > u.ga ? "W" : u.gf === u.ga ? "D" : "L"; return `<tr>
+          <td><span class="res ${r}">${r}</span></td><td>${u.ha === "home" ? "vs" : "at"} ${esc(short(u.opp))}</td>
+          <td class="n">${u.gf}–${u.ga}</td><td class="n">${fx(u.xg)}–${fx(u.xga)}</td><td class="n">${u.sh}–${u.sha}</td></tr>` }).join("")}</tbody>
+      </table></div></div>`).join("")}
+    </div>
+  </section>
+
+  <section aria-labelledby="pl-h">
+    <h2 id="pl-h">Key players <small>sorted by chance to score · hit rate = starts with 60+ minutes</small></h2>
+    <div class="duo">${[H, A].map((t, k) => `
+      <div class="panel ${k ? "away" : "home"}"><h3>${esc(t.name)}</h3><div class="tbl"><table>
+        <thead><tr><th>Player</th><th class="n">Start</th><th class="n">Score</th><th class="n">2+ shots</th><th class="n">1+ on tgt</th><th class="n">Card</th><th class="n">On tgt hit</th></tr></thead>
+        <tbody>${t.players.map(pl => `<tr>
+          <td><span class="pname">${esc(pl.n)}</span>${pl.pen ? '<span class="tag pen">pens</span>' : ""}${pl.av > 0 && pl.av < 1 ? '<span class="tag doubt">doubt</span>' : ""}</td>
+          <td class="n">${pct(pl.st)}</td><td class="n">${pct(pl.g)}</td><td class="n">${pct(pl.sh2)}</td><td class="n">${pct(pl.sot1)}</td><td class="n">${pct(pl.card)}</td><td class="n">${esc(pl.hit_sot1)}</td></tr>`).join("")}</tbody>
+      </table></div>
+      <div class="hint">Keeper: ${esc(t.gk || "backup, not confirmed")} · Penalties: ${esc(t.pen || "unknown")} (judgment)</div></div>`).join("")}
+    </div>
+  </section>
+
+  <section aria-labelledby="cs-h">
+    <h2 id="cs-h">Most likely scores</h2>
+    <div class="cs">${m.cs.map(([s, v]) => `<div><b>${esc(s)}</b><span>${pct(v)}</span></div>`).join("")}</div>
+  </section>
+
+  <section aria-labelledby="nt-h">
+    <h2 id="nt-h">Scouting notes</h2>
+    <div class="notes">
+      <div class="note"><h4>Team news</h4><p>${md(m.notes.news)}</p></div>
+      <div class="note"><h4>Matchup</h4><p>${md(m.notes.tactics)}</p></div>
+      <div class="note"><h4>Model vs market</h4><p>${md(m.notes.gap)}</p></div>
+      <div class="note trap"><h4>Traps</h4><p>${md(m.notes.traps)}</p></div>
+      <div class="note"><h4>Conditions and rest</h4><p>${md(m.notes.ext)}</p></div>
+    </div>
+  </section>`;
+  try { history.replaceState(null, "", "#" + token(m)) } catch (e) {}
+  try { localStorage.setItem("ucl-md4-match", String(i)) } catch (e) {}
+}
+
+const rail = document.getElementById("rail");
+rail.innerHTML = DATA.map((m, i) => `<button class="fx" type="button" id="fx-${token(m)}" aria-pressed="false" data-i="${i}">
+  <span>${esc(m.ko)} ET</span><b>${esc(short(m.home.name))} v ${esc(short(m.away.name))}${PICK && PICK.eid === m.id ? '<i title="Favourite underdog"></i>' : ""}</b></button>`).join("");
+if (PICK) {
+  const pi = DATA.findIndex(m => m.id === PICK.eid), pm = DATA[pi], d = pm.dog;
+  document.getElementById("pick").innerHTML = `<div class="pick">
+    <span class="k">Favourite underdog</span>
+    <b>${esc(PICK.team)} <span class="num" style="font-size:18px">${pct(d.win)} to win · ${pct(d.dc)} win or draw · ${esc(d.price)}</span></b>
+    <button type="button" id="pick-open">Open ${esc(short(pm.home.name))} v ${esc(short(pm.away.name))}</button>
+    <p>${esc(PICK.why)}</p></div>`;
+  document.getElementById("pick-open").addEventListener("click", () => render(pi));
+}
+rail.addEventListener("click", e => { const b = e.target.closest(".fx"); if (b) { render(+b.dataset.i); window.scrollTo({ top: 0 }) } });
+
+let start = DATA.findIndex(m => "#" + token(m) === location.hash);
+if (start < 0) { try { const s = +localStorage.getItem("ucl-md4-match"); if (s >= 0 && s < DATA.length) start = s } catch (e) {} }
+render(start < 0 ? 0 : start);
+</script>

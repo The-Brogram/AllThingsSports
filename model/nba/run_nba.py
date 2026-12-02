@@ -180,6 +180,9 @@ def main():
                                 rows.append(dict(base, market=mk, line=float(t), kind="alt", p_over_raw=po, p_over=apply_cal(po, cal, kind="alt"), **st))
         print(f"{gm.away} @ {gm.home}: home {games[-1]['p_home']:.0%}, {len(pg)} prop prices")
     pr = pd.DataFrame(rows)
+    if not games:  # no games that day: write nothing, so there is no empty forecast to grade later
+        print(f"no games on {a.date}; nothing written")
+        return
     pr.to_csv(f"{OUT}/predictions_{a.date}.csv", index=False)
     with open(f"{OUT}/nba_{a.date}.pkl", "wb") as h:
         pickle.dump(dict(date=a.date, built=datetime.now(timezone.utc).isoformat(timespec="seconds"), games=games, notes=notes, n=a.n, dist=dist), h)

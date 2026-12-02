@@ -79,7 +79,7 @@ def main():
     if cmd in ("run", "odds", "review", "hub"):
         try:  # GitHub also runs this program: start from its results when it ran more recently than this computer
             import publish_site
-            print("sync:", publish_site.pull())
+            print("sync:", publish_site.pull(), "|", publish_site.pull_settings())
         except Exception as e:  # noqa: BLE001  offline: carry on with what is here
             print("sync skipped:", repr(e))
     if cmd == "next":

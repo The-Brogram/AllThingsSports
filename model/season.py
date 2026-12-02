@@ -290,7 +290,7 @@ def freshness():
 def main():
     try:  # GitHub also runs this program: bring its newer outputs and data down before building
         import publish_site
-        print("Sync with GitHub:", publish_site.pull())
+        print("Sync with GitHub:", publish_site.pull(), "|", publish_site.pull_settings())
     except Exception as e:  # noqa: BLE001  offline or no site repository: build from what is here
         print("sync skipped:", repr(e))
     d = E.load()

@@ -4,7 +4,10 @@ Run after season.py: venv/bin/python publish_site.py [--no-push]
 
 Since Nov 13, 2026 the site repository also holds the whole program under model/ so GitHub can run it without this computer
 (cloud_model.py for NFL and college, cloud_nba.py for the NBA; the workflows below). How the two copies stay in step:
-- Code and settings (the .py files, hub_template.html, slate.json, cfb/qb.json) are edited here and copied up on every publish.
+- Code (the .py files, hub_template.html) is edited here and copied up on every publish.
+- Settings the cloud news checks also write (slate.json, cfb/qb.json, ucl/model.json) and the Champions League model folder
+  (../soccer, at soccer/ in the site, minus its data downloads) go both ways: pull_settings() brings GitHub's copy down when its
+  last commit is newer than this computer's file, then the publish copies this computer's copy up.
 - Outputs and data follow "newest run wins": pull() brings GitHub's copy down when GitHub ran last, and a publish sends this
   computer's copy up when a run here is newer. The NBA is tracked separately from NFL + college.
 - Large files that every run re-downloads or rebuilds (this season's nflverse files, simulation caches, raw college game files)
@@ -46,7 +49,7 @@ MARK = {"model": ["output/predictions_*.csv", "output/track_record.csv", "output
 STAMP = {"model": "output/cloud_model.json", "nba": "nba/output/cloud_stamp.json", "nhl": "nhl/output/cloud_stamp.json"}
 NHL_HUB = ("nhl.json", "nhlw.json")
 NBA_HUB = ("nba.json", "nbap.json", "nbl.json", "nblh.json", "nbm.json", "nbw.json", "heads.json")
-IGNORE = "\n".join(["__pycache__/", "*.pyc", "*.part", "*.tmp", ".DS_Store", "model/output/hub/", "model/data/slate_*.pkl", "model/cfb/data/*.pkl", "model/cfb/data/games/", "model/nhl/data/raw/"]
+IGNORE = "\n".join(["__pycache__/", "*.pyc", "*.part", "*.tmp", ".DS_Store", "model/output/hub/", "model/data/slate_*.pkl", "model/cfb/data/*.pkl", "model/cfb/data/games/", "model/nhl/data/raw/", "soccer/data/"]
                    + ["model/data/" + v for v in VOLATILE]) + "\n"
 
 SCORES_FLOW = """name: scores
@@ -249,6 +252,40 @@ def pull():
     return "; ".join(said)
 
 
+SOCCER = os.path.join(os.path.dirname(ROOT), "soccer")
+SETTINGS = ["slate.json", "cfb/qb.json", "ucl/model.json"]
+
+
+def committed_at(rel):
+    r = git("log", "-1", "--format=%ct", "--", rel)
+    return int(r.stdout.strip() or 0)
+
+
+def pull_settings():
+    """News and model files a cloud run may have written: take GitHub's copy where it differs and was committed after this computer's file changed."""
+    pairs = [(f"model/{f}", os.path.join(ROOT, f)) for f in SETTINGS]
+    sroot = os.path.join(SITE, "soccer")
+    for root, dirs, files in os.walk(sroot):
+        dirs[:] = [d for d in dirs if d not in ("data", "__pycache__")]
+        for f in files:
+            rel = os.path.relpath(os.path.join(root, f), SITE)
+            pairs.append((rel, os.path.join(SOCCER, os.path.relpath(os.path.join(root, f), sroot))))
+    took = []
+    for rel, mine in pairs:
+        theirs = os.path.join(SITE, rel)
+        if not os.path.exists(theirs):
+            continue
+        if os.path.exists(mine) and open(mine, "rb").read() == open(theirs, "rb").read():
+            continue
+        t = committed_at(rel)
+        if t and t > (os.path.getmtime(mine) if os.path.exists(mine) else 0):
+            os.makedirs(os.path.dirname(mine), exist_ok=True)
+            shutil.copy2(theirs, mine)
+            os.utime(mine, (t, t))
+            took.append(rel)
+    return "took from GitHub: " + ", ".join(took) if took else "settings in sync"
+
+
 pull_nba = pull  # older name, still imported by season.py copies
 
 
@@ -258,9 +295,11 @@ def push_model():
     for sub in ("", "cfb", "nba", "nhl") if FOOTBALL_PUBLIC else ("nba", "nhl"):
         for f in glob.glob(os.path.join(ROOT, sub, "*.py")):
             mirror(f, os.path.join(MODEL, sub, os.path.basename(f)))
-    for f in ("hub_template.html", "slate.json", "cfb/qb.json", "ucl/model.json", "README.md", "SCHEDULE.md"):
+    for f in ["hub_template.html", "README.md", "SCHEDULE.md"] + SETTINGS:
         if FOOTBALL_PUBLIC and os.path.exists(os.path.join(ROOT, f)):
             mirror(os.path.join(ROOT, f), os.path.join(MODEL, f))
+    if os.path.isdir(SOCCER):  # the Champions League model, public since Dec 2, 2026 (Josh's choice), so cloud runs can use it
+        mirror(SOCCER, os.path.join(SITE, "soccer"), ("data",))
     newer = {}
     for which in STATE:
         if which == "model" and not FOOTBALL_PUBLIC:
@@ -292,6 +331,7 @@ def main():
     if not os.path.isdir(os.path.join(SITE, ".git")):
         subprocess.run(["git", "init", "-q", "-b", "main", SITE], check=True)
     print("site:", pull())
+    print("site:", pull_settings())
     newer = push_model()
     # where GitHub's run is the newer one, the page it built is newer too: leave those files alone
     keep = set()

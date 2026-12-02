@@ -6,6 +6,7 @@ Writes output/review_<date>.json: game picks right/wrong, and every player line 
 (milestones "N+" only have an over side). Players who did not play are voided, as books do.
 """
 import argparse
+import sys
 import glob
 import json
 import os
@@ -34,8 +35,14 @@ def grade(date, d, force=False):
     if not os.path.exists(f):
         print("no forecasts for", date)
         return False
-    pr = pd.read_csv(f, dtype={"pid": str, "game_id": str})
     meta = pickle.load(open(f"{OUT}/nba_{date}.pkl", "rb"))
+    if not meta.get("games") or os.path.getsize(f) < 5:
+        # a night with no games (Thanksgiving, All-Star break): record it as graded with nothing to grade, so it never blocks the queue
+        json.dump(dict(date=date, graded=datetime.now(timezone.utc).isoformat(timespec="seconds"), games=[], n=0, no_games=True,
+                       bands=[dict(band=lab, n=0, hits=0, said=None) for _, _, lab in BANDS], lines=[]), open(f"{OUT}/review_{date}.json", "w"))
+        print(f"{date}: no games that night")
+        return True
+    pr = pd.read_csv(f, dtype={"pid": str, "game_id": str})
     g = d["games"].set_index("game_id")
     gids = [x["game_id"] for x in meta["games"]]
     if not all(g.loc[i, "completed"] for i in gids if i in g.index) and not force:
@@ -89,13 +96,20 @@ def main():
     todo = sorted(x for x in (os.path.basename(f)[12:22] for f in glob.glob(f"{OUT}/predictions_*.csv")) if x < today and not os.path.exists(f"{OUT}/review_{x}.json"))
     if not todo:
         print("no forecasts waiting to be graded")
+    bad = []
     for x in todo:
-        grade(x, d, a.force)
+        try:  # one bad night is reported but never stops the nights after it, or the price grading below
+            grade(x, d, a.force)
+        except Exception as ex:  # noqa: BLE001
+            bad.append(x)
+            print(f"{x}: grading failed: {ex!r}")
     try:  # results at real prices and closing line value, for every logged night that is final
         import edge_nba
         edge_nba.grade()
     except Exception as ex:  # noqa: BLE001
         print("price grading skipped:", repr(ex))
+    if bad:
+        sys.exit(f"grading failed for {', '.join(bad)}")
 
 
 if __name__ == "__main__":

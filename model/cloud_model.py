@@ -7,7 +7,8 @@ The "football" workflow calls this with the schedule line that fired, and the ta
   cfb-run     fetch, simulate and write the week's college Game Books      cfb-review   grade the college week
 Run by hand: python3 cloud_model.py "" <job>. A push that adds model/run_once.txt (one job per line) runs those jobs once.
 Every run writes model/logs/football.log and model/output/cloud_model.json, which the workflow commits with the results.
-What it cannot do: the lineup and quarterback news checks. slate.json and cfb/qb.json come from the desktop copy.
+Lineup and quarterback news: cloud Claude routines (Dec 2, 2026) check the news, write model/slate.json or model/cfb/qb.json and push
+model/run_once.txt, which starts the matching job here at once. The schedule lines below stay as the fallback.
 """
 import glob
 import json
