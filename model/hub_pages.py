@@ -21,7 +21,7 @@ PAGES = [
      "Chances for every Champions League match from expected goals, with the table, results and scouting notes."),
     ("fantasy", "fantasy", "NFL fantasy football rankings",
      "Weekly NFL fantasy rankings and start or sit help from the same simulations behind our NFL predictions."),
-    ("investing", "inv-markets", "AllThingsInvesting: stock grades, value stories and the economy",
+    ("investing", "inv-news", "AllThingsInvesting: market news in plain words, stock grades and the economy",
      "Plain-English grades for the 500 largest US companies from their SEC filings, bear, base and bull value stories, the economy in six numbers, and a private portfolio list."),
 ]
 VIEWPORT = '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'

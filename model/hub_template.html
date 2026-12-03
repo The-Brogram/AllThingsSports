@@ -1094,6 +1094,31 @@ body.inv .tbt a[aria-current=true]::after{background:var(--iv)}
 @media (max-width:900px){.iv .g2,.iv .g3{grid-template-columns:minmax(0,1fr)}}
 .iv .ivts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px}
 .iv .ivrw{position:relative}
+.iv .nwbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin:30px 0 6px}
+.iv .nwbar h2.sec{margin:0}
+.iv .nwed{font:500 12px var(--mono);color:var(--ivdim)}
+.iv .nwlist{display:grid;gap:12px}
+.iv .nw{border:1px solid var(--line);border-radius:var(--r);background:var(--pan);padding:16px 18px;min-width:0}
+.iv .nw.nwlead{border-color:var(--iv-l)}
+.iv .nw .nwk{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:500 11.5px var(--mono);color:var(--ivdim);margin-bottom:6px}
+.iv .nwchips{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.iv .nwchips::-webkit-scrollbar{display:none}.iv .nwchips .chip{flex:0 0 auto}
+.iv .nw .nwk>*{flex:0 0 auto;width:auto}
+.iv .nw .ivtopic{white-space:nowrap;font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--iv);background:var(--iv-d);border-radius:4px;padding:2px 7px}
+.iv .nw .nwo{font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--iv-a)}
+.iv .nw h3{font:600 clamp(16.5px,1.9vw,19px)/1.3 var(--disp);letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+.iv .nw p{margin:0;color:var(--fg);font-size:15px;line-height:1.6;max-width:72ch}
+.iv .nw .why{margin-top:10px;padding-left:12px;border-left:3px solid var(--iv-l);color:var(--mut);font-size:14px}
+.iv .nw .why b{color:var(--fg);font-weight:600}
+.iv .nw .src{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:12px;font-size:13px}
+.iv .nw .src a{color:var(--iv);text-underline-offset:3px}
+.iv .nw .src span{color:var(--ivdim);font:500 11.5px var(--mono)}
+.iv .nw .tk{font:600 11.5px var(--mono);color:var(--mut);text-decoration:none;border:1px solid var(--line2);border-radius:4px;padding:1px 6px}
+.iv .nw .tk:hover{color:var(--hi);border-color:var(--iv)}
+.iv details.nwold{margin-top:18px;border:1px solid var(--line);border-radius:var(--r);background:var(--pan)}
+.iv details.nwold>summary{cursor:pointer;padding:12px 16px;font:600 14px var(--body)}
+.iv details.nwold .nwlist{padding:0 12px 12px}
+.iv details.nwold .nw{background:transparent}
+@media (max-width:519px){.iv .nw{padding:14px}.iv .nw p{font-size:14.5px}}
 .iv .ivrh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 8px}
 .iv .ivrh .note{margin:0;font-size:12.5px}
 .iv .ivrb{display:flex;gap:6px}
@@ -1474,6 +1499,7 @@ body.inv .tbt a[aria-current=true]::after{background:var(--iv)}
 <section id="v-ucl-record" hidden></section>
 <section id="v-about" hidden></section>
 <section id="v-investing" hidden></section>
+<section id="v-inv-news" class="iv" hidden></section>
 <section id="v-inv-markets" class="iv" hidden></section>
 <section id="v-inv-grader" class="iv" hidden></section>
 <section id="v-inv-stock" class="iv" hidden></section>
@@ -1523,8 +1549,8 @@ $('#live').lastChild.textContent=`${wname(D.week)} · now`;
 $('#upd').textContent=`Updated ${D.built} ET`;
 
 /* ---- views ---- */
-const VIEWS=['home','weeks','cash','tracker','compare','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn'];let cur=D.week;
-const VNAME={home:'Home',about:'About',investing:'Investing','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
+const VIEWS=['home','weeks','cash','tracker','compare','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing','inv-news','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn'];let cur=D.week;
+const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
 function menu(o){document.body.classList.toggle('menu',o);$('#menu').setAttribute('aria-expanded',String(o))}
 /* ---- Top navigation: sports across the top; inside every sport the same tabs in the same order (Games · Picks · Teams · Players · Track record), shown when that sport has them ---- */
 const NAV=[
@@ -1537,7 +1563,7 @@ const NAV=[
  {k:'fantasy',n:'Fantasy',tabs:[{n:'NFL',v:['fantasy']}],soon:'More sports are on the way.'},
  {k:'about',n:'About',v:['about'],hide:true},
  {k:'investing',n:'Investing',v:['investing'],hide:true},
- {k:'inv',n:'AllThingsInvesting',hide:true,tabs:[{n:'Markets',v:['inv-markets']},{n:'Grader',v:['inv-grader','inv-stock']},{n:'Portfolio',v:['inv-portfolio']},{n:'Track record',v:['inv-record']},{n:'Learn',v:['inv-learn']}]},
+ {k:'inv',n:'AllThingsInvesting',hide:true,tabs:[{n:'News',v:['inv-news']},{n:'Markets',v:['inv-markets']},{n:'Grader',v:['inv-grader','inv-stock']},{n:'Portfolio',v:['inv-portfolio']},{n:'Track record',v:['inv-record']},{n:'Learn',v:['inv-learn']}]},
  {k:'tracker',n:'Bet Tracker',right:true,tabs:[{n:'Overview',v:['tracker']},{n:'All bets',v:['tracker-bets']},{n:'Parlay builder',v:['tracker-build']}]}];
 const navto=v=>v==='weeks'?'week-'+cur:v==='cfb-weeks'?(typeof CS!=='undefined'&&CS.wk?'cfb-week-'+CS.wk:'cfb'):v;
 const navfirst=s=>s.tabs?navto(s.tabs[0].v[0]):navto(s.v[0]);
@@ -2468,6 +2494,34 @@ const MS={r:1,f:'all',n:12};
 const fedrange=(m,yr)=>{const a=m.start.split('-'),b=m.end.split('-');return MO[a[1]-1]+' '+(+a[2])+'–'+(a[1]===b[1]?'':MO[b[1]-1]+' ')+(+b[2])+(yr?', '+b[0]:'')};
 const indays=d=>{const k=days(today(),d);return k>1?'In '+k+' days':k===1?'Tomorrow':k===0?'Starts today':'Under way now'};
 const mseq=(end,n)=>{let[y,m]=end.split('-').map(Number);const o=[];for(let i=0;i<n;i++){o.unshift(y+'-'+String(m).padStart(2,'0'));m--;if(!m){m=12;y--}}return o};
+/* ---------- News: plain-language summaries written twice each weekday by a cloud routine (invnews.json), each linked to its reports ---------- */
+let NX=null,NXP=null,NTOP='All';
+const nload=()=>NXP||(NXP=fetch('invnews.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{NX=j&&Array.isArray(j.editions)?j:{editions:[]};return NX}).catch(()=>{NXP=null;NX={editions:[]};return NX}));
+const ago=s=>{const t=Date.parse(s);if(!t)return'';const m=Math.round((Date.now()-t)/6e4);return m<60?Math.max(m,1)+' min ago':m<1440?Math.round(m/60)+' h ago':dt(s)};
+const edname=e=>(e.edition==='evening'?'After the close':'Before the open')+', '+new Date(e.written).toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'long',month:'short',day:'numeric'});
+function nwcard(it,i,top){const cos=(it.companies||[]).filter(t=>X&&X.companies&&X.companies.some(c=>c.t===t));
+ return`<article class="nw${top&&i===0?' nwlead':''}" data-topic="${E(it.topic)}"><div class="nwk"><span class="ivtopic">${E(it.topic)}</span>${it.official?'<span class="nwo">Official release</span>':''}${cos.map(t=>`<a class="tk" href="#inv-stock-${E(t)}" title="See ${E(t)} in the Grader">${E(t)}</a>`).join('')}</div>
+ <h3>${E(it.headline)}</h3><p>${E(it.summary)}</p>${it.why?`<p class="why"><b>Why it matters:</b> ${E(it.why)}</p>`:''}
+ <div class="src">${(it.sources||[]).map(s=>`<a href="${E(s.url)}" target="_blank" rel="noopener nofollow">Read at ${E(s.outlet)} ↗</a><span>${E(dt(s.published))}</span>`).join('')}</div></article>`}
+function news(){const Bx=box('news');title('News');
+ const top=`<h2 class="sec">Stock market</h2><p class="note">The three best-known US stock market indexes, followed through the funds that track them. TradingView does not allow the indexes themselves to be shown on other websites.</p>`;
+ const IDX=top.replace('<h2 class="sec">','<h2 class="sec" style="margin-top:26px">')+`<div class="card">${HW('idx','stock market indexes')}${tvbox([['S&P 500 (fund: SPY)','AMEX:SPY|1D'],['Nasdaq 100 (fund: QQQ)','NASDAQ:QQQ|1D'],['Dow (fund: DIA)','AMEX:DIA|1D']],400)}
+ <p class="note" style="margin-top:8px">Fund prices, delayed, shown by TradingView. Each fund holds the shares in its index, so its price moves almost exactly in step with the index, but its price is not the index level. This site does not store these figures or use them in anything it works out. Naming a fund here is not a recommendation to buy it.</p></div>`;
+ const intro=head('News','The market news that matters, in plain words','The day\'s biggest stories for the stock market: the Fed and interest rates, the economy, the largest companies, government policy and big market moves. Each one is summarized in everyday language with a link to the full report. Updated before the market opens and after it closes, Monday to Friday.');
+ const draw=()=>{const eds=(NX&&NX.editions)||[],cur=eds[0];let h=intro+IDX;
+  if(!cur){h+=`<div class="nwbar"><h2 class="sec">Today's market news</h2></div><div class="empty"><b>The first news roundup is on its way.</b> It is posted at about 8 AM Eastern on weekdays, before the market opens, and again after it closes.</div>`;Bx.innerHTML=h;return}
+  const tops=['All',...((NX.topics||[]).filter(t=>eds.some(e=>e.items.some(i=>i.topic===t))))];if(!tops.includes(NTOP))NTOP='All';
+  const stale=Date.now()-Date.parse(cur.written)>4*864e5;
+  h+=`<div class="nwbar"><h2 class="sec">${stale?'Latest':'Today\'s'} market news</h2><span class="nwed">${E(edname(cur))} · updated ${E(ago(cur.written))}</span></div>
+  ${stale?'<p class="note" style="color:var(--iv-a)">No new roundup in the last four days. These are the latest stories on file.</p>':''}
+  <div class="chips nwchips" role="group" aria-label="Filter by topic">${tops.map(t=>`<button type="button" class="chip" data-nwtop="${E(t)}" aria-pressed="${t===NTOP}">${E(t)}</button>`).join('')}</div>`;
+  const pick=L=>L.map((it,i)=>[it,i]).filter(([it])=>NTOP==='All'||it.topic===NTOP);
+  const now=pick(cur.items);h+=`<div class="nwlist">${now.length?now.map(([it,i])=>nwcard(it,i,NTOP==='All')).join(''):'<p class="note">No story on this topic in this roundup.</p>'}</div>`;
+  eds.slice(1).forEach(e=>{const L=pick(e.items);if(L.length)h+=`<details class="nwold"><summary>${E(edname(e))} · ${L.length} ${L.length===1?'story':'stories'}</summary><div class="nwlist">${L.map(([it,i])=>nwcard(it,i,false)).join('')}</div></details>`});
+  h+=`<p class="note" style="margin-top:18px">How this is made: an AI (Claude) reads the day's reporting from established news outlets and official releases (the Federal Reserve, the Bureau of Labor Statistics, the Treasury and others), picks the stories most likely to move the market, and writes each summary in its own words. Every story links to the reports it is built from: read those for the full picture. Summaries can contain mistakes; <a href="${ISSUE}" target="_blank" rel="noopener">report one</a>. This is news, not advice to buy or sell anything.</p>`;
+  Bx.innerHTML=h};
+ Bx.onclick=e=>{const b=e.target.closest('[data-nwtop]');if(!b)return;NTOP=b.dataset.nwtop;draw()};
+ if(NX)draw();else{Bx.innerHTML=intro+IDX+'<p class="note" style="margin-top:24px">Loading the news…</p>';nload().then(()=>{if(q('#v-inv-news')&&!q('#v-inv-news').hidden)draw()})}}
 function markets(){const Bx=box('markets'),e=X.economy||{},y=e.yield_curve,inf=e.inflation,un=e.unemployment,pay=e.payrolls,gdp=e.gdp,fed=e.fed,td=today();
  const none=(k,why)=>`<div class="ivt"><span class="k">${k}</span><span class="v na">Not available</span><span class="w">${why||'This figure did not arrive in the latest update.'}</span></div>`;
  const i10=y?y.tenors.indexOf('10 Yr'):-1,ly=inf&&inf.latest_yoy,ups=fed&&fed.meetings?fed.meetings.filter(m=>m.end>=td):[],nx=ups[0],src=E(e.source||'U.S. Bureau of Labor Statistics'),ret=e.retrieved?'Retrieved '+dt(e.retrieved):'';
@@ -2496,10 +2550,6 @@ function markets(){const Bx=box('markets'),e=X.economy||{},y=e.yield_curve,inf=e
   ${gdp&&gdp.real_growth_annual_rate!=null?`<div class="ivt"><span class="k">${T('Real GDP growth','gdp')}</span><span class="v">${sgn(gdp.real_growth_annual_rate,1)}</span><span class="w">Growth of the whole economy in the quarter, at an ${T('annual rate','annual-rate')}, after inflation.</span>${asof('<b>As of</b> '+qn(gdp.quarter),'BEA')}${HW('gdp','real GDP growth')}</div>`:none('Real GDP growth')}
   ${nx?`<div class="ivt"><span class="k">Next ${T('Fed meeting','fed-meeting')}</span><span class="v">${fedrange(nx)}</span><span class="w">${indays(nx.start)}.${nx.projections?' New economic projections are published at this meeting.':''}${nx.tentative?' The date is tentative.':''}</span>${asof('<b>Calendar read</b> '+dt(e.built||X.built),'Federal Reserve Board')}${HW('fed','next Fed meeting')}</div>`:none('Next Fed meeting','No upcoming meeting is on the calendar this site holds.')}
  </div><div class="ivdots" aria-hidden="true"></div></div>`;
- /* stock market indexes, shown by TradingView */
- h+=`<h2 class="sec">Stock market</h2><p class="note">The three best-known US stock market indexes, followed through the funds that track them. TradingView does not allow the indexes themselves to be shown on other websites.</p>
- <div class="card">${HW('idx','stock market indexes')}${tvbox([['S&P 500 (fund: SPY)','AMEX:SPY|1D'],['Nasdaq 100 (fund: QQQ)','NASDAQ:QQQ|1D'],['Dow (fund: DIA)','AMEX:DIA|1D']],400)}
- <p class="note" style="margin-top:8px">Fund prices, delayed, shown by TradingView. Each fund holds the shares in its index, so its price moves almost exactly in step with the index, but its price is not the index level. This site does not store these figures or use them in anything it works out. Naming a fund here is not a recommendation to buy it.</p></div>`;
  /* interest rates */
  h+=`<h2 class="sec">Interest rates</h2><p class="note">What the US government pays to borrow, by length of loan.</p>`;
  if(y){const d2=y.spread_10y_2y,d3=y.spread_10y_3m,ya=y.year_ago,ma=y.month_ago,nup=ya?y.latest.filter((v,i)=>v>ya.values[i]).length:null,nt=y.latest.length;
@@ -2987,7 +3037,8 @@ function go(v,fn){const my=++seq;tip();redraw=null;const run=()=>{show('inv-'+v)
  show('investing');q('#v-investing').innerHTML=`<div class="ivp" aria-busy="true"><div class="eyebrow"><span>TheBrogram · Investing</span></div><p class="note" style="margin-top:14px">Loading…</p></div>`;
  load().then(()=>{if(my===seq&&here())run()},()=>{if(my===seq&&here()){show('investing');investing()}})}
 function route(h){let m;
- if(h==='investing'||h==='inv-markets')go('markets',markets);
+ if(h==='investing'||h==='inv-news')go('news',news);
+ else if(h==='inv-markets')go('markets',markets);
  else if(h==='inv-grader')go('grader',grader);
  else if(m=h.match(/^inv-stock-([A-Za-z0-9-]+?)(?:-(value|financials|shares|filings|insiders))?$/))go('stock',()=>stock(m[1].toUpperCase(),m[2]||'grades'));
  else if(h==='inv-portfolio')go('portfolio',()=>portfolio());
