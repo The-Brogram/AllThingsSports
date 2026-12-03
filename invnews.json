@@ -9,6 +9,126 @@
   "Energy & commodities",
   "World"
  ],
- "updated": "2026-12-03T17:08:30-05:00",
- "editions": []
+ "updated": "2026-12-03T17:25:05-05:00",
+ "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-03T17:25:05-05:00",
+   "items": [
+    {
+     "topic": "Fed & rates",
+     "headline": "Treasury yields stay above 5% as traders expect a Fed rate hike next week",
+     "summary": "The 10-year Treasury yield was about 5.09% on Thursday, little changed. Traders see about a 91.5% chance the Fed raises rates by 0.25 percentage points on December 9. The rate is now 3.75% to 4%. Friday's jobs report is the next big test.",
+     "why": "Higher Treasury yields and Fed rate hikes tend to make mortgages and other loans cost more, and they can weigh on stock prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
+       "published": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "Weekly jobless claims fall to lowest level since 1969",
+     "summary": "New requests for unemployment benefits fell to 181,000 last week, the lowest since 1969. Economists expected about 195,000. Reuters said the Thanksgiving holiday may have pushed the number down. Layoffs announced in November still rose, and hiring plans were weak.",
+     "why": "Strong job data can make the Fed more willing to raise rates, which matters for borrowing costs and stock prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Reuters (via Yahoo Finance)",
+       "url": "https://finance.yahoo.com/news/us-weekly-jobless-claims-decline-134401441.html",
+       "published": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks end mixed; Dow's seven-day winning streak stops",
+     "summary": "The Dow fell about 0.2% to 51,156.87. The S&P 500 was nearly flat at 7,405.97. The Nasdaq rose 0.3%. Reporters pointed to worries about AI and computer security, plus the Nvidia hearing in Washington. Bitcoin also fell sharply.",
+     "why": "The day shows that big tech stocks can swing the whole market, which matters for anyone who owns index funds.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+       "published": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia CEO admits chips were smuggled to China in Senate hearing",
+     "summary": "Nvidia chief Jensen Huang faced about three hours of tough questions from the Senate Banking Committee. He said computers with Nvidia chips are being smuggled into China. Nvidia plans a new compliance chief. Its shares fell as much as about 4% early, then ended down less than 1%, CNBC said.",
+     "why": "Nvidia is one of the biggest US companies, so rules on chip sales to China could affect its profits and the wider market.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+       "published": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Salesforce falls after a weaker forecast for the next quarter",
+     "summary": "Salesforce beat expectations for its latest quarter, with sales up 13% to $11.6 billion. But it forecast next-quarter sales of $12.14 billion to $12.29 billion. Analysts expected $12.34 billion. The shares fell about 10% after hours Wednesday and nearly 5% on Thursday.",
+     "why": "A weak company forecast can pull down the stock, and Salesforce is a large software firm that investors watch for signs of business spending.",
+     "companies": [
+      "CRM"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-decline-ahead-102222838.html",
+       "published": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Cybersecurity stocks jump on warning that AI could weaken encryption",
+     "summary": "Early Thursday, CrowdStrike, Palo Alto Networks and Cloudflare rose roughly 7% to 12% or more. Reporters tied it to a US National Security Agency warning about AI and security systems. Bitcoin fell about 11% to near $52,000, a two-year low.",
+     "why": "Worries about security gaps sent money toward security software companies and away from crypto-linked stocks.",
+     "companies": [
+      "PANW",
+      "CRWD",
+      "NET"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
+       "published": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil stays near $95 as Iran threatens regional energy sites",
+     "summary": "Brent crude, the world oil price, was about $95 a barrel Thursday morning. US crude was about $87. Iran's armed forces chief said regional energy sites would be destroyed if Iran's are attacked. Fighting near the Strait of Hormuz is at its worst since summer, the New York Times reported.",
+     "why": "The Strait of Hormuz carries much of the world's oil, so fighting there can push up fuel prices and costs for many companies.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+       "published": "2026-12-03"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
