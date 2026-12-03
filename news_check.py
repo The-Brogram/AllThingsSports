@@ -46,6 +46,25 @@ JARGON = {
     r"\bmoat\b": "lead over rivals", r"\bvolatility\b|\bvol\b": "big price swings",
     r"\bpivot\b": "change of direction", r"\bstagflation\b": "rising prices with a stalling economy",
 }
+# Only original reporting from established outlets, official releases and company press releases. Aggregators and
+# reprint sites are refused: link the outlet that did the reporting.
+OUTLETS = ["reuters.com", "apnews.com", "cnbc.com", "bloomberg.com", "wsj.com", "ft.com", "marketwatch.com", "barrons.com",
+           "finance.yahoo.com", "nytimes.com", "washingtonpost.com", "axios.com", "cnn.com", "bbc.com", "bbc.co.uk",
+           "economist.com", "foxbusiness.com", "politico.com", "npr.org", "fortune.com", "theguardian.com", "semafor.com",
+           "investors.com", "morningstar.com", "cmegroup.com",
+           "federalreserve.gov", "bls.gov", "bea.gov", "treasury.gov", "home.treasury.gov", "sec.gov", "census.gov",
+           "whitehouse.gov", "ustr.gov", "eia.gov", "fdic.gov", "congress.gov", "ecb.europa.eu", "bankofengland.co.uk", "boj.or.jp",
+           "businesswire.com", "prnewswire.com", "globenewswire.com"]
+COMPANY_SITE = re.compile(r"^(investors?|ir|newsroom|news|press)\.[a-z0-9-]+\.[a-z.]+$")
+# Analyst and strategist forecasts of where the market or a share price will go are left out (Josh: no fluff).
+FORECAST_CHATTER = r"\bprice target\b|\btarget of\b|\byear-end target\b|\bstrategists?\b|\bupgrade[ds]?\b|\bdowngrade[ds]?\b|\boutperform\b|\boverweight\b|\bunderweight\b"
+
+
+def outlet_ok(url):
+    host = re.sub(r"^www\.", "", (re.match(r"https://([^/]+)", url) or [None, ""])[1].lower())
+    return any(host == d or host.endswith("." + d) for d in OUTLETS) or bool(COMPANY_SITE.match(host))
+
+
 ADVICE = [r"\byou should\b", r"\bbuy now\b", r"\bsell now\b", r"\bguarantee", r"\bcan'?t lose\b", r"\bsure thing\b",
           r"\bmust[- ]buy\b", r"\bstocks? to buy\b", r"\bto watch\b.*\bbuy\b", r"\bwe recommend\b", r"\bbargain\b"]
 
@@ -125,6 +144,9 @@ def check_edition(ed, now=None):
             m = re.search(pat, text, re.I)
             if m:
                 bad.append(f'{tag}: reads as advice or a promise ("{m.group(0)}"): report what happened instead')
+        m = re.search(FORECAST_CHATTER, h + " " + s, re.I)
+        if m:
+            bad.append(f'{tag}: analyst or strategist forecast ("{m.group(0)}"): leave these out; report what happened')
         g = grade(s + " " + y)
         if g > 12:
             bad.append(f"{tag}: too hard to read (grade {g:.1f}; aim for 9 or lower): shorter sentences, plainer words")
@@ -136,6 +158,9 @@ def check_edition(ed, now=None):
             u = str((src or {}).get("url", ""))
             if not re.match(r"https://[^\s/]+\.[^\s/]+/\S+", u):
                 bad.append(f"{tag}: source url must be a full https link to the story ({u or 'missing'})")
+            if u and not outlet_ok(u):
+                bad.append(f"{tag}: {u.split('/')[2] if u.count('/') > 2 else u} is not on the list of outlets (original reporting, "
+                           "official releases or company press releases only): link the outlet that did the reporting")
             if u in seen_url:
                 bad.append(f"{tag}: the same link is used by an earlier story")
             seen_url.add(u)
@@ -151,6 +176,13 @@ def check_edition(ed, now=None):
         cos = it.get("companies", [])
         if not isinstance(cos, list) or any(not re.fullmatch(r"[A-Z][A-Z0-9.-]{0,6}", str(c)) for c in cos):
             bad.append(f"{tag}: companies must be a list of tickers like NVDA")
+    seen_co = {}
+    for i, it in enumerate(items, 1):
+        for c in (it.get("companies") or []) if isinstance(it, dict) else []:
+            seen_co.setdefault(c, []).append(i)
+    for c, where in seen_co.items():
+        if len(where) > 2:
+            bad.append(f"{c} is in {len(where)} stories ({', '.join(map(str, where))}): merge them, at most two stories per company")
     return bad
 
 
