@@ -3081,12 +3081,12 @@ function nbldraw(){const box=$('#v-nba-leaders'),S=NBL.seasons[LS.s]||NBL.season
   <div class="flt nblf"><div class="chips" role="group" aria-label="Players or teams">${[['p','Players'],['t','Teams']].map(([k,l])=>`<button class="chip" data-lm="${k}" aria-pressed="${LS.m===k}">${l}</button>`).join('')}</div>
    <label>Season<select id="lsea">${NBL.seasons.map((x,i)=>`<option value="${i}"${i===LS.s?' selected':''}>${x.label}${i===0?' (this season)':' (last season)'}</option>`).join('')}</select></label></div>`;
   box.innerHTML=top+(LS.m==='p'?nblp(S,K):nblt(S));
-  box.querySelectorAll('[data-lm]').forEach(b=>b.onclick=()=>{LS.m=b.dataset.lm;nbldraw()});
+  box.querySelectorAll('[data-lm]').forEach(b=>b.onclick=()=>{LS.m=b.dataset.lm;LS.ob=-1;nbldraw()});
   $('#lsea').onchange=e=>{LS.s=+e.target.value;LS.tm='';nbldraw()};
   box.querySelectorAll('[data-ls]').forEach(b=>b.onclick=()=>{LS.st=b.dataset.ls;LS.n=50;const i=LS.ob;LS.ob=-1;nbldraw();box.querySelector(`[data-lb="${i}"]`)?.focus()});
   box.querySelectorAll('[data-lb]').forEach(b=>b.onclick=()=>{const i=+b.dataset.lb;LS.ob=LS.ob===i?-1:i;nbldraw();const m=box.querySelector(`#lbm${i}`);if(m&&!m.hidden)(m.querySelector('[aria-checked=true]')||m.querySelector('button')).focus({preventScroll:true});else box.querySelector(`[data-lb="${i}"]`)?.focus()});
   box.querySelectorAll('.lbm').forEach(m=>m.onkeydown=e=>{const B=[...m.querySelectorAll('button')],j=B.indexOf(document.activeElement);if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();B[(j+(e.key==='ArrowDown'?1:-1)+B.length)%B.length].focus()}});
-  box.querySelectorAll('[data-lt]').forEach(b=>b.onclick=()=>{LS.tk=b.dataset.lt;nbldraw()});
+  box.querySelectorAll('[data-lt]').forEach(b=>b.onclick=()=>{LS.tk=b.dataset.lt;const i=LS.ob;LS.ob=-1;nbldraw();box.querySelector(`[data-lb="${i}"]`)?.focus()});
   [['lper','per'],['lpos','pos'],['ltm','tm'],['lq','q']].forEach(([id,k])=>{const el=$('#'+id);if(el)el.onchange=e=>{LS[k]=k==='q'?+e.target.value:e.target.value;LS.n=50;nbldraw()}});
   const more=$('#lmore');if(more)more.onclick=()=>{LS.n+=50;nbldraw()};nbrows()}
 function nblp(S,K){const st=LS.st,pct=!!LPCT[st],tot=LTOT.has(st),per=tot?'t':LS.per,lab=LST.find(x=>x[0]===st)[1];
@@ -3096,8 +3096,7 @@ function nblp(S,K){const st=LS.st,pct=!!LPCT[st],tot=LTOT.has(st),per=tot?'t':LS
   R=R.map(r=>({r,v:lval(r,K,st,per)})).filter(x=>x.v!=null).sort((a,b)=>b.v-a.v||b.r[K.gp]-a.r[K.gp]);
   const mx=Math.max(...R.slice(0,1).map(x=>Math.abs(x.v)),1e-9),L=R.slice(0,LS.n);let rk=0,prev=null;
   const qn=pct?`Qualified = on pace for the NBA minimum (${Math.round(LPCT[st][2]*82)} ${LPCT[st][3]} over 82 games), scaled to games played so far.`:per==='g'?'Qualified = played at least 70% of his team’s games.':'Totals include everyone who played.';
-  const ctl=`<div class="lbx">${LGRP.map(([g,ks],i)=>{const has=ks.includes(st),op=LS.ob===i;return`<div><button class="lbb${has?' on':''}" data-lb="${i}" aria-expanded="${op}" aria-haspopup="true" aria-controls="lbm${i}"><b>${g}</b><span class="lsub">${has?esc(lab):`${ks.length} stats`}</span></button>
-    <div class="lbm" id="lbm${i}" role="menu" aria-label="${g}"${op?'':' hidden'}>${ks.map(k=>`<button role="menuitemradio" data-ls="${k}" aria-checked="${st===k}">${LST.find(x=>x[0]===k)[1]}</button>`).join('')}</div></div>`}).join('')}</div>
+  const ctl=`${lboxes(LGRP,st,'data-ls',k=>LST.find(x=>x[0]===k)[1])}
   <div class="flt nblf">${pct||tot?'':`<label>Show<select id="lper"><option value="g"${per==='g'?' selected':''}>Per game</option><option value="t"${per==='t'?' selected':''}>Season totals</option></select></label>`}
    <label>Position<select id="lpos">${[['','All'],['G','Guards'],['F','Forwards'],['C','Centers']].map(([k,l])=>`<option value="${k}"${LS.pos===k?' selected':''}>${l}</option>`).join('')}</select></label>
    <label>Team<select id="ltm"><option value="">All teams</option>${tm.map(t=>`<option value="${t}"${LS.tm===t?' selected':''}>${esc(nbt(t).name)}</option>`).join('')}</select></label>
@@ -3114,6 +3113,8 @@ function nblp(S,K){const st=LS.st,pct=!!LPCT[st],tot=LTOT.has(st),per=tot?'t':LS
 function lbclose(){if(LS.ob<0)return;const i=LS.ob;LS.ob=-1;const m=$('#lbm'+i);if(m)m.hidden=true;const b=document.querySelector(`[data-lb="${i}"]`);if(b)b.setAttribute('aria-expanded','false');return b}
 document.addEventListener('click',e=>{if(LS.ob>=0&&!e.target.closest('.lbx'))lbclose()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&LS.ob>=0){const b=lbclose();b&&b.focus()}});
+function lboxes(G,cur,attr,nm){return`<div class="lbx">${G.map(([g,ks],i)=>{ks=ks.filter(k=>nm(k));const has=ks.includes(cur),op=LS.ob===i;return`<div><button class="lbb${has?' on':''}" data-lb="${i}" aria-expanded="${op}" aria-haspopup="true" aria-controls="lbm${i}"><b>${g}</b><span class="lsub">${has?esc(nm(cur)):`${ks.length} stats`}</span></button>
+    <div class="lbm" id="lbm${i}" role="menu" aria-label="${g}"${op?'':' hidden'}>${ks.map(k=>`<button role="menuitemradio" ${attr}="${k}" aria-checked="${cur===k}">${esc(nm(k))}</button>`).join('')}</div></div>`}).join('')}</div>`}
 const LTX=[['win','Win %',1,-1],['ats','Covers the spread %',1,-1]];
 function nblt(S){const M=[...S.tmetrics,...LTX],k=LS.tk,m=M.find(x=>x[0]===k)||M[0],[key,lab,better,fm]=m;
   const val=t=>{const T=S.teams[t];if(key==='win'){const[w,l]=T.rec;return w+l?w/(w+l):null}if(key==='ats'){const[w,l]=T.ats||[0,0];return w+l?w/(w+l):null}return T.v[key]?T.v[key][0]:null};
@@ -3121,7 +3122,7 @@ function nblt(S){const M=[...S.tmetrics,...LTX],k=LS.tk,m=M.find(x=>x[0]===k)||M
   const R=Object.keys(S.teams).map(t=>({t,v:val(t)})).filter(x=>x.v!=null).sort((a,b)=>better<0?a.v-b.v:b.v-a.v);
   const vs=R.map(x=>x.v),lo=Math.min(...vs),hi=Math.max(...vs),sp=hi-lo||1;
   const grp=[['Scoring',['ppg','oppg','net','ortg','drtg','pace']],['Shooting',['efg','oefg','fgp','p3','a3','op3','ftr']],['Hustle',['reb','oreb','orebp','ast','tov','otov','stl','blk']],['Results',['win','ats']]];
-  const ctl=`<div class="lgrp">${grp.map(([g,ks])=>`<div><small>${g}</small><div class="chips" role="group" aria-label="${g}">${ks.map(x=>{const mm=M.find(y=>y[0]===x);return mm?`<button class="chip" data-lt="${x}" aria-pressed="${k===x}">${esc(mm[1])}</button>`:''}).join('')}</div></div>`).join('')}</div>
+  const ctl=`${lboxes(grp,key,'data-lt',x=>(M.find(y=>y[0]===x)||[])[1])}
   <p class="note">${better<0?'Lower is better, so the best team is on top.':better===0?'Neither high nor low is better here; sorted high to low.':'Higher is better.'} Per game unless it’s a rate. ${S.tmetrics.length} box-score stats + win and cover rates.</p>`;
   let rk=0,prev=null;const rows=R.map((x,i)=>{if(x.v!==prev){rk=i+1;prev=x.v}const T=S.teams[x.t],n=nbt(x.t),w=better<0?(hi-x.v)/sp:(x.v-lo)/sp,[a,b]=T.rec;
     return`<tr><td class="lrk">${rk}</td><td class="nbn"><div class="lpl"><span class="ltc" style="--tc:${tcol(x.t)}">${x.t}</span><div><span class="lnm">${esc(n.name)}</span><small>${a}-${b}${T.ats?` · ATS ${T.ats[0]}-${T.ats[1]}`:''}</small></div></div></td>
