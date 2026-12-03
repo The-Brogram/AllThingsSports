@@ -1059,7 +1059,12 @@ body.inv .tbs,body.inv #foot{display:none}
 body.ivon #ivsearch{display:block;position:relative;margin-left:auto;flex:0 1 320px;min-width:0}
 body.ivon #ivfoot{display:block}
 body.inv .tbt a[aria-current=true]::after{background:var(--iv)}
-@media (max-width:719px){body.ivon #ivsearch{display:none}}
+#ivabout{display:none}
+body.ivon #ivabout{display:inline-flex;align-items:center;gap:6px;margin-left:10px;flex:0 0 auto;font:600 13px var(--body);color:var(--mut);text-decoration:none;border:1px solid var(--line2);border-radius:9px;padding:7px 13px;background:var(--pan)}
+body.ivon #ivabout::before{content:"i";display:grid;place-items:center;width:16px;height:16px;border-radius:50%;border:1.5px solid currentColor;font:italic 700 11px/1 Georgia,"Times New Roman",serif}
+body.ivon #ivabout:hover,body.ivon #ivabout[aria-current=page]{color:var(--hi);border-color:var(--iv)}
+body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
+@media (max-width:719px){body.ivon #ivsearch{display:none}body.ivon #ivabout{margin-left:auto;padding:6px 10px}}
 .iv :is(h1,h2,h3,h4,p){margin:0}
 .iv a{color:var(--iv)}
 .iv input,#ivsearch input{font-family:inherit}
@@ -1501,7 +1506,7 @@ body.inv .tbt a[aria-current=true]::after{background:var(--iv)}
 <header class="tb" id="tb"><div class="tbr tbr1"><div class="prog" id="prog"><button type="button" class="brand" id="progb" aria-haspopup="true" aria-expanded="false" aria-controls="progm" aria-label="Switch program: AllThingsSports"><span>AllThings</span><b>Sports</b><i class="progc" aria-hidden="true"></i></button>
 <div class="progm" id="progm" hidden><small>TheBrogram</small>
 <a href="#home" data-prog="sports"><span class="pi sp" aria-hidden="true">%</span><span><b>AllThingsSports</b><span class="d">Predictions, picks and the bet tracker</span></span><span class="ck" aria-hidden="true"></span></a>
-<a href="#investing" data-prog="investing"><span class="pi iv" aria-hidden="true">$</span><span><b>AllThingsInvesting</b><span class="d">Company grades, the economy and your holdings</span></span><span class="ck" aria-hidden="true"></span></a></div></div><div class="tbs" id="tbs" role="navigation" aria-label="Sports"></div><div class="sbox" id="ivsearch" role="search" aria-label="Find a company"></div></div><div class="tbr tbt" id="tbt" role="navigation" aria-label="Sections"></div></header>
+<a href="#investing" data-prog="investing"><span class="pi iv" aria-hidden="true">$</span><span><b>AllThingsInvesting</b><span class="d">Company grades, the economy and your holdings</span></span><span class="ck" aria-hidden="true"></span></a></div></div><div class="tbs" id="tbs" role="navigation" aria-label="Sports"></div><div class="sbox" id="ivsearch" role="search" aria-label="Find a company"></div><a id="ivabout" href="#inv-about" title="How the grades are made, sources, and disclosures">About</a></div><div class="tbr tbt" id="tbt" role="navigation" aria-label="Sections"></div></header>
 <div class="mbar"><button id="menu" aria-controls="side" aria-expanded="false"><span aria-hidden="true">☰</span> Menu</button><span id="mtitle">NFL · Weeks</span></div>
 <header class="top"><div class="wrap"><div class="eyebrow"><span>AllThingsSports · NFL 2026</span><span class="live" id="live"><i></i><span></span></span><span class="upd" id="upd"></span></div>
 <h1 id="htitle">Week</h1><p id="sub"></p>
@@ -1548,6 +1553,7 @@ body.inv .tbt a[aria-current=true]::after{background:var(--iv)}
 <section id="v-inv-portfolio" class="iv" hidden></section>
 <section id="v-inv-record" class="iv" hidden></section>
 <section id="v-inv-learn" class="iv" hidden></section>
+<section id="v-inv-about" class="iv" hidden></section>
 </main>
 <footer class="sitef" id="foot"></footer>
 <footer class="sitef" id="ivfoot" aria-label="AllThingsInvesting"></footer>
@@ -1591,8 +1597,8 @@ $('#live').lastChild.textContent=`${wname(D.week)} · now`;
 $('#upd').textContent=`Updated ${D.built} ET`;
 
 /* ---- views ---- */
-const VIEWS=['home','weeks','cash','tracker','compare','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing','inv-news','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn'];let cur=D.week;
-const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
+const VIEWS=['home','weeks','cash','tracker','compare','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing','inv-news','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn','inv-about'];let cur=D.week;
+const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','inv-about':'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
 function menu(o){document.body.classList.toggle('menu',o);$('#menu').setAttribute('aria-expanded',String(o))}
 /* ---- Top navigation: sports across the top; inside every sport the same tabs in the same order (Games · Picks · Teams · Players · Track record), shown when that sport has them ---- */
 const NAV=[
@@ -1605,7 +1611,7 @@ const NAV=[
  {k:'fantasy',n:'Fantasy',tabs:[{n:'NFL',v:['fantasy']}],soon:'More sports are on the way.'},
  {k:'about',n:'About',v:['about'],hide:true},
  {k:'investing',n:'Investing',v:['investing'],hide:true},
- {k:'inv',n:'AllThingsInvesting',hide:true,tabs:[{n:'News',v:['inv-news']},{n:'Markets',v:['inv-markets']},{n:'Grader',v:['inv-grader','inv-stock']},{n:'Portfolio',v:['inv-portfolio']},{n:'Track record',v:['inv-record']},{n:'Learn',v:['inv-learn']}]},
+ {k:'inv',n:'AllThingsInvesting',hide:true,v:['inv-about'],tabs:[{n:'News',v:['inv-news']},{n:'Markets',v:['inv-markets']},{n:'Grader',v:['inv-grader','inv-stock']},{n:'Portfolio',v:['inv-portfolio']},{n:'Track record',v:['inv-record']},{n:'Learn',v:['inv-learn']}]},
  {k:'tracker',n:'Bet Tracker',right:true,tabs:[{n:'Overview',v:['tracker']},{n:'All bets',v:['tracker-bets']},{n:'Parlay builder',v:['tracker-build']}]}];
 const navto=v=>v==='weeks'?'week-'+cur:v==='cfb-weeks'?(typeof CS!=='undefined'&&CS.wk?'cfb-week-'+CS.wk:'cfb'):v;
 const navfirst=s=>s.tabs?navto(s.tabs[0].v[0]):navto(s.v[0]);
@@ -2504,7 +2510,7 @@ function markets(){const Bx=box('markets'),e=X.economy||{},y=e.yield_curve,inf=e
  try{if(gdp&&gdp.history){const Q=gdp.history.filter(x=>x[1]!=null),L=Q[Q.length-1],a4=Q.slice(-4).reduce((s,x)=>s+x[1],0)/Math.min(4,Q.length),neg=Q.filter(x=>x[1]<0).length;
    NOW.gdp=`the economy grew at a <b>${sgn(L[1],1)}</b> yearly pace in ${qn(L[0])}. The average of the last four quarters was ${sgn(a4,1)}. In the ${Q.length} quarters on file, ${neg?neg+' showed the economy shrinking':'none showed the economy shrinking'}.`}}catch(err){}
  if(nx)NOW.fed=`the next meeting is ${fedrange(nx,1)}, ${indays(nx.start).toLowerCase()}.${nx.projections?' It is one of the meetings that publishes projections.':''}${nx.tentative?' The date is tentative.':''}`;
- let h=head('Markets','The economy in six numbers','Interest rates, prices, jobs and growth, straight from the US government agencies that publish them, with a plain-language line beside each. Index levels and share prices appear only in boxes provided by TradingView, and nothing on this site is worked out from them. <a href="#inv-learn-sources">Why?</a>')+freshness();
+ let h=head('Markets','The economy in six numbers','Interest rates, prices, jobs and growth, straight from the US government agencies that publish them, with a plain-language line beside each. Index levels and share prices appear only in boxes provided by TradingView, and nothing on this site is worked out from them. <a href="#inv-about-sources">Why?</a>')+freshness();
  h+=`<div class="ivrw"><div class="ivrh"><p class="note">Scroll, swipe or use the arrows to see all six.</p><div class="ivrb"><button type="button" data-ivr="-1" aria-label="Previous numbers">‹</button><button type="button" data-ivr="1" aria-label="Next numbers">›</button></div></div>
  <div class="ivts rail" id="ivsix" tabindex="0" role="region" aria-label="The economy in six numbers, scrollable">
   ${y&&i10>=0?`<div class="ivt"><span class="k">${T('10-year Treasury yield','treasury-yield')}</span><span class="v">${y.latest[i10].toFixed(2)}%</span><span class="w">What the US government pays to borrow for ten years. Mortgage and loan rates tend to follow it.</span>${asof('<b>As of</b> '+dt(y.as_of),E(y.source))}${HW('t10','10-year Treasury yield')}</div>`:none('10-year Treasury yield')}
@@ -2598,7 +2604,7 @@ function grader(){const Bx=box('grader'),n=X.companies.length,gd=X.companies.map
  <p class="note" style="margin-top:8px">${E(X.coverage||'')} Funds (ETFs) and smaller companies are not covered yet.</p>
  <div class="g3" style="margin-top:22px">
   <div class="card"><h3>What you get</h3><p class="sub" style="margin:6px 0 0">Three letter grades. Behind each: pass-or-fail checks with the sentence that explains the result, a script-written case for and against, three value stories (bear, base and bull) with a box to compare a price you type in, ten years of financial statements, the share count and the newest filings.</p></div>
-  <div class="card"><h3>What a grade is</h3><p class="sub" style="margin:6px 0 0">A summary of what the company reported to the SEC. It is not a forecast, and it says nothing about whether the share price is high or low. A test on 2014 to 2025 data found no reliable link between these grades and the next year's share returns. <a href="#inv-learn-grades">How the grades are made</a> · <a href="#inv-record">The test</a></p></div>
+  <div class="card"><h3>What a grade is</h3><p class="sub" style="margin:6px 0 0">A summary of what the company reported to the SEC. It is not a forecast, and it says nothing about whether the share price is high or low. A test on 2014 to 2025 data found no reliable link between these grades and the next year's share returns. <a href="#inv-about-grades">How the grades are made</a> · <a href="#inv-record">The test</a></p></div>
   <div class="card"><h3>What is held back</h3><p class="sub" style="margin:6px 0 0">Valuation, risk and momentum grades need share prices this site can work with, and it has no permission for that yet. There is no overall grade. Value estimates are left out for banks, insurers, utilities and real-estate trusts for now.</p></div>
  </div>
  <h2 class="sec">Companies covered</h2><p class="note">${n} companies, in the order of the list. Filter by ${T('company type','sector-type')}.</p>
@@ -2927,7 +2933,7 @@ function record(){title('Track record');box('record').innerHTML=head('Track reco
  <div class="card"><h3>Shown in full</h3><p class="sub" style="margin:6px 0 0">Every graded company stays in the count, including the ones that did badly. The share that beat the general market comes first, then the typical result, then the average.</p></div>
  <div class="card"><h3>Labelled for what it is</h3><p class="sub" style="margin:6px 0 0">Any test on past data or pretend money will be labelled as that on the chart itself, and kept apart from anything measured live.</p></div></div>
  <div class="g2" style="margin-top:12px"><div class="pend"><b>Needs price data · not available yet</b>Grades against later share returns</div><div class="pend"><b>Needs price data · not available yet</b>Pretend-money portfolio, measured against the general market</div></div>
- <p class="means"><b>Until then:</b> treat every grade as a description of what a company reported, not as a forecast. <a href="#inv-learn-grades">How the grades are made</a> lists what the research behind each check does and does not show.</p>
+ <p class="means"><b>Until then:</b> treat every grade as a description of what a company reported, not as a forecast. <a href="#inv-about-grades">How the grades are made</a> lists what the research behind each check does and does not show.</p>
  ${asof('<b>As of</b> '+dt(X.built))}`}
 /* =====================================================  LEARN  ===================================================== */
 /* ---------- Learn: terms by subject, in Learn mode (term, definition, example) or Study mode (flip cards with Got it / Still learning, saved in this browser) ---------- */
@@ -2980,12 +2986,13 @@ function terms(area,anchor){const host=q('#ivlt');if(!host)return;
   else if(b.hasAttribute('data-lreset')){if(confirm('Clear your Got it and Still learning marks for '+AR.name+'?')){inA.forEach(([k])=>delete LST.known[k]);lsave();draw()}}};
  draw();
  if(anchor){const el=document.getElementById(anchor);if(el){el.classList.add('on');el.setAttribute('tabindex','-1');el.scrollIntoView({block:'center'});el.focus({preventScroll:true})}}}
-const LSUB=[['Terms','inv-learn'],['How the grades are made','inv-learn-grades'],['Sources and updates','inv-learn-sources'],['About and disclosures','inv-learn-about']];
+const LSUB=[['About and disclosures','inv-about'],['How the grades are made','inv-about-grades'],['Sources and updates','inv-about-sources']];
 const AREAN={growth:'Growth',profitability:'Profitability',health:'Financial health'};
 let LS=null;
-function learn(sub,anchor,area){const Bx=box('learn'),H1={glossary:'Learn the words of investing',grades:'How the grades are made',sources:'Sources and update times',about:'About and disclosures'};title(H1[sub]);
- let h=`<div class="ivhead"><div class="eyebrow"><span>AllThingsInvesting · Learn</span></div><h1>${H1[sub]}</h1></div>
- <div class="tbsub" role="group" aria-label="Learn">${LSUB.map(([n,x])=>`<a href="#${x}" aria-current="${x==='inv-learn-'+sub||(x==='inv-learn'&&sub==='glossary')}">${n}</a>`).join('')}</div>`;
+function learn(sub,anchor,area){const AB=sub!=='glossary',Bx=box(AB?'about':'learn'),H1={glossary:'Learn the words of investing',grades:'How the grades are made',sources:'Sources and update times',about:'About and disclosures'};title(H1[sub]);
+ {const a=q('#ivabout');if(a)a.setAttribute('aria-current',AB?'page':'false')}
+ let h=`<div class="ivhead"><div class="eyebrow"><span>AllThingsInvesting · ${AB?'About':'Learn'}</span></div><h1>${H1[sub]}</h1></div>`+(AB?`
+ <div class="tbsub" role="group" aria-label="About">${LSUB.map(([n,x])=>`<a href="#${x}" aria-current="${x===(sub==='about'?'inv-about':'inv-about-'+sub)}">${n}</a>`).join('')}</div>`:'');
  const howc=([id,c])=>`<div class="howc" id="ivhow-${id}"><h4><code>${id}</code>${E(c.n)}<span class="tier">${TIER[c.tier]}</span></h4><dl><div><dt>The rule, in words</dt><dd>${E(c.rule)}</dd></div><div><dt>Why it is here</dt><dd>${E(c.why)}</dd></div></dl><dl><div><dt>What the evidence does and does not show</dt><dd>${E(c.ev)}</dd></div></dl></div>`;
  if(sub==='glossary'){h+=`<div id="ivlt"></div>`}
  else if(sub==='grades'){h+=`<div class="prose"><p>Each company gets three letter grades: <b>Growth</b>, <b>Profitability</b> and <b>Financial health</b>. Each letter comes from a handful of pass-or-fail checks. Every check has a published rule, and the company page shows the result and the sentence behind it.</p>
@@ -3029,9 +3036,9 @@ function learn(sub,anchor,area){const Bx=box('learn'),H1={glossary:'Learn the wo
  if(anchor){const el=document.getElementById(anchor);if(el){el.classList.add('on');el.setAttribute('tabindex','-1');el.scrollIntoView({block:'start'});el.focus({preventScroll:true})}}}
 /* ---------- footer and credits (investing only; the sports footer is hidden while body.inv) ---------- */
 function foot(){const e=X.economy||{};q('#ivfoot').innerHTML=`<div class="ivfin">
- <div><h4>AllThingsInvesting</h4><p>General information for learning, written by a new investor with help from scripts and AI, and checked by a person. It is not personal advice and nobody here is a financial adviser. The same pages are shown to every visitor.</p><p style="margin-top:8px"><a href="#inv-learn-about">About and disclosures</a> · <a href="${ISSUE}" target="_blank" rel="noopener noreferrer">Report an error</a> · <a href="#inv-learn-about">Corrections log</a></p></div>
+ <div><h4>AllThingsInvesting</h4><p>General information for learning, written by a new investor with help from scripts and AI, and checked by a person. It is not personal advice and nobody here is a financial adviser. The same pages are shown to every visitor.</p><p style="margin-top:8px"><a href="#inv-about">About and disclosures</a> · <a href="${ISSUE}" target="_blank" rel="noopener noreferrer">Report an error</a> · <a href="#inv-about">Corrections log</a></p></div>
  <div><h4>Where the data comes from</h4><ul>${(X.credits||[]).map(c=>`<li>Source: ${E(c)}</li>`).join('')}</ul></div>
- <div><h4>Good to know</h4><ul>${e.retrieved?`<li>BLS data retrieved on ${dt(e.retrieved)}</li>`:''}<li>Government figures are often revised after first release</li><li>Share prices are shown only in TradingView's boxes, delayed</li><li><a href="#inv-learn-sources">Sources and update times</a></li><li><a href="#home">AllThingsSports</a></li></ul></div></div>
+ <div><h4>Good to know</h4><ul>${e.retrieved?`<li>BLS data retrieved on ${dt(e.retrieved)}</li>`:''}<li>Government figures are often revised after first release</li><li>Share prices are shown only in TradingView's boxes, delayed</li><li><a href="#inv-about-sources">Sources and update times</a></li><li><a href="#home">AllThingsSports</a></li></ul></div></div>
  <p class="ivffine">Data comes from US government sources and can contain errors or arrive late. No agency endorses this site. Grades describe what companies reported; they are not forecasts and not a reason to buy or sell anything.</p>`}
 /* ---------- glossary dialog, in-page jumps and retry ---------- */
 document.addEventListener('click',e=>{const t=e.target;if(!t.closest)return;
@@ -3044,7 +3051,7 @@ document.addEventListener('click',e=>{const t=e.target;if(!t.closest)return;
 /* ---------- routes: ASCII letters, digits and hyphens only ---------- */
 const here=()=>{const h=location.hash.slice(1)||(window.HUBSTART||'');return h==='investing'||h.startsWith('inv-')};
 let chromed=false;function chrome(){if(chromed)return;chromed=true;combo(q('#ivsearch'),{ph:'Search ticker or company',choose:gostock,none:nomatch});foot()}
-function go(v,fn){const my=++seq;tip();redraw=null;const run=()=>{show('inv-'+v);try{chrome();fn()}catch(err){console.error(err);box(v).innerHTML=oops}};
+function go(v,fn){const my=++seq;tip();redraw=null;const run=()=>{show('inv-'+v);{const a=q('#ivabout');if(a)a.setAttribute('aria-current',v==='about'?'page':'false')}try{chrome();fn()}catch(err){console.error(err);box(v).innerHTML=oops}};
  if(X){run();return}
  show('investing');q('#v-investing').innerHTML=`<div class="ivp" aria-busy="true"><div class="eyebrow"><span>TheBrogram · Investing</span></div><p class="note" style="margin-top:14px">Loading…</p></div>`;
  load().then(()=>{if(my===seq&&here())run()},()=>{if(my===seq&&here()){show('investing');investing()}})}
@@ -3055,10 +3062,11 @@ function route(h){let m;
  else if(m=h.match(/^inv-stock-([A-Za-z0-9-]+?)(?:-(value|financials|shares|filings|insiders))?$/))go('stock',()=>stock(m[1].toUpperCase(),m[2]||'grades'));
  else if(h==='inv-portfolio')go('portfolio',()=>portfolio());
  else if(h==='inv-record')go('record',record);
- else if(m=h.match(/^inv-learn(?:-(glossary|grades|sources|about))?$/))go('learn',()=>learn(m[1]||'glossary'));
+ else if(h==='inv-learn'||h==='inv-learn-glossary')go('learn',()=>learn('glossary'));
+ else if(m=h.match(/^inv-(?:learn|about)-(grades|sources|about)$/)||h==='inv-about'&&[0,'about'])go('about',()=>learn(m[1]));
  else if(m=h.match(/^inv-learn-(money|start|stocks|funds|bonds|economy|company|trading|site)$/))go('learn',()=>learn('glossary',null,m[1]));
  else if(m=h.match(/^inv-term-([a-z0-9-]+)$/))go('learn',()=>learn('glossary','ivterm-'+m[1]));
- else if(m=h.match(/^inv-how-([A-Z][0-9][a-z]?)$/))go('learn',()=>learn('grades','ivhow-'+m[1]));
+ else if(m=h.match(/^inv-how-([A-Z][0-9][a-z]?)$/))go('about',()=>learn('grades','ivhow-'+m[1]));
  else go('markets',()=>{title('Page not found');box('markets').innerHTML='<div class="empty"><b>That page does not exist.</b> <a href="#inv-markets">Go to Markets</a></div>'})}
 return{route,A}})();
 /* ===================== end AllThingsInvesting ===================== */
