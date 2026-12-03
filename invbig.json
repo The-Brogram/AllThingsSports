@@ -1,0 +1,3827 @@
+{
+ "about": "A dated record of the biggest events for markets and investing since 2020, the rules still in place, and a short recap per year and quarter. Written by AI (Claude) from the linked reports. Facts only, no forecasts, no advice.",
+ "topics": [
+  "Fed & rates",
+  "Economy",
+  "Markets",
+  "Big companies",
+  "Energy & commodities",
+  "Crypto",
+  "Policy & trade",
+  "World"
+ ],
+ "events": [
+  {
+   "id": "2026-12-01-warren-buffett-dies-at-96",
+   "date": "2026-12-01",
+   "topic": "Big companies",
+   "level": "notable",
+   "headline": "Warren Buffett, who built Berkshire Hathaway, dies at 96",
+   "summary": "Warren Buffett, who led Berkshire Hathaway for six decades, died at 96, the company said. Under him, Berkshire earned a yearly return of nearly 20%, almost double that of the S&P 500. Greg Abel had taken over as chief executive at the end of 2025. Berkshire was worth $1.2 trillion at the close that day.",
+   "why": "Berkshire is among the largest US companies, worth about $1.2 trillion, and Buffett had led it for six decades.",
+   "companies": [
+    "BRK.B"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+     "published": "2026-12-01"
+    },
+    {
+     "outlet": "Berkshire Hathaway (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html",
+     "published": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-20-sp-500-and-dow-fall-10-percent-from-records",
+   "date": "2026-11-20",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "S&P 500 and Dow fall 10% below their records as the AI sell-off deepens",
+   "summary": "The S&P 500 fell 3.7% to 6,910.39 and the Dow fell 1.93% to 48,147.33, both about 10% below their record closes, a drop known as a correction. The Nasdaq fell 5.28% and turned lower for 2026. Nvidia fell about 14% after CNBC cited a Reuters report that the SEC was looking into possible accounting issues at the company.",
+   "why": "A 10% drop wiped out months of gains for many savers and showed how tied the whole market had become to a few AI companies.",
+   "companies": [
+    "NVDA"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html",
+     "published": "2026-11-20"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html",
+     "published": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-19-anthropic-stock-market-debut",
+   "date": "2026-11-19",
+   "topic": "Big companies",
+   "level": "notable",
+   "headline": "AI company Anthropic rises 17% in one of the largest stock market debuts ever",
+   "summary": "Anthropic sold shares at $83 each and raised about $81 billion, one of the two largest stock market debuts ever along with SpaceX's in June. The stock opened at $111.50 on the Nasdaq and closed at $97.17, up 17%. Counting all shares that could be issued, that valued the company at about $1.8 trillion. It fell about 8% the next day.",
+   "why": "It was one of the largest amounts ever raised in a stock market debut, and it arrived during a sharp sell-off in AI stocks.",
+   "companies": [
+    "ANT"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
+     "published": "2026-11-19"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation/",
+     "published": "2026-11-19"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-november-19-dow-sp-500-nasdaq-anthropic-nvidia-141644188.html",
+     "published": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-12-nvidia-ceo-jensen-huang-resigns",
+   "date": "2026-11-12",
+   "topic": "Big companies",
+   "level": "notable",
+   "headline": "Nvidia's Jensen Huang resigns as chief executive",
+   "summary": "Jensen Huang stepped down as chief executive of Nvidia, effective right away, the company said in a filing. Chief financial officer Colette Kress became the interim chief executive. Nvidia shares fell as much as 14% during the day and closed down 4.34%.",
+   "why": "Nvidia is one of the largest companies in the stock market, so trouble at the top shook the AI stocks that had led its gains.",
+   "companies": [
+    "NVDA"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/12/nvidia-nvda-jensen-huang-second-affair.html",
+     "published": "2026-11-12"
+    },
+    {
+     "outlet": "Nvidia (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+     "published": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-05-ai-chip-stocks-crash",
+   "date": "2026-11-05",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "Nasdaq falls 5.5% in its worst day since April 2025 as AI chip stocks crash",
+   "summary": "The Nasdaq fell 5.52% and the S&P 500 dropped 4.36%. The Dow lost 1,833 points, or 3.44%, wiping out the day before's gain. Nvidia fell more than 9%, losing almost $450 billion in value. Investors worried that the new Congress could slow the building of AI data centers, and Qualcomm gave a weak sales forecast.",
+   "why": "It showed how much of the market's rise rested on AI chip stocks, and it began a slide that took stocks 10% below their records within weeks.",
+   "companies": [
+    "NVDA",
+    "QCOM"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/stocks-nov-5-2026",
+     "published": "2026-11-05"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/05/qualcomm-earnings-chip-stocks-election.html",
+     "published": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-04-stocks-jump-after-democrats-win-congress",
+   "date": "2026-11-04",
+   "topic": "World",
+   "level": "major",
+   "headline": "Dow jumps about 1,570 points after Democrats win control of Congress",
+   "summary": "A day after the midterm elections, Democrats had won control of both the House and the Senate. The Dow rose 1,569 points, or 3%, its biggest gain of the year. The S&P 500 rose 1.58% and the Nasdaq 1.44%. Brent oil fell almost 8.7% to $94.62 a barrel, its lowest close since August 31.",
+   "why": "It showed how strongly markets reacted to the election, though the Dow's whole gain was wiped out the very next day.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNN (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jumps-1-000-points-143349848.html",
+     "published": "2026-11-04"
+    },
+    {
+     "outlet": "CBS News (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-soar-democrats-control-congress-151808011.html",
+     "published": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-30-oil-climbs-to-highest-since-april",
+   "date": "2026-10-30",
+   "topic": "Energy & commodities",
+   "level": "notable",
+   "headline": "Oil climbs to about $118 as Houthi fighters attack Saudi oil sites",
+   "summary": "Brent crude for December delivery settled at $117.64 a barrel, its highest since the end of April. A tanker was hit in the Strait of Hormuz, and Yemen's Houthi group said it attacked Saudi oil refineries and an Aramco site. Brent rose 13.6% in October and US oil rose 15.2%.",
+   "why": "Oil at its highest since April kept gas prices and inflation up just days before the midterm elections.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/30/oil-rises-on-supply-concerns-as-houthis-attack-saudi-arabia.html",
+     "published": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-28-fed-holds-at-3-75-to-4-percent",
+   "date": "2026-10-28",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed holds its key rate at 3.75% to 4%, with two votes for another raise",
+   "summary": "The Federal Reserve kept its key interest rate in a range of 3.75% to 4% in a 10 to 2 vote. Lisa Cook and Beth Hammack wanted another 0.25 percentage point raise. The Fed said inflation remained high, the economy was growing at a strong pace and the unemployment rate had changed little.",
+   "why": "Two votes for another raise showed pressure inside the Fed to keep fighting inflation, so borrowing stayed costly.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+     "published": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-14-september-prices-up-3-7-percent",
+   "date": "2026-10-14",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Inflation climbs to 3.7% in September as gas prices jump",
+   "summary": "Consumer prices jumped 0.6% in September and were 3.7% higher than a year earlier, the Labor Department said. Gasoline rose 9.1% in the month and was up 34.2% from a year before. Leaving out food and energy, prices were up 2.6%.",
+   "why": "Inflation was moving further from the Fed's 2% goal, mostly because of fuel costs, which added pressure for higher interest rates.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
+     "published": "2026-10-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-06-sp-500-closes-at-record",
+   "date": "2026-10-06",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "S&P 500 and Nasdaq close at records despite high bond yields",
+   "summary": "The S&P 500 rose 0.58% to a record close of 7,818.95, and the Nasdaq closed at a record 27,599.79. Oil steadied after the Group of Seven countries agreed to release emergency oil and diesel supplies, and Treasury yields eased. AI-linked stocks led the gains. Seven giant tech companies made up more than 34% of the S&P 500's value.",
+   "why": "It showed how much the market's gains relied on a handful of big tech companies tied to AI.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-rise-yields-102708822.html",
+     "published": "2026-10-06"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/06/chart-a-look-at-the-sp-500s-remarkable-and-defiant-trip-a-new-record.html",
+     "published": "2026-10-06"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-01-10-year-yield-hits-highest-since-2002",
+   "date": "2026-10-01",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "10-year Treasury yield hits its highest level since 2002",
+   "summary": "The 10-year Treasury yield touched 5.34%, its highest since 2002, before closing at 5.24%. Reports pointed to higher fuel costs, strong growth, expected further Fed raises and worries about government debt. The 30-year mortgage rate had topped 7% the week before for the first time since early 2025. On October 7 the yield reached 5.35%.",
+   "why": "Borrowing costs for homes, cars and the government reached levels not seen in more than 20 years.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNN (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/economy/policy/articles/bond-market-bust-10-treasury-102221563.html",
+     "published": "2026-10-01"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/10/07/treasury-yields-auction-fomc-minutes.html",
+     "published": "2026-10-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-16-fed-raises-rates-for-first-time-since-2023",
+   "date": "2026-09-16",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Fed raises its key rate for the first time since 2023, to 3.75% to 4%",
+   "summary": "The Federal Reserve raised its key interest rate by 0.25 percentage points to a range of 3.75% to 4%, its first increase since July 2023. All 12 voters agreed. Chair Kevin Warsh said inflation was too high and had been for too long. Higher energy prices had pushed inflation up. Stocks fell after the news.",
+   "why": "Raising rates instead of cutting them made loans more expensive and ended hopes for cheaper borrowing in 2026.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+     "published": "2026-09-16"
+    },
+    {
+     "outlet": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-september-16-2026",
+     "published": "2026-09-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-15-10-year-treasury-yield-highest-since-2007",
+   "date": "2026-09-15",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "10-year Treasury yield rises above 5% to its highest since 2007",
+   "summary": "The yield on the 10-year Treasury note, a key rate that guides mortgage and loan costs, rose to 5.041%, its highest since 2007. Brent oil rose almost 3% to $108.75 a barrel. The S&P 500 fell 0.45% and the Dow lost 328 points. By September 28 the yield had climbed to 5.274%.",
+   "why": "Higher Treasury yields raise borrowing costs for homes, cars and companies and make bonds more attractive compared with stocks.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/09/14/stock-market-today-live-updates.html",
+     "published": "2026-09-15"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/09/28/stock-market-today-live-updates.html",
+     "published": "2026-09-29"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-11-august-prices-up-3-4-percent-as-gas-climbs",
+   "date": "2026-09-11",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Gas prices push August inflation back up",
+   "summary": "Consumer prices rose 0.4% in August and were 3.4% higher than a year earlier, the Labor Department said. Gasoline rose 3.9% in the month and was 27.4% higher than a year before. Energy overall was up 16.3% from a year earlier. Leaving out food and energy, prices were up 2.4%.",
+   "why": "Rising fuel costs kept inflation well above the Fed's goal just days before its September meeting.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_09112026.htm",
+     "published": "2026-09-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-09-04-strong-august-jobs-report",
+   "date": "2026-09-04",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Employers add 162,000 jobs in August, raising the odds of a Fed rate raise",
+   "summary": "US employers added 162,000 jobs in August, far more than the 53,000 economists expected, and the unemployment rate stayed at 4.1%. Job numbers for June and July were revised up. The Dow fell 272 points, or 0.51%, as traders raised the odds of a Fed rate increase in September to 58% from about 49% a day earlier.",
+   "why": "A strong job market gave the Fed room to raise rates to fight inflation, which weighed on stocks.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/empsit_09042026.htm",
+     "published": "2026-09-04"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/09/03/stock-market-today-live-updates.html",
+     "published": "2026-09-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-12-july-prices-up-3-4-percent",
+   "date": "2026-08-12",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Prices are 3.4% higher than a year earlier in July",
+   "summary": "Consumer prices rose 0.1% in July from June and were 3.4% higher than a year earlier, the Labor Department said. Energy prices were up 14.7% from a year earlier. Leaving out food and energy, prices were up 2.5%, a much smaller rise.",
+   "why": "Energy kept overall inflation well above the Fed's 2% goal, even though most other prices were rising more slowly.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_08122026.htm",
+     "published": "2026-08-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-07-employers-cut-jobs-in-july",
+   "date": "2026-08-07",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Employers cut 23,000 jobs in July as earlier months are revised lower",
+   "summary": "The Labor Department said US employers cut 23,000 jobs in July, and the unemployment rate was 4.1%. Job gains for May and June were revised down by a total of 103,000. A month later, the government revised July to a small gain of 21,000 jobs.",
+   "why": "A weak hiring report raised worries that the economy was cooling while prices were still rising, a hard mix for the Fed to handle.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/empsit_08072026.htm",
+     "published": "2026-08-07"
+    },
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/empsit_09042026.htm",
+     "published": "2026-09-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-08-04-sp-500-and-dow-close-at-records",
+   "date": "2026-08-04",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "S&P 500 and Dow close at records as profits rise and oil falls",
+   "summary": "The S&P 500 rose 1.79% to a record close of 7,736.52, and the Dow rose 1.71% to a record 54,085.88. Palantir jumped 29.5% after raising its yearly sales forecast, and Caterpillar rose 5.6% on demand from AI data centers. Oil fell about 5% on hopes of a deal to end the Iran war and reopen the Strait of Hormuz.",
+   "why": "Strong company profits, many tied to AI, kept stocks climbing even while the Iran war kept oil and inflation high.",
+   "companies": [
+    "PLTR",
+    "CAT"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Reuters (via Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-underpinned-strong-ai-094041040.html",
+     "published": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-07-30-economy-grows-at-1-5-percent-pace-in-spring",
+   "date": "2026-07-30",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "US economy grows at a slower 1.5% pace in the spring",
+   "summary": "The Commerce Department's first estimate said the US economy grew at a yearly pace of 1.5% from April through June, down from 2.1% in the first three months of the year. Consumer spending, business investment and exports rose. Government spending fell, partly because the government sold oil from its emergency reserve.",
+   "why": "Slower growth with high inflation put the Fed in a tough spot, since raising rates to fight prices can also slow the economy further.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Economic Analysis",
+     "url": "https://www.bea.gov/news/2026/gdp-advance-estimate-2nd-quarter-2026",
+     "published": "2026-07-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-07-29-fed-holds-as-three-officials-vote-to-raise",
+   "date": "2026-07-29",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed holds its key rate at 3.5% to 3.75%, but three officials vote to raise it",
+   "summary": "The Federal Reserve kept its key interest rate in a range of 3.5% to 3.75% in a 9 to 3 vote. Beth Hammack, Neel Kashkari and Lorie Logan wanted a 0.25 percentage point increase. The Fed said inflation was still above its 2% goal, partly because of supply shocks in energy, and named the conflict in the Middle East as a source of uncertainty.",
+   "why": "Three votes for a raise were an early sign the Fed's next move could be up, not down, after it had cut rates three times in 2025.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+     "published": "2026-07-29"
+    },
+    {
+     "outlet": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-july-29-2026",
+     "published": "2026-07-29"
+    }
+   ]
+  },
+  {
+   "id": "2026-07-14-june-prices-dip-but-stay-3-5-percent-higher",
+   "date": "2026-07-14",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Prices dip in June as gas gets cheaper, but stay 3.5% above a year earlier",
+   "summary": "The Labor Department said consumer prices fell 0.4% in June from May, as gasoline dropped 9.7% in the month. Prices were still 3.5% higher than a year earlier, and energy cost 15.7% more than a year before. Leaving out food and energy, which jump around the most, prices were up 2.6% from a year earlier.",
+   "why": "It showed that energy, not most other goods, was driving inflation in 2026, since prices without food and energy rose far less.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_07142026.htm",
+     "published": "2026-07-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-07-13-oil-jumps-as-us-brings-back-iran-blockade",
+   "date": "2026-07-13",
+   "topic": "Energy & commodities",
+   "level": "notable",
+   "headline": "Oil jumps almost 10% as the US brings back its blockade of Iran",
+   "summary": "Brent crude, the world's main oil price, rose 9.6% to $83.30 a barrel, its best day since May 2020. US oil rose 9.4% to $78.14. President Trump said the US would again block Iranian ships after a weekend of US and Iranian strikes. Iran's state media said it had closed the Strait of Hormuz, a key route for the world's oil, which the US military disputed.",
+   "why": "Higher oil raises the cost of gas and many goods, which kept inflation high and made lower interest rates less likely.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/07/12/oil-price-strait-hormuz-iran-trump-tanker.html",
+     "published": "2026-07-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-06-17-warsh-first-fed-meeting",
+   "date": "2026-06-17",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Warsh's first Fed meeting: rates held, officials split on a possible hike",
+   "summary": "In Kevin Warsh's first meeting as chair, the Fed held its key rate at 3.5% to 3.75% with no dissents. Officials' middle estimate for the year-end rate rose to 3.8% from 3.4%, pointing to a possible hike. The Fed said it would deliver stable prices. The two-year Treasury yield jumped about 0.16 percentage points, and the S&P 500 fell 1.2%.",
+   "why": "It showed the new Fed chair was in no hurry to cut rates while inflation was above 4%.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+     "published": "2026-06-17"
+    },
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260617.htm",
+     "published": "2026-06-17"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/06/16/stock-market-today-live-updates.html",
+     "published": "2026-06-16"
+    }
+   ]
+  },
+  {
+   "id": "2026-06-14-us-iran-peace-deal",
+   "date": "2026-06-14",
+   "topic": "World",
+   "level": "notable",
+   "headline": "U.S. and Iran agree to a deal to end the war; oil falls",
+   "summary": "The U.S. and Iran agreed on June 14 to a deal meant to end nearly four months of fighting, though it was not yet signed. Trump said the Strait of Hormuz would reopen and he ordered an end to the U.S. naval blockade. That evening U.S. oil fell about 4.8% to $80.83 a barrel, and Asian stocks rallied on June 15.",
+   "why": "It lowered oil prices and eased fears of a longer energy shock, though investors waited to see if the deal held.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/06/15/us-iran-deal-stocks-bonds-gold-oil.html",
+     "published": "2026-06-15"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/06/14/trump-us-iran-ceasefire-deal-us-naval-blockade-end-strait-of-hormuz-reopening/",
+     "published": "2026-06-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-06-12-spacex-record-ipo",
+   "date": "2026-06-12",
+   "topic": "Big companies",
+   "level": "major",
+   "headline": "SpaceX goes public in the largest stock sale on record",
+   "summary": "SpaceX began trading on the Nasdaq on June 12 under the ticker SPCX after selling shares at $135 each. It raised about $75 billion, the largest first-time stock sale on record. The shares rose 19% on the first day, valuing the company at about $2.1 trillion, the sixth most valuable U.S. company.",
+   "why": "The record sale showed how much money investors were willing to put into new, large technology companies.",
+   "companies": [
+    "SPCX"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/06/12/spacex-stock-jumps-2-trillion.html",
+     "published": "2026-06-12"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/06/13/from-10percent-chance-of-success-to-2-trillion-spacexs-historic-ipo.html",
+     "published": "2026-06-13"
+    },
+    {
+     "outlet": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/spacex-set-new-record-ipos-worlds-5-largest",
+     "published": "2026-06-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-06-10-inflation-tops-4-percent",
+   "date": "2026-06-10",
+   "topic": "Economy",
+   "level": "major",
+   "headline": "Inflation tops 4% for the first time in three years",
+   "summary": "Consumer prices rose 0.5% in May and 4.2% from a year earlier, the highest since April 2023, the Labor Department said. Gasoline cost 40.5% more than a year before, and energy was up 23.5%. Prices without food and energy rose 2.9%, a much smaller increase.",
+   "why": "The war's oil shock had pushed the inflation rate from 2.4% in February to 4.2% in three months, mostly through energy prices.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_06102026.htm",
+     "published": "2026-06-10"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/06/10/cpi-inflation-report-may-2026.html",
+     "published": "2026-06-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-06-05-may-jobs-172000",
+   "date": "2026-06-05",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Employers add 172,000 jobs in May; jobless rate stays at 4.3%",
+   "summary": "The economy added 172,000 jobs in May, and the unemployment rate held at 4.3%, the Labor Department said. March and April were revised up by a combined 93,000 jobs. Hiring had recovered from February's loss.",
+   "why": "Steady hiring gave the Fed less reason to cut rates while inflation was climbing.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/empsit_06052026.htm",
+     "published": "2026-06-05"
+    }
+   ]
+  },
+  {
+   "id": "2026-05-20-nvidia-sales-jump-85-percent",
+   "date": "2026-05-20",
+   "topic": "Big companies",
+   "level": "notable",
+   "headline": "Nvidia's sales jump 85% as AI spending keeps growing",
+   "summary": "Nvidia said sales rose 85% from a year earlier to $81.6 billion in its latest quarter. Sales of data center chips, mostly for AI, were $75.2 billion. It forecast $91 billion for the next quarter and added $80 billion to its stock buyback plan. The shares still slipped after the report. Nvidia was worth about $5.5 trillion beforehand.",
+   "why": "Nvidia's results are a key check on the AI spending wave that has driven much of the stock market's gains.",
+   "companies": [
+    "NVDA"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/05/20/nvidia-nvda-earnings-report-q1-2027.html",
+     "published": "2026-05-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-05-19-30-year-yield-highest-since-2007",
+   "date": "2026-05-19",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "30-year Treasury yield rises to its highest since 2007",
+   "summary": "The interest rate on 30-year U.S. government bonds rose to about 5.2% on May 19, its highest level since 2007. Bond prices fell on worries that the oil shock from the Iran war would keep inflation high, and a sale of new 30-year bonds drew weak demand.",
+   "why": "Higher long-term rates push up costs for mortgages and other loans and can weigh on stock prices.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/05/19/bond-yields-30-year-vigilantes-inflation-kevin-warsh/",
+     "published": "2026-05-19"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/05/20/us-treasurys-are-now-firmly-in-the-danger-zone-strategists-say.html",
+     "published": "2026-05-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-05-14-sp500-tops-7500",
+   "date": "2026-05-14",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "S&P 500 closes above 7,500 for the first time",
+   "summary": "The S&P 500 rose 0.8% to 7,501.24 on May 14, its first close above 7,500, and the Dow got back above 50,000. Cisco jumped about 13% on strong results, and Nvidia rose more than 4% on a report that the U.S. cleared Chinese firms to buy one of its chips. Trump met China's leader Xi Jinping in Beijing the same day.",
+   "why": "Stocks kept setting records even with high oil prices, led by companies tied to AI.",
+   "companies": [
+    "CSCO",
+    "NVDA"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/05/13/stock-market-today-live-updates.html",
+     "published": "2026-05-13"
+    }
+   ]
+  },
+  {
+   "id": "2026-05-13-senate-confirms-warsh",
+   "date": "2026-05-13",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Senate confirms Kevin Warsh as Fed chair by 54-45",
+   "summary": "The Senate confirmed Kevin Warsh as Fed chair on May 13 by a 54-45 vote, the closest in the modern era. Jerome Powell's term as chair ended May 15, though he stayed on as a Fed governor. Warsh took the oath on May 22, and his term as chair runs to May 2030.",
+   "why": "A new Fed leader meant new questions about how fast the Fed would move on rates.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/05/13/kevin-warsh-wins-senate-confirmation-as-the-next-federal-reserve-chair.html",
+     "published": "2026-05-13"
+    },
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20260522a.htm",
+     "published": "2026-05-22"
+    }
+   ]
+  },
+  {
+   "id": "2026-05-12-april-cpi-3-8",
+   "date": "2026-05-12",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Inflation climbs to 3.8% as gasoline costs 28% more than a year ago",
+   "summary": "Consumer prices rose 0.6% in April and 3.8% from a year earlier, up from 3.3% in March, the Labor Department said. Gasoline was 28.4% more expensive than a year before, and energy overall was up 17.9%. Prices without food and energy rose 2.8%.",
+   "why": "A second big jump in a row showed inflation moving further from the Fed's 2% goal.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_05122026.htm",
+     "published": "2026-05-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-30-gdp-q1-prices-jump",
+   "date": "2026-04-30",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Economy grows 2% in the first quarter as a key price measure jumps",
+   "summary": "The economy grew at a 2.0% yearly pace in the first three months of 2026, up from 0.5% at the end of 2025, the Commerce Department said. Business spending on computers helped. A price measure the Fed watches rose at a 4.5% pace, up from 2.9%. The same day, Brent oil briefly hit about $126 a barrel, its highest of the war.",
+   "why": "Steady growth with faster price increases made rate cuts less likely.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Economic Analysis",
+     "url": "https://www.bea.gov/news/2026/gdp-advance-estimate-1st-quarter-2026",
+     "published": "2026-04-30"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/04/30/oil-prices-today-brent-wti-us-iran-war-trump.html",
+     "published": "2026-04-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-29-fed-holds-split-vote",
+   "date": "2026-04-29",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed holds rates in an 8-4 vote as energy pushes up inflation",
+   "summary": "The Fed kept its key rate at 3.5% to 3.75% on April 29. It said inflation was high partly because of the recent jump in world energy prices. Four officials dissented: Stephen Miran wanted a cut, while three others objected to wording that leaned toward future cuts.",
+   "why": "The split showed the Fed torn between a slow job market and war-driven inflation.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+     "published": "2026-04-29"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-15-sp500-nasdaq-records",
+   "date": "2026-04-15",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "S&P 500 and Nasdaq close at new records despite the war",
+   "summary": "The S&P 500 rose 0.8% to a record close of 7,022.95 on April 15, and the Nasdaq hit a record after 11 straight daily gains. The S&P 500 had already won back all of its losses since the war began. Hopes for an end to the fighting helped, and chip and software stocks rose.",
+   "why": "The quick return to records showed how fast stocks can recover from a war scare.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/04/14/stock-market-today-live-updates.html",
+     "published": "2026-04-14"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-13-us-blockades-iran-ports",
+   "date": "2026-04-13",
+   "topic": "World",
+   "level": "notable",
+   "headline": "U.S. Navy blockades Iran's ports after peace talks fail",
+   "summary": "After talks in Pakistan ended without a deal, the U.S. Navy began blocking ships going in or out of Iranian ports on April 13. Oil rose again: U.S. crude settled at $99.08 a barrel and Brent at $99.36, up more than 4%.",
+   "why": "The blockade kept oil prices high during the ceasefire and kept the war's risks alive for markets.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/04/12/oil-prices-iran-war-strait-hormuz-blockade.html",
+     "published": "2026-04-12"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/04/13/trump-hail-mary-blockade-iran-ports-strait-of-hormuz-bagher-ghalibaf-pakistan/",
+     "published": "2026-04-13"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-10-march-cpi-gasoline-record",
+   "date": "2026-04-10",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Inflation jumps to 3.3% as gasoline has its biggest monthly rise on record",
+   "summary": "Consumer prices rose 0.9% in March and 3.3% from a year earlier, up from 2.4% in February, the highest since April 2024. Gasoline prices jumped 21.2% in one month, the most since records began in 1967. Prices without food and energy rose a milder 2.6% from a year earlier.",
+   "why": "It showed the war passing straight into everyday prices, mainly through the gas pump.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_04102026.htm",
+     "published": "2026-04-10"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/04/10/cpi-inflation-report-march-2026.html",
+     "published": "2026-04-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-04-08-us-iran-ceasefire-rally",
+   "date": "2026-04-08",
+   "topic": "World",
+   "level": "major",
+   "headline": "U.S.-Iran ceasefire sends oil down 16% and stocks sharply higher",
+   "summary": "On April 7 the U.S. and Iran agreed to a two-week ceasefire tied to reopening the Strait of Hormuz. On April 8, U.S. oil fell more than 16% to $94.41, its biggest one-day drop since April 2020. The Dow jumped 1,325 points, or 2.9%, its best day since April 2025, and the S&P 500 rose 2.5%.",
+   "why": "The truce marked the turn for stocks: within a week the S&P 500 had won back all of its war losses.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/04/07/stock-market-today-live-updates.html",
+     "published": "2026-04-07"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/04/08/us-iran-ceasefire-gold-oil-stocks-treasuries.html",
+     "published": "2026-04-08"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/trump-announces-two-week-ceasefire-as-iran-promises-safe-passage-through-the-strait-of-hormuz-180902310.html",
+     "published": "2026-04-07"
+    }
+   ]
+  },
+  {
+   "id": "2026-03-31-oil-record-month-stocks-worst",
+   "date": "2026-03-31",
+   "topic": "Energy & commodities",
+   "level": "notable",
+   "headline": "Oil has its biggest monthly jump in data back to 1988; stocks have worst month since 2022",
+   "summary": "Brent oil closed March at $118.35 a barrel, up 63% for the month, its biggest monthly gain in data going back to 1988. U.S. oil ended at $101.38. The S&P 500 fell 5.1% in March, its worst month since 2022, and 4.6% for the first quarter, though it rose 2.9% on the last day.",
+   "why": "The record oil surge and stock losses summed up the war's first month for investors.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/03/31/oil-price-today-wti-brent-trump-energy-sites-water-war-escalation-deal.html",
+     "published": "2026-03-31"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/03/30/stock-market-today-live-updates.html",
+     "published": "2026-03-30"
+    }
+   ]
+  },
+  {
+   "id": "2026-03-27-dow-nasdaq-correction",
+   "date": "2026-03-27",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "Dow and Nasdaq fall 10% from their highs as war losses mount",
+   "summary": "The Dow dropped 793 points on March 27 and closed 10% below its record, a drop known as a correction. The Nasdaq had entered one a day earlier and was nearly 13% off its October high. The S&P 500 closed at a seven-month low, 8.7% below its record, after five straight weekly losses, its longest losing run since May 2022.",
+   "why": "It was the deepest stock slide of the war, driven by fears that high oil prices would feed inflation and keep rates up.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/03/26/stock-market-today-live-updates.html",
+     "published": "2026-03-26"
+    }
+   ]
+  },
+  {
+   "id": "2026-03-18-fed-holds-middle-east",
+   "date": "2026-03-18",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed holds rates and flags the war as a new unknown",
+   "summary": "The Fed kept its key rate at 3.5% to 3.75% on March 18. It said the economy was still growing at a solid pace and inflation was somewhat high. It added that the effects of the Middle East war on the U.S. economy were uncertain. Only Governor Stephen Miran voted for a cut.",
+   "why": "The Fed chose to wait rather than cut, as rising oil prices threatened to push inflation up.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+     "published": "2026-03-18"
+    }
+   ]
+  },
+  {
+   "id": "2026-03-09-oil-tops-100",
+   "date": "2026-03-09",
+   "topic": "Energy & commodities",
+   "level": "notable",
+   "headline": "Oil tops $100 a barrel for the first time since 2022",
+   "summary": "Oil shot as high as about $119.50 a barrel in overnight trading, the first time above $100 since Russia invaded Ukraine in 2022. Only a handful of ships were crossing the Strait of Hormuz, and Gulf producers such as Kuwait, Iraq and the UAE cut output. Brent settled at $98.96, up 6.8%. Trump said he was thinking about taking over the strait.",
+   "why": "Oil above $100 meant higher gasoline and shipping costs for everyone and a new jump in inflation.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/03/08/crude-oil-prices-today-iran-war.html",
+     "published": "2026-03-08"
+    }
+   ]
+  },
+  {
+   "id": "2026-03-06-february-jobs-fall",
+   "date": "2026-03-06",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Employers cut 92,000 jobs in February",
+   "summary": "The economy lost 92,000 jobs in February, and the jobless rate edged up to 4.4%, the Labor Department said on March 6. Strikes cut jobs at doctors' offices. December was revised to a loss of 17,000 jobs. A later report lowered February's loss further, to 133,000.",
+   "why": "A falling job count, a week after the Iran war began, was a sign the job market was weakening.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/empsit_03062026.htm",
+     "published": "2026-03-06"
+    },
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/empsit_04032026.htm",
+     "published": "2026-04-03"
+    }
+   ]
+  },
+  {
+   "id": "2026-02-28-us-israel-strike-iran",
+   "date": "2026-02-28",
+   "topic": "World",
+   "level": "major",
+   "headline": "U.S. and Israel go to war with Iran; oil jumps",
+   "summary": "The U.S. and Israel launched a large attack on Iran on Feb. 28, and Iran's supreme leader was killed. Iran fired missiles at Israel and Gulf states. Tanker traffic through the Strait of Hormuz, a key oil route, slowed to a near stop. On March 2, Brent oil jumped nearly 8% to about $78.60 a barrel in early trading, airline stocks fell and gold rose to about $5,400.",
+   "why": "The war became the main driver of markets for months, raising oil, gasoline and inflation and delaying hopes for lower interest rates.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/02/28/trump-iran-strikes-live-updates.html",
+     "published": "2026-02-28"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/03/02/global-markets-after-iran-strikes-oil-surges-airlines-sink-bonds-defy-safe-haven-playbook.html",
+     "published": "2026-03-02"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/02/28/iranian-supreme-leader-khamenei-dead-state-media-confirms-attack-israel-us/",
+     "published": "2026-02-28"
+    }
+   ]
+  },
+  {
+   "id": "2026-02-20-supreme-court-strikes-down-tariffs",
+   "date": "2026-02-20",
+   "topic": "Policy & trade",
+   "level": "major",
+   "headline": "Supreme Court strikes down Trump's emergency tariffs; a new 10% tariff follows",
+   "summary": "On Feb. 20 the Supreme Court ruled 6-3 that an emergency powers law does not let the president set tariffs. That ended the broad tariffs Trump had set under that law. One estimate put more than $175 billion in collected tariffs at risk of refund. The same day Trump ordered a 10% tariff on many imports for 150 days, starting Feb. 24. The S&P 500 rose less than 1%.",
+   "why": "It limited the president's power over trade and replaced open-ended tariffs with a time-limited one, though tariffs set under other trade laws stayed.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/02/20/supreme-court-slaps-down-175-billion-worth-of-trump-tariffs-as-unconstitutional/",
+     "published": "2026-02-20"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/02/20/trump-global-trade-tariff-supreme-court.html",
+     "published": "2026-02-20"
+    },
+    {
+     "outlet": "The White House",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-president-donald-j-trump-imposes-a-temporary-import-duty-to-address-fundamental-international-payment-problems/",
+     "published": "2026-02-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-02-11-jobs-report-big-revision",
+   "date": "2026-02-11",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Jobs report: 130,000 jobs added, but 2025 hiring revised far lower",
+   "summary": "Employers added 130,000 jobs in January and the jobless rate was 4.3%, the Labor Department said. Its yearly check of the numbers also cut the job count for March 2025 by 898,000. Job growth for all of 2025 was revised down from 584,000 to just 181,000.",
+   "why": "The fix showed the job market in 2025 had been much weaker than first reported, which shaped the debate over rate cuts.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/empsit_02112026.htm",
+     "published": "2026-02-11"
+    }
+   ]
+  },
+  {
+   "id": "2026-02-06-dow-closes-above-50000",
+   "date": "2026-02-06",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "Dow closes above 50,000 for the first time",
+   "summary": "The Dow jumped 1,207 points, or 2.5%, on Feb. 6 to close at 50,115.67, its first finish above 50,000. Chip stocks bounced back after a rough week, with Nvidia up nearly 8%. Caterpillar and Goldman Sachs also rose, and the S&P 500 gained 2% to turn positive for the year.",
+   "why": "The milestone showed money moving beyond big tech into the wider market, even while software stocks stayed weak.",
+   "companies": [
+    "NVDA"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/02/05/stock-market-today-live-updates.html",
+     "published": "2026-02-05"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/news/dow-jones-closes-above-50-214433937.html",
+     "published": "2026-02-06"
+    }
+   ]
+  },
+  {
+   "id": "2026-02-05-bitcoin-falls-by-half",
+   "date": "2026-02-05",
+   "topic": "Crypto",
+   "level": "notable",
+   "headline": "Bitcoin falls to about $60,000, half its record price",
+   "summary": "Bitcoin dropped as low as about $60,062 on Feb. 5, its lowest since October 2024 and more than 52% below its record near $126,000 in October 2025. The day before, it lost more than 15%, one of its worst days ever. Money had been leaving bitcoin funds for months. It bounced back above $69,000 the next day.",
+   "why": "The crash raised doubts about bitcoin as a safe place in a scare, since it has often fallen along with stocks.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/02/06/bitcoin-gets-slashed-in-half-whats-behind-the-cryptos-existential-crisis.html",
+     "published": "2026-02-06"
+    }
+   ]
+  },
+  {
+   "id": "2026-02-03-ai-fears-hit-software-stocks",
+   "date": "2026-02-03",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "New AI tools set off a sharp sell-off in software stocks",
+   "summary": "Software stocks fell sharply on Feb. 3 after the AI company Anthropic added new legal tools to its Cowork product. Intuit fell nearly 11% that day, and Salesforce and ServiceNow about 7%. By then Intuit was down more than 34% for the year. The selling pulled the Nasdaq down 1.4%.",
+   "why": "It showed that AI could hurt as well as help: investors began to fear that AI tools might replace the software many companies pay for.",
+   "companies": [
+    "INTU",
+    "CRM",
+    "NOW"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/02/04/software-stocks-plunge-us-ai-disruption.html",
+     "published": "2026-02-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-01-30-warsh-pick-metals-crash",
+   "date": "2026-01-30",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Trump picks Kevin Warsh to lead the Fed; silver has its worst day since 1980",
+   "summary": "On Jan. 30, President Trump named Kevin Warsh, a former Fed governor, to replace Jerome Powell, whose term as chair ended in May. The pick eased fears for the Fed's independence. The dollar rose and metals crashed: silver futures fell 31% in a day, the worst since March 1980, and gold futures fell 11% to $4,745.",
+   "why": "It ended months of doubt over who would run the Fed and burst a crowded rush into gold and silver.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/01/30/trump-nominates-kevin-warsh-for-federal-reserve-chair-to-succeed-jerome-powell.html",
+     "published": "2026-01-30"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/01/30/silver-gold-fall-price-usd-dollar-fed-warsh-chair-trump-metals.html",
+     "published": "2026-01-30"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/01/31/what-happened-gold-silver-dollar-markets-kevin-warsh-fed-reaction/",
+     "published": "2026-01-31"
+    }
+   ]
+  },
+  {
+   "id": "2026-01-28-fed-holds-rates",
+   "date": "2026-01-28",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed holds its key rate at 3.5% to 3.75%",
+   "summary": "The Fed left its key interest rate in a range of 3.5% to 3.75% on Jan. 28. It said the economy was growing at a solid pace, job gains were weak and inflation was still somewhat high. Two officials, Stephen Miran and Christopher Waller, voted against and wanted a cut of 0.25 percentage points.",
+   "why": "The Fed chose to wait, and this rate range then stayed in place through the first half of 2026.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+     "published": "2026-01-28"
+    }
+   ]
+  },
+  {
+   "id": "2026-01-26-gold-tops-5000",
+   "date": "2026-01-26",
+   "topic": "Energy & commodities",
+   "level": "notable",
+   "headline": "Gold tops $5,000 an ounce for the first time",
+   "summary": "Gold passed $5,000 an ounce for the first time and rose above $5,100 on Jan. 26, after a 64% gain in 2025, its best year since 1979. A falling dollar, Trump's tariff threats against European allies over Greenland and against Canada, and buying by foreign central banks and gold funds all pushed the price higher.",
+   "why": "Gold's run showed how worried many investors were about the dollar, trade fights and pressure on the Fed.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/01/26/gold-tops-5000-why-the-metal-keeps-pushing-higher-and-higher.html",
+     "published": "2026-01-26"
+    }
+   ]
+  },
+  {
+   "id": "2026-01-20-greenland-tariff-threat-selloff",
+   "date": "2026-01-20",
+   "topic": "Policy & trade",
+   "level": "notable",
+   "headline": "Greenland tariff threat brings the worst day for stocks since October",
+   "summary": "President Trump said imports from eight NATO countries would face tariffs of 10% from Feb. 1, rising to 25% on June 1, until the U.S. could buy Greenland. On Jan. 20 the S&P 500 fell 2.1% and the Dow lost 871 points. The next day Trump dropped the plan after talks on a deal, and the S&P 500 rose 1.2%.",
+   "why": "It was the year's first big tariff scare, and the quick bounce showed many investors no longer took every tariff threat at face value.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/01/19/stock-market-today-live-updates.html",
+     "published": "2026-01-19"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/01/20/stock-market-today-live-updates.html",
+     "published": "2026-01-20"
+    }
+   ]
+  },
+  {
+   "id": "2026-01-11-powell-reveals-doj-subpoenas",
+   "date": "2026-01-11",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed Chair Powell says the Justice Department is investigating him",
+   "summary": "On Jan. 11, Fed Chair Jerome Powell said federal prosecutors had served the Fed with grand jury subpoenas two days earlier. They were tied to his testimony about repairs to the Fed's buildings. Powell called those reasons a pretext and said the threat came because the Fed sets rates by its own judgment, not the president's wishes. Stock futures fell, and gold hit a record above $4,600 the next day.",
+   "why": "It raised fears that the White House could pressure the Fed on rates, which pushed some investors toward gold.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/speech/powell20260111a.htm",
+     "published": "2026-01-11"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/01/12/fed-jerome-powell-criminal-probe-nyt.html",
+     "published": "2026-01-12"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/01/12/gold-record-haven-powell-venezuela-iran.html",
+     "published": "2026-01-12"
+    }
+   ]
+  },
+  {
+   "id": "2026-01-03-us-captures-maduro",
+   "date": "2026-01-03",
+   "topic": "World",
+   "level": "notable",
+   "headline": "U.S. forces capture Venezuela's leader; Dow closes at a record",
+   "summary": "On Jan. 3, U.S. forces struck Venezuela and captured President Nicolas Maduro, who was flown to New York to face drug-trafficking and narco-terrorism charges. Oil barely moved, with Brent near $60 a barrel. On Jan. 5 the Dow rose 1.2% to a record close of 48,977. Chevron, which already works in Venezuela, jumped about 5%.",
+   "why": "It showed that a major shock in an oil-producing country did not shake oil prices much, while U.S. stocks kept rising.",
+   "companies": [
+    "CVX"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/01/04/stock-market-today-live-updates.html",
+     "published": "2026-01-04"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/01/04/nicolas-maduro-us-criminal-charges-new-york-court-dea-venezuela/",
+     "published": "2026-01-04"
+    }
+   ]
+  },
+  {
+   "id": "2025-12-10-fed-third-cut-of-2025",
+   "date": "2025-12-10",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed cuts for a third time in 2025, to 3.5% to 3.75%",
+   "summary": "The Fed lowered its key rate by 0.25 percentage points to 3.5% to 3.75%, its third cut in a row. It also said it would start buying shorter-term Treasury securities as needed to keep enough cash in the banking system. Three officials voted no: one wanted a bigger cut and two wanted no change.",
+   "why": "Rates ended 2025 0.75 percentage points lower than they began, lowering what banks pay to borrow and, in turn, rates on many loans.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+     "published": "2025-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2025-11-12-longest-shutdown-ends",
+   "date": "2025-11-12",
+   "topic": "Economy",
+   "level": "major",
+   "headline": "Longest government shutdown in US history ends after 43 days",
+   "summary": "President Trump signed a funding bill late on November 12, ending a shutdown that began October 1. At 43 days it was the longest federal shutdown in US history. The House passed the bill 222 to 209, and it funds the government through the end of January. Because data could not be collected during the shutdown, the Labor Department later canceled its October inflation report and the October jobless rate.",
+   "why": "It held up official economic reports for weeks, leaving investors and the Fed with less information, and some October data was never collected.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/11/12/government-shutdown-house-vote-trump.html",
+     "published": "2025-11-12"
+    },
+    {
+     "outlet": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/news/us-cancels-release-cpi-report-163759115.html",
+     "published": "2025-11-21"
+    }
+   ]
+  },
+  {
+   "id": "2025-10-29-nvidia-first-5-trillion-company",
+   "date": "2025-10-29",
+   "topic": "Big companies",
+   "level": "major",
+   "headline": "Nvidia becomes the first company worth $5 trillion",
+   "summary": "Nvidia's stock market value passed $5 trillion, a first for any company, as its shares rose more than 3%. The stock was up more than 50% for the year. Chief executive Jensen Huang had said the company expected $500 billion in AI chip orders, and an AI-fueled tech rally had pushed US stocks to records.",
+   "why": "It showed how the AI spending boom had driven much of the stock market's gains in 2024 and 2025.",
+   "companies": [
+    "NVDA"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/10/29/nvidia-on-track-to-hit-historic-5-trillion-valuation-amid-ai-rally.html",
+     "published": "2025-10-29"
+    }
+   ]
+  },
+  {
+   "id": "2025-10-29-fed-cuts-and-ends-bond-shrinking",
+   "date": "2025-10-29",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed cuts to 3.75% to 4% and stops shrinking its bond holdings",
+   "summary": "The Fed cut its key rate by 0.25 percentage points to 3.75% to 4%. It also said it would stop shrinking its bond holdings on December 1. Letting bonds roll off had cut its holdings by about $2.3 trillion, to about $6.6 trillion. The shutdown had stopped most economic data, and Chair Jerome Powell said a December cut was far from certain.",
+   "why": "Ending the bond runoff stopped a slow drain of cash from the financial system.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+     "published": "2025-10-29"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/10/29/fed-rate-decision-october-2025.html",
+     "published": "2025-10-29"
+    }
+   ]
+  },
+  {
+   "id": "2025-10-10-china-tariff-threat-sell-off",
+   "date": "2025-10-10",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "Stocks have their worst day since April on a new China tariff threat",
+   "summary": "President Trump threatened a massive increase in tariffs on Chinese goods over China's new limits on exports of rare earth metals, and canceled a planned meeting with China's leader, Xi Jinping. The S&P 500 fell 2.71%, its biggest drop since April 10. The Nasdaq fell 3.56% and the Dow fell 879 points, or 1.9%.",
+   "why": "It showed the US-China trade fight could still shake markets after months of calm and record highs.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/10/09/stock-market-today-live-updates.html",
+     "published": "2025-10-10"
+    }
+   ]
+  },
+  {
+   "id": "2025-10-08-gold-tops-4000",
+   "date": "2025-10-08",
+   "topic": "Energy & commodities",
+   "level": "major",
+   "headline": "Gold tops $4,000 an ounce for the first time",
+   "summary": "Gold rose above $4,000 an ounce for the first time, with spot gold at $4,044.09. It was up about 54% for the year. Reasons cited included the US government shutdown, hopes for more Fed rate cuts, heavy buying by central banks, and record money flowing into gold funds, $17.3 billion in September alone.",
+   "why": "Gold's huge 2025 gain showed strong demand for safety, including record buying through gold funds.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/10/08/gold-zooms-past-4000-for-first-time-in-historic-flight-to-safety.html",
+     "published": "2025-10-08"
+    }
+   ]
+  },
+  {
+   "id": "2025-09-17-fed-cuts-to-4-percent",
+   "date": "2025-09-17",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Fed makes its first cut of 2025, to 4% to 4.25%",
+   "summary": "The Fed lowered its key rate by 0.25 percentage points to 4% to 4.25%, its first move since December 2024. It said job gains had slowed and the risk to jobs had risen, while inflation was still somewhat high. Unemployment had reached 4.3% in August. New Governor Stephen Miran voted no; he wanted a half-point cut.",
+   "why": "The Fed turned its focus to a cooling job market, restarting cuts that lower borrowing costs.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm",
+     "published": "2025-09-17"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/09/17/fed-rate-decision-september-2025.html",
+     "published": "2025-09-17"
+    }
+   ]
+  },
+  {
+   "id": "2025-09-09-jobs-revised-down-911000",
+   "date": "2025-09-09",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Job growth revised down by 911,000 for the year to March",
+   "summary": "The Bureau of Labor Statistics said its early review showed the US had about 911,000 fewer jobs in March 2025 than first counted, a cut of 0.6%. The review covers the 12 months from March 2024. It means hiring over that year was much weaker than the monthly reports had shown.",
+   "why": "It showed the job market had been weaker for longer than reported, a week before the Fed restarted rate cuts.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/prebmk_09092025.htm",
+     "published": "2025-09-09"
+    }
+   ]
+  },
+  {
+   "id": "2025-08-01-weak-jobs-and-bls-chief-fired",
+   "date": "2025-08-01",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Weak jobs report and big revisions; Trump fires the jobs data chief",
+   "summary": "Employers added 73,000 jobs in July, and job gains for May and June were cut by a combined 258,000. Unemployment was 4.2%. Hours later President Trump fired Erika McEntarfer, head of the Bureau of Labor Statistics, which publishes the report. The Dow fell more than 500 points and the Nasdaq more than 2%.",
+   "why": "It showed hiring was much weaker than thought and raised questions about trust in official economic numbers.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/empsit_08012025.htm",
+     "published": "2025-08-01"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/08/01/trump-erika-mcentarfer-jobs-report-fired.html",
+     "published": "2025-08-01"
+    }
+   ]
+  },
+  {
+   "id": "2025-07-18-genius-act-stablecoin-law",
+   "date": "2025-07-18",
+   "topic": "Crypto",
+   "level": "major",
+   "headline": "Trump signs the GENIUS Act, the first federal rules for stablecoins",
+   "summary": "President Trump signed the GENIUS Act, creating the first federal system of rules for stablecoins. A stablecoin is a digital token meant to always be worth one dollar. Issuers must hold safe assets, such as US dollars or short-term Treasuries, equal to the coins they issue, and publish what those reserves are every month.",
+   "why": "It gave digital tokens tied to the dollar their first clear federal rules, a step toward wider use of crypto.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "White House",
+     "url": "https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-president-donald-j-trump-signs-genius-act-into-law/",
+     "published": "2025-07-18"
+    }
+   ]
+  },
+  {
+   "id": "2025-07-09-nvidia-touches-4-trillion",
+   "date": "2025-07-09",
+   "topic": "Big companies",
+   "level": "notable",
+   "headline": "Nvidia becomes the first company to reach $4 trillion in value",
+   "summary": "Nvidia's stock market value passed $4 trillion during trading, the first company ever to reach that level. Its shares closed up 1.8%, leaving it worth about $3.97 trillion at the close. It had already passed Microsoft and Apple to be the most valuable company.",
+   "why": "It came less than six months after the DeepSeek scare erased a record $593 billion of Nvidia's value in one day.",
+   "companies": [
+    "NVDA"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/07/09/nvidia-4-trillion.html",
+     "published": "2025-07-09"
+    }
+   ]
+  },
+  {
+   "id": "2025-07-04-big-tax-and-spending-law",
+   "date": "2025-07-04",
+   "topic": "Policy & trade",
+   "level": "major",
+   "headline": "Trump signs the big tax and spending law",
+   "summary": "President Trump signed the One Big Beautiful Bill Act on July 4. It extends his 2017 tax cuts, adds new tax breaks such as on tips and overtime, and pays for part of the new spending with cuts to Medicaid. The Congressional Budget Office said it would add $3.4 trillion to the national debt over ten years.",
+   "why": "It set tax rules for most households and businesses and added a large amount to government borrowing.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/07/21/trumps-big-beautiful-bill-is-projected-to-add-3point4-trillion-to-the-debt-budget-office-says.html",
+     "published": "2025-07-21"
+    },
+    {
+     "outlet": "White House",
+     "url": "https://www.whitehouse.gov/releases/2025/07/president-trumps-one-big-beautiful-bill-is-now-the-law/",
+     "published": "2025-07-04"
+    }
+   ]
+  },
+  {
+   "id": "2025-06-27-sp-500-back-to-record",
+   "date": "2025-06-27",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "S&P 500 climbs back to a record high after the spring crash",
+   "summary": "The S&P 500 rose 0.52% to a record close of 6,173.07, topping the high it reached in February before the tariff sell-off. The Nasdaq also closed at a record, 20,273.46. At its April low the S&P 500 had been down nearly 18% for the year after the tariff shock.",
+   "why": "It showed the market had fully made back its spring losses from the tariff shock.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/06/26/stock-market-today-live-updates.html",
+     "published": "2025-06-27"
+    }
+   ]
+  },
+  {
+   "id": "2025-06-23-oil-falls-after-iran-reply",
+   "date": "2025-06-23",
+   "topic": "World",
+   "level": "notable",
+   "headline": "Oil falls 7% after Iran's limited reply to US strikes",
+   "summary": "The US bombed Iran's most important nuclear sites over the weekend. On June 23 Iran fired missiles at a US air base in Qatar, with no reported casualties, and did not target oil supplies. US crude oil fell about 7% that day. After President Trump announced a ceasefire between Israel and Iran, US crude fell another 6% on June 24 to $64.37 a barrel, back to where it was before the fighting.",
+   "why": "Oil gave back its war gains within days, easing fears of a jump in fuel prices.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/06/24/oil-prices-today-iran-israel-ceasefire.html",
+     "published": "2025-06-24"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/06/22/oil-prices-jump-after-us-strikes-on-iran-raise-fears-of-supply-disruption.html",
+     "published": "2025-06-22"
+    }
+   ]
+  },
+  {
+   "id": "2025-06-13-israel-strikes-iran-oil-jumps",
+   "date": "2025-06-13",
+   "topic": "World",
+   "level": "notable",
+   "headline": "Oil jumps 7% after Israel strikes Iran",
+   "summary": "Israel attacked nuclear and military targets in Iran. US crude oil rose 7.3% to $72.98 a barrel and Brent crude rose 7% to $74.23. The Dow fell 1.8%, the S&P 500 1.1% and the Nasdaq 1.3%.",
+   "why": "War in a major oil region can quickly raise fuel prices and shake stocks.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune (AP)",
+     "url": "https://fortune.com/2025/06/13/oil-prices-dow-stock-market/",
+     "published": "2025-06-13"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/06/13/oil-jumps-more-than-7percent-as-israel-strikes-iran-rattling-investors.html",
+     "published": "2025-06-12"
+    }
+   ]
+  },
+  {
+   "id": "2025-05-16-moodys-cuts-us-credit-rating",
+   "date": "2025-05-16",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Moody's takes away America's last top credit rating",
+   "summary": "Moody's lowered the US government's credit rating one step, from Aaa to Aa1, citing rising debt and the growing cost of paying interest on it. Moody's had been the last of the three big rating firms to keep the top grade; S&P cut it in 2011 and Fitch in 2023. The 10-year Treasury yield rose to 4.48% after hours.",
+   "why": "It put a spotlight on the size of US debt and the interest the government must pay to borrow.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/05/16/moodys-downgrades-united-states-credit-rating-on-increase-in-government-debt.html",
+     "published": "2025-05-16"
+    }
+   ]
+  },
+  {
+   "id": "2025-05-12-us-china-cut-tariffs-in-geneva",
+   "date": "2025-05-12",
+   "topic": "Policy & trade",
+   "level": "notable",
+   "headline": "US and China agree to cut their new tariffs for 90 days",
+   "summary": "After talks in Geneva, the US and China agreed to roll back most of the tariffs they had placed on each other since early April. For 90 days, each side suspended 24 percentage points of its 34% tariff, keeping 10%, and removed the further increases added later in April. China also agreed to drop other steps it had taken against the US.",
+   "why": "It eased the trade fight between the US and China, cutting the high tariffs each had added since April for 90 days.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "White House",
+     "url": "https://www.whitehouse.gov/briefings-statements/2025/05/joint-statement-on-u-s-china-economic-and-trade-meeting-in-geneva/",
+     "published": "2025-05-12"
+    }
+   ]
+  },
+  {
+   "id": "2025-04-09-tariff-pause-rally",
+   "date": "2025-04-09",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "Trump pauses most new tariffs for 90 days; S&P 500 jumps 9.5%",
+   "summary": "President Trump paused most of the higher tariffs for 90 days, keeping a 10% tariff on most countries, but said he would raise the tariff on Chinese goods to 125%. The S&P 500 jumped 9.5%, its best day since October 2008. The Nasdaq rose 12.2%, its best day since January 2001, and the Dow gained 7.8%.",
+   "why": "It ended the worst of the panic and began a fast recovery in stock prices.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/news/p-500-best-day-since-214659533.html",
+     "published": "2025-04-09"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2025/04/09/trump-tariffs-90-day-pause-china-trade-war-bessent-treasury-universal-stock-market-rebound/",
+     "published": "2025-04-09"
+    }
+   ]
+  },
+  {
+   "id": "2025-04-04-two-day-tariff-crash",
+   "date": "2025-04-04",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "Stocks crash for two days after the tariffs; Nasdaq enters a bear market",
+   "summary": "On April 3 the S&P 500 fell 4.84% and the Dow fell 1,679 points. On April 4, after China answered with a 34% tariff on all US goods, the S&P 500 fell 5.97% and the Dow fell 2,231 points. The S&P's drop was its biggest since March 2020. The Nasdaq ended more than 22% below its December record.",
+   "why": "In two days the market fell about 10%, showing how much trade policy could shake stock prices.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/04/03/stock-market-today-live-updates.html",
+     "published": "2025-04-04"
+    }
+   ]
+  },
+  {
+   "id": "2025-04-02-liberation-day-tariffs",
+   "date": "2025-04-02",
+   "topic": "Policy & trade",
+   "level": "major",
+   "headline": "Trump announces a 10% tariff on all countries and higher rates on many",
+   "summary": "President Trump declared a national emergency and set a 10% tariff on imports from all countries, starting April 5. Countries with the largest trade gaps with the US faced higher rates from April 9. Some goods were left out, including those already under separate tariffs such as steel, aluminum and cars, plus copper, medicines, chips, lumber and energy.",
+   "why": "It raised the cost of imports from nearly every country and set off the year's sharpest stock market fall.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "White House",
+     "url": "https://www.whitehouse.gov/fact-sheets/2025/04/fact-sheet-president-donald-j-trump-declares-national-emergency-to-increase-our-competitive-edge-protect-our-sovereignty-and-strengthen-our-national-and-economic-security/",
+     "published": "2025-04-02"
+    }
+   ]
+  },
+  {
+   "id": "2025-03-13-sp-500-falls-into-correction",
+   "date": "2025-03-13",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "S&P 500 falls 10% from its record as tariff worries grow",
+   "summary": "The S&P 500 fell 1.39% to 5,521.52, leaving it 10.1% below its record close. A drop of 10% is called a correction. The Nasdaq was more than 14% below its record. Stocks fell after new tariff threats, including a 200% tariff on European wine and spirits.",
+   "why": "It showed how quickly trade fights could erase stock market gains.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/03/12/stock-market-today-live-updates.html",
+     "published": "2025-03-13"
+    }
+   ]
+  },
+  {
+   "id": "2025-03-04-tariffs-on-canada-mexico-china",
+   "date": "2025-03-04",
+   "topic": "Policy & trade",
+   "level": "notable",
+   "headline": "25% tariffs on Canada and Mexico take effect as the trade war widens",
+   "summary": "The US put 25% tariffs on imports from Canada and Mexico, with 10% on Canadian energy, while Chinese goods faced an extra 20% tariff. Canada answered with 25% tariffs on US goods, and China added tariffs of 10% to 15% on US farm products. The S&P 500 had fallen nearly 2% the day before.",
+   "why": "It widened the 2025 trade war, and Canada and China answered with tariffs of their own.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2025/03/04/trump-tariffs-china-canada-mexico-global-stock-market-prices-fall/",
+     "published": "2025-03-04"
+    }
+   ]
+  },
+  {
+   "id": "2025-01-27-deepseek-nvidia-record-loss",
+   "date": "2025-01-27",
+   "topic": "Big companies",
+   "level": "major",
+   "headline": "Chinese AI app DeepSeek knocks Nvidia down 17% in a day",
+   "summary": "Chinese startup DeepSeek said it built a strong AI model in two months for under $6 million, far less than US rivals spend, and its free app passed ChatGPT in downloads on Apple's App Store. Nvidia shares fell about 17%, erasing about $593 billion in value, a record one-day loss. The Nasdaq sank more than 3%.",
+   "why": "It raised doubts about whether the huge spending on AI chips would keep paying off.",
+   "companies": [
+    "NVDA"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2025/01/27/nvidia-deepseek-rout-tech-stocks/",
+     "published": "2025-01-27"
+    },
+    {
+     "outlet": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/news/chinas-deepseek-sets-off-ai-071458375.html",
+     "published": "2025-01-27"
+    }
+   ]
+  },
+  {
+   "id": "2024-12-18-fed-cuts-and-stocks-drop",
+   "date": "2024-12-18",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Fed cuts to 4.25% to 4.5% but signals fewer cuts; Dow falls 1,100",
+   "summary": "The Fed cut its key rate by 0.25 percentage points to 4.25% to 4.5%, its third cut of 2024. Officials now saw only two cuts in 2025, down from four. The Dow fell 1,123 points, or 2.58%, its 10th straight loss, the longest losing run since 1974. The S&P 500 fell 2.95% and the 10-year Treasury yield rose above 4.5%.",
+   "why": "Fed officials' smaller plans for rate cuts in 2025 sent stocks down and Treasury yields up.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+     "published": "2024-12-18"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2024/12/17/stock-market-today-live-updates.html",
+     "published": "2024-12-18"
+    }
+   ]
+  },
+  {
+   "id": "2024-12-05-bitcoin-tops-100000",
+   "date": "2024-12-05",
+   "topic": "Crypto",
+   "level": "major",
+   "headline": "Bitcoin tops $100,000 for the first time",
+   "summary": "Bitcoin rose above $100,000 for the first time, more than 159% above its 2024 low of $38,505. The jump came after President-elect Trump picked Paul Atkins, seen as friendly to crypto, to lead the SEC. Demand from the new spot bitcoin funds approved in January had also helped push prices up.",
+   "why": "The election and the new funds turned crypto into a much bigger part of the wider market story.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/crypto/2024/12/05/bitcoin-price-100000-btc/",
+     "published": "2024-12-05"
+    }
+   ]
+  },
+  {
+   "id": "2024-11-07-fed-cuts-quarter-point",
+   "date": "2024-11-07",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed cuts its key rate again, to 4.5% to 4.75%",
+   "summary": "Two days after the election, the Fed lowered its key rate by 0.25 percentage points to a range of 4.5% to 4.75%. It was the second cut in a row, following the half-point cut in September. Lower Fed rates tend to bring down rates on savings accounts, credit cards and some loans.",
+   "why": "The Fed kept easing borrowing costs as inflation cooled and hiring slowed.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm",
+     "published": "2024-11-07"
+    }
+   ]
+  },
+  {
+   "id": "2024-11-06-stocks-surge-after-election",
+   "date": "2024-11-06",
+   "topic": "World",
+   "level": "major",
+   "headline": "Stocks jump to records after Trump wins the election",
+   "summary": "The day after Donald Trump won the presidential election, the Dow rose 1,508 points, or 3.57%, to a record 43,729.93. The S&P 500 gained 2.53% and the Nasdaq 2.95%, both to records. Small companies in the Russell 2000 jumped 5.84%. The 10-year Treasury yield rose to about 4.46% during the day and bitcoin hit a record above $76,000.",
+   "why": "Investors bet on lower taxes and lighter rules, but also faced the prospect of new tariffs and bigger deficits.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2024/11/05/stock-market-today-live-updates.html",
+     "published": "2024-11-06"
+    }
+   ]
+  },
+  {
+   "id": "2024-10-10-inflation-lowest-since-2021",
+   "date": "2024-10-10",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Inflation falls to 2.4%, the smallest rise since early 2021",
+   "summary": "Consumer prices rose 2.4% in the 12 months through September, the Bureau of Labor Statistics said. That was the smallest 12-month rise since February 2021. Prices without food and energy were up 3.3% from a year earlier.",
+   "why": "Inflation was now close to the Fed's 2% goal, which supported further rate cuts.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_10102024.htm",
+     "published": "2024-10-10"
+    }
+   ]
+  },
+  {
+   "id": "2024-09-18-fed-cuts-half-point",
+   "date": "2024-09-18",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Fed starts cutting rates with a half-point cut, to 4.75% to 5%",
+   "summary": "The Fed cut its key rate by 0.5 percentage points to a range of 4.75% to 5%. Rate hikes that began in March 2022 had pushed the rate to its highest level in more than 22 years. The vote was 11 to 1; Governor Michelle Bowman wanted a smaller 0.25 point cut.",
+   "why": "It began lowering borrowing costs for loans, cards and mortgages after the long fight against inflation.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+     "published": "2024-09-18"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2024/09/18/federal-reserve-cuts-interest-rates-what-that-means-for-your-wallet.html",
+     "published": "2024-09-18"
+    }
+   ]
+  },
+  {
+   "id": "2024-08-16-gold-tops-2500",
+   "date": "2024-08-16",
+   "topic": "Energy & commodities",
+   "level": "notable",
+   "headline": "Gold tops $2,500 an ounce for the first time",
+   "summary": "Gold rose above $2,500 an ounce for the first time, with spot gold at $2,508.82 late in the day. It was up more than 20% for the year. Reasons included hopes for Fed rate cuts, which help gold because it pays no interest, big purchases by central banks, and demand for safety amid wars in the Middle East and Ukraine.",
+   "why": "Gold's record run showed investors and central banks buying safety even while stocks were also rising.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2024/08/16/gold-prices-record-high-economic-outlook-recession-indicator-fed-rate-cuts/",
+     "published": "2024-08-16"
+    }
+   ]
+  },
+  {
+   "id": "2024-08-05-global-stock-sell-off",
+   "date": "2024-08-05",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "Global sell-off: Japan's worst day since 1987 and Dow drops 1,000",
+   "summary": "Japan's Nikkei 225 plunged 12.4%, its worst day since the 1987 crash. In New York the Dow fell 1,033.99 points, or 2.6%, and the S&P 500 fell 3%, its worst day in nearly two years. Causes included a weak US jobs report, a Bank of Japan rate rise that lifted the yen, and falls in big tech shares.",
+   "why": "It showed how fast markets around the world can fall together when fear of a slowing economy spreads.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune (AP)",
+     "url": "https://fortune.com/2024/08/05/stock-market-crash-nearly-everything-sinking-sp500-dow-nasdaq-japan-worst-1987/",
+     "published": "2024-08-05"
+    }
+   ]
+  },
+  {
+   "id": "2024-08-02-weak-july-jobs-report",
+   "date": "2024-08-02",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Hiring slows in July and unemployment rises to 4.3%",
+   "summary": "Employers added 114,000 jobs in July, the Bureau of Labor Statistics said. The unemployment rate rose to 4.3% from 4.1% in June. The weak report raised fears that high interest rates were slowing the economy too much, and it helped set off a global sell-off in stocks the next Monday.",
+   "why": "It shifted worry from inflation to jobs, about six weeks before the Fed's first rate cut of 2024.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/empsit_08022024.htm",
+     "published": "2024-08-02"
+    },
+    {
+     "outlet": "Fortune (AP)",
+     "url": "https://fortune.com/2024/08/05/stock-market-crash-nearly-everything-sinking-sp500-dow-nasdaq-japan-worst-1987/",
+     "published": "2024-08-05"
+    }
+   ]
+  },
+  {
+   "id": "2024-07-11-prices-fall-in-june",
+   "date": "2024-07-11",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Consumer prices dip in June as inflation cools to 3%",
+   "summary": "The Bureau of Labor Statistics said consumer prices fell 0.1% in June after no change in May. Prices were up 3.0% from a year earlier, down from 3.3% in May. Prices without food and energy were up 3.3% from a year earlier.",
+   "why": "A monthly drop in prices was a sign that inflation was cooling toward the Fed's 2% goal.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_07112024.htm",
+     "published": "2024-07-11"
+    }
+   ]
+  },
+  {
+   "id": "2024-06-18-nvidia-becomes-most-valuable-company",
+   "date": "2024-06-18",
+   "topic": "Big companies",
+   "level": "major",
+   "headline": "Nvidia passes Microsoft to become the world's most valuable company",
+   "summary": "Nvidia, which makes the chips used to build AI systems, became the most valuable public company in the world. Its market value topped $3.34 trillion, ahead of Microsoft at $3.32 trillion and Apple at $3.27 trillion. Its shares were up 174% so far in 2024, compared with 19% for the Nasdaq.",
+   "why": "It showed how excitement about AI had become a major force behind stock market gains.",
+   "companies": [
+    "NVDA",
+    "MSFT",
+    "AAPL"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/nvidia-topples-microsoft-worlds-most-valuable-company",
+     "published": "2024-06-18"
+    }
+   ]
+  },
+  {
+   "id": "2024-05-01-fed-slows-shrinking-its-bonds",
+   "date": "2024-05-01",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed holds rates and slows the shrinking of its bond holdings",
+   "summary": "The Fed kept its key rate at 5.25% to 5.5%. It also slowed how fast it lets its Treasury bonds roll off without replacing them, cutting the monthly limit from $60 billion to $25 billion starting in June. The limit for mortgage bonds stayed at $35 billion a month.",
+   "why": "Shrinking the Fed's bond pile pulls money out of the financial system, so slowing it eased some pressure on borrowing costs.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm",
+     "published": "2024-05-01"
+    }
+   ]
+  },
+  {
+   "id": "2024-02-09-sp-500-closes-above-5000",
+   "date": "2024-02-09",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "S&P 500 closes above 5,000 for the first time",
+   "summary": "The S&P 500 rose 0.6% to close at 5,026.61, its first close above 5,000. It was the index's 10th record in less than a month. Gains came from hopes that cooling inflation would let the Fed cut rates, solid company profits and big tech shares such as Nvidia, Microsoft and Amazon riding excitement about AI.",
+   "why": "The milestone showed how far stocks had climbed, led by a small group of big tech companies riding excitement about AI.",
+   "companies": [
+    "NVDA",
+    "MSFT",
+    "AMZN"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune (AP)",
+     "url": "https://fortune.com/2024/02/10/sp-500-stock-market-index-record-5000-finish/",
+     "published": "2024-02-10"
+    }
+   ]
+  },
+  {
+   "id": "2024-01-10-sec-approves-spot-bitcoin-etfs",
+   "date": "2024-01-10",
+   "topic": "Crypto",
+   "level": "major",
+   "headline": "SEC approves the first spot bitcoin funds for the stock market",
+   "summary": "The Securities and Exchange Commission approved the listing and trading of spot bitcoin exchange-traded products. These funds hold real bitcoin and trade on stock exchanges like a share. SEC Chair Gary Gensler said the agency was not approving or endorsing bitcoin itself, and he warned that bitcoin is mainly a risky, speculative asset.",
+   "why": "Everyday investors could now own bitcoin through a regular brokerage account, which opened crypto to far more money.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "SEC",
+     "url": "https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023",
+     "published": "2024-01-10"
+    }
+   ]
+  },
+  {
+   "id": "2023-12-29-stocks-end-2023-strong",
+   "date": "2023-12-29",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "S&P 500 ends 2023 up 24% after a late-year rally",
+   "summary": "The S&P 500 rose 24.2% in 2023 and the Nasdaq 43.4%, its best year since 2020. The Dow gained 13.7% and set new records. The S&P 500 rose nine weeks in a row to end the year, its longest streak since 2004. It closed just short of its January 2022 record.",
+   "why": "Slowing inflation, a Fed done with rate rises and excitement over AI turned the losses of 2022 into strong gains.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2023/12/28/stock-market-today-live-updates.html",
+     "published": "2023-12-29"
+    }
+   ]
+  },
+  {
+   "id": "2023-12-13-fed-signals-cuts-dow-record",
+   "date": "2023-12-13",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Fed holds rates and signals cuts in 2024; Dow hits a record",
+   "summary": "The Fed kept its key rate at 5.25% to 5.50% for a third meeting in a row. Its officials' projections showed at least three 0.25-point cuts in 2024. The Dow rose 1.4% to 37,090.24, its first close above 37,000 and a new record. The S&P 500 and Nasdaq also gained 1.4%.",
+   "why": "It was the clearest sign yet that rate rises were over, which lifted stocks and bonds into the year's end.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm",
+     "published": "2023-12-13"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2023/12/13/fed-interest-rate-decision-december-2023.html",
+     "published": "2023-12-13"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2023/12/13/dow-stocks-hit-record-fed-signals-interest-rate-cuts-in-2024/",
+     "published": "2023-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2023-11-14-cool-inflation-sparks-rally",
+   "date": "2023-11-14",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "Stocks jump as prices stay flat in October",
+   "summary": "Consumer prices did not rise at all from September to October, and were up 3.2% from a year earlier. The S&P 500 gained 1.9%, its best day since April. The Dow rose about 490 points and the Nasdaq 2.4%. The 10-year Treasury yield fell below 4.5%.",
+   "why": "It boosted hopes that the Fed was done raising rates and helped power the strong rally at the end of 2023.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2023/11/13/stock-market-today-live-updates.html",
+     "published": "2023-11-14"
+    }
+   ]
+  },
+  {
+   "id": "2023-10-19-ten-year-yield-hits-5-percent",
+   "date": "2023-10-19",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "10-year Treasury yield tops 5% for the first time since 2007",
+   "summary": "The yield on the 10-year Treasury note, the interest rate the government pays to borrow for ten years, rose above 5%. It was the first time since July 2007. This rate helps set what people pay on mortgages and other loans.",
+   "why": "Higher long-term rates raise costs for home buyers and companies and make safe bonds pay more, which can pull money away from stocks.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2023/10/19/us-treasurys-ahead-of-fed-chair-powell-speech.html",
+     "published": "2023-10-19"
+    }
+   ]
+  },
+  {
+   "id": "2023-10-09-oil-jumps-after-hamas-attack",
+   "date": "2023-10-09",
+   "topic": "Energy & commodities",
+   "level": "notable",
+   "headline": "Oil jumps over 4% after Hamas attacks Israel",
+   "summary": "After the Hamas attack on Israel on October 7, oil prices rose when trading opened. Brent crude settled 4.2% higher at $88.15 a barrel. US crude rose 4.3% to $86.38. It was the biggest one-day gain for both since April.",
+   "why": "War in the Middle East raised fears about oil supplies from the region, adding a new risk for prices.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2023/10/09/brent-wti-prices-jump-after-hamas-attack-on-israel.html",
+     "published": "2023-10-09"
+    }
+   ]
+  },
+  {
+   "id": "2023-08-01-fitch-downgrades-us",
+   "date": "2023-08-01",
+   "topic": "Economy",
+   "level": "major",
+   "headline": "Fitch cuts the US credit rating from AAA to AA+",
+   "summary": "Fitch, a credit rating company, lowered the US government's top AAA rating one step to AA+. It pointed to rising government debt, weaker governance, and repeated last-minute fights over the debt limit. The White House said the move 'defies reality'. S&P had made a similar cut in 2011.",
+   "why": "It was a warning about rising US debt and repeated political fights, from one of the main companies that rate government borrowing.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2023/08/01/fitch-downgrades-us-long-term-ratings-to-aa-from-aaa.html",
+     "published": "2023-08-01"
+    }
+   ]
+  },
+  {
+   "id": "2023-07-26-fed-final-hike-5-25-to-5-5",
+   "date": "2023-07-26",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Fed raises its key rate to 5.25% to 5.50%",
+   "summary": "The Fed raised its key rate by 0.25 percentage points, to 5.25% to 5.50%. It was the 11th increase since March 2022, when the rate was near zero. The Fed then held the rate at this level at its September, November and December meetings.",
+   "why": "This turned out to be the last rise of the cycle, so it set the high point for borrowing costs and savings rates.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm",
+     "published": "2023-07-26"
+    }
+   ]
+  },
+  {
+   "id": "2023-07-12-inflation-falls-to-3-percent",
+   "date": "2023-07-12",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Inflation falls to 3%, the lowest in over two years",
+   "summary": "Consumer prices rose 3.0% in the 12 months to June, the government said. It was the smallest rise since March 2021. Inflation had eased from a peak of 9.1%, the reading for June 2022.",
+   "why": "The big drop from the peak showed the Fed's rate rises were working, raising hopes the hikes were almost over.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_07122023.htm",
+     "published": "2023-07-12"
+    },
+    {
+     "outlet": "Fox Business",
+     "url": "https://www.foxbusiness.com/economy/cpi-inflation-june-2023",
+     "published": "2023-07-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-06-30-apple-first-3-trillion",
+   "date": "2023-06-30",
+   "topic": "Big companies",
+   "level": "notable",
+   "headline": "Apple becomes the first company worth $3 trillion",
+   "summary": "Apple shares rose 2.3%, making it the first company with a market value over $3 trillion. It had briefly passed that level in early 2022 but never held it at the close. The year's rally had added more than $983 billion to its value.",
+   "why": "The milestone showed how much of the market's value sat in a few giant tech companies.",
+   "companies": [
+    "AAPL"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2023/06/30/apple-history-3-trillion-market-value/",
+     "published": "2023-06-30"
+    }
+   ]
+  },
+  {
+   "id": "2023-06-14-fed-pauses-rate-rises",
+   "date": "2023-06-14",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed holds rates steady for the first time since early 2022",
+   "summary": "The Fed kept its key rate at 5% to 5.25%. It was the first meeting without an increase since it began raising rates in March 2022, after ten rises in a row.",
+   "why": "The pause showed the Fed was close to the end of its rate rises, though it raised once more in July.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm",
+     "published": "2023-06-14"
+    }
+   ]
+  },
+  {
+   "id": "2023-06-03-debt-limit-deal-signed",
+   "date": "2023-06-03",
+   "topic": "Policy & trade",
+   "level": "major",
+   "headline": "Debt limit deal signed two days before the money ran out",
+   "summary": "President Biden signed a bill that lifts the debt limit into 2025 and caps federal spending. The House passed it 314-117 and the Senate 63-36. Treasury had said the government would run out of money to pay its bills on June 5 without it.",
+   "why": "It removed the risk of the US missing payments on its debt, which could have shaken markets around the world.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2023/06/02/biden-says-debt-ceiling-bill-avoids-catastrophic-economic-default.html",
+     "published": "2023-06-03"
+    }
+   ]
+  },
+  {
+   "id": "2023-05-30-nvidia-touches-1-trillion",
+   "date": "2023-05-30",
+   "topic": "Big companies",
+   "level": "major",
+   "headline": "Nvidia's value hits $1 trillion on AI chip demand",
+   "summary": "Nvidia, which makes the chips used to build AI tools, reached a $1 trillion market value at the open, then closed just under it at about $990 billion. Days earlier it forecast about $11 billion in quarterly sales, about 50% more than analysts expected. Its shares had risen about 166% that year.",
+   "why": "It marked the start of the AI wave on Wall Street, where a few big tech and chip stocks drove much of the market's gains.",
+   "companies": [
+    "NVDA"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2023/05/30/nvidia-on-track-to-hit-1-trillion-market-cap-when-market-opens.html",
+     "published": "2023-05-30"
+    }
+   ]
+  },
+  {
+   "id": "2023-05-03-fed-raises-to-5-percent",
+   "date": "2023-05-03",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed lifts its key rate above 5%",
+   "summary": "The Fed raised its key rate by 0.25 percentage points, to 5% to 5.25%. It was the tenth increase since March 2022, when the rate was near zero.",
+   "why": "Each rise made borrowing costlier for families and companies and let savers earn more on cash.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm",
+     "published": "2023-05-03"
+    }
+   ]
+  },
+  {
+   "id": "2023-05-01-first-republic-seized-sold-to-jpmorgan",
+   "date": "2023-05-01",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "First Republic Bank fails and is sold to JPMorgan Chase",
+   "summary": "California regulators closed First Republic Bank. JPMorgan Chase took over all of its deposits and nearly all of its assets. The bank had about $229.1 billion in assets and $103.9 billion in deposits. The FDIC estimated the cost to its insurance fund at about $13 billion.",
+   "why": "It was the third US bank to fail that spring, after Silicon Valley Bank and Signature Bank, and the sale moved its customers to JPMorgan Chase.",
+   "companies": [
+    "FRC",
+    "JPM"
+   ],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "FDIC",
+     "url": "https://www.fdic.gov/news/press-releases/2023/pr23034.html",
+     "published": "2023-05-01"
+    }
+   ]
+  },
+  {
+   "id": "2023-03-22-fed-hikes-despite-bank-stress",
+   "date": "2023-03-22",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed raises rates again despite bank failures",
+   "summary": "The Fed raised its key rate by 0.25 percentage points, to 4.75% to 5%. It said the US banking system was sound and strong. It also said the recent bank trouble would likely make loans harder to get for families and businesses.",
+   "why": "The Fed kept fighting inflation even during the bank scare, while noting tighter lending could slow the economy.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm",
+     "published": "2023-03-22"
+    }
+   ]
+  },
+  {
+   "id": "2023-03-19-ubs-buys-credit-suisse",
+   "date": "2023-03-19",
+   "topic": "World",
+   "level": "notable",
+   "headline": "UBS buys troubled Credit Suisse in a rescue deal",
+   "summary": "Swiss bank UBS agreed to buy rival Credit Suisse for 3 billion Swiss francs, about $3.2 billion, in a deal arranged by Swiss officials. The Swiss central bank offered loans of up to 100 billion francs. The Swiss government agreed to cover up to 9 billion francs of some losses.",
+   "why": "The rescue of a large global bank showed the banking scare had spread beyond the US.",
+   "companies": [
+    "UBS"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2023/03/19/ubs-agrees-to-buy-credit-suisse-as-regulators-look-to-shore-up-global-banking-system.html",
+     "published": "2023-03-19"
+    }
+   ]
+  },
+  {
+   "id": "2023-03-12-regulators-protect-all-deposits",
+   "date": "2023-03-12",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Regulators protect all deposits and the Fed opens an emergency loan program",
+   "summary": "Officials said all depositors at Silicon Valley Bank and the newly closed Signature Bank would get all their money back, even above the usual $250,000 insurance limit. The Fed also opened a new program lending to banks for up to one year. Banks could pledge government bonds valued at full face value.",
+   "why": "The steps calmed fears of a wider run on banks, so banks would not have to sell bonds at a loss to pay depositors.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312a.htm",
+     "published": "2023-03-12"
+    }
+   ]
+  },
+  {
+   "id": "2023-03-10-silicon-valley-bank-fails",
+   "date": "2023-03-10",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "Silicon Valley Bank fails in the biggest bank collapse since 2008",
+   "summary": "California regulators closed Silicon Valley Bank and handed it to the FDIC, the agency that insures bank deposits. The bank had about $209 billion in assets and $175.4 billion in deposits. Its customers, mostly tech firms, pulled money in a rush. It was the largest US bank failure since 2008. Bank stocks fell sharply that week.",
+   "why": "It showed that rising rates had hurt some banks, and it set off fear about whether money in other banks was safe.",
+   "companies": [
+    "SIVB"
+   ],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "FDIC",
+     "url": "https://www.fdic.gov/news/press-releases/2023/pr23016.html",
+     "published": "2023-03-10"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2023/03/10/silicon-valley-bank-seized-regulators-bank-failure/",
+     "published": "2023-03-10"
+    }
+   ]
+  },
+  {
+   "id": "2023-02-01-fed-quarter-point-hike",
+   "date": "2023-02-01",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed slows to a 0.25-point rate rise",
+   "summary": "The Fed raised its key rate by 0.25 percentage points, a smaller step than in 2022. The new range was 4.50% to 4.75%. It was the eighth increase since March 2022.",
+   "why": "Smaller steps signaled the Fed was nearing the end of its rate rises, though it was not done yet.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm",
+     "published": "2023-02-01"
+    }
+   ]
+  },
+  {
+   "id": "2023-01-23-microsoft-invests-in-openai",
+   "date": "2023-01-23",
+   "topic": "Big companies",
+   "level": "notable",
+   "headline": "Microsoft makes a new multibillion-dollar bet on OpenAI",
+   "summary": "Microsoft announced a new multiyear, multibillion-dollar investment in OpenAI, the maker of ChatGPT. It did not give an amount; earlier reports said talks were for up to $10 billion. Microsoft had first invested $1 billion in 2019.",
+   "why": "The deal made AI a central race among the biggest tech companies, a theme that drove stock gains in 2023.",
+   "companies": [
+    "MSFT"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2023/01/23/microsoft-announces-multibillion-dollar-investment-in-chatgpt-maker-openai.html",
+     "published": "2023-01-23"
+    }
+   ]
+  },
+  {
+   "id": "2023-01-19-us-hits-debt-limit",
+   "date": "2023-01-19",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "US hits its debt limit and Treasury starts special steps",
+   "summary": "The government reached its $31.381 trillion borrowing limit. Treasury Secretary Janet Yellen said Treasury had begun 'extraordinary measures', accounting moves that let the government keep paying its bills for a while. Treasury set these steps to run through June 5, though Yellen said how long they would last was very uncertain.",
+   "why": "It started a months-long fight in Congress that raised the risk of the US missing payments on its debt.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "US Treasury",
+     "url": "https://home.treasury.gov/news/press-releases/jy1196",
+     "published": "2023-01-19"
+    }
+   ]
+  },
+  {
+   "id": "2022-12-30-stocks-worst-year-since-2008",
+   "date": "2022-12-30",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "Stocks end 2022 with their worst year since 2008",
+   "summary": "The S&P 500 finished 2022 down about 19.4%. The tech-heavy Nasdaq lost about 33.1% and the Dow fell about 8.8%. All three had their worst year since 2008, ending a three-year winning streak. High inflation and the Fed's fast rate rises hit growth and tech stocks hardest.",
+   "why": "The year showed how rising rates can pull down stock prices, especially for companies valued on profits expected far in the future.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2022/12/29/stock-market-futures-open-to-close-news.html",
+     "published": "2022-12-30"
+    }
+   ]
+  },
+  {
+   "id": "2022-12-14-fed-slows-to-half-point",
+   "date": "2022-12-14",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed slows to a 0.5-point rate rise",
+   "summary": "The Fed raised its key rate by 0.5 percentage points, a smaller step than its four 0.75-point rises before. The new range was 4.25% to 4.50%. That was up from near zero in March, after seven increases in 2022.",
+   "why": "The smaller step showed the Fed was slowing its pace, though rates kept rising into 2023.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+     "published": "2022-12-14"
+    }
+   ]
+  },
+  {
+   "id": "2022-12-05-chatgpt-tops-one-million-users",
+   "date": "2022-12-05",
+   "topic": "Big companies",
+   "level": "notable",
+   "headline": "OpenAI's ChatGPT passes 1 million users in five days",
+   "summary": "OpenAI released ChatGPT, a chatbot that answers questions, writes essays and writes computer code, in late November. Five days after launch, OpenAI's chief Sam Altman said it had crossed 1 million users. Microsoft was among OpenAI's backers.",
+   "why": "ChatGPT set off the AI boom that drove huge spending by tech giants and big gains in chip stocks in the years that followed.",
+   "companies": [
+    "MSFT"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2022/12/13/chatgpt-is-a-new-ai-chatbot-that-can-answer-questions-and-write-essays.html",
+     "published": "2022-12-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-11-11-ftx-files-for-bankruptcy",
+   "date": "2022-11-11",
+   "topic": "Crypto",
+   "level": "major",
+   "headline": "Crypto exchange FTX files for bankruptcy",
+   "summary": "FTX, one of the biggest crypto exchanges, filed for bankruptcy along with more than 130 related companies. Founder Sam Bankman-Fried stepped down as CEO. Customers had asked to pull out $6 billion in three days. FTX had been valued at $32 billion at the start of the week.",
+   "why": "The collapse wiped out customer money and investor stakes and led to tougher scrutiny of crypto firms.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2022/11/11/ftx-chapter-11-bankruptcy-sam-bankman-fried-resigns/",
+     "published": "2022-11-11"
+    }
+   ]
+  },
+  {
+   "id": "2022-11-10-cooler-inflation-sparks-rally",
+   "date": "2022-11-10",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "Stocks soar on cooler inflation; best day in over two years",
+   "summary": "Inflation for October came in at 7.7% from a year earlier, the smallest rise since January. Economists had expected 8%. Inflation had now slowed for four months in a row from its June peak of 9.1%. The S&P 500 jumped 5.5%, its best day since April 2020. The Nasdaq rose 7.4% and the Dow gained about 1,201 points.",
+   "why": "It was the first strong sign that inflation had passed its peak, giving hope that rate rises could slow.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2022/11/10/stock-market-best-day-in-two-years-sp-dow-jones-nasdaq/",
+     "published": "2022-11-10"
+    },
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_11102022.htm",
+     "published": "2022-11-10"
+    }
+   ]
+  },
+  {
+   "id": "2022-11-09-bitcoin-two-year-low-ftx",
+   "date": "2022-11-09",
+   "topic": "Crypto",
+   "level": "notable",
+   "headline": "Bitcoin hits a two-year low as Binance walks away from FTX",
+   "summary": "Bitcoin fell about 12% to just under $16,000, its lowest level since November 2020. The drop came after rival exchange Binance backed out of a plan to buy the struggling FTX exchange. Bitcoin's record high, set a year earlier, was about $69,000.",
+   "why": "It showed how fast trouble at one crypto firm could spread to prices across the whole crypto market.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2022/11/09/cryptocurrencies-pressured-as-investors-digest-ftx-fallout-solana-loses-another-20percent.html",
+     "published": "2022-11-09"
+    }
+   ]
+  },
+  {
+   "id": "2022-11-02-fed-fourth-big-hike",
+   "date": "2022-11-02",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed makes a fourth 0.75-point rate rise in a row",
+   "summary": "The Fed raised its key rate by 0.75 percentage points for the fourth meeting in a row. The new range was 3.75% to 4%. It was the last rise of that size in this cycle; the next step in December was smaller.",
+   "why": "The key rate had risen 3.75 percentage points in under eight months, making loans far costlier than at the start of the year.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm",
+     "published": "2022-11-02"
+    }
+   ]
+  },
+  {
+   "id": "2022-09-21-fed-third-big-hike",
+   "date": "2022-09-21",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed makes a third 0.75-point rate rise in a row",
+   "summary": "The Fed raised its key rate by 0.75 percentage points again. The new range was 3% to 3.25%. This was the third rise of that size in a row, after June and July.",
+   "why": "Rates above 3% made mortgages and other loans much more costly than at the start of the year.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm",
+     "published": "2022-09-21"
+    }
+   ]
+  },
+  {
+   "id": "2022-08-26-powell-jackson-hole-selloff",
+   "date": "2022-08-26",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "Dow drops over 1,000 points after Powell warns rates will stay high",
+   "summary": "Fed Chair Jerome Powell said beating inflation would likely require keeping rates high for some time. Stocks fell hard. The Dow lost about 1,008 points, or 3%. The S&P 500 fell 3.4% and the Nasdaq fell 3.9%. Only five S&P 500 stocks rose that day.",
+   "why": "The speech dimmed hopes that the Fed would soon ease up on rate rises, and it capped a second straight losing week for stocks.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2022/08/25/stock-market-futures-open-to-close-news.html",
+     "published": "2022-08-26"
+    }
+   ]
+  },
+  {
+   "id": "2022-08-16-inflation-reduction-act-signed",
+   "date": "2022-08-16",
+   "topic": "Policy & trade",
+   "level": "major",
+   "headline": "Inflation Reduction Act becomes law",
+   "summary": "President Biden signed the Inflation Reduction Act. It includes about $375 billion over ten years for climate and clean energy, the largest such federal spending ever. It lets Medicare negotiate some drug prices starting in 2026 and caps yearly drug costs for seniors at $2,000 from 2025. New taxes on big companies help pay for it.",
+   "why": "Its clean energy tax breaks shaped spending plans for power, car and battery companies for years.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2022/08/16/joe-biden-signs-inflation-reduction-act-into-law-build-back-better/",
+     "published": "2022-08-16"
+    }
+   ]
+  },
+  {
+   "id": "2022-08-09-chips-act-signed",
+   "date": "2022-08-09",
+   "topic": "Policy & trade",
+   "level": "major",
+   "headline": "CHIPS Act signed to boost US computer chip making",
+   "summary": "President Biden signed the Chips and Science Act. It set aside more than $52 billion for companies that make computer chips in the US, plus tax credits for new chip plants. The White House said companies had announced more than $44 billion in new chip projects, including $40 billion from Micron.",
+   "why": "The law put large public money behind US chip factories, a key part of the competition with China over technology.",
+   "companies": [
+    "MU"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2022/08/09/biden-to-sign-chips-act-china-competition-bill.html",
+     "published": "2022-08-09"
+    }
+   ]
+  },
+  {
+   "id": "2022-07-28-gdp-falls-second-quarter",
+   "date": "2022-07-28",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Economy shrinks for a second quarter in a row",
+   "summary": "The US economy shrank at a 0.9% yearly rate in the April to June quarter, the first government estimate showed. It had shrunk 1.6% in the first quarter. Two shrinking quarters in a row is a common rough sign of a recession.",
+   "why": "The drop raised fears that fast rate rises would tip the country into a recession.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Economic Analysis",
+     "url": "https://www.bea.gov/news/2022/gross-domestic-product-second-quarter-2022-advance-estimate",
+     "published": "2022-07-28"
+    }
+   ]
+  },
+  {
+   "id": "2022-07-27-fed-second-big-hike",
+   "date": "2022-07-27",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed raises rates by another 0.75 point",
+   "summary": "The Fed raised its key rate by 0.75 percentage points for the second meeting in a row. The new range was 2.25% to 2.50%. That was up from near zero at the start of the year.",
+   "why": "Two big rises in a row showed the Fed would keep pushing rates up until inflation came down.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm",
+     "published": "2022-07-27"
+    }
+   ]
+  },
+  {
+   "id": "2022-07-13-inflation-peaks-at-9-1-percent",
+   "date": "2022-07-13",
+   "topic": "Economy",
+   "level": "major",
+   "headline": "Inflation hits 9.1%, the highest since 1981",
+   "summary": "Consumer prices rose 9.1% in the 12 months to June, the government said. It was the biggest rise since November 1981. Energy prices were up 41.6% from a year earlier, and gasoline was up 59.9%, its biggest jump since March 1980.",
+   "why": "Prices rising this fast cut into household budgets and kept the Fed raising rates in big steps through the rest of 2022.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_07132022.htm",
+     "published": "2022-07-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-06-15-fed-three-quarter-point-hike",
+   "date": "2022-06-15",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Fed makes its first 0.75-point rate rise of this cycle",
+   "summary": "The Fed raised its key rate by 0.75 percentage points, to 1.50% to 1.75%. It was the biggest single step of the year so far. The Fed made three more 0.75-point increases later in 2022, in July, September and November.",
+   "why": "Bigger steps meant loan, mortgage and credit card rates rose much faster than people were used to.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm",
+     "published": "2022-06-15"
+    }
+   ]
+  },
+  {
+   "id": "2022-06-13-sp500-enters-bear-market",
+   "date": "2022-06-13",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "S&P 500 falls into a bear market",
+   "summary": "The S&P 500 dropped 3.9% to 3,749.63, more than 20% below its January record. A fall of 20% or more is called a bear market. The Nasdaq fell 4.7%. A report showing prices up 8.6% from a year earlier and fears of a bigger Fed rate rise drove the selling. Gas topped $5 a gallon.",
+   "why": "It confirmed that 2022 was a true bear market, as fast-rising prices and rates hit both stocks and bonds.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2022/06/12/stock-market-news-open-to-close.html",
+     "published": "2022-06-13"
+    }
+   ]
+  },
+  {
+   "id": "2022-05-04-fed-half-point-hike-shrink-holdings",
+   "date": "2022-05-04",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed raises rates by half a point and plans to shrink its bond pile",
+   "summary": "The Fed raised its key rate by 0.5 percentage points, to 0.75% to 1%. It also said it would start shrinking its large holdings of Treasury bonds and mortgage bonds on June 1. Doing this lets bonds roll off its books instead of buying new ones.",
+   "why": "Shrinking its bond holdings takes money out of the financial system, adding to the pressure from higher rates.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm",
+     "published": "2022-05-04"
+    }
+   ]
+  },
+  {
+   "id": "2022-03-16-fed-first-hike-since-2018",
+   "date": "2022-03-16",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Fed raises its key rate for the first time in this cycle",
+   "summary": "The Federal Reserve raised its key rate by 0.25 percentage points, to a range of 0.25% to 0.50%. It was the first increase in this cycle, up from a range of 0% to 0.25%. One official, James Bullard, wanted a bigger 0.5-point rise. The statement said Russia's invasion of Ukraine was causing great human and economic hardship.",
+   "why": "It began the fastest run of rate increases in decades, which raised borrowing costs and weighed on stock and bond prices all year.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+     "published": "2022-03-16"
+    }
+   ]
+  },
+  {
+   "id": "2022-03-08-us-bans-russian-oil-gas-record",
+   "date": "2022-03-08",
+   "topic": "Energy & commodities",
+   "level": "major",
+   "headline": "US bans Russian oil as gas prices hit a record",
+   "summary": "President Biden banned imports of Russian oil and other fossil fuels. US crude closed at $123.70 a barrel, up 3.6% for the day. The national average for regular gas reached $4.173 a gallon, according to AAA. That beat the old record of $4.114 from July 2008, not adjusted for inflation.",
+   "why": "Record pump prices hit every household and fed the high inflation that led the Fed to raise rates fast.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2022/03/08/americans-are-paying-the-most-at-the-pump-on-record-amid-a-surge-in-energy-prices.html",
+     "published": "2022-03-08"
+    }
+   ]
+  },
+  {
+   "id": "2022-02-24-russia-invades-ukraine",
+   "date": "2022-02-24",
+   "topic": "World",
+   "level": "major",
+   "headline": "Russia invades Ukraine and oil tops $100 for the first time since 2014",
+   "summary": "Russia attacked Ukraine. Brent crude, the world oil benchmark, hit $105.79 a barrel during the day, its highest since 2014, then settled at $99.08. US stocks fell early but turned around. The S&P 500 closed up about 1.5% and the Nasdaq rose 3.4%.",
+   "why": "The war pushed up prices for oil, gas and food around the world, adding to an inflation problem that was already the biggest worry for markets.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2022/02/24/oil-prices-jump-as-russia-launches-attack-on-ukraine.html",
+     "published": "2022-02-24"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/news/stock-market-news-live-updates-february-24-2022-232946494.html",
+     "published": "2022-02-24"
+    }
+   ]
+  },
+  {
+   "id": "2021-12-31-sp-500-ends-2021-up-27-percent",
+   "date": "2021-12-31",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "S&P 500 ends 2021 up nearly 27% with 70 record closes",
+   "summary": "The S&P 500 finished 2021 up 26.89%, its third straight yearly gain. It closed at a record 70 times during the year, the second most ever after 1995. The Dow rose 18.73% and the Nasdaq rose 21.39%.",
+   "why": "Capped a strong run from the 2020 crash low, as the Fed was getting ready to end its emergency help.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/12/30/stock-market-futures-open-to-close-news.html",
+     "published": "2021-12-31"
+    }
+   ]
+  },
+  {
+   "id": "2021-12-16-debt-limit-raised-2-5-trillion",
+   "date": "2021-12-16",
+   "topic": "Policy & trade",
+   "level": "notable",
+   "headline": "Biden signs a $2.5 trillion rise in the debt limit",
+   "summary": "President Biden signed a law raising the federal debt limit by $2.5 trillion. The debt limit is the cap on how much the government can borrow. He signed it a day after the date the Treasury had said it would run out of ways to keep paying its bills.",
+   "why": "Avoided a first-ever U.S. default on its debt, removing a risk hanging over bond and stock markets.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/12/16/biden-signs-debt-ceiling-increase-preventing-first-ever-us-default.html",
+     "published": "2021-12-16"
+    }
+   ]
+  },
+  {
+   "id": "2021-12-15-fed-doubles-pace-of-taper",
+   "date": "2021-12-15",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Fed doubles the speed of cutting its bond buying as inflation climbs",
+   "summary": "The Federal Reserve said it would cut its bond buying twice as fast. It will buy $20 billion less in Treasury bonds and $10 billion less in mortgage bonds each month. It said inflation had been above 2% for some time. Its key rate stayed at 0% to 0.25%.",
+   "why": "Moved up the end of the Fed's bond buying and opened the door to rate increases, a turning point after two years of easy money.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm",
+     "published": "2021-12-15"
+    }
+   ]
+  },
+  {
+   "id": "2021-12-10-inflation-hits-6-8-percent",
+   "date": "2021-12-10",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Prices rise 6.8% from a year earlier, the most since 1982",
+   "summary": "The Labor Department said consumer prices rose 6.8% in the 12 months to November. It was the biggest yearly increase since June 1982, almost 40 years earlier.",
+   "why": "Showed inflation was still speeding up, days before the Fed decided to wind down its bond buying faster.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "BLS",
+     "url": "https://www.bls.gov/news.release/archives/cpi_12102021.htm",
+     "published": "2021-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2021-11-30-powell-retires-transitory",
+   "date": "2021-11-30",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Powell drops the word \"transitory\" for inflation",
+   "summary": "Fed Chair Jerome Powell told senators it was time to stop calling inflation \"transitory,\" meaning short-lived. He said the Fed might finish cutting its bond buying a few months sooner than planned, which would let it raise rates sooner. Stocks fell and bond rates rose after his remarks.",
+   "why": "Signaled the Fed now saw high prices as a lasting problem, which set up faster action against inflation.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/11/30/powell-says-fed-will-discuss-speeding-up-bond-buying-taper-at-december-meeting.html",
+     "published": "2021-11-30"
+    }
+   ]
+  },
+  {
+   "id": "2021-11-26-omicron-fears-dow-worst-day-of-year",
+   "date": "2021-11-26",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "New omicron variant sends the Dow to its worst day of 2021",
+   "summary": "The World Health Organization named a new COVID variant, omicron, first found in South Africa. The Dow fell 905 points, or 2.5%, its worst day of the year. The S&P 500 fell 2.3%. U.S. oil prices dropped 12%, to below $70 a barrel.",
+   "why": "Showed how quickly fears of new virus waves could still shake markets almost two years into the pandemic.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/11/26/stock-futures-open-to-close-market-news.html",
+     "published": "2021-11-26"
+    }
+   ]
+  },
+  {
+   "id": "2021-11-22-biden-renominates-powell",
+   "date": "2021-11-22",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Biden picks Jerome Powell for a second term as Fed chair",
+   "summary": "President Biden chose Jerome Powell to lead the Federal Reserve for a second term. He named Lael Brainard as vice chair. Biden praised Powell's leadership during the COVID crisis. The picks still needed approval from the Senate.",
+   "why": "Removed doubt about who would run the Fed as it faced the fastest rise in prices in decades.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/11/22/biden-picks-jerome-powell-to-lead-the-fed-for-a-second-term-as-the-us-battles-covid-and-inflation.html",
+     "published": "2021-11-22"
+    }
+   ]
+  },
+  {
+   "id": "2021-11-15-infrastructure-law-signed",
+   "date": "2021-11-15",
+   "topic": "Policy & trade",
+   "level": "major",
+   "headline": "Biden signs the $1 trillion infrastructure law",
+   "summary": "President Biden signed a bipartisan infrastructure law worth more than $1 trillion. It includes $550 billion in new spending. That covers $110 billion for roads and bridges, $66 billion for rail, $65 billion for broadband internet and $55 billion for water systems.",
+   "why": "Set aside years of federal money for roads, rail, internet and water projects.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/11/15/biden-signing-1-trillion-bipartisan-infrastructure-bill-into-law.html",
+     "published": "2021-11-15"
+    }
+   ]
+  },
+  {
+   "id": "2021-11-10-inflation-hits-6-2-percent",
+   "date": "2021-11-10",
+   "topic": "Economy",
+   "level": "major",
+   "headline": "Prices rise 6.2% from a year earlier, the most since 1990",
+   "summary": "The Labor Department said consumer prices rose 6.2% in the 12 months to October. It was the biggest increase since November 1990. Energy prices were up 30% and food prices up 5.3%. Prices without food and energy rose 4.6%, the most since 1991.",
+   "why": "Made rising prices the top worry for households and the Fed, and it raised pressure on the Fed to pull back its help sooner.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "BLS",
+     "url": "https://www.bls.gov/news.release/archives/cpi_11102021.htm",
+     "published": "2021-11-10"
+    }
+   ]
+  },
+  {
+   "id": "2021-11-03-fed-starts-slowing-bond-buying",
+   "date": "2021-11-03",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Fed starts slowing its pandemic bond buying",
+   "summary": "The Federal Reserve said it would start cutting its monthly bond buying, often called tapering. It will buy $10 billion less in Treasury bonds and $5 billion less in mortgage bonds each month. Its key rate stayed at 0% to 0.25%. The Fed had been adding money to the financial system this way since March 2020.",
+   "why": "Began the end of the Fed's emergency support, the first step toward the rate increases of 2022.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm",
+     "published": "2021-11-03"
+    }
+   ]
+  },
+  {
+   "id": "2021-10-19-first-bitcoin-futures-etf",
+   "date": "2021-10-19",
+   "topic": "Crypto",
+   "level": "notable",
+   "headline": "First U.S. bitcoin-linked fund starts trading",
+   "summary": "The ProShares Bitcoin Strategy ETF, ticker BITO, began trading on the New York Stock Exchange. It rose 4.8% on its first day and traded about $984 million worth of shares. The fund holds bitcoin futures, which are contracts on the future price, not bitcoin itself. Bitcoin rose above $64,000 that day.",
+   "why": "Let people buy a U.S. bitcoin-linked fund in a normal brokerage account for the first time.",
+   "companies": [
+    "BITO"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/10/19/first-bitcoin-futures-etf-rises-2percent-in-trading-debut.html",
+     "published": "2021-10-19"
+    }
+   ]
+  },
+  {
+   "id": "2021-05-12-inflation-hits-4-2-percent",
+   "date": "2021-05-12",
+   "topic": "Economy",
+   "level": "major",
+   "headline": "Prices rise 4.2% from a year earlier, the most since 2008",
+   "summary": "The Labor Department said consumer prices rose 4.2% in the 12 months to April. It was the biggest jump since September 2008. Used car and truck prices rose 10% in one month, the most since that data began in 1953. Prices without food and energy rose 0.9% in the month, the most since 1982.",
+   "why": "Marked the start of the biggest rise in prices in decades, which later led the Fed to stop its help for the economy and raise rates.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "BLS",
+     "url": "https://www.bls.gov/news.release/archives/cpi_05122021.htm",
+     "published": "2021-05-12"
+    }
+   ]
+  },
+  {
+   "id": "2021-04-14-coinbase-lists-on-nasdaq",
+   "date": "2021-04-14",
+   "topic": "Crypto",
+   "level": "notable",
+   "headline": "Crypto exchange Coinbase starts trading on the Nasdaq",
+   "summary": "Coinbase, a crypto trading platform, began trading on the Nasdaq under the ticker COIN. Shares opened at $381 and closed at $328.28. That valued the company at about $85.8 billion when counting all shares and stock awards.",
+   "why": "Gave regular stock investors a way to bet on the crypto boom, and it marked crypto's growing place in mainstream markets.",
+   "companies": [
+    "COIN"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/04/14/coinbase-to-debut-on-nasdaq-in-direct-listing.html",
+     "published": "2021-04-14"
+    }
+   ]
+  },
+  {
+   "id": "2021-03-18-10-year-yield-tops-1-7-percent",
+   "date": "2021-03-18",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "10-year Treasury yield tops 1.7%, its highest in over a year",
+   "summary": "The interest rate on the 10-year Treasury bond rose to 1.72% and briefly passed 1.75%. That was its highest level since January 2020. The jump came a day after the Fed said it did not plan to raise its key rate through 2023 and would keep buying at least $120 billion in bonds a month.",
+   "why": "Higher bond rates push up mortgage and other loan costs, and this was the first big rise in rates since the pandemic began.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/03/18/us-bonds-10-year-treasury-yields-tops-1point7percent-despite-fed-reassurance-.html",
+     "published": "2021-03-18"
+    }
+   ]
+  },
+  {
+   "id": "2021-03-11-american-rescue-plan-signed",
+   "date": "2021-03-11",
+   "topic": "Policy & trade",
+   "level": "major",
+   "headline": "Biden signs the $1.9 trillion American Rescue Plan",
+   "summary": "President Biden signed a $1.9 trillion COVID relief law. It sent payments of up to $1,400 to most Americans and kept a $300-a-week boost to jobless benefits through September 6. It also expanded the child tax credit for a year and gave $350 billion to state, local and tribal governments.",
+   "why": "Added a third round of checks on top of earlier aid, putting more cash into households during 2021.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/03/11/biden-1point9-trillion-covid-relief-package-thursday-afternoon.html",
+     "published": "2021-03-11"
+    }
+   ]
+  },
+  {
+   "id": "2021-01-28-robinhood-limits-gamestop-buying",
+   "date": "2021-01-28",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "Robinhood blocks new buying of GameStop and AMC, and GameStop falls 44%",
+   "summary": "The trading app Robinhood limited trading in 13 stocks, including GameStop and AMC. Customers could sell but not buy new shares. GameStop closed down 44% that day. Robinhood's CEO said it acted to protect the firm and its customers. The move angered many of its users.",
+   "why": "Showed that a broker can stop customers from buying a stock during wild trading, a rule many new investors did not know about.",
+   "companies": [
+    "GME",
+    "AMC"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/01/28/robinhood-ceo-says-it-limited-buying-in-gamestop-to-protect-the-firm-and-protect-our-customers.html",
+     "published": "2021-01-28"
+    }
+   ]
+  },
+  {
+   "id": "2021-01-27-gamestop-meme-stock-frenzy",
+   "date": "2021-01-27",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "Reddit traders send GameStop and AMC soaring in a meme stock frenzy",
+   "summary": "Small investors on the Reddit forum WallStreetBets kept buying GameStop shares and options. GameStop rose more than 130% on January 27, and about 1,500% in two weeks. AMC rose about 300%. Hedge funds that had bet on the price falling had to buy shares back to limit losses, which pushed prices up more. Melvin Capital closed its bet after a huge loss.",
+   "why": "Showed that crowds of small investors using phone apps could move prices and hurt big funds, and it led to wider debate over trading rules.",
+   "companies": [
+    "GME",
+    "AMC"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/01/27/gamestop-mania-explained-how-the-reddit-retail-trading-crowd-ran-over-wall-street-pros.html",
+     "published": "2021-01-27"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2021/01/27/gamestop-and-amc-are-dropping-in-overnight-trading-after-explosive-rally.html",
+     "published": "2021-01-27"
+    }
+   ]
+  },
+  {
+   "id": "2020-12-27-900-billion-relief-signed",
+   "date": "2020-12-27",
+   "topic": "Policy & trade",
+   "level": "notable",
+   "headline": "Trump signs a $900 billion relief bill with $600 checks",
+   "summary": "After holding it up for nearly a week, President Trump signed a $900 billion coronavirus relief bill. It sends up to $600 to each eligible adult and $600 per child. A family of four could get up to $2,400. Payments shrink for people with higher incomes.",
+   "why": "Put more cash in household bank accounts as 2021 began.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2020/12/27/trump-signs-covid-relief-bill-600-stimulus-checks-go-out-this-week-.html",
+     "published": "2020-12-27"
+    }
+   ]
+  },
+  {
+   "id": "2020-11-09-pfizer-vaccine-news-stocks-surge",
+   "date": "2020-11-09",
+   "topic": "World",
+   "level": "major",
+   "headline": "Pfizer says its vaccine works, and stocks jump",
+   "summary": "Pfizer and BioNTech said early results showed their COVID-19 vaccine was 90% effective. The Dow rose about 834 points, or nearly 3%, after being up more than 1,700 points earlier. The S&P 500 touched a record and ended up 1%. The Nasdaq fell as stay-at-home stocks like Amazon, Zoom and Peloton dropped.",
+   "why": "It was the first strong sign a vaccine worked, and the day's trading shifted away from stay-at-home stocks toward the wider market.",
+   "companies": [
+    "PFE"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/us-stocks-november-9-2020",
+     "published": "2020-11-09"
+    }
+   ]
+  },
+  {
+   "id": "2020-11-07-biden-wins-stocks-best-election-week",
+   "date": "2020-11-07",
+   "topic": "World",
+   "level": "notable",
+   "headline": "Biden wins the election after stocks' best election week since 1932",
+   "summary": "Joe Biden was declared the winner of the presidential race on November 7. In the days before, while votes were still being counted, the S&P 500 rose 7.3% for the week. It was its best week since April and its biggest election-week gain since 1932.",
+   "why": "Stocks rose strongly while votes were still being counted, before the winner was known, showing that a close election did not stop investors from buying.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2020/11/05/election-stock-market-futures-open-to-close-news.html",
+     "published": "2020-11-05"
+    },
+    {
+     "outlet": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/stock-futures-november-8-2020",
+     "published": "2020-11-08"
+    }
+   ]
+  },
+  {
+   "id": "2020-08-27-fed-new-inflation-approach",
+   "date": "2020-08-27",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed says it will let inflation run above 2% for a while",
+   "summary": "The Federal Reserve changed its long-term plan. It now aims for inflation that averages 2% over time. After stretches of inflation below 2%, it will aim for a bit more than 2% for some time. It also said it would focus on shortfalls in jobs, not just on a hot job market.",
+   "why": "Signaled rates would stay low longer than in the past, which mattered when prices began rising fast in 2021.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200827a.htm",
+     "published": "2020-08-27"
+    }
+   ]
+  },
+  {
+   "id": "2020-08-19-apple-first-2-trillion",
+   "date": "2020-08-19",
+   "topic": "Big companies",
+   "level": "notable",
+   "headline": "Apple becomes the first U.S. company worth $2 trillion",
+   "summary": "Apple's stock market value briefly topped $2 trillion during trading, a first for a U.S. company. It closed just below that mark, at about $1.98 trillion. Apple had first reached $1 trillion in August 2018, just over two years earlier.",
+   "why": "Showed how much of the stock market had come to rest on a few giant tech companies.",
+   "companies": [
+    "AAPL"
+   ],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2020/08/19/apple-reaches-2-trillion-market-cap.html",
+     "published": "2020-08-19"
+    }
+   ]
+  },
+  {
+   "id": "2020-08-18-sp-500-record-erases-pandemic-losses",
+   "date": "2020-08-18",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "S&P 500 closes at a record, erasing its pandemic losses",
+   "summary": "The S&P 500 closed at 3,389.78, above its old record from February 19. The index had fallen nearly 34% from that peak to March 23, the fastest bear market on record. It then rose 51.5% from its March low.",
+   "why": "Showed how fast stocks recovered with help from the Fed and Congress, even while millions of people were still out of work.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2020/08/18/sp-500-new-record-pandemic/",
+     "published": "2020-08-18"
+    }
+   ]
+  },
+  {
+   "id": "2020-07-30-gdp-falls-32-9-percent",
+   "date": "2020-07-30",
+   "topic": "Economy",
+   "level": "major",
+   "headline": "Economy shrinks at a record 32.9% yearly pace in the spring",
+   "summary": "The Commerce Department said the U.S. economy shrank at a 32.9% yearly rate from April to June. That figure shows what the drop would be if it kept going for a whole year. The economy had already shrunk at a 5% rate in the first three months of 2020.",
+   "why": "Confirmed how badly the shutdowns hurt the economy, even as stock prices had already bounced back most of the way.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "BEA",
+     "url": "https://www.bea.gov/news/2020/gross-domestic-product-2nd-quarter-2020-advance-estimate-and-annual-update",
+     "published": "2020-07-30"
+    }
+   ]
+  },
+  {
+   "id": "2020-05-08-april-jobs-report-14-7-percent",
+   "date": "2020-05-08",
+   "topic": "Economy",
+   "level": "major",
+   "headline": "Employers cut 20.5 million jobs and unemployment hits 14.7%",
+   "summary": "The Labor Department said employers cut 20.5 million jobs in April. The unemployment rate jumped to 14.7%, up from 4.4% in March. It was the highest rate and the biggest one-month jump in the history of the data.",
+   "why": "Showed the scale of the shutdown damage, and it explains why Congress and the Fed kept up huge support for the economy.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "BLS",
+     "url": "https://www.bls.gov/news.release/archives/empsit_05082020.htm",
+     "published": "2020-05-08"
+    }
+   ]
+  },
+  {
+   "id": "2020-04-20-us-oil-price-goes-negative",
+   "date": "2020-04-20",
+   "topic": "Energy & commodities",
+   "level": "major",
+   "headline": "U.S. oil price falls below zero for the first time ever",
+   "summary": "The price of U.S. crude oil for May delivery fell below zero for the first time since trading began in 1983. It sank as low as minus $40.32 a barrel. With travel shut down, storage tanks in Cushing, Oklahoma, were filling up. Some traders paid others to take their contracts so they would not have to accept the oil.",
+   "why": "Showed how deeply the shutdowns had cut demand for fuel, and it hit energy companies and funds that held oil contracts.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "EIA",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=43495",
+     "published": "2020-04-27"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2020/04/20/oil-prices-negative-crash-price-crude-market/",
+     "published": "2020-04-20"
+    }
+   ]
+  },
+  {
+   "id": "2020-04-09-fed-2-3-trillion-lending",
+   "date": "2020-04-09",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed announces up to $2.3 trillion in loans to keep money flowing",
+   "summary": "The Federal Reserve announced up to $2.3 trillion in loans. It included a $600 billion program for small and mid-size businesses, up to $500 billion for states and cities, and support for banks making Paycheck Protection Program loans. It also widened its programs that buy company bonds.",
+   "why": "Showed the Fed would lend far beyond banks, which calmed fears that companies, states and cities would run out of cash.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200409a.htm",
+     "published": "2020-04-09"
+    }
+   ]
+  },
+  {
+   "id": "2020-03-27-cares-act-signed",
+   "date": "2020-03-27",
+   "topic": "Policy & trade",
+   "level": "major",
+   "headline": "Trump signs the $2.2 trillion CARES Act",
+   "summary": "President Trump signed the $2.2 trillion CARES Act, a rescue package far larger than Washington's response to past crises like 9/11. It sent $1,200 payments to most adults, added to jobless benefits for millions of laid-off workers, and gave loans, grants and tax breaks to businesses big and small.",
+   "why": "Put cash straight into households and businesses, which helped families pay bills and kept many businesses open.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2020/03/27/trump-signs-2-2-trillion-stimulus-coronavirus-package/",
+     "published": "2020-03-27"
+    }
+   ]
+  },
+  {
+   "id": "2020-03-23-fed-unlimited-bond-buying",
+   "date": "2020-03-23",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Fed promises to buy bonds in whatever amounts are needed",
+   "summary": "The Federal Reserve dropped its dollar limit on bond buying. It said it would buy Treasury and mortgage bonds in the amounts needed to keep markets working. It also set up up to $300 billion in new lending, including programs to buy company bonds for the first time.",
+   "why": "Showed the Fed would back key lending markets with no dollar limit, and the stock market's crash low came the same day.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323b.htm",
+     "published": "2020-03-23"
+    }
+   ]
+  },
+  {
+   "id": "2020-03-16-dow-worst-day-since-1987",
+   "date": "2020-03-16",
+   "topic": "Markets",
+   "level": "major",
+   "headline": "Dow drops nearly 3,000 points, its worst day since 1987",
+   "summary": "A day after the Fed cut rates to near zero, stocks still crashed. The Dow fell 2,997 points, or 12.9%, to 20,188. The S&P 500 lost 12% and the Nasdaq lost 12.3%. It was the Dow's worst day since the Black Monday crash of 1987.",
+   "why": "Showed that even the Fed's biggest moves could not stop the panic at first, as investors feared the virus would push the economy into recession.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2020/03/16/what-happened-to-the-stock-market-monday-stocks-plunge-despite-fed-stimulus.html",
+     "published": "2020-03-16"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2020/03/15/traders-await-futures-open-after-fed-cuts-rates-launches-easing-program.html",
+     "published": "2020-03-16"
+    }
+   ]
+  },
+  {
+   "id": "2020-03-15-fed-cuts-to-near-zero",
+   "date": "2020-03-15",
+   "topic": "Fed & rates",
+   "level": "major",
+   "headline": "Fed cuts its key rate to near zero and restarts big bond buying",
+   "summary": "On a Sunday, the Federal Reserve cut its key rate by a full percentage point, to a range of 0% to 0.25%. It also said it would buy at least $500 billion in Treasury bonds and $200 billion in mortgage bonds. Buying bonds pumps money into the financial system and pushes down long-term borrowing costs.",
+   "why": "Made borrowing very cheap and began a stretch of near-zero rates that lasted through the end of 2021.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+     "published": "2020-03-15"
+    }
+   ]
+  },
+  {
+   "id": "2020-03-12-sp-500-enters-bear-market",
+   "date": "2020-03-12",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "Dow drops 10% and the S&P 500 falls into a bear market",
+   "summary": "The Dow fell 2,352 points, or 10%, its worst day since the 1987 crash. The S&P 500 dropped 9.5% and closed more than 26% below its record from February. A fall of 20% or more is called a bear market. The Dow had already ended an 11-year run of gains the day before.",
+   "why": "Ended a long run of rising stock prices and showed how fast fear over the virus was wiping out savings.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2020/03/11/futures-are-steady-wednesday-night-after-dow-closes-in-bear-market-traders-await-trump.html",
+     "published": "2020-03-12"
+    }
+   ]
+  },
+  {
+   "id": "2020-03-09-oil-price-war-triggers-trading-halt",
+   "date": "2020-03-09",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "Oil price war and virus fears trigger the first market-wide trading halt",
+   "summary": "Oil prices fell 24% after Saudi Arabia cut its selling prices when talks among oil producers broke down. U.S. crude ended at $31.13 a barrel, its worst day since 1991. Stocks fell so fast that trading stopped for 15 minutes after the open. The Dow lost 2,013 points, or 7.8%, its worst day since 2008.",
+   "why": "Showed how an oil fight on top of the virus could break markets, and it was the first of several automatic trading pauses that month.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2020/03/08/dow-futures-drop-700-points-as-all-out-oil-price-war-adds-to-coronavirus-stress.html",
+     "published": "2020-03-09"
+    }
+   ]
+  },
+  {
+   "id": "2020-03-03-fed-emergency-half-point-cut",
+   "date": "2020-03-03",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed makes a surprise half-point rate cut between meetings",
+   "summary": "The Federal Reserve cut its key interest rate by 0.5 percentage points, to a range of 1% to 1.25%. It acted without waiting for its next planned meeting, citing risks from the coronavirus. It was the first of two emergency cuts in March 2020.",
+   "why": "Showed the Fed saw the virus as a serious danger to the economy, and it made borrowing cheaper for families and companies.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+     "published": "2020-03-03"
+    }
+   ]
+  },
+  {
+   "id": "2020-02-24-virus-spread-sends-dow-down-1000",
+   "date": "2020-02-24",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "Dow falls more than 1,000 points during the day as the virus spreads beyond China",
+   "summary": "Stocks fell hard as new coronavirus cases jumped in South Korea, Italy and Iran. The Dow dropped as much as 1,080 points, or 3.7%, during the day. For both the Dow and the S&P 500, it was the biggest point drop since February 2018.",
+   "why": "It was one of the first big drops of the virus sell-off, which by March 23 had cut the S&P 500 nearly 34% from its February 19 record.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "Fox Business",
+     "url": "https://www.foxbusiness.com/markets/us-stocks-feb-24-2020",
+     "published": "2020-02-24"
+    }
+   ]
+  }
+ ],
+ "standing": [
+  {
+   "id": "spot-bitcoin-etfs",
+   "title": "Spot bitcoin funds trade on US stock exchanges",
+   "since": "2024-01-10",
+   "status": "in effect",
+   "status_note": "Still trading. Investors pulled a net $6.2 billion out of US spot bitcoin funds in November 2026, the most for any month since they began trading, according to SoSoValue data.",
+   "summary": "On Jan. 10, 2024, the SEC approved exchange-traded funds that hold bitcoin itself. These funds trade on stock exchanges like shares, so people can own bitcoin through an ordinary investment account. The SEC said approving the funds did not mean it endorsed bitcoin, and it warned investors about the many risks of crypto.",
+   "why": "They let people buy bitcoin in the same accounts they use for stocks, without opening an account at a crypto exchange.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "SEC",
+     "url": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023",
+     "published": "2024-01-10"
+    },
+    {
+     "outlet": "Yahoo Finance (CryptoProwl)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-etf-outflows-hit-record-142200328.html",
+     "published": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "t1-settlement",
+   "title": "US stock trades settle in one business day (T+1)",
+   "since": "2024-05-28",
+   "status": "in effect",
+   "status_note": "Still the standard. In July and October 2026, petitions asked the SEC to move to same-day settlement. These are requests, not rules.",
+   "summary": "Since May 28, 2024, most US stock trades settle one business day after the trade, down from two. Settling is when the buyer's cash and the seller's shares actually change hands. Banking Dive called it the fastest US settlement in a century. Canada and Mexico made the same change a day earlier.",
+   "why": "Cash from a sale is ready a day sooner, and less money is tied up while trades finish.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Yahoo Finance (Banking Dive)",
+     "url": "https://finance.yahoo.com/news/trades-shift-one-day-settlement-112153255.html",
+     "published": "2024-05-28"
+    },
+    {
+     "outlet": "SEC",
+     "url": "https://www.sec.gov/rules-regulations/2026/07/rulemaking-petition-further-reduce-standard-settlement-cycle-currently-t1-broker-dealer-securities",
+     "published": "2026-07-08"
+    },
+    {
+     "outlet": "SEC",
+     "url": "https://www.sec.gov/rules-regulations/2026/10/petition-rulemaking-request-implementation-t0-same-day-settlement-standard-us-equities-across-all",
+     "published": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "us-credit-rating",
+   "title": "US credit rating is one step below the top at all three big agencies",
+   "since": "2025-05-16",
+   "status": "in effect",
+   "status_note": "S&P kept the US at AA+ with a stable outlook in June 2026. A Nov. 19, 2026, report said Moody's kept it at Aa1, stable. All three big agencies rate the US one step below the top.",
+   "summary": "Credit ratings judge how likely a borrower is to pay back its debts. S&P lowered the US from its top AAA grade to AA+ in 2011, and Fitch did the same in August 2023. On May 16, 2025, Moody's cut the US from Aaa to Aa1, pointing to rising government debt and interest costs. That left the US with no top rating from any of the three.",
+   "why": "Ratings shape how safe investors think US Treasury bonds are, and those bonds set the base for many other interest rates, including mortgages.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/05/16/moodys-downgrades-united-states-credit-rating-on-increase-in-government-debt.html",
+     "published": "2025-05-16"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/06/27/sp-global-us-sovereign-credit-rating-aa-stable-outlook-debt-deficits/",
+     "published": "2026-06-27"
+    },
+    {
+     "outlet": "Yahoo Finance (CRE Daily)",
+     "url": "https://finance.yahoo.com/economy/articles/moody-sees-u-growth-slowing-130527223.html",
+     "published": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "id": "tax-law-2025",
+   "title": "The 2025 tax and spending law (One Big Beautiful Bill Act)",
+   "since": "2025-07-04",
+   "status": "in effect",
+   "status_note": "In force. The 2017 income tax cuts are now permanent. Deductions for tips and overtime apply from 2025 through 2028. A deduction of up to $6,000 for people 65 and older also applies.",
+   "summary": "Signed on July 4, 2025, this law made the 2017 individual income tax cuts permanent, keeping the top rate at 37%. It added deductions for tips and overtime pay and a new deduction for older people. It also cut about $900 billion from Medicaid over the coming years, ended tax credits for electric cars, created Trump Accounts for children and raised the debt limit by $5 trillion.",
+   "why": "Tax rates shape how much households and companies keep to spend and invest, and the law's extra borrowing adds to the amount of debt the government must sell.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/news/trump-signs-big-beautiful-bill-into-law-in-white-house-ceremony-210847480.html",
+     "published": "2025-07-04"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/01/21/trump-big-beautiful-bill-tax-breaks.html",
+     "published": "2026-01-21"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/07/midterm-election-blue-wave-trump-renewable-energy.html",
+     "published": "2026-11-07"
+    }
+   ]
+  },
+  {
+   "id": "debt-limit-2025",
+   "title": "US debt limit raised to $41.1 trillion",
+   "since": "2025-07-04",
+   "status": "in effect",
+   "status_note": "Debt under the limit was $40.62 trillion on Nov. 27, 2026, up about $8 billion a day on average since Oct. 27. Separately, government funding runs out on Dec. 11, 2026, unless Congress acts.",
+   "summary": "The debt limit is a cap Congress sets on how much money the US government can borrow in total. The 2025 tax and spending law raised it by $5 trillion, to $41.1 trillion, in July 2025. Once the debt reaches the cap, Congress has to raise or suspend it again so the government can keep paying its bills.",
+   "why": "If the US ever failed to pay what it owes, it could shake markets around the world, since US government bonds are seen as the safest place to keep money.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/news/trump-signs-big-beautiful-bill-into-law-in-white-house-ceremony-210847480.html",
+     "published": "2025-07-04"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/12/01/congress-shutdown-debt-ceiling-spending-national-debt/",
+     "published": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "genius-act-stablecoins",
+   "title": "GENIUS Act: the first US law for stablecoins",
+   "since": "2025-07-18",
+   "status": "in effect",
+   "status_note": "The law is signed, and its main rules start Jan. 18, 2027. The national bank regulator issued its final rule on Oct. 21, 2026. Rules on money laundering are to come separately from the Treasury.",
+   "summary": "The GENIUS Act, signed July 18, 2025, is the first major US law for cryptocurrency. It covers stablecoins, digital tokens whose value is tied to the US dollar. Issuers must back each coin one for one with safe assets such as cash, bank deposits or US Treasury debt due within 93 days.",
+   "why": "Stablecoin issuers hold large amounts of short-term US government debt, and the law set the first federal rules for this part of crypto.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Yahoo Finance (ABC News)",
+     "url": "https://finance.yahoo.com/news/trump-sign-1st-major-federal-163011734.html",
+     "published": "2025-07-18"
+    },
+    {
+     "outlet": "US Treasury",
+     "url": "https://home.treasury.gov/news/press-releases/sb0213",
+     "published": "2025-07-30"
+    },
+    {
+     "outlet": "Yahoo Finance (Decrypt)",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/occ-finalizes-genius-act-stablecoin-115223630.html",
+     "published": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "trump-accounts",
+   "title": "Trump Accounts: stock investment accounts for children",
+   "since": "2026-07-04",
+   "status": "in effect",
+   "status_note": "Open since July 4, 2026. By Nov. 24, 2026, family and friends had put in more than $1 billion, not counting government seed money or donor gifts. Total deposits topped $9 billion.",
+   "summary": "Created by the 2025 tax law, Trump Accounts are investment accounts for US children with a Social Security number. The Treasury puts in $1,000 for children born from 2025 through 2028. Family and others can add up to $5,000 a year in total. The money goes into US stock funds and grows without yearly tax. Withdrawals are generally not allowed before age 18.",
+   "why": "For many families it is a first stock market account, and it puts government money into US stock funds for millions of young children.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/07/01/trump-accounts-launch-july-4.html",
+     "published": "2026-07-01"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/24/trump-accounts-family-contributions-billion.html",
+     "published": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "us-tariffs-section-301",
+   "title": "US tariffs of 10% or 12.5% on goods from 60 trading partners",
+   "since": "2026-07-24",
+   "status": "in effect",
+   "status_note": "These tariffs are in place. On Nov. 25, 2026, trade officials proposed more tariffs on 14 economies, including China, the EU, Japan and India. Public comments are open until Jan. 5, 2027.",
+   "summary": "After the Supreme Court struck down the 2025 emergency tariffs, a temporary 10% tariff on most imports ran until July 24, 2026. That day, new tariffs took effect on goods from the 60 largest US trading partners, which supply 99.4% of US imports. Partners that ban goods made with forced labor, or promised to, pay 10%. The rest pay 12.5%. Most electronics are left out.",
+   "why": "Tariffs are taxes paid on imported goods. They can raise prices for shoppers and costs for companies, and tariff news has caused some of the biggest market swings since 2020.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/07/24/trump-global-tariffs-trade-imbalance-forced-labor.html",
+     "published": "2026-07-23"
+    },
+    {
+     "outlet": "Office of the US Trade Representative",
+     "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+     "published": "2026-11-25"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/11/26/tariff-refunds-corporate-bonuses-consumers-legal-claim/",
+     "published": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "fed-key-rate",
+   "title": "The Fed's key interest rate: 3.75% to 4%",
+   "since": "2026-09-16",
+   "status": "in effect",
+   "status_note": "On Oct. 28, 2026, the Fed kept the range at 3.75% to 4% in a 10-2 vote. The two members who voted no wanted to raise it again.",
+   "summary": "The federal funds rate is what banks charge each other for overnight loans, and the Fed sets a range for it. On Sept. 16, 2026, the Fed raised the range by 0.25 percentage points, from 3.5% to 3.75%, up to 3.75% to 4%. All 12 voting members agreed. It held the range there at its next meeting on Oct. 28.",
+   "why": "This rate feeds into what people pay on credit cards and car loans and what they earn on savings, and changes to it often move stock and bond prices.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+     "published": "2026-09-16"
+    },
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+     "published": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "id": "fed-bond-holdings",
+   "title": "The Fed's bond holdings: shrinking ended, buying of short-term bills began",
+   "since": "2022-06-01",
+   "status": "ended",
+   "status_note": "The shrinking ended on Dec. 1, 2025. The Fed's Oct. 28, 2026, orders tell it to buy short-term Treasury bills when needed to keep enough cash in the banking system.",
+   "summary": "In June 2022 the Fed began letting some of the bonds it owned mature without replacing them. This shrank its holdings, which were close to $9 trillion, and pulled money out of the financial system. The Fed stopped the shrinking on Dec. 1, 2025. Its orders now call for buying short-term Treasury bills when needed so banks keep enough reserves, the cash they hold at the Fed.",
+   "why": "When the Fed buys bonds it adds money to the financial system, which can help hold down interest rates. Shrinking its holdings does the opposite.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2022/06/14/the-feds-balance-sheet-runoff-starts-wednesday-heres-how-it-works.html",
+     "published": "2022-06-14"
+    },
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+     "published": "2025-10-29"
+    },
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+     "published": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "id": "chips-act",
+   "title": "The 2022 CHIPS Act (some grants turned into government stakes)",
+   "since": "2022-08-09",
+   "status": "changed",
+   "status_note": "Changed. In August 2025 the government turned $5.7 billion of Intel's unpaid chip grants, plus $3.2 billion from another program, into a 10% stake. A Nov. 8, 2026, report put the stake's value at about $24 billion.",
+   "summary": "The CHIPS and Science Act, signed Aug. 9, 2022, set aside more than $52 billion for companies that make computer chips in the US, plus billions more in tax credits for chip plants. Under President Trump, the Commerce Department asked for part ownership in return for some grants, starting with Intel.",
+   "why": "Chips power phones, cars and AI. The law's money and the government's new stakes affect chipmakers such as Intel and the people who own their shares.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2022/08/09/biden-to-sign-chips-act-china-competition-bill.html",
+     "published": "2022-08-09"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/08/22/intel-goverment-equity-stake.html",
+     "published": "2025-08-22"
+    },
+    {
+     "outlet": "Yahoo Finance (24/7 Wall St.)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/government-37-billion-intel-round-224600798.html",
+     "published": "2026-11-08"
+    }
+   ]
+  },
+  {
+   "id": "inflation-reduction-act",
+   "title": "The 2022 Inflation Reduction Act (clean energy credits cut back in 2025)",
+   "since": "2022-08-16",
+   "status": "changed",
+   "status_note": "Changed. The 2025 tax law ended electric car credits after Sept. 30, 2025. Wind and solar projects had to start building by July 4, 2026, or be running by the end of 2027 to get credits.",
+   "summary": "Signed in August 2022, this law used tax credits to push electric cars, wind and solar power, and other clean energy. It also set a 15% minimum tax for companies making more than $1 billion a year and a 1% tax on companies buying back their own shares. The 2025 tax law ended the electric car credits of up to $7,500 years early and moved up wind and solar deadlines.",
+   "why": "Its tax credits shaped the plans of car makers and energy companies, and its taxes on large companies affect what they pay and how they use their cash.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2022/08/16/bidens-new-corporate-tax-hike-wont-be-material-to-most-us-companies.html",
+     "published": "2022-08-16"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2025/08/08/ev-sales-trump-tax-credit.html",
+     "published": "2025-08-08"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/07/midterm-election-blue-wave-trump-renewable-energy.html",
+     "published": "2026-11-07"
+    }
+   ]
+  },
+  {
+   "id": "ai-chip-exports-china",
+   "title": "US limits on selling advanced AI chips to China",
+   "since": "2022-10-07",
+   "status": "changed",
+   "status_note": "The US approved sales of more than 879,000 AI chips to Chinese firms, including Alibaba and Tencent, as of May 2026. Nvidia said in November 2026 it had stopped shipping H200 chips to China.",
+   "summary": "Since October 2022 the US has limited sales to China of advanced chips used in supercomputers and AI, and of US tools to make advanced chips. In December 2025 President Trump said Nvidia could sell its H200 chips to approved Chinese buyers if the US got a 25% cut of sales. On Nov. 17, 2026, the Commerce Department moved to stop Chinese firms renting such chips in data centers in other countries.",
+   "why": "China is a large market for US chipmakers, so these limits affect the sales of companies like Nvidia and AMD, which are among the biggest companies in the stock market.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "Yahoo Finance (Reuters)",
+     "url": "https://finance.yahoo.com/news/u-aims-hobble-chinas-chip-151501225.html",
+     "published": "2022-10-07"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html",
+     "published": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "id": "ieepa-tariffs-2025",
+   "title": "2025 emergency-law tariffs on most countries (struck down)",
+   "since": "2025-04-02",
+   "status": "ended",
+   "status_note": "Ended. On Feb. 20, 2026, the Supreme Court ruled 6-3 that the emergency law does not allow tariffs, and an order ended them. As of Nov. 26, 2026, companies were collecting about $166 billion in refunds plus interest.",
+   "summary": "In April 2025 the president used the International Emergency Economic Powers Act, a law meant for national emergencies, to put sweeping tariffs on imports from most countries. Other tariffs under the same law hit goods from China, Canada, Mexico, Brazil and others. The Supreme Court said the law does not give the president power to set tariffs. Tariffs under other trade laws were not affected.",
+   "why": "The ruling limited how a president can set tariffs, and the refunds sent billions of dollars back to companies that had paid them.",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "outlet": "The White House",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/02/ending-certain-tariff-actions/",
+     "published": "2026-02-20"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/02/23/what-supreme-court-tariff-ruling-means-for-global-trade-us-economy.html",
+     "published": "2026-02-23"
+    },
+    {
+     "outlet": "Fortune",
+     "url": "https://fortune.com/2026/11/26/tariff-refunds-corporate-bonuses-consumers-legal-claim/",
+     "published": "2026-11-26"
+    }
+   ]
+  }
+ ],
+ "recaps": {
+  "2020": {
+   "text": "The coronavirus caused the fastest bear market on record. From February 19 to March 23, the S&P 500 fell nearly 34%, with the Dow's worst day since 1987 on March 16. The Fed cut its key rate to near zero and promised to buy bonds without limit. Congress passed the $2.2 trillion CARES Act with $1,200 checks. U.S. oil briefly fell below zero, 20.5 million jobs vanished in April, and the economy shrank at a 32.9% yearly pace in the spring. Even so, the S&P 500 hit a new record in August. In November, Biden won the election and Pfizer's vaccine news lifted stocks again.",
+   "written": "2026-12-03"
+  },
+  "2021": {
+   "text": "Stocks kept climbing in 2021, with the S&P 500 up nearly 27% and 70 record closes. The year began with a meme stock frenzy as Reddit traders drove up GameStop and AMC. Congress passed the $1.9 trillion American Rescue Plan with $1,400 checks and, later, a $1 trillion infrastructure law. Prices started rising fast: inflation hit 4.2% in April, 6.2% in October and 6.8% in November, the most since 1982. The Fed kept its key rate near zero but began cutting its bond buying in November and doubled that pace in December. Crypto moved closer to the mainstream with Coinbase's listing and the first bitcoin-linked fund.",
+   "written": "2026-12-03"
+  },
+  "2022": {
+   "text": "2022 was the year inflation and rate rises took over. Russia invaded Ukraine in February, and oil passed $100 a barrel. Gas hit a record in March. The Fed began raising its key rate that month and moved fast, with four 0.75-point steps, ending the year at 4.25% to 4.50%. Inflation peaked at 9.1% in June, the highest since 1981. The S&P 500 fell into a bear market in June. Congress passed the CHIPS Act and the Inflation Reduction Act in August. In November, crypto exchange FTX collapsed, and a cooler inflation report sparked a huge rally. ChatGPT launched late in the year. The S&P 500 still ended down 19.4%, its worst year since 2008.",
+   "written": "2026-12-03"
+  },
+  "2023": {
+   "text": "2023 began with fears of trouble and ended with a strong rally. In March, Silicon Valley Bank failed, the biggest bank collapse since 2008. Regulators protected all its deposits and the Fed opened an emergency loan program. First Republic failed in May. The AI wave lifted big tech, and Nvidia briefly reached a $1 trillion value. A deal in June ended a fight over the debt limit, but Fitch cut the US credit rating in August. The Fed made its last rise in July, to 5.25% to 5.50%. The 10-year Treasury yield passed 5% in October. Inflation kept cooling, the Fed signaled cuts in December, and the S&P 500 ended the year up 24%.",
+   "written": "2026-12-03"
+  },
+  "2024": {
+   "text": "Stocks hit many records in 2024, helped by excitement about AI. The S&P 500 passed 5,000 in February, and Nvidia, maker of AI chips, became the world's most valuable company in June. The SEC approved funds that hold bitcoin in January. Inflation kept cooling, falling to 2.4% by September. A weak jobs report in August helped set off a sharp global sell-off, with Japan's worst day since 1987. The Fed then began cutting rates in September with a half-point cut and added two more cuts by December. Stocks jumped to records after Donald Trump won the election, and bitcoin passed $100,000. The year ended on a sour note when the Fed signaled fewer cuts for 2025 and stocks fell.",
+   "written": "2026-12-03"
+  },
+  "2025": {
+   "text": "2025 was a year of shocks and fast recoveries. A cheap Chinese AI model knocked Nvidia down 17% in January. Tariffs grew through the spring, and the April 2 tariffs on nearly every country set off a two-day crash of about 10%. A 90-day pause a week later brought the S&P 500's best day since 2008, and stocks were back at records by late June. A large tax and spending law and the first federal rules for stablecoins were signed in July. As hiring slowed, the Fed cut rates three times starting in September and stopped shrinking its bond holdings. Gold passed $4,000, Nvidia became the first $5 trillion company, and a record 43-day government shutdown delayed key economic data.",
+   "written": "2026-12-03"
+  },
+  "2026-Q1": {
+   "text": "The year began with a record for the Dow and a rush into gold, which passed $5,000 an ounce. In January, President Trump picked Kevin Warsh to lead the Fed, and silver had its worst day since 1980. The Fed held its key rate at 3.5% to 3.75%. In February, AI fears hit software stocks, bitcoin fell to half its record, and the Supreme Court struck down Trump's emergency tariffs. Then on Feb. 28 the U.S. and Israel went to war with Iran. Oil traffic through the Strait of Hormuz nearly stopped, oil passed $100 and had its biggest monthly jump in data back to 1988. The Dow and Nasdaq fell 10% from their highs, and the S&P 500 lost 4.6% for the quarter.",
+   "written": "2026-12-03"
+  },
+  "2026-Q2": {
+   "text": "A U.S.-Iran ceasefire on April 8 sent oil down sharply and stocks up, and within a week the S&P 500 was back at records. But the war's oil shock reached everyday prices: inflation rose from 3.3% in March to 4.2% in May, the highest in three years, led by gasoline. Long-term bond rates rose to their highest since 2007. Kevin Warsh became Fed chair in May, and at his first meeting in June the Fed held rates and signaled a possible hike. SpaceX had the largest stock sale on record, and in mid-June the U.S. and Iran agreed to a deal meant to end the war.",
+   "written": "2026-12-03"
+  },
+  "2026-Q3": {
+   "text": "Oil and interest rates ruled the third quarter. In July the US brought back its blockade of Iran, and oil jumped almost 10% in one day. Three Fed officials voted to raise rates, and growth slowed to a 1.5% pace. Stocks still set records in early August on strong AI-linked profits. Inflation stayed near 3.4% as gas prices climbed. In September a strong jobs report came out, the 10-year Treasury yield rose above 5% to its highest since 2007, and the Fed raised its key rate to 3.75% to 4%, its first increase since 2023.",
+   "written": "2026-12-03"
+  },
+  "2026-Q4": {
+   "text": "The fourth quarter began with the 10-year Treasury yield at its highest since 2002, yet the S&P 500 closed at a record on October 6. Inflation reached 3.7% and oil neared $118 a barrel. The Fed held rates in October. After Democrats won Congress in the midterm elections, the Dow jumped about 1,570 points, but AI chip stocks crashed the next day. Nvidia's chief executive resigned, Anthropic had one of the largest stock market debuts ever, and by November 20 the S&P 500 and Dow were 10% below their records. Warren Buffett died on December 1.",
+   "written": "2026-12-03",
+   "so_far": true
+  },
+  "2026": {
+   "text": "War and interest rates shaped 2026. US and Israeli strikes on Iran in late February halted most shipping through the Strait of Hormuz, and oil later rose above $100 a barrel. Kevin Warsh became Fed chair in May. Fuel costs pushed inflation above 4% in May, and it stayed between 3.4% and 3.7% after that, and in September the Fed raised its key rate for the first time since 2023, to 3.75% to 4%. The 10-year Treasury yield rose to its highest since 2002. Stocks still set records on AI profits into early October, then fell 10% in November as AI chip stocks slid, even as Democrats won control of Congress. Warren Buffett died on December 1.",
+   "written": "2026-12-03",
+   "so_far": true
+  }
+ },
+ "updated": "2026-12-03T18:52:02-05:00"
+}

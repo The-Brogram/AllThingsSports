@@ -255,6 +255,7 @@ def pull():
 SOCCER = os.path.join(os.path.dirname(ROOT), "soccer")
 SETTINGS = ["slate.json", "cfb/qb.json", "ucl/model.json"]
 NEWS = "invnews.json"  # AllThingsInvesting news: only the cloud routine writes the site copy; this computer keeps investing/data/news.json
+BIG = "invbig.json"  # AllThingsInvesting Big Picture: the weekly routine writes the site copy; this computer keeps investing/data/big.json (and seeds the site once)
 
 
 def committed_at(rel):
@@ -264,7 +265,7 @@ def committed_at(rel):
 
 def pull_settings():
     """News and model files a cloud run may have written: take GitHub's copy where it differs and was committed after this computer's file changed."""
-    pairs = [(f"model/{f}", os.path.join(ROOT, f)) for f in SETTINGS] + [(NEWS, os.path.join(ROOT, "investing", "data", "news.json"))]
+    pairs = [(f"model/{f}", os.path.join(ROOT, f)) for f in SETTINGS] + [(NEWS, os.path.join(ROOT, "investing", "data", "news.json")), (BIG, os.path.join(ROOT, "investing", "data", "big.json"))]
     sroot = os.path.join(SITE, "soccer")
     for root, dirs, files in os.walk(sroot):
         dirs[:] = [d for d in dirs if d not in ("data", "__pycache__")]
@@ -317,7 +318,7 @@ def copy_hub(hub, site, skip=()):
     """Put a built hub folder at the site root: the page (wrapped as a full HTML document), its data files and the Game Books."""
     for name in os.listdir(hub):
         src = os.path.join(hub, name)
-        if name in ("files.json", "scores.json", "reviews.json", NEWS) or name.startswith("_") or name in skip:
+        if name in ("files.json", "scores.json", "reviews.json", NEWS, BIG) or name.startswith("_") or name in skip:
             continue
         if os.path.isdir(src):
             shutil.copytree(src, os.path.join(site, name), dirs_exist_ok=True)
@@ -342,6 +343,10 @@ def main():
         keep |= {n for n in NHL_HUB if os.path.exists(os.path.join(SITE, n))}
     copy_hub(HUB, SITE, keep)
     shutil.copy2(os.path.join(ROOT, "investing", "news_check.py"), os.path.join(SITE, "news_check.py"))  # run by the news routine
+    shutil.copy2(os.path.join(ROOT, "investing", "big_check.py"), os.path.join(SITE, "big_check.py"))  # run by the Big Picture routine
+    big_local = os.path.join(ROOT, "investing", "data", "big.json")
+    if not os.path.exists(os.path.join(SITE, BIG)) and os.path.exists(big_local):  # first fill only; after that the routine owns it
+        shutil.copy2(big_local, os.path.join(SITE, BIG))
     for f in ("cloud_scores.py", "cloud_nba.py", "cloud_nhl.py") + (("cloud_model.py",) if FOOTBALL_PUBLIC else ()):
         shutil.copy2(os.path.join(ROOT, f), os.path.join(SITE, f))
     for name, text in (("scores.yml", SCORES_FLOW), ("nba.yml", NBA_FLOW), ("nhl.yml", NHL_FLOW)) + ((("football.yml", MODEL_FLOW),) if FOOTBALL_PUBLIC else ()):

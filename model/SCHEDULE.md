@@ -129,6 +129,15 @@ UTC, an hour later in summer time). It commits `invnews.json` at the site root a
 Pages serves it directly. `publish_site.py` keeps a copy in `program/investing/data/news.json` for the preview and never
 overwrites the site's copy.
 
+Big Picture: cloud routine "TheBrogram · Investing Big Picture" (trig_017NmzjoTTi6NNLGDhrexBpA), Fridays about 6:30 PM
+ET (cron `30 23 * * 5` UTC). It adds the week's major events, updates "Still in place" and the year and quarter recaps in
+`invbig.json` at the site root after `big_check.py` passes, and commits only when something changed. The first fill
+(2020 to Dec 2026) was written on this computer and seeded once by `publish_site.py`; after that the routine owns the
+site copy and `publish_site.py` keeps `program/investing/data/big.json` for the preview.
+
+Fed projections on Markets: `inv_macro.fed_projections` reads the latest Summary of Economic Projections table linked
+from the Fed's meeting calendar on each `season.py` run (four times a year there is a new one).
+
 Everything else: no job of its own yet. Every `season.py` run on this computer rebuilds the investing files (SEC data cached about 20
 hours, fund names weekly), so they refresh whenever a sports job builds and publishes the hub. GitHub's runs do not
 have `program/investing/` and keep the last published copy. A nightly GitHub job needs Josh to add an `SEC_CONTACT`

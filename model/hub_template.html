@@ -1145,6 +1145,24 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 .iv .nwbar h2.sec{margin:0}
 .iv .nwed{font:500 12px var(--mono);color:var(--ivdim)}
 .iv .nwlist{display:grid;gap:12px}
+.iv .bgnow{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px;margin:0 0 12px}
+.iv .bgnow .ivt{min-height:0}
+.iv .bgrecap{border:1px solid var(--iv-l);border-radius:var(--r);background:var(--iv-d);padding:16px 18px;margin:0 0 6px}
+.iv .bgrecap h3{font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--iv);margin:0 0 6px}
+.iv .bgrecap p{margin:0;font-size:15.5px;line-height:1.65;max-width:78ch}
+.iv h2.bgq{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.iv .bgsel{font:inherit;color:var(--iv);background:var(--pan);border:1px solid var(--iv-l);border-radius:10px;padding:2px 34px 2px 12px;cursor:pointer;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--iv) 50%),linear-gradient(135deg,var(--iv) 50%,transparent 50%);background-position:calc(100% - 17px) 55%,calc(100% - 11px) 55%;background-size:6px 6px;background-repeat:no-repeat;max-width:100%}
+.iv .bgsel:focus-visible{outline:2px solid var(--iv);outline-offset:2px}
+.iv .bgtl{display:grid;gap:10px}
+.iv .nw.bge .nwk .bgd{font:600 11.5px var(--mono);color:var(--fg)}
+.iv .nw.bgmaj{border-left:3px solid var(--iv)}
+.iv .bglv{font:600 10px var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--iv-a)}
+.iv .bgmore{margin-top:12px}
+.iv .bgst{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:10px}
+.iv .bgs .bgstat{font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.07em;border-radius:4px;padding:2px 7px}
+.iv .bgs .st-in{color:var(--grn,#2fd27a);background:rgba(47,210,122,.1)}.iv .bgs .st-ch{color:var(--iv-a);background:rgba(224,160,67,.1)}.iv .bgs .st-end{color:var(--ivdim);background:var(--line)}
+.iv .bgs .bgnote{margin-top:8px;font-size:14px;color:var(--fg)}.iv .bgs .bgnote b{font-weight:600}
+.iv .ivpj{display:block;font-size:12.5px;line-height:1.45;color:var(--mut);margin-top:8px;border-top:1px dashed var(--line);padding-top:7px}.iv .ivpj b{font:600 10px var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--iv-a);margin-right:5px}.iv .ivpj i{font-style:normal;color:var(--ivdim)}
 .iv .nwgrid{display:grid;grid-template-columns:200px minmax(0,1fr);gap:22px;align-items:start;scroll-margin-top:calc(var(--tbh) + 14px)}
 .iv .nwside{position:sticky;top:calc(var(--tbh) + 14px);display:flex;flex-direction:column;gap:2px;border-right:1px solid var(--line);padding-right:12px}
 .iv .nwside h3{font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ivdim);margin:4px 10px 8px}
@@ -1557,6 +1575,7 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 <section id="v-about" hidden></section>
 <section id="v-investing" hidden></section>
 <section id="v-inv-news" class="iv" hidden></section>
+<section id="v-inv-big" class="iv" hidden></section>
 <section id="v-inv-markets" class="iv" hidden></section>
 <section id="v-inv-grader" class="iv" hidden></section>
 <section id="v-inv-stock" class="iv" hidden></section>
@@ -1607,8 +1626,8 @@ $('#live').lastChild.textContent=`${wname(D.week)} · now`;
 $('#upd').textContent=`Updated ${D.built} ET`;
 
 /* ---- views ---- */
-const VIEWS=['home','weeks','cash','tracker','compare','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing','inv-news','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn','inv-about'];let cur=D.week;
-const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','inv-about':'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
+const VIEWS=['home','weeks','cash','tracker','compare','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing','inv-news','inv-big','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn','inv-about'];let cur=D.week;
+const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-big':'Big Picture','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','inv-about':'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
 function menu(o){document.body.classList.toggle('menu',o);$('#menu').setAttribute('aria-expanded',String(o))}
 /* ---- Top navigation: sports across the top; inside every sport the same tabs in the same order (Games · Picks · Teams · Players · Track record), shown when that sport has them ---- */
 const NAV=[
@@ -1621,7 +1640,7 @@ const NAV=[
  {k:'fantasy',n:'Fantasy',tabs:[{n:'NFL',v:['fantasy']}],soon:'More sports are on the way.'},
  {k:'about',n:'About',v:['about'],hide:true},
  {k:'investing',n:'Investing',v:['investing'],hide:true},
- {k:'inv',n:'AllThingsInvesting',hide:true,v:['inv-about'],tabs:[{n:'News',v:['inv-news']},{n:'Markets',v:['inv-markets']},{n:'Grader',v:['inv-grader','inv-stock']},{n:'Portfolio',v:['inv-portfolio']},{n:'Track record',v:['inv-record']},{n:'Learn',v:['inv-learn']}]},
+ {k:'inv',n:'AllThingsInvesting',hide:true,v:['inv-about'],tabs:[{n:'News',v:['inv-news']},{n:'Big Picture',v:['inv-big']},{n:'Markets',v:['inv-markets']},{n:'Grader',v:['inv-grader','inv-stock']},{n:'Portfolio',v:['inv-portfolio']},{n:'Track record',v:['inv-record']},{n:'Learn',v:['inv-learn']}]},
  {k:'tracker',n:'Bet Tracker',right:true,tabs:[{n:'Overview',v:['tracker']},{n:'All bets',v:['tracker-bets']},{n:'Parlay builder',v:['tracker-build']}]}];
 const navto=v=>v==='weeks'?'week-'+cur:v==='cfb-weeks'?(typeof CS!=='undefined'&&CS.wk?'cfb-week-'+CS.wk:'cfb'):v;
 const navfirst=s=>s.tabs?navto(s.tabs[0].v[0]):navto(s.v[0]);
@@ -2505,10 +2524,56 @@ function news(){const Bx=box('news');title('News');
   Bx.innerHTML=h};
  Bx.onclick=e=>{const b=e.target.closest('[data-nwtop]');if(!b)return;NTOP=b.dataset.nwtop;draw();const g=q('#v-inv-news .nwgrid');if(g&&g.getBoundingClientRect().top<0)g.scrollIntoView({block:'start'})};
  if(NX)draw();else{Bx.innerHTML=intro+IDX+'<p class="note" style="margin-top:24px">Loading the news…</p>';nload().then(()=>{if(q('#v-inv-news')&&!q('#v-inv-news').hidden)draw()})}}
+/* ---------- Big Picture: dated record since 2020 (invbig.json, weekly cloud routine), what is still in place, recaps ---------- */
+let BG=null,BGP=null;
+const bload=()=>BGP||(BGP=fetch('invbig.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{BG=j&&Array.isArray(j.events)?j:{events:[],standing:[],recaps:{}};return BG}).catch(()=>{BGP=null;BG={events:[],standing:[],recaps:{}};return BG}));
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+function bgrange(p){const td=today(),[y,m]=td.split('-').map(Number);
+ if(/^20\d\d$/.test(p))return{from:p+'-01-01',to:p+'-12-31',recap:p,all:false};
+ if(p==='month')return{from:td.slice(0,7)+'-01',to:td,all:true};
+ if(p==='quarter'){const q=Math.floor((m-1)/3);return{from:y+'-'+String(q*3+1).padStart(2,'0')+'-01',to:td,recap:y+'-Q'+(q+1),all:true}}
+ if(p==='6m'){const d=new Date(y,m-1,+td.slice(8,10));d.setMonth(d.getMonth()-6);return{from:iso(d),to:td,all:true}}
+ return{from:y+'-01-01',to:td,recap:String(y),all:false}}
+function bgcard(it){const cos=(it.companies||[]).filter(t=>X&&X.companies&&X.companies.some(c=>c.t===t)),maj=it.level==='major';
+ return`<article class="nw bge${maj?' bgmaj':''}"><div class="nwk"><span class="bgd">${E(dt(it.date))}</span><span class="ivtopic">${E(it.topic)}</span>${maj?'<span class="bglv">Major</span>':''}${it.official?'<span class="nwo">Official</span>':''}${cos.map(t=>`<a class="tk" href="#inv-stock-${E(t)}">${E(t)}</a>`).join('')}</div>
+ <h3>${E(it.headline)}</h3><p>${E(it.summary)}</p>${it.why?`<p class="why"><b>Why it mattered:</b> ${E(it.why)}</p>`:''}
+ <div class="src">${(it.sources||[]).map(s=>`<a href="${E(s.url)}" target="_blank" rel="noopener nofollow">${E(s.outlet)} ↗</a><span>${E(dt(s.published))}</span>`).join('')}</div></article>`}
+function big(per){const Bx=box('big');title('Big Picture');
+ const intro=head('Big Picture','Where things stand, and how we got here','The biggest events for markets and investing since 2020, the rules and conditions still in place, and a short recap of each year. Only things that have happened: no forecasts. Each entry links to the reports it is built from. New events are added each week.');
+ const draw=()=>{const td=today(),yr=+td.slice(0,4),e=X.economy||{},y=e.yield_curve,i10=y?y.tenors.indexOf('10 Yr'):-1,ly=e.inflation&&e.inflation.latest_yoy,un=e.unemployment,gd=e.gdp;
+  let h=intro+`<h2 class="sec">Right now</h2><div class="bgnow">
+   ${y&&i10>=0?`<div class="ivt"><span class="k">10-year Treasury yield</span><span class="v">${y.latest[i10].toFixed(2)}%</span>${asof(dt(y.as_of))}</div>`:''}
+   ${ly&&ly.yoy!=null?`<div class="ivt"><span class="k">Inflation, past year</span><span class="v">${sgn(ly.yoy,1)}</span>${asof(mon(ly.month))}</div>`:''}
+   ${un&&un.rate!=null?`<div class="ivt"><span class="k">Unemployment rate</span><span class="v">${un.rate.toFixed(1)}%</span>${asof(mon(un.month))}</div>`:''}
+   ${gd&&gd.real_growth_annual_rate!=null?`<div class="ivt"><span class="k">Economic growth</span><span class="v">${sgn(gd.real_growth_annual_rate,1)}</span>${asof(qn(gd.quarter))}</div>`:''}
+  </div><p class="note">From the government agencies that publish them. More detail, and the Fed's own projections, on <a href="#inv-markets">Markets</a>.</p>`;
+  if(!BG||!BG.events.length){h+=`<div class="empty" style="margin-top:20px"><b>The record is being put together.</b> Check back soon.</div>`;Bx.innerHTML=h;return}
+  const years=[...new Set(BG.events.map(x=>+x.date.slice(0,4)))].filter(v=>v<yr).sort((a,b)=>b-a);
+  const opts=[['month','this month'],['quarter','this quarter'],['6m','in the last 6 months'],['year','this year'],...years.map(v=>[String(v),'in '+v])];
+  if(!opts.some(o=>o[0]===per))per='year';
+  const R=bgrange(per),L=BG.events.filter(x=>x.date>=R.from&&x.date<=R.to).sort((a,b)=>b.date.localeCompare(a.date)),rc=R.recap&&BG.recaps&&BG.recaps[R.recap];
+  h+=`<h2 class="sec bgq" id="bgq"><span>What happened</span><label class="vh" for="bgsel">Period</label><select id="bgsel" class="bgsel">${opts.map(([k,n])=>`<option value="${k}"${k===per?' selected':''}>${E(n)}</option>`).join('')}</select></h2>
+   <p class="note">${E(dt(R.from))} to ${E(dt(R.to))} · ${L.length} ${L.length===1?'event':'events'} on record</p>`;
+  if(rc)h+=`<div class="bgrecap"><h3>${/Q/.test(R.recap)?'The quarter':'The year'}${rc.so_far?' so far':''}, in short</h3><p>${E(rc.text)}</p></div>`;
+  const byMonth=A=>{const g={};A.forEach(x=>(g[x.date.slice(0,7)]=g[x.date.slice(0,7)]||[]).push(x));return Object.entries(g).map(([k,v])=>`<h3 class="ltg">${E(mon(k))}</h3><div class="bgtl">${v.map(bgcard).join('')}</div>`).join('')};
+  if(!L.length)h+=`<div class="empty"><b>Nothing big enough for this record ${per==='month'?'this month':'in this period'} yet.</b> The day-to-day stories are on the <a href="#inv-news">News</a> tab.</div>`;
+  else if(R.all)h+=byMonth(L);
+  else{const M=L.filter(x=>x.level==='major'),N=L.filter(x=>x.level!=='major');h+=M.length?byMonth(M):'<p class="note">No major event on record yet.</p>';
+   if(N.length)h+=`<details class="nwold bgmore"><summary>${N.length} smaller ${N.length===1?'event':'events'} in this period</summary>${byMonth(N)}</details>`}
+  const S=BG.standing||[];
+  if(S.length){const st={'in effect':['st-in','In effect'],changed:['st-ch','Changed'],ended:['st-end','Ended']};
+   h+=`<h2 class="sec">Still in place</h2><p class="note">Rules, laws and conditions from recent years that still shape the market, with what is true now. Each was last checked on the date shown.</p><div class="bgst">${S.map(s=>{const c=st[s.status]||st['in effect'];return`<article class="nw bgs"><div class="nwk"><span class="bgstat ${c[0]}">${c[1]}</span><span>Since ${E(dt(s.since))}</span><span>Checked ${E(dt(s.checked))}</span></div><h3>${E(s.title)}</h3><p class="bgnote"><b>Now:</b> ${E(s.status_note)}</p><p style="margin-top:8px">${E(s.summary)}</p>${s.why?`<p class="why"><b>Why it matters:</b> ${E(s.why)}</p>`:''}<div class="src">${(s.sources||[]).map(x=>`<a href="${E(x.url)}" target="_blank" rel="noopener nofollow">${E(x.outlet)} ↗</a><span>${E(dt(x.published))}</span>`).join('')}</div></article>`}).join('')}</div>`}
+  h+=`<p class="note" style="margin-top:18px">How this is made: an AI (Claude) reads reporting from established news outlets and official releases, records only events that clearly mattered for markets, and writes each entry in its own words, with links to its sources. A script checks every entry (sources from a list of trusted outlets, dates, plain words, no forecasts) before it is published. ${BG.updated?'Last updated '+E(dt(BG.updated))+'. ':''}Entries can contain mistakes; <a href="${ISSUE}" target="_blank" rel="noopener">report one</a>. This is a record of events, not advice to buy or sell anything.</p>`;
+  Bx.innerHTML=h;
+  q('#bgsel').onchange=ev=>{per=ev.target.value;history.replaceState(null,'',location.pathname+location.search+'#inv-big-'+per);draw()}};
+ if(BG)draw();else{Bx.innerHTML=intro+'<p class="note" style="margin-top:24px">Loading…</p>';bload().then(()=>{if(q('#v-inv-big')&&!q('#v-inv-big').hidden)draw()})}}
 function markets(){const Bx=box('markets'),e=X.economy||{},y=e.yield_curve,inf=e.inflation,un=e.unemployment,pay=e.payrolls,gdp=e.gdp,fed=e.fed,td=today();
  const none=(k,why)=>`<div class="ivt"><span class="k">${k}</span><span class="v na">Not available</span><span class="w">${why||'This figure did not arrive in the latest update.'}</span></div>`;
  const i10=y?y.tenors.indexOf('10 Yr'):-1,ly=inf&&inf.latest_yoy,ups=fed&&fed.meetings?fed.meetings.filter(m=>m.end>=td):[],nx=ups[0],src=E(e.source||'U.S. Bureau of Labor Statistics'),ret=e.retrieved?'Retrieved '+dt(e.retrieved):'';
  NOW={};const p1=v=>v.toFixed(1)+'%',p2=v=>v.toFixed(2)+'%';
+ const PJ=e.projections,pjy=PJ&&PJ.years?PJ.years.findIndex(y=>+y>=+td.slice(0,4)):-1;
+ const pjl=(key,what)=>{if(!PJ||pjy<0)return'';const r=PJ.rows[key];if(!r||r.median[pjy]==null)return'';const a=r.median[pjy],b=r.median[pjy+1],ny=PJ.years[pjy+1],pv=r.prev?r.prev[pjy]:null;
+  return`<span class="ivpj"><b>Fed projection</b>${what(p1(a),PJ.years[pjy])}${b!=null&&/^\d{4}$/.test(ny)?`; ${ny}: ${p1(b)}`:''}.${pv!=null&&pv!==a?` <i>${E((PJ.prev_label||'').replace(/ projection$/,''))} projection: ${p1(pv)}.</i>`:''}</span>`};
  try{if(y&&i10>=0){const c=y.latest[i10],H0=(y.ten_year_history||[]).map(x=>x[1]),H=[...H0.slice(0,-260),...H0.slice(-260).filter((_,i)=>i%5===0)].filter(v=>v!=null),below=H.length?Math.round(H.filter(v=>v<c).length/H.length*100):null,yv=y.year_ago?y.year_ago.values[i10]:null;
    NOW.t10=NOW.ten=`the 10-year rate is <b>${p2(c)}</b> (${dt(y.as_of)})${yv!=null?`, ${c>yv?'up':c<yv?'down':'unchanged'} from ${p2(yv)} a year earlier`:''}.${H.length?` Over the last ten years it ranged from ${p2(Math.min(...H))} to ${p2(Math.max(...H))}; today's rate is higher than ${below}% of the weekly readings in that time.`:''}`;
    const d2=y.spread_10y_2y,d3=y.spread_10y_3m;NOW.curve=`the 10-year rate is ${d2==null?'n/a':sgn(d2,2,' points')} against the 2-year and ${d3==null?'n/a':sgn(d3,2,' points')} against the 3-month. ${d2>0&&d3>0?'Both gaps are positive, so the curve has its normal upward shape.':d2<0&&d3<0?'Both gaps are negative, so the curve is inverted.':'One gap is positive and one negative, so the curve is partly inverted.'}`}}catch(err){}
@@ -2527,12 +2592,12 @@ function markets(){const Bx=box('markets'),e=X.economy||{},y=e.yield_curve,inf=e
  h+=`<div class="ivrw"><div class="ivrh"><p class="note">Scroll, swipe or use the arrows to see all six.</p><div class="ivrb"><button type="button" data-ivr="-1" aria-label="Previous numbers">‹</button><button type="button" data-ivr="1" aria-label="Next numbers">›</button></div></div>
  <div class="ivts rail" id="ivsix" tabindex="0" role="region" aria-label="The economy in six numbers, scrollable">
   ${y&&i10>=0?`<div class="ivt"><span class="k">${T('10-year Treasury yield','treasury-yield')}</span><span class="v">${y.latest[i10].toFixed(2)}%</span><span class="w">What the US government pays to borrow for ten years. Mortgage and loan rates tend to follow it.</span>${asof('<b>As of</b> '+dt(y.as_of),E(y.source))}${HW('t10','10-year Treasury yield')}</div>`:none('10-year Treasury yield')}
-  ${ly&&ly.yoy!=null?`<div class="ivt"><span class="k">${T('Inflation','inflation')} · year over year</span><span class="v">${sgn(ly.yoy,1)}</span><span class="w">Prices in ${mon(ly.month)} against a year earlier.${inf.month&&inf.month!==ly.month?` ${mon(inf.month)} has no yearly figure.`:''}</span>${asof('<b>As of</b> '+mon(ly.month),'Worked out from BLS data')}${HW('infl','inflation')}</div>`:none('Inflation · year over year')}
-  ${un&&un.rate!=null?`<div class="ivt"><span class="k">${T('Unemployment rate','unemployment-rate')}</span><span class="v">${un.rate.toFixed(1)}%</span><span class="w">Share of people looking for work who do not have a job.</span>${asof('<b>As of</b> '+mon(un.month),'BLS')}${HW('unemp','unemployment rate')}</div>`:none('Unemployment rate')}
+  ${ly&&ly.yoy!=null?`<div class="ivt"><span class="k">${T('Inflation','inflation')} · year over year</span><span class="v">${sgn(ly.yoy,1)}</span><span class="w">Prices in ${mon(ly.month)} against a year earlier.${inf.month&&inf.month!==ly.month?` ${mon(inf.month)} has no yearly figure.`:''}</span>${pjl('pce',(v,y)=>`${v} for ${y}, measured by the PCE price index the Fed uses`)}${asof('<b>As of</b> '+mon(ly.month),'Worked out from BLS data')}${HW('infl','inflation')}</div>`:none('Inflation · year over year')}
+  ${un&&un.rate!=null?`<div class="ivt"><span class="k">${T('Unemployment rate','unemployment-rate')}</span><span class="v">${un.rate.toFixed(1)}%</span><span class="w">Share of people looking for work who do not have a job.</span>${pjl('unemployment',(v,y)=>`${v} at the end of ${y}`)}${asof('<b>As of</b> '+mon(un.month),'BLS')}${HW('unemp','unemployment rate')}</div>`:none('Unemployment rate')}
   ${pay&&pay.change!=null?`<div class="ivt"><span class="k">${T('Jobs added','payrolls')} · month</span><span class="v">${sgn(pay.change,0,'')}<small>K</small></span><span class="w">Change in the number of jobs on employers' books, in thousands.</span>${asof('<b>As of</b> '+mon(pay.month),'Worked out from BLS data')}${HW('jobs','jobs added')}</div>`:none('Jobs added · month')}
-  ${gdp&&gdp.real_growth_annual_rate!=null?`<div class="ivt"><span class="k">${T('Real GDP growth','gdp')}</span><span class="v">${sgn(gdp.real_growth_annual_rate,1)}</span><span class="w">Growth of the whole economy in the quarter, at an ${T('annual rate','annual-rate')}, after inflation.</span>${asof('<b>As of</b> '+qn(gdp.quarter),'BEA')}${HW('gdp','real GDP growth')}</div>`:none('Real GDP growth')}
-  ${nx?`<div class="ivt"><span class="k">Next ${T('Fed meeting','fed-meeting')}</span><span class="v">${fedrange(nx)}</span><span class="w">${indays(nx.start)}.${nx.projections?' New economic projections are published at this meeting.':''}${nx.tentative?' The date is tentative.':''}</span>${asof('<b>Calendar read</b> '+dt(e.built||X.built),'Federal Reserve Board')}${HW('fed','next Fed meeting')}</div>`:none('Next Fed meeting','No upcoming meeting is on the calendar this site holds.')}
- </div><div class="ivdots" aria-hidden="true"></div></div>`;
+  ${gdp&&gdp.real_growth_annual_rate!=null?`<div class="ivt"><span class="k">${T('Real GDP growth','gdp')}</span><span class="v">${sgn(gdp.real_growth_annual_rate,1)}</span><span class="w">Growth of the whole economy in the quarter, at an ${T('annual rate','annual-rate')}, after inflation.</span>${pjl('gdp',(v,y)=>`${v} growth over ${y}`)}${asof('<b>As of</b> '+qn(gdp.quarter),'BEA')}${HW('gdp','real GDP growth')}</div>`:none('Real GDP growth')}
+  ${nx?`<div class="ivt"><span class="k">Next ${T('Fed meeting','fed-meeting')}</span><span class="v">${fedrange(nx)}</span><span class="w">${indays(nx.start)}.${nx.projections?' New economic projections are published at this meeting.':''}${nx.tentative?' The date is tentative.':''}</span>${pjl('funds',(v,y)=>`key rate about ${v} at the end of ${y}`)}${asof('<b>Calendar read</b> '+dt(e.built||X.built),'Federal Reserve Board')}${HW('fed','next Fed meeting')}</div>`:none('Next Fed meeting','No upcoming meeting is on the calendar this site holds.')}
+ </div><div class="ivdots" aria-hidden="true"></div></div>${PJ&&pjy>=0?`<p class="note" style="margin-top:6px"><b>Fed projections</b> are the middle figure of the Fed officials' own forecasts, published ${dt(PJ.released)} (<a href="${E(PJ.url)}" target="_blank" rel="noopener">source</a>). They are the Fed's, not this site's, and they change at every update. Growth and PCE inflation are measured from the last quarter of one year to the last quarter of the next.</p>`:''}`;
  /* interest rates */
  h+=`<h2 class="sec">Interest rates</h2><p class="note">What the US government pays to borrow, by length of loan.</p>`;
  if(y){const d2=y.spread_10y_2y,d3=y.spread_10y_3m,ya=y.year_ago,ma=y.month_ago,nup=ya?y.latest.filter((v,i)=>v>ya.values[i]).length:null,nt=y.latest.length;
@@ -3070,6 +3135,7 @@ function go(v,fn){const my=++seq;tip();redraw=null;const run=()=>{show('inv-'+v)
  load().then(()=>{if(my===seq&&here())run()},()=>{if(my===seq&&here()){show('investing');investing()}})}
 function route(h){let m;
  if(h==='investing'||h==='inv-news')go('news',news);
+ else if(m=h.match(/^inv-big(?:-(month|quarter|6m|year|20\d\d))?$/))go('big',()=>big(m[1]||'year'));
  else if(h==='inv-markets')go('markets',markets);
  else if(h==='inv-grader')go('grader',grader);
  else if(m=h.match(/^inv-stock-([A-Za-z0-9-]+?)(?:-(value|financials|shares|filings|insiders))?$/))go('stock',()=>stock(m[1].toUpperCase(),m[2]||'grades'));
