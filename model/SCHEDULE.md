@@ -121,3 +121,10 @@ The site repository holds the NHL code, data and outputs under `model/nhl`. Its 
 - A game that has started is never re-run. Picks are logged at the price on offer in `nhl/output/picks_<date>.json` and graded under DraftKings rules: a shootout adds a goal to the winner and the total; props exclude shootout goals; goalie props are void if the goalie does not start.
 - The same "newest run wins" sync as the NBA applies (`nhl/output/cloud_stamp.json`).
 - No desktop job: GitHub is the only scheduler. Check the workflow's first morning and pregame runs.
+
+## AllThingsInvesting (since Dec 3, 2026)
+
+No job of its own yet. Every `season.py` run on this computer rebuilds the investing files (SEC data cached about 20
+hours, fund names weekly), so they refresh whenever a sports job builds and publishes the hub. GitHub's runs do not
+have `program/investing/` and keep the last published copy. A nightly GitHub job needs Josh to add an `SEC_CONTACT`
+secret first. To add a well-known new listing, put its ticker in `program/investing/listings.json`.

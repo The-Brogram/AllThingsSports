@@ -1093,6 +1093,23 @@ body.inv .tbt a[aria-current=true]::after{background:var(--iv)}
 .iv .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 @media (max-width:900px){.iv .g2,.iv .g3{grid-template-columns:minmax(0,1fr)}}
 .iv .ivts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px}
+.iv .ivrw{position:relative}
+.iv .ivrh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 8px}
+.iv .ivrh .note{margin:0;font-size:12.5px}
+.iv .ivrb{display:flex;gap:6px}
+.iv .ivrb button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line2);background:var(--pan);color:var(--fg);font:600 18px/1 var(--body);cursor:pointer;display:grid;place-items:center}
+.iv .ivrb button:hover:not([disabled]){border-color:var(--iv);color:var(--hi)}
+.iv .ivrb button[disabled]{opacity:.35;cursor:default}
+.iv .ivrb button:focus-visible{outline:2px solid var(--iv);outline-offset:2px}
+.iv .ivts.rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;gap:10px;padding:2px 2px 12px;scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
+.iv .ivts.rail>.ivt{flex:0 0 calc((100% - 30px)/4);scroll-snap-align:start}
+@media (max-width:1099px){.iv .ivts.rail>.ivt{flex-basis:calc((100% - 20px)/3)}}
+@media (max-width:819px){.iv .ivts.rail>.ivt{flex-basis:calc((100% - 10px)/2)}}
+@media (max-width:519px){.iv .ivts.rail>.ivt{flex-basis:84%}}
+.iv .ivts.rail:focus-visible{outline:2px solid var(--iv);outline-offset:3px;border-radius:var(--r)}
+.iv .ivdots{display:flex;justify-content:center;gap:6px;margin-top:2px}
+.iv .ivdots i{width:6px;height:6px;border-radius:50%;background:var(--line2);transition:background .2s,width .2s}
+.iv .ivdots i.on{background:var(--iv);width:16px;border-radius:3px}
 .iv .ivt{border:1px solid var(--line);border-radius:var(--r);background:var(--pan);padding:14px;display:flex;flex-direction:column;gap:3px;min-width:0}
 .iv .ivt .k{font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
 .iv .ivt .v{font:600 28px/1.1 var(--mono);letter-spacing:-.02em}
@@ -2470,14 +2487,15 @@ function markets(){const Bx=box('markets'),e=X.economy||{},y=e.yield_curve,inf=e
    NOW.gdp=`the economy grew at a <b>${sgn(L[1],1)}</b> yearly pace in ${qn(L[0])}. The average of the last four quarters was ${sgn(a4,1)}. In the ${Q.length} quarters on file, ${neg?neg+' showed the economy shrinking':'none showed the economy shrinking'}.`}}catch(err){}
  if(nx)NOW.fed=`the next meeting is ${fedrange(nx,1)}, ${indays(nx.start).toLowerCase()}.${nx.projections?' It is one of the meetings that publishes projections.':''}${nx.tentative?' The date is tentative.':''}`;
  let h=head('Markets','The economy in six numbers','Interest rates, prices, jobs and growth, straight from the US government agencies that publish them, with a plain-language line beside each. Index levels and share prices appear only in boxes provided by TradingView, and nothing on this site is worked out from them. <a href="#inv-learn-sources">Why?</a>')+freshness();
- h+=`<div class="ivts">
+ h+=`<div class="ivrw"><div class="ivrh"><p class="note">Scroll, swipe or use the arrows to see all six.</p><div class="ivrb"><button type="button" data-ivr="-1" aria-label="Previous numbers">‹</button><button type="button" data-ivr="1" aria-label="Next numbers">›</button></div></div>
+ <div class="ivts rail" id="ivsix" tabindex="0" role="region" aria-label="The economy in six numbers, scrollable">
   ${y&&i10>=0?`<div class="ivt"><span class="k">${T('10-year Treasury yield','treasury-yield')}</span><span class="v">${y.latest[i10].toFixed(2)}%</span><span class="w">What the US government pays to borrow for ten years. Mortgage and loan rates tend to follow it.</span>${asof('<b>As of</b> '+dt(y.as_of),E(y.source))}${HW('t10','10-year Treasury yield')}</div>`:none('10-year Treasury yield')}
   ${ly&&ly.yoy!=null?`<div class="ivt"><span class="k">${T('Inflation','inflation')} · year over year</span><span class="v">${sgn(ly.yoy,1)}</span><span class="w">Prices in ${mon(ly.month)} against a year earlier.${inf.month&&inf.month!==ly.month?` ${mon(inf.month)} has no yearly figure.`:''}</span>${asof('<b>As of</b> '+mon(ly.month),'Worked out from BLS data')}${HW('infl','inflation')}</div>`:none('Inflation · year over year')}
   ${un&&un.rate!=null?`<div class="ivt"><span class="k">${T('Unemployment rate','unemployment-rate')}</span><span class="v">${un.rate.toFixed(1)}%</span><span class="w">Share of people looking for work who do not have a job.</span>${asof('<b>As of</b> '+mon(un.month),'BLS')}${HW('unemp','unemployment rate')}</div>`:none('Unemployment rate')}
   ${pay&&pay.change!=null?`<div class="ivt"><span class="k">${T('Jobs added','payrolls')} · month</span><span class="v">${sgn(pay.change,0,'')}<small>K</small></span><span class="w">Change in the number of jobs on employers' books, in thousands.</span>${asof('<b>As of</b> '+mon(pay.month),'Worked out from BLS data')}${HW('jobs','jobs added')}</div>`:none('Jobs added · month')}
   ${gdp&&gdp.real_growth_annual_rate!=null?`<div class="ivt"><span class="k">${T('Real GDP growth','gdp')}</span><span class="v">${sgn(gdp.real_growth_annual_rate,1)}</span><span class="w">Growth of the whole economy in the quarter, at an ${T('annual rate','annual-rate')}, after inflation.</span>${asof('<b>As of</b> '+qn(gdp.quarter),'BEA')}${HW('gdp','real GDP growth')}</div>`:none('Real GDP growth')}
   ${nx?`<div class="ivt"><span class="k">Next ${T('Fed meeting','fed-meeting')}</span><span class="v">${fedrange(nx)}</span><span class="w">${indays(nx.start)}.${nx.projections?' New economic projections are published at this meeting.':''}${nx.tentative?' The date is tentative.':''}</span>${asof('<b>Calendar read</b> '+dt(e.built||X.built),'Federal Reserve Board')}${HW('fed','next Fed meeting')}</div>`:none('Next Fed meeting','No upcoming meeting is on the calendar this site holds.')}
- </div>`;
+ </div><div class="ivdots" aria-hidden="true"></div></div>`;
  /* stock market indexes, shown by TradingView */
  h+=`<h2 class="sec">Stock market</h2><p class="note">The three best-known US stock market indexes, followed through the funds that track them. TradingView does not allow the indexes themselves to be shown on other websites.</p>
  <div class="card">${HW('idx','stock market indexes')}${tvbox([['S&P 500 (fund: SPY)','AMEX:SPY|1D'],['Nasdaq 100 (fund: QQQ)','NASDAQ:QQQ|1D'],['Dow (fund: DIA)','AMEX:DIA|1D']],400)}
@@ -2813,6 +2831,16 @@ const shf=v=>v.toLocaleString('en-US',{maximumFractionDigits:4}),tkclean=s=>Stri
 const LK={},lkget=t=>{const k=/^[A-Z]/.test(t)?t[0]:'0';return(LK[k]||(LK[k]=fetch(A.dir+'lk/'+k+'.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).catch(e=>{delete LK[k];throw e}))).then(m=>m[t]||null)};
 const tkform=s=>{const x=String(s).trim().toUpperCase().replace(/[./]/g,'-');return/^[A-Z][A-Z0-9]{0,5}(-[A-Z0-9]{1,2})?$/.test(x)?x:null};
 const securl=r=>r.k==='f'?'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK='+encodeURIComponent(r.id):'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK='+String(r.id).padStart(10,'0');
+/* the six-number rail: arrows step one card, a vertical mouse wheel moves it sideways until an end, then the page scrolls on */
+const ivrailsync=r=>{const w=r.closest('.ivrw');if(!w)return;const max=r.scrollWidth-r.clientWidth-2,[p,n]=w.querySelectorAll('[data-ivr]');if(p)p.disabled=r.scrollLeft<=2;if(n)n.disabled=r.scrollLeft>=max;
+ const cs=[...r.children],step=cs[1]?cs[1].offsetLeft-cs[0].offsetLeft:r.clientWidth,per=Math.max(1,Math.round(r.clientWidth/step)),pages=Math.max(1,cs.length-per+1),at=Math.min(pages-1,Math.round(r.scrollLeft/step)),d=w.querySelector('.ivdots');
+ if(d){if(d.childElementCount!==pages)d.innerHTML='<i></i>'.repeat(pages);[...d.children].forEach((x,i)=>x.classList.toggle('on',i===at));d.hidden=pages<2;w.querySelector('.ivrh').hidden=pages<2}};
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ivr]');if(!b)return;const r=b.closest('.ivrw').querySelector('.ivts.rail'),c=r.children,step=c[1]?c[1].offsetLeft-c[0].offsetLeft:r.clientWidth;r.scrollBy({left:step*+b.dataset.ivr,behavior:'smooth'})});
+document.addEventListener('wheel',e=>{const r=e.target.closest&&e.target.closest('.ivts.rail');if(!r||Math.abs(e.deltaX)>Math.abs(e.deltaY)||e.ctrlKey)return;const max=r.scrollWidth-r.clientWidth;if(max<=2)return;
+ if((e.deltaY>0&&r.scrollLeft<max-1)||(e.deltaY<0&&r.scrollLeft>1)){e.preventDefault();r.style.scrollSnapType='none';r.scrollLeft+=e.deltaY*(e.deltaMode===1?40:1);clearTimeout(r._snap);r._snap=setTimeout(()=>{r.style.scrollSnapType='';ivrailsync(r)},140)}},{passive:false});
+document.addEventListener('scroll',e=>{const r=e.target;if(r&&r.classList&&r.classList.contains('rail')&&r.classList.contains('ivts'))ivrailsync(r)},true);
+addEventListener('resize',()=>document.querySelectorAll('.ivts.rail').forEach(ivrailsync));
+new MutationObserver(()=>document.querySelectorAll('.ivts.rail:not([data-sync])').forEach(r=>{r.dataset.sync=1;ivrailsync(r)})).observe(document.body,{childList:true,subtree:true});
 const MIXC=['#338ced','#e76624','#00a888','#d28e05','#e24d8b','#8b96a0'];
 function portfolio(msg){const Bx=box('portfolio'),P=pfload(),H=P.holdings,ok=pfok();title('Portfolio');
  let h=head('Portfolio','Your holdings',"Add the shares and funds you own to see each company's grades, your mix by industry, and which holdings have filed something new. Any US-listed stock or fund can be added by its ticker.")+`
