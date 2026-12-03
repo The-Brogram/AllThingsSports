@@ -1,29 +1,43 @@
-football run Wed Dec 02 2026 07:25 AM ET: nfl-review (schedule 15 14 * * 1,2)
-== nfl-review
-[review] ok in 96s
+football run Thu Dec 03 2026 10:09 AM ET: cfb-run
+== cfb-run
+[nflverse refresh] ok in 2s
+[fetch_cfb.py] ok in 15s
+    1835 games on file; 10 fetched
+[parse_cfb.py] ok in 28s
+    1825 games {2025: 934, 2026: 891} 0.5391780821917809 237893 plays 100120 targets 115230 passes 118720 rushes
+    target parse rate 0.9362538217695496 rec tie 0.6813723531761886
+[weather_cfb.py] ok in 1s
+    Week 14: 1 forecasts, 3 indoor, 0 unavailable
+[run_cfb.py] ok in 19s
+        J'Koby Williams RB 2.4t 17y 11.2c 75r 44% | Thomas Castellanos QB 0.0t 0y 10.2c 45r 35% | Kenny Johnson WR 4.4t 44y 0.1c 0r 28% | Cameron Dickey RB 0.8t 6y 5.3c 24r 34% | Terrance Carter Jr. WR 3.8t 28y 0.4c 2r 28% | Malcolm Simmons WR 2.2t 26y 0.5c 2r 12%
+        Braden Pegan WR 5.5t 54y 0.2c 1r 29% | Daniel Bray RB 1.7t 10y 6.0c 40r 31% | Wayshawn Parker RB 1.5t 11y 6.6c 37r 34% | Devon Dampier QB 0.0t 0y 10.3c 48r 43% | Kyri Shoels WR 3.1t 30y 0.3c 1r 12% | Creed Whittemore WR 2.9t 29y 0.1c 0r 13%
+    WAKE @ MIA MIA -3 56.5 | ours 32.4 27.5 | sim 26.6 29.6 | QB ['Gio Lopez'] ['Darian Mensah'] {}
+        Carlos Hernandez WR 7.0t 74y 0.1c 0r 30% | Jack Foley WR 3.8t 44y 0.1c 0r 19% | Deuce Lawrence RB 1.3t 10y 6.8c 32r 36% | Ty Clark III RB 0.7t 4y 7.8c 35r 43% | Antonio Meeks WR 2.8t 25y 0.1c 0r 11% | Drayden Dickmann WR 2.4t 23y 0.4c 2r 9%
+        Cooper Barkate WR 6.5t 63y 0.1c 0r 32% | Mark Fletcher Jr. RB 1.9t 12y 10.4c 42r 47% | Daylyn Upshaw WR 4.4t 43y 0.1c 0r 18% | Vandrevius Jacobs WR 4.5t 42y 0.2c 1r 19% | Javian Mallory RB 1.2t 10y 6.8c 32r 36% | Elija Lofton WR 4.2t 37y 0.1c 0r 21%
+    TEX @ UGA UGA -8.5 43.5 | ours 19.4 27.3 | sim 17.1 26.2 | QB ['Arch Manning'] ['Gunner Stockton'] {}
+        Raleek Brown RB 2.4t 12y 8.2c 38r 27% | Ryan Wingo WR 6.0t 38y 0.5c 2r 19% | Emmett Mosley V WR 4.4t 36y 0.1c 0r 11% | Cam Coleman WR 4.1t 30y 0.1c 0r 16% | Michael Terry III RB 0.6t 3y 4.9c 24r 15% | Jermaine Bishop Jr. WR 2.8t 17y 0.1c 0r 10%
+        Nate Frazier RB 0.8t 4y 7.5c 33r 38% | Dwight Phillips Jr. RB 0.9t 6y 5.1c 29r 11% | Talyn Taylor WR 2.4t 27y 0.1c 1r 12% | Craig Dandridge WR 2.3t 22y 0.5c 2r 16% | Isiah Canion WR 2.2t 20y 0.7c 3r 11% | Jae Lamar RB 0.3t 2y 4.4c 21r 24%
+    UCLA @ IU IU -14 38.5 | ours 17.8 25.4 | sim 12.2 27.9 | QB ['Ty Dieffenbach'] ['Josh Hoover'] {}
+        Wayne Knight RB 2.4t 11y 11.0c 53r 24% | Aidan Mizell WR 3.6t 34y 0.1c 1r 9% | Semaj Morgan WR 5.1t 34y 0.1c 1r 14% | Anthony Woods RB 1.0t 4y 6.3c 30r 12% | Jaivian Thomas RB 0.7t 3y 4.6c 20r 12% | Brian Rowe Jr. WR 2.9t 20y 0.4c 2r 5%
+        Charlie Becker WR 5.8t 65y 0.2c 1r 32% | Lee Beebe Jr. RB 0.7t 3y 11.2c 50r 46% | Nick Marsh WR 5.4t 51y 0.1c 0r 34% | Turbo Richard RB 1.0t 5y 9.2c 47r 29% | Khobie Martin RB 0.6t 3y 7.2c 30r 25% | Shazz Preston WR 2.5t 20y 0.1c 0r 16%
+    Week 14: 4 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w14.pkl
+[report_cfb.py] ok in 10s
+    rendered ttu-utah
+    rendered wake-mia
+    rendered tex-uga
+    rendered ucla-iu
+    output/cfb_w14_report.html 0.38 MB
+[season.py] ok in 93s
+    Team vs position: 2026 thru wk 12, 2025 thru wk 18 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/teampos.json
     NFL reviews: 179 of 179 finished games (0 fetched) -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/nflrev.json
     Fantasy: 2026 week 12, 3 slate(s), 223 players, 0.88 MB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/fantasy.json
     CFB leaders: 137 players, 138 FBS defenses, through week 13 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 139 KB
-    CFB: week 13 current, 491 in-scope games across 14 weeks, 121 with our pick, 186 teams, 263 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
-    NHL previous weeks: 444 finished games
+    CFB: week 14 current, 491 in-scope games across 14 weeks, 125 with our pick, 187 teams, 259 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
+    NHL previous weeks: 447 finished games
     UCL: 144 fixtures (90 final, 90 box scores), 36 in the table, 3 analysed matchdays
-    Team logos: nba 30, nhl 32, cfb 187, ucl 36
-    Hub: Week 13 is current. 179 final, 0 with a Game Book, 29 with lines, 64 early. 19 reports. 723 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Team logos: nba 30, nhl 32, cfb 188 (+1 new), ucl 36
+    Hub: Week 13 is current. 179 final, 0 with a Game Book, 29 with lines, 64 early. 20 reports. 726 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 12; player stats through week 12; weekly rosters through week 13
     Data freshness CFB: OK - games final through week 13; player stats through week 13
-    Data freshness NBA: STALE - games final through 2026-11-30; 303/303 with box scores; 303/303 with shot charts; 8 game(s) tipped 8+ hours ago with no final score on file (oldest 2026-12-01); forecasts never graded: 2026-11-26
-       done in 93s
-[checkpoint] ok in 8s
-    Most likely tier (highest 70%+ line per player): 533 calls, predicted 75.7%, hit 77.9% (±2.9%, 90%).
-    
-    Closing line value, first-run picks (positive = market moved toward us):
-                    n   mean  share_positive
-    kind flagged                            
-    game False     29 -0.016           0.345
-         True      28 -0.088           0.214
-    prop False    397  0.008           0.305
-         True     321  0.006           0.274
-    
-    Value-tier props: mean CLV +0.01 on 397 picks, 30% moved our way. That does not yet support trusting the Value tier.
-       done in 8s
+    Data freshness NBA: STALE - games final through 2026-12-02; 313/313 with box scores; 313/313 with shot charts; 9 game(s) tipped 8+ hours ago with no final score on file (oldest 2026-12-02)
 hub copied to the site

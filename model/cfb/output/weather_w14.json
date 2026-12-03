@@ -1,0 +1,21 @@
+{
+ "UTAH": {
+  "indoor": true
+ },
+ "MIA": {
+  "temp": 72,
+  "wind": "7 mph",
+  "dir": "WSW",
+  "rain": 1,
+  "short": "Mostly Cloudy",
+  "temp_end": 75,
+  "wind_end": "3 mph",
+  "rain_end": 10
+ },
+ "UGA": {
+  "indoor": true
+ },
+ "IU": {
+  "indoor": true
+ }
+}

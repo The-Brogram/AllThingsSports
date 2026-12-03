@@ -1,0 +1,215 @@
+{
+"week": 14,
+"built": "2026-12-03 10:10",
+"games": [
+{
+"id": "ttu-utah",
+"espn": "401869533",
+"kick_utc": "2026-12-05T01:00Z",
+"conf_a": "Big 12",
+"conf_h": "Big 12",
+"spread_home": 2.5,
+"ml_a": 114,
+"ml_h": -135,
+"name_a": "Texas Tech Red Raiders",
+"name_h": "Utah Utes",
+"rec_a": "11-1",
+"rec_h": "12-0",
+"venue": "AT&T Stadium",
+"neutral": true,
+"a": "TTU",
+"h": "UTAH",
+"ra": 9,
+"rh": 2,
+"line": "UTAH -2.5",
+"total": 61.5,
+"ma": 30.508813536307024,
+"mh": 32.300099364294745,
+"pa": 29.439875,
+"ph": 31.986325,
+"win": "UTAH",
+"pw": 0.5763250000000001,
+"script": [
+0.3144,
+0.2316,
+0.454
+],
+"td": [
+[
+"J'Koby Williams",
+"TTU",
+0.44308944467894157
+],
+[
+"Devon Dampier",
+"UTAH",
+0.4288654039820284
+],
+[
+"Thomas Castellanos",
+"TTU",
+0.35284323981979376
+]
+],
+"notes": [
+"TTU"
+]
+},
+{
+"id": "wake-mia",
+"espn": "401858318",
+"kick_utc": "2026-12-05T17:00Z",
+"conf_a": "ACC",
+"conf_h": "ACC",
+"spread_home": 3.0,
+"ml_a": 136,
+"ml_h": -162,
+"name_a": "Wake Forest Demon Deacons",
+"name_h": "Miami Hurricanes",
+"rec_a": "11-1",
+"rec_h": "11-1",
+"venue": "Bank of America Stadium",
+"neutral": true,
+"a": "WAKE",
+"h": "MIA",
+"ra": 7,
+"rh": 6,
+"line": "MIA -3",
+"total": 56.5,
+"ma": 32.38139947105992,
+"mh": 27.531981120617964,
+"pa": 26.6430875,
+"ph": 29.6477125,
+"win": "MIA",
+"pw": 0.584075,
+"script": [
+0.32525,
+0.21065,
+0.4641
+],
+"td": [
+[
+"Mark Fletcher Jr.",
+"MIA",
+0.468528289627477
+],
+[
+"Ty Clark III",
+"WAKE",
+0.42758242298022786
+],
+[
+"Deuce Lawrence",
+"WAKE",
+0.3621285440800936
+]
+],
+"notes": []
+},
+{
+"id": "tex-uga",
+"espn": "401869545",
+"kick_utc": "2026-12-05T21:00Z",
+"conf_a": "SEC",
+"conf_h": "SEC",
+"spread_home": 8.5,
+"ml_a": 275,
+"ml_h": -345,
+"name_a": "Texas Longhorns",
+"name_h": "Georgia Bulldogs",
+"rec_a": "10-2",
+"rec_h": "11-1",
+"venue": "Mercedes-Benz Stadium",
+"neutral": true,
+"a": "TEX",
+"h": "UGA",
+"ra": 3,
+"rh": 1,
+"line": "UGA -8.5",
+"total": 43.5,
+"ma": 19.385320508389846,
+"mh": 27.27043702372559,
+"pa": 17.0884,
+"ph": 26.217125,
+"win": "UGA",
+"pw": 0.74185,
+"script": [
+0.52915,
+0.1169,
+0.35395
+],
+"td": [
+[
+"Nate Frazier",
+"UGA",
+0.3801273565109942
+],
+[
+"Raleek Brown",
+"TEX",
+0.27451846311797834
+],
+[
+"Jae Lamar",
+"UGA",
+0.2365936063304665
+]
+],
+"notes": []
+},
+{
+"id": "ucla-iu",
+"espn": "401869534",
+"kick_utc": "2026-12-06T01:00Z",
+"conf_a": "Big Ten",
+"conf_h": "Big Ten",
+"spread_home": 14.0,
+"ml_a": 470,
+"ml_h": -650,
+"name_a": "UCLA Bruins",
+"name_h": "Indiana Hoosiers",
+"rec_a": "10-2",
+"rec_h": "10-2",
+"venue": "Lucas Oil Stadium",
+"neutral": true,
+"a": "UCLA",
+"h": "IU",
+"ra": 14,
+"rh": 11,
+"line": "IU -14",
+"total": 38.5,
+"ma": 17.827169274738896,
+"mh": 25.414907684597992,
+"pa": 12.221725,
+"ph": 27.85035,
+"win": "IU",
+"pw": 0.8592249999999999,
+"script": [
+0.68655,
+0.0628,
+0.25065
+],
+"td": [
+[
+"Lee Beebe Jr.",
+"IU",
+0.45713440928857596
+],
+[
+"Nick Marsh",
+"IU",
+0.3442663174600493
+],
+[
+"Charlie Becker",
+"IU",
+0.32413924099706765
+]
+],
+"notes": [
+"UCLA",
+"IU"
+]
+}
+]
+}
