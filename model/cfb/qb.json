@@ -114,12 +114,19 @@
  "14": {
   "checked": "Thu Dec 3, 2026",
   "pick": {
+   "TTU": "Thomas Castellanos",
+   "UCLA": "Ty Dieffenbach",
    "IU": "Josh Hoover"
   },
   "note": {
-   "IU": "AP (Dec 1) reports Josh Hoover is expected to start the Big Ten title game against UCLA; he was close to 100% after his shoulder injury and went 17 of 21 for 284 yards and three TDs against Purdue (Curt Cignetti). Picked over Grant Wilson; no formal announcement seen, so medium-high confidence.",
-   "UCLA": "AP (Dec 1) says Ty Dieffenbach is expected to start despite a sore hip and left leg injury; Bob Chesney said he doubts he was ever fully healthy against USC. The modeled starter stands, but his health is a risk and passing numbers are low confidence.",
-   "TTU": "Thomas Castellanos is Texas Tech's starter for the Big 12 title game against Utah and is 5-0 as a starter (Yahoo Sports preview, Dec 3). The modeled starter is confirmed."
+   "TTU": "Thomas Castellanos has started Texas Tech's last five games since replacing Will Hammond, threw for 374 yards against TCU on Thanksgiving, and previews for the Big 12 title game list no injury for him (Deseret News, Nov 30). The low share of attempts reflects Hammond's early-season starts; high confidence. AP noted Hammond replaced him early in the fourth quarter of the 48-27 TCU win, with no reason given.",
+   "UTAH": "Devon Dampier is Utah's starter and no report this week lists him injured (Deseret News, Nov 30; Salt Lake Tribune, Dec 1). RB Wayshawn Parker (shin) is expected to be 'full go' per Morgan Scalley; DT Karson Kaufusi (ankle) is uncertain. High confidence on the QB.",
+   "WAKE": "Gio Lopez is named as Wake Forest's quarterback in title-game previews with no injury reported (Bleacher Report, Nov 29). Leading rusher Ty Clark III is out for the season (announced Nov 23) and freshman Deuce Lawrence is expected to replace him. High confidence on the QB.",
+   "MIA": "Darian Mensah is Miami's starter with no injury reported (Bleacher Report, Nov 29). Cristobal said WR Malachi Toney (ankle, missed the last four games) 'is a go' for the title game (AP via TSN, Nov 29). High confidence on the QB.",
+   "TEX": "Arch Manning is Texas' starter in this week's SEC title previews; no report found lists a Texas injury at QB, RB, WR or TE (AJC, Nov 30). The official SEC availability report was not seen, so high confidence on the QB, unconfirmed on the rest.",
+   "UGA": "Gunner Stockton is Georgia's starter with no injury reported. RB Nate Frazier (ankle) left the Georgia Tech game, and Smart said 'hopefully he's gonna be able to go'; Dwight Phillips Jr. would lead the backfield if he cannot (AJC, Nov 30). Frazier is unconfirmed.",
+   "UCLA": "AP (Dec 1) says Ty Dieffenbach will start the Big Ten title game despite a sore hip and an injured left leg; Bob Chesney said 'I don't know that he was ever 1,000% out there' against USC. Nico Iamaleava (torn ACL) is out. Modeled starter confirmed; his health is a risk, so passing numbers are medium-low confidence.",
+   "IU": "AP (Dec 1) says Josh Hoover will start the Big Ten title game; Cignetti said Hoover was close to 100% last weekend, when he went 17 of 21 for 284 yards and three TDs in the 41-14 win over Purdue. Picked over Grant Wilson; no official availability report seen, so medium-high confidence."
   }
  }
 }

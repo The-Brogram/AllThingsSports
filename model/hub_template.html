@@ -1045,7 +1045,7 @@ h2,.phero h2,.cashtop h2,.cfhead h2{font-weight:600;font-size:clamp(24px,3vw,30p
 .progm b{display:block;font:600 14px var(--body)}.progm span.d{display:block;font-size:12.5px;color:var(--mut);margin-top:2px}
 .progm em{font:600 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;font-style:normal;color:var(--pa);border:1px solid rgba(107,140,255,.35);border-radius:5px;padding:2px 5px}
 .progm .ck{color:var(--grn);font-size:13px}
-body.inv .tbs,body.inv .tbt,body.inv #foot{visibility:hidden}
+body.inv .tbs,body.inv #foot{display:none}
 @media (max-width:959px){body.inv .tb .brand b{display:inline}body.inv .tb .brand::before{margin-right:9px}}
 .ivp{max-width:720px;padding-block:40px 24px}
 .ivp h1{font:600 clamp(30px,5vw,44px)/1.08 var(--disp);letter-spacing:-.02em;margin:10px 0 14px;text-wrap:balance}
@@ -1053,6 +1053,322 @@ body.inv .tbs,body.inv .tbt,body.inv #foot{visibility:hidden}
 .ivp .ivb{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .ivp .ivb a{text-decoration:none;font:500 14px var(--body);padding:9px 14px;border-radius:9px;border:1px solid var(--line2);color:var(--fg)}
 .ivp .ivb a:hover{background:var(--pan2)}
+/* ---- AllThingsInvesting (2026-12-02). Everything is scoped: .iv (the investing sections), #ivsearch, #ivfoot, #ivdlg, #ivtip. One accent: --iv ---- */
+:root{--iv:#7c9cff;--iv-d:rgba(124,156,255,.14);--iv-l:rgba(124,156,255,.4);--iv-a:#e0a043;--ivdim:#7d8790}
+#ivsearch,#ivfoot{display:none}
+body.ivon #ivsearch{display:block;position:relative;margin-left:auto;flex:0 1 320px;min-width:0}
+body.ivon #ivfoot{display:block}
+body.inv .tbt a[aria-current=true]::after{background:var(--iv)}
+@media (max-width:719px){body.ivon #ivsearch{display:none}}
+.iv :is(h1,h2,h3,h4,p){margin:0}
+.iv a{color:var(--iv)}
+.iv input,#ivsearch input{font-family:inherit}
+.iv :focus-visible,#ivsearch :focus-visible,#ivdlg :focus-visible,#ivfoot :focus-visible{outline:2px solid var(--hi);outline-offset:2px}
+.iv h3{font:600 15.5px var(--body)}
+.iv th{text-transform:none;letter-spacing:0}
+.iv .btn{display:inline-flex;align-items:center;gap:6px;min-height:36px}
+.iv .btn[disabled]{opacity:.5;cursor:not-allowed}
+.iv .chips{margin-block:4px 10px}
+.iv .chip{min-height:34px}
+.iv .chip[disabled]{opacity:.45;cursor:not-allowed;border-style:dashed}
+.iv .utabs{margin:20px 0 14px}
+.iv .utabs button[aria-selected=true]{border-bottom-color:var(--iv)}
+.iv .tbsub a{color:var(--mut)}
+.iv .tbsub a[aria-current=true]{color:var(--hi)}
+.iv .empty b{color:var(--fg)}
+.iv .pend{border:1px dashed var(--line2);border-radius:12px;padding:12px 14px;background:repeating-linear-gradient(135deg,var(--pan) 0 8px,var(--bg) 8px 16px);color:var(--mut);font-size:13px;min-width:0}
+.iv .pend>b{display:block;font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin-bottom:4px}
+.iv .eyebrow{font:600 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--iv);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.iv .ivhead{margin:6px 0 18px}
+.iv .ivhead h1{font:600 clamp(28px,4.4vw,44px)/1.06 var(--disp);letter-spacing:-.02em;margin:8px 0 8px;text-wrap:balance}
+.iv .ivhead p{color:var(--mut);max-width:72ch;font-size:15px}
+.iv h2.sec{font:600 clamp(20px,2.4vw,25px)/1.2 var(--disp);letter-spacing:-.015em;margin:34px 0 4px}
+.iv h2.sec+.note{margin-bottom:12px}
+.iv .asof{display:flex;flex-wrap:wrap;gap:2px 12px;font:500 11.5px var(--mono);color:var(--ivdim);margin-top:10px;padding-top:8px;border-top:1px solid var(--line)}
+.iv .asof b{color:var(--mut);font-weight:500}
+.iv .card{border:1px solid var(--line);border-radius:var(--r);background:var(--pan);padding:16px;min-width:0}
+.iv .card h3{font:600 15.5px var(--body);margin:0 0 2px}
+.iv .card .sub{color:var(--mut);font-size:13px;margin-bottom:10px}
+.iv .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.iv .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.iv .g2,.iv .g3{grid-template-columns:minmax(0,1fr)}}
+.iv .ivts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px}
+.iv .ivt{border:1px solid var(--line);border-radius:var(--r);background:var(--pan);padding:14px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.iv .ivt .k{font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.iv .ivt .v{font:600 28px/1.1 var(--mono);letter-spacing:-.02em}
+.iv .ivt .v small{font:500 13px var(--mono);color:var(--mut);letter-spacing:0}
+.iv .ivt .w{font-size:13px;color:var(--mut);line-height:1.45}
+.iv .ivt .asof{margin-top:auto}
+.iv .means{font-size:13px;color:var(--mut);border-left:2px solid var(--iv-l);padding-left:10px;margin:8px 0;max-width:80ch}
+.iv .means b{color:var(--fg);font-weight:600}
+.iv .up{color:var(--grn)}
+.iv .dn{color:var(--red)}
+.iv .term{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:help;text-decoration:underline dotted var(--iv);text-underline-offset:3px;text-align:inherit}
+#ivdlg{background:var(--pan);color:var(--fg);border:1px solid var(--line2);border-radius:14px;padding:18px;max-width:min(460px,calc(100vw - 32px));box-shadow:0 24px 60px rgba(0,0,0,.6)}
+#ivdlg::backdrop{background:rgba(0,0,0,.55)}
+.iv .howto{font:600 12px var(--body);color:var(--red);background:none;border:0;padding:2px 0;margin-top:4px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;text-decoration:underline;text-underline-offset:3px;align-self:flex-start}
+.iv .howto::before{content:"?";display:inline-grid;place-items:center;width:15px;height:15px;border:1.5px solid var(--red);border-radius:50%;font:700 10px/1 var(--body);text-decoration:none}
+.iv .howto:hover{color:#ff8a8c}.iv .ivt .howto{align-self:flex-end;margin-top:8px}.iv .card .howto{margin:2px 0 8px}
+#ivhow{background:var(--pan);color:var(--fg);border:1px solid var(--line2);border-radius:14px;padding:20px;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 40px);overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+#ivhow::backdrop{background:rgba(0,0,0,.55)}
+#ivhow .kick{font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+#ivhow h3{font:600 19px var(--body);margin:4px 0 8px;outline:0}
+#ivhow h4{font:600 13.5px var(--body);margin:14px 0 6px}
+#ivhow p,#ivhow li{color:var(--mut);font-size:14.5px;line-height:1.55}
+#ivhow ul{margin:0;padding-left:18px;display:grid;gap:6px}
+#ivhow .now{margin-top:14px;border:1px solid var(--line2);border-left:3px solid var(--iv);border-radius:10px;padding:10px 12px;background:rgba(255,255,255,.02)}
+#ivhow .now b{color:var(--fg)}#ivhow .now small{display:block;margin-top:6px;color:var(--mut);font-size:12px}
+#ivhow .row{display:flex;justify-content:flex-end;margin-top:16px}
+#ivdlg h3{font:600 17px var(--body);margin-bottom:6px}
+#ivdlg p{color:var(--mut);margin-bottom:12px}
+#ivdlg .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.iv .bars{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:2px;height:130px;position:relative;margin-top:22px}
+.iv .bars .col{position:relative;min-width:0;outline-offset:1px}
+.iv .bars .ivb{position:absolute;left:12%;right:12%;background:var(--iv);border-radius:4px 4px 0 0;min-height:2px}
+.iv .bars .ivb.neg{border-radius:0 0 4px 4px;background:#8b96a0}
+.iv .bars .ivb.na{background:none;border:1px dashed var(--line2);border-radius:4px;left:12%;right:12%}
+.iv .bars .col:hover .ivb,.iv .bars .col:focus .ivb{filter:brightness(1.25)}
+.iv .bars .lab{position:absolute;left:-10px;right:-10px;text-align:center;font:600 11px var(--mono);color:var(--fg);white-space:nowrap}
+.iv .bars .zero{position:absolute;left:0;right:0;height:1px;background:var(--line2)}
+.iv .barx{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:2px;font:500 10.5px var(--mono);color:var(--ivdim);text-align:center;margin-top:4px}
+.iv .barx span{overflow:hidden;white-space:nowrap}
+.iv .lc{position:relative;width:100%}
+.iv .lc svg{display:block;width:100%;height:auto;overflow:visible}
+.iv .lc text{font:500 11px var(--mono);fill:var(--mut)}
+.iv .lc text.dl{fill:var(--fg);font-weight:600}
+.iv .ivleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;color:var(--mut);margin:6px 0}
+.iv .ivleg i{display:inline-block;width:18px;height:0;border-top:2px solid var(--iv);vertical-align:middle;margin-right:6px}
+.iv .ivleg i.b{border-top-color:#aeb7bf;border-top-style:dashed}
+.iv .ivleg i.c{border-top-color:#6f7881;border-top-style:dotted}
+#ivtip{position:fixed;z-index:60;pointer-events:none;background:#000;border:1px solid var(--line2);border-radius:8px;padding:6px 9px;font:500 12px var(--mono);color:var(--fg);max-width:240px;display:none}
+.iv .tbx{overflow:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--pan);max-width:100%;position:relative}
+.iv .tbx.tall{max-height:min(72vh,640px)}
+.iv table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px}
+.iv th,.iv td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap;font-family:var(--mono);font-size:13px}
+.iv thead th{position:sticky;top:0;background:var(--pan2);z-index:2;font:600 11.5px var(--mono);color:var(--mut);letter-spacing:.03em}
+.iv th:first-child,.iv td:first-child{text-align:left;position:sticky;left:0;background:var(--pan);z-index:1;font-family:var(--body);font-size:13.5px;white-space:normal;min-width:150px;max-width:230px;box-shadow:1px 0 0 var(--line2)}
+.iv thead th:first-child{background:var(--pan2);z-index:3}
+.iv td.na{color:var(--ivdim);font-family:var(--body);font-size:12.5px}
+.iv tr.strong td{font-weight:650}
+.iv tr.grp td{background:var(--bg);font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ivdim)}
+.iv tr.grp td:first-child{background:var(--bg)}
+.iv td small,.iv th small{display:block;font:500 11px var(--mono);color:var(--ivdim)}
+.iv table.plain th:first-child,.iv table.plain td:first-child{min-width:0}
+.iv table.l td,.iv table.l th{text-align:left}
+.iv .scrollcue{font:500 11.5px var(--mono);color:var(--ivdim);margin:6px 0 0;display:none}
+@media (max-width:719px){.iv .scrollcue{display:block}
+.iv th,.iv td{padding:8px 10px}
+.iv th:first-child,.iv td:first-child{min-width:132px;max-width:150px}}
+.iv .ivft{display:inline-block;font:600 11px var(--mono);border:1px solid var(--line2);border-radius:6px;padding:2px 7px;color:var(--fg);white-space:nowrap}
+.iv .ivst{display:inline-flex;align-items:center;gap:5px;font:600 11.5px var(--mono);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.iv .ivst.pass{color:var(--grn);background:var(--grn-d)}
+.iv .ivst.fail{color:var(--red);background:var(--red-d)}
+.iv .ivst.nodata,.iv .ivst.na{color:var(--mut);border:1px dashed var(--line2)}
+.iv .ivst.new{color:var(--bg);background:var(--iv)}
+.iv .tier{font:500 11px var(--mono);color:var(--ivdim);white-space:nowrap}
+.iv .out::after{content:" ↗";font-size:.85em}
+.iv .disc{display:inline-block;font:500 10px var(--mono);color:var(--ivdim);border:1px dashed var(--line2);border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:1px}
+.iv .feed{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:var(--r);background:var(--pan);overflow:hidden}
+.iv .feed li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:11px 14px;border-bottom:1px solid var(--line)}
+.iv .feed li:last-child{border-bottom:0}
+.iv .feed .co{font-weight:600;color:var(--fg);text-decoration:none}
+.iv .feed .co:hover{text-decoration:underline}
+.iv .feed .what{color:var(--mut);font-size:13px;display:block}
+.iv .feed .when{font:500 12px var(--mono);color:var(--mut);text-align:right;white-space:nowrap}
+.iv .feed .when a{display:block;font:600 12.5px var(--body);margin-top:2px}
+@media (max-width:560px){.iv .feed li{grid-template-columns:58px minmax(0,1fr)}
+.iv .feed .when{grid-column:2;text-align:left;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.iv .feed .when a{margin:0}}
+#ivsearch,.iv .sbox{position:relative}
+#ivsearch input,.iv .sbox input{width:100%;font:500 15px var(--body);color:var(--fg);background:var(--pan);border:1px solid var(--line2);border-radius:12px;padding:12px 14px}
+.iv .sbox.big input{font-size:18px;padding:16px 18px;border-radius:14px}
+#ivsearch input{padding:8px 12px;font-size:13.5px;border-radius:9px}
+#ivsearch input::placeholder,.iv .sbox input::placeholder{color:var(--ivdim)}
+#ivsearch ul,.iv .sbox ul{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--pan);border:1px solid var(--line2);border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.5);max-height:320px;overflow:auto}
+#ivsearch li,.iv .sbox li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 10px;border-radius:8px;cursor:pointer}
+#ivsearch li[aria-selected=true],.iv .sbox li[aria-selected=true],#ivsearch li:hover,.iv .sbox li:hover{background:var(--pan2)}
+#ivsearch li b,.iv .sbox li b{font:600 13px var(--mono)}
+#ivsearch li span,.iv .sbox li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#ivsearch li small,.iv .sbox li small{color:var(--ivdim);font:500 11px var(--mono)}
+#ivsearch li.none,.iv .sbox li.none{display:block;color:var(--mut);cursor:default}
+.iv .letters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media (max-width:719px){.iv .letters{grid-template-columns:minmax(0,1fr)}}
+.iv .lg{border:1px solid var(--line);border-radius:var(--r);background:var(--pan);padding:14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;text-decoration:none;color:var(--fg);min-width:0}
+.iv a.lg:hover{border-color:var(--line2)}
+.iv .lg .L{grid-row:1/span 3;width:64px;height:64px;border-radius:14px;display:grid;place-items:center;font:600 34px/1 var(--mono);background:var(--iv-d);box-shadow:inset 0 0 0 1px var(--iv-l);color:var(--hi)}
+.iv .lg .L.ng{font:600 11px/1.2 var(--mono);text-align:center;background:none;box-shadow:none;border:1px dashed var(--line2);color:var(--mut);text-transform:uppercase;letter-spacing:.04em;padding:4px}
+.iv .lg .a{font:600 15px var(--body)}
+.iv .lg .c{font-size:13px;color:var(--mut)}
+.iv .ivseg{display:flex;gap:2px;height:6px;margin-top:4px}
+.iv .ivseg i{flex:1;border-radius:2px;background:var(--line2)}
+.iv .ivseg i.pass{background:var(--grn)}
+.iv .ivseg i.fail{background:var(--red)}
+.iv .ivseg i.h{flex:.5}
+.iv .ivseg i.nodata{background:none;border:1px dashed var(--line2)}
+.iv .lg.b{background:repeating-linear-gradient(135deg,var(--pan) 0 8px,var(--bg) 8px 16px);border-style:dashed;border-color:var(--line2)}
+.iv .lsm{display:inline-grid;place-items:center;min-width:26px;height:26px;border-radius:7px;font:600 14px var(--mono);background:var(--iv-d);box-shadow:inset 0 0 0 1px var(--iv-l);color:var(--hi)}
+.iv .lsm.ng{background:none;box-shadow:none;border:1px dashed var(--line2);color:var(--mut);font-size:10px;padding:0 4px}
+.iv details.area{border:1px solid var(--line);border-radius:var(--r);background:var(--pan);margin-top:10px;min-width:0}
+.iv details.area>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px;flex-wrap:wrap}
+.iv details.area>summary::-webkit-details-marker{display:none}
+.iv details.area>summary h3{font:600 16px var(--body);margin-right:auto}
+.iv details.area>summary::after{content:"";width:9px;height:9px;border-right:1.6px solid var(--mut);border-bottom:1.6px solid var(--mut);transform:rotate(45deg);margin:0 4px 4px}
+.iv details.area[open]>summary::after{transform:rotate(-135deg);margin:4px 4px 0}
+.iv .ck{display:grid;grid-template-columns:118px minmax(0,1.2fr) minmax(0,1fr);gap:4px 14px;padding:12px 14px;border-top:1px solid var(--line);align-items:start}
+.iv .ck .nm{font-weight:600}
+.iv .ck .ex{color:var(--mut);font-size:13px;margin-top:2px}
+.iv .ck .num{font:600 13.5px var(--mono);text-align:right}
+.iv .ck .num small{display:block;font:500 11.5px var(--mono);color:var(--mut);margin-top:2px}
+.iv .ck .how{font-size:12.5px}
+@media (max-width:719px){.iv .ck{grid-template-columns:minmax(0,1fr)}
+.iv .ck .num{text-align:left}}
+.iv .peer{position:relative;height:8px;border-radius:4px;background:var(--line);margin:8px 0 4px auto;max-width:220px}
+.iv .peer .band{position:absolute;top:0;bottom:0;background:var(--line2);border-radius:4px}
+.iv .peer .med{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--mut)}
+.iv .peer .dot{position:absolute;top:50%;width:12px;height:12px;border-radius:50%;background:var(--iv);box-shadow:0 0 0 2px var(--pan);transform:translate(-50%,-50%)}
+@media (max-width:719px){.iv .peer{margin-left:0}}
+.iv .cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:719px){.iv .cases{grid-template-columns:minmax(0,1fr)}}
+.iv .case h3{display:flex;align-items:center;gap:8px}
+.iv .case ul{margin:8px 0 0;padding-left:18px;display:grid;gap:8px;color:var(--fg)}
+.iv .case .ic{width:22px;height:22px;border-radius:6px;display:grid;place-items:center;font:700 13px var(--mono)}
+.iv .case.bull .ic{background:var(--grn-d);color:var(--grn)}
+.iv .case.bear .ic{background:var(--red-d);color:var(--red)}
+.iv .vcases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:899px){.iv .vcases{grid-template-columns:minmax(0,1fr)}}
+.iv .vcase{display:flex;flex-direction:column;gap:6px;border-top:3px solid var(--line2)}
+.iv .vcase.bear{border-top-color:var(--red)}.iv .vcase.bull{border-top-color:var(--grn)}.iv .vcase.base{border-top-color:var(--iv)}
+.iv .vcase .k{font:600 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.iv .vcase .v{font:600 clamp(28px,3.6vw,36px)/1 var(--disp);letter-spacing:-.02em;color:var(--hi)}
+.iv .vcase .v small{font:500 13px var(--body);color:var(--mut);letter-spacing:0;margin-left:6px}
+.iv .vcase .gist{font-size:13.5px;color:var(--fg);margin:2px 0 4px}
+.iv .vcase ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:13px;color:var(--mut)}
+.iv .vcase .tvs{font:500 12px var(--mono);color:var(--ivdim);margin-top:auto;padding-top:6px}
+.iv .vrange{position:relative;height:44px;margin:14px 6px 4px}
+.iv .vrange .rail{position:absolute;left:0;right:0;top:22px;height:6px;border-radius:3px;background:var(--line)}
+.iv .vrange .span{position:absolute;top:22px;height:6px;border-radius:3px;background:var(--line2)}
+.iv .vrange .mk{position:absolute;top:14px;width:2px;height:22px;transform:translateX(-1px)}
+.iv .vrange .mk.bear{background:var(--red)}.iv .vrange .mk.base{background:var(--iv)}.iv .vrange .mk.bull{background:var(--grn)}
+.iv .vleg{display:flex;flex-wrap:wrap;gap:4px 16px;font:600 12px var(--mono);color:var(--mut);margin:0 0 4px}
+.iv .vleg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.iv .vleg .bear{background:var(--red)}.iv .vleg .base{background:var(--iv)}.iv .vleg .bull{background:var(--grn)}
+.iv .vrange .px{position:absolute;top:16px;width:18px;height:18px;border-radius:50%;background:var(--iv-a);box-shadow:0 0 0 3px var(--pan);transform:translateX(-50%)}
+.iv .vrange .pxl{position:absolute;top:-6px;font:700 11.5px var(--mono);color:var(--iv-a);white-space:nowrap}
+.iv .vprice{display:grid;gap:10px}
+.iv .vprice label{font-weight:600}
+.iv .vprice .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.iv .vprice input{width:150px;min-height:40px;padding:8px 12px;border-radius:10px;border:1px solid var(--line2);background:var(--pan2);color:var(--fg);font:600 16px var(--mono)}
+.iv .vprice input:focus-visible{outline:2px solid var(--iv);outline-offset:2px}
+.iv .vprice .vout p{margin:6px 0;max-width:80ch}
+.iv .vprice .vout b{color:var(--hi)}
+.iv .vstart{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px 18px;margin:0}
+.iv .vstart div{border-top:1px solid var(--line);padding-top:8px}
+.iv .vstart dt{font-size:12.5px;color:var(--mut)}.iv .vstart dd{margin:2px 0 0;font:600 15px var(--mono)}
+.iv .vstart dd small{display:block;font:400 12px var(--body);color:var(--ivdim);margin-top:2px}
+.iv .vskip{border-left:3px solid var(--line2)}
+.iv ul.nl{margin:8px 0;padding-left:18px;display:grid;gap:6px;color:var(--mut);font-size:13.5px}
+.iv .byscript{font:500 11.5px var(--mono);color:var(--ivdim);margin-top:10px}
+.iv .sth{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 24px;align-items:start;margin-bottom:6px}
+.iv .sth h1{font:600 clamp(28px,4.6vw,42px)/1.05 var(--disp);letter-spacing:-.02em;overflow-wrap:anywhere}
+.iv .sth .tk{font:600 13px var(--mono);color:var(--mut);margin-top:6px;display:flex;flex-wrap:wrap;gap:4px 10px}
+.iv .sth .tk b{color:var(--fg)}
+.iv .tvcard{margin-top:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--pan);padding:12px 14px}
+.iv .tvhd{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between;margin-bottom:8px}
+.iv .tvhd b{font:600 15px var(--body)}.iv .tvhd span{font-size:12.5px;color:var(--mut)}
+.iv .tvbox{width:100%;min-height:200px}.iv .tvbox iframe{color-scheme:light} /* the widget page is light-scheme; matching it keeps its transparent background see-through */
+.iv .tvbox .tradingview-widget-copyright{font-size:11.5px;color:var(--mut);margin-top:4px}.iv .tvbox .tradingview-widget-copyright a{color:var(--iv)}
+.iv .pricebox{border:1px dashed var(--line2);border-radius:var(--r);padding:12px 14px;max-width:320px;font-size:13px;color:var(--mut)}
+.iv .pricebox b{display:block;color:var(--fg);font:600 13.5px var(--body);margin-bottom:2px}
+.iv .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0;border:1px solid var(--line);border-radius:var(--r);background:var(--pan);margin:12px 0;overflow:hidden}
+.iv .facts div{padding:10px 14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0;min-width:0}
+.iv .facts dt{font:600 10.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ivdim)}
+.iv .facts dd{margin:2px 0 0;font-size:13.5px}
+.iv .facts dd small{display:block;color:var(--mut);font-size:12px}
+@media (max-width:719px){.iv .sth{grid-template-columns:minmax(0,1fr)}
+.iv .pricebox{max-width:none}}
+.iv .back{display:inline-block;font:500 13px var(--body);color:var(--mut);text-decoration:none;margin-bottom:10px}
+.iv .pform{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.8fr) auto;gap:10px;align-items:end}
+.iv .pform label{display:grid;gap:4px;font:600 12px var(--body);color:var(--mut);min-width:0}
+.iv .pform input[type=number]{width:100%;font:500 15px var(--mono);color:var(--fg);background:var(--pan);border:1px solid var(--line2);border-radius:12px;padding:12px 14px}
+@media (max-width:560px){.iv .pform{grid-template-columns:minmax(0,1fr)}}
+.iv .priv{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--pan);margin:12px 0}
+.iv .priv b{color:var(--fg)}
+.iv .sw{display:inline-flex;align-items:center;gap:10px;font:600 13px var(--body);color:var(--mut)}
+.iv .sw i{width:38px;height:22px;border-radius:999px;border:1px dashed var(--line2);position:relative;flex:none}
+.iv .sw i::after{content:"";position:absolute;left:3px;top:3px;width:14px;height:14px;border-radius:50%;background:var(--ivdim)}
+.iv .mix{display:flex;height:18px;gap:2px;border-radius:6px;overflow:hidden;margin:10px 0}
+.iv .mix i{display:block;min-width:4px}
+.iv .mixl{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:13.5px}
+.iv .mixl li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:8px;align-items:center}
+.iv .mixl i{width:12px;height:12px;border-radius:3px}
+.iv .mixl b{font:600 13px var(--mono)}
+.iv .rm{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;min-width:34px;min-height:34px;cursor:pointer}
+.iv .rm:hover{color:var(--fg);border-color:var(--line2)}
+.iv .gl{display:grid;gap:0;border:1px solid var(--line);border-radius:var(--r);background:var(--pan);overflow:hidden}
+.iv .gl div{padding:12px 14px;border-bottom:1px solid var(--line)}
+.iv .gl div:last-child{border:0}
+.iv .gl dt{font-weight:600}
+.iv .gl dd{margin:2px 0 0;color:var(--mut);max-width:90ch}
+.iv .gl div.on{background:var(--iv-d)}
+.iv .how{display:grid;gap:10px}
+.iv .howc{border:1px solid var(--line);border-radius:var(--r);background:var(--pan);padding:14px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 20px}
+.iv .howc.on{box-shadow:inset 0 0 0 1px var(--iv)}
+.iv .howc h4{font:600 15px var(--body);grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.iv .howc h4 code{font:600 12px var(--mono);color:var(--iv)}
+.iv .howc dl{margin:0;display:grid;gap:8px}
+.iv .howc dt{font:600 10.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ivdim)}
+.iv .howc dd{margin:1px 0 0;color:var(--mut);font-size:13.5px}
+@media (max-width:719px){.iv .howc{grid-template-columns:minmax(0,1fr)}}
+.iv .prose{max-width:76ch;color:var(--mut)}
+.iv .prose p{margin:0 0 10px}
+.iv .prose b{color:var(--fg)}
+.iv .prose ul{padding-left:18px;display:grid;gap:6px;margin:0 0 12px}
+.iv .sk{border-radius:8px;background:linear-gradient(90deg,var(--pan) 0,var(--pan2) 50%,var(--pan) 100%);background-size:200% 100%}
+@media (prefers-reduced-motion:no-preference){.iv .sk{animation:ivsk 1.4s linear infinite}
+@keyframes ivsk{to{background-position:-200% 0}}}
+.iv .na{color:var(--ivdim)}
+.iv .ivt .v.na{font:600 17px/1.3 var(--body);color:var(--mut);letter-spacing:0}
+.iv .means.warn{border-left-color:var(--iv-a)}
+.iv .means.inarea{margin:0 14px 12px}
+.iv .fgb{color:var(--fg)}
+.iv td.tx{font-family:var(--body)}
+.iv a.cn{color:var(--fg);font-weight:600;text-decoration:none}
+.iv a.cn:hover{text-decoration:underline}
+.iv table.wr td{white-space:normal;font-family:var(--body)}
+.iv .ck{grid-template-columns:140px minmax(0,1fr)}
+.iv .ck.pr{grid-template-columns:140px minmax(0,1.2fr) minmax(0,1fr)}
+.iv .ck.one{grid-template-columns:minmax(0,1fr)}
+.iv .ck .num small{line-height:1.4}
+@media (max-width:719px){.iv .ck,.iv .ck.pr{grid-template-columns:minmax(0,1fr)}}
+.iv .ivseg i.nd,.iv .ivseg i.na{background:none;border:1px dashed var(--line2)}
+.iv .ivst.nd,.iv .ivst.na{color:var(--mut);border:1px dashed var(--line2)}
+.iv button.lg{font:inherit;text-align:left;cursor:pointer;width:100%}
+.iv button.lg:hover{border-color:var(--line2)}
+.iv .notck{margin-top:10px;font-size:13px;color:var(--mut);max-width:100ch}
+.iv .notck>b{color:var(--fg)}
+.iv .notck ul{margin:6px 0 0;padding-left:18px;display:grid;gap:6px}
+.iv .notck small{display:block;color:var(--ivdim)}
+.iv .ivhold{margin:12px 0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--pan);font-size:13.5px}
+.iv .fctl{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:18px}
+.iv .fctl .chips{margin:0}
+.iv #ivftable{margin-top:10px}
+.iv sup.fl,.iv .fln sup{color:var(--iv);font:600 10px var(--mono);margin-left:2px}
+.iv .fln{margin-top:8px}
+.iv .pfl{display:grid;gap:4px;font:600 12px var(--body);color:var(--mut);min-width:0}
+.iv .pfh{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;margin:6px 0 10px}
+.iv .pfh h2.sec{margin:0}
+.iv .pfb{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.iv .pfb label.btn{cursor:pointer}
+.iv .pfb input:focus-visible+label{outline:2px solid var(--hi);outline-offset:2px}
+.iv details.area,.iv .gl div,.iv .howc{scroll-margin-top:calc(var(--tbh) + 14px)}
+#ivdlg h3{margin:0 0 6px}#ivdlg p{margin:0 0 12px}#ivdlg a{color:var(--iv)}
+#ivfoot .ivfin{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.2fr) minmax(0,1fr);gap:24px;font-size:13px;color:var(--mut)}
+#ivfoot h4{font:600 12px var(--body);color:var(--fg);margin:0 0 8px}#ivfoot p{margin:0}
+#ivfoot ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+#ivfoot a{color:var(--mut)}#ivfoot a:hover{color:var(--fg)}
+#ivfoot .ivffine{max-width:1240px;margin:18px auto 0;font-size:12px;color:var(--ivdim)}
+@media (max-width:820px){#ivfoot .ivfin{grid-template-columns:minmax(0,1fr)}}
+/* ---- end AllThingsInvesting ---- */
 </style>
 <div class="shell">
 <aside id="side" aria-label="Sections">
@@ -1101,7 +1417,7 @@ body.inv .tbs,body.inv .tbt,body.inv #foot{visibility:hidden}
 <header class="tb" id="tb"><div class="tbr tbr1"><div class="prog" id="prog"><button type="button" class="brand" id="progb" aria-haspopup="true" aria-expanded="false" aria-controls="progm" aria-label="Switch program: AllThingsSports"><span>AllThings</span><b>Sports</b><i class="progc" aria-hidden="true"></i></button>
 <div class="progm" id="progm" hidden><small>TheBrogram</small>
 <a href="#home" data-prog="sports"><span class="pi sp" aria-hidden="true">%</span><span><b>AllThingsSports</b><span class="d">Predictions, picks and the bet tracker</span></span><span class="ck" aria-hidden="true"></span></a>
-<a href="#investing" data-prog="investing"><span class="pi iv" aria-hidden="true">$</span><span><b>Investing</b><span class="d">Market research and portfolios</span></span><em>Soon</em></a></div></div><div class="tbs" id="tbs" role="navigation" aria-label="Sports"></div></div><div class="tbr tbt" id="tbt" role="navigation" aria-label="Sections"></div></header>
+<a href="#investing" data-prog="investing"><span class="pi iv" aria-hidden="true">$</span><span><b>AllThingsInvesting</b><span class="d">Company grades, the economy and your holdings</span></span><span class="ck" aria-hidden="true"></span></a></div></div><div class="tbs" id="tbs" role="navigation" aria-label="Sports"></div><div class="sbox" id="ivsearch" role="search" aria-label="Find a company"></div></div><div class="tbr tbt" id="tbt" role="navigation" aria-label="Sections"></div></header>
 <div class="mbar"><button id="menu" aria-controls="side" aria-expanded="false"><span aria-hidden="true">☰</span> Menu</button><span id="mtitle">NFL · Weeks</span></div>
 <header class="top"><div class="wrap"><div class="eyebrow"><span>AllThingsSports · NFL 2026</span><span class="live" id="live"><i></i><span></span></span><span class="upd" id="upd"></span></div>
 <h1 id="htitle">Week</h1><p id="sub"></p>
@@ -1141,8 +1457,18 @@ body.inv .tbs,body.inv .tbt,body.inv #foot{visibility:hidden}
 <section id="v-ucl-record" hidden></section>
 <section id="v-about" hidden></section>
 <section id="v-investing" hidden></section>
+<section id="v-inv-markets" class="iv" hidden></section>
+<section id="v-inv-grader" class="iv" hidden></section>
+<section id="v-inv-stock" class="iv" hidden></section>
+<section id="v-inv-portfolio" class="iv" hidden></section>
+<section id="v-inv-record" class="iv" hidden></section>
+<section id="v-inv-learn" class="iv" hidden></section>
 </main>
 <footer class="sitef" id="foot"></footer>
+<footer class="sitef" id="ivfoot" aria-label="AllThingsInvesting"></footer>
+<dialog id="ivhow" aria-labelledby="ivhowh"><div class="kick">How to read</div><h3 id="ivhowh" tabindex="-1"></h3><div id="ivhowb"></div><div class="row"><button type="button" class="btn" id="ivhowx">Close</button></div></dialog>
+<dialog id="ivdlg" aria-labelledby="ivdlgh"><h3 id="ivdlgh"></h3><p id="ivdlgp"></p><div class="row"><a id="ivdlgm" href="#inv-learn-glossary">See it in the glossary</a><button type="button" class="btn" id="ivdlgx">Close</button></div></dialog>
+<div id="ivtip" role="status"></div>
 </div></div>
 <script>
 const TZL=(()=>{try{const z=new Date().toLocaleTimeString('en-US',{timeZoneName:'short'}).split(' ').pop();return{EST:'ET',EDT:'ET',CST:'CT',CDT:'CT',MST:'MT',MDT:'MT',PST:'PT',PDT:'PT',AKST:'AKT',AKDT:'AKT',HST:'HT'}[z]||z}catch(e){return'ET'}})();
@@ -1180,8 +1506,8 @@ $('#live').lastChild.textContent=`${wname(D.week)} · now`;
 $('#upd').textContent=`Updated ${D.built} ET`;
 
 /* ---- views ---- */
-const VIEWS=['home','weeks','cash','tracker','compare','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing'];let cur=D.week;
-const VNAME={home:'Home',about:'About',investing:'Investing','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
+const VIEWS=['home','weeks','cash','tracker','compare','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn'];let cur=D.week;
+const VNAME={home:'Home',about:'About',investing:'Investing','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
 function menu(o){document.body.classList.toggle('menu',o);$('#menu').setAttribute('aria-expanded',String(o))}
 /* ---- Top navigation: sports across the top; inside every sport the same tabs in the same order (Games · Picks · Teams · Players · Track record), shown when that sport has them ---- */
 const NAV=[
@@ -1194,6 +1520,7 @@ const NAV=[
  {k:'fantasy',n:'Fantasy',tabs:[{n:'NFL',v:['fantasy']}],soon:'More sports are on the way.'},
  {k:'about',n:'About',v:['about'],hide:true},
  {k:'investing',n:'Investing',v:['investing'],hide:true},
+ {k:'inv',n:'AllThingsInvesting',hide:true,tabs:[{n:'Markets',v:['inv-markets']},{n:'Grader',v:['inv-grader','inv-stock']},{n:'Portfolio',v:['inv-portfolio']},{n:'Track record',v:['inv-record']},{n:'Learn',v:['inv-learn']}]},
  {k:'tracker',n:'Bet Tracker',right:true,tabs:[{n:'Overview',v:['tracker']},{n:'All bets',v:['tracker-bets']},{n:'Parlay builder',v:['tracker-build']}]}];
 const navto=v=>v==='weeks'?'week-'+cur:v==='cfb-weeks'?(typeof CS!=='undefined'&&CS.wk?'cfb-week-'+CS.wk:'cfb'):v;
 const navfirst=s=>s.tabs?navto(s.tabs[0].v[0]):navto(s.v[0]);
@@ -1207,10 +1534,10 @@ function navsync(v){const key=navkey(v);let S=NAV[0],T=null;
   if(T&&T.subs){const box=$('#v-'+(key.startsWith('cash')?'cash':key.startsWith('tracker')?'tracker':key));if(box){const d=document.createElement('div');d.className='tbsub';d.setAttribute('role','group');d.setAttribute('aria-label',T.n);
     d.innerHTML=T.subs.map(([n,x])=>`<a href="#${navto(x)}" aria-current="${x===key}">${n}</a>`).join('');box.before(d)}}
   const a=$('#tbs [aria-current=true]');if(a&&a.scrollIntoView&&innerWidth<960)a.scrollIntoView({block:'nearest',inline:'center'});
-  const PF={nfl:'nfl/',cfb:'college-football/',nba:'nba/',nhl:'nhl/',ucl:'champions-league/',fantasy:'fantasy/'};
+  const PF={nfl:'nfl/',cfb:'college-football/',nba:'nba/',nhl:'nhl/',ucl:'champions-league/',fantasy:'fantasy/',inv:'investing/',investing:'investing/'};
   if(SITEPATH){try{const want=new URL(PF[S.k]||'',ROOTURL).pathname,have=location.pathname.replace(/index\.html$/,'');if(want!==have)history.replaceState(null,'',want+location.search+location.hash)}catch(e){}}
-  progsync(S.k==='investing');
-  document.title=(S.k==='home'?'AllThingsSports · Sports predictions, picks and a free bet tracker':S.n+(T?' '+(T.n===T.n.toUpperCase()?T.n:T.n.toLowerCase()):'')+' · AllThingsSports');if(S.k==='investing')document.title='Investing · TheBrogram'}
+  progsync(S.k==='investing'||S.k==='inv');document.body.classList.toggle('ivon',S.k==='inv');
+  document.title=(S.k==='home'?'AllThingsSports · Sports predictions, picks and a free bet tracker':S.n+(T?' '+(T.n===T.n.toUpperCase()?T.n:T.n.toLowerCase()):'')+' · AllThingsSports');if(S.k==='investing')document.title='Investing · TheBrogram';if(S.k==='inv')document.title=(T?T.n:'Markets')+' · AllThingsInvesting'}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||a.target)return;const h=a.getAttribute('href');if(h.length<2)return;e.preventDefault();if(location.hash===h)route();else location.hash=h.slice(1)});
 /* ---- the slate as a slim list beside an open game (NBA, NHL, college, Champions League; wide screens only) ---- */
 function railrows(h){let m;
@@ -1851,8 +2178,8 @@ return{route,rail,live};
 /* ===================== end NHL ===================== */
 /* ---- program switcher: the brand opens a menu of TheBrogram's two programs ---- */
 function progsync(inv){document.body.classList.toggle('inv',inv);const b=$('#progb');if(!b)return;
-  b.innerHTML=(inv?'<b>Investing</b>':'<span>AllThings</span><b>Sports</b>')+'<i class="progc" aria-hidden="true"></i>';
-  b.setAttribute('aria-label','Switch program: '+(inv?'Investing':'AllThingsSports'));
+  b.innerHTML=(inv?'<span>AllThings</span><b>Investing</b>':'<span>AllThings</span><b>Sports</b>')+'<i class="progc" aria-hidden="true"></i>';
+  b.setAttribute('aria-label','Switch program: '+(inv?'AllThingsInvesting':'AllThingsSports'));
   document.querySelectorAll('#progm a').forEach(a=>{const on=(a.dataset.prog==='investing')===inv;a.setAttribute('aria-current',String(on));const c=a.querySelector('.ck');if(c)c.textContent=on?'✓':''})}
 function progopen(o){const b=$('#progb'),m=$('#progm');if(!b)return;m.hidden=!o;b.setAttribute('aria-expanded',String(o));if(o){const a=m.querySelector('[aria-current=true]')||m.querySelector('a');a&&a.focus()}}
 $('#progb').addEventListener('click',e=>{e.stopPropagation();progopen($('#progm').hidden)});
@@ -1863,10 +2190,790 @@ function investing(){$('#v-investing').innerHTML=`<div class="ivp"><div class="e
  <p class="lead">TheBrogram is becoming two programs in one place: AllThingsSports for sports predictions, and an investing side for market research. The investing side isn't built here yet. When it is, it will open from this menu.</p>
  <p class="note">For information only. Nothing here will place a trade or tell you what to buy.</p>
  <div class="ivb"><a href="#home">Back to AllThingsSports</a></div></div>`}
+/* ===================== AllThingsInvesting (2026-12-02) =====================
+   The investing program: Markets, Grader (company pages), Portfolio, Track record, Learn.
+   Data: investing.json (economy, company list, newest filings) and inv/<TICKER>.json (one company), both loaded on demand and cached.
+   If investing.json does not load, every investing route falls back to the plain "Investing is on the way" page (investing()).
+   Rules: no share prices, no overall grade, no forecast; every block carries its date and source; signs as well as colour. */
+const IV=(()=>{
+const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)];
+const E=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* Tickers the writer of this site holds. Empty means no position in any company. Edit by hand; shown on every company page and on About. */
+const HOLD=[];
+const ISSUE='https://github.com/The-Brogram/AllThingsSports/issues/new';
+const A={src:'investing.json',dir:'inv/'};
+let X=null,XP=null,seq=0,redraw=null;const CO={},COP={};
+const load=()=>XP||(XP=fetch(A.src).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(j=>{if(!j||!Array.isArray(j.companies))throw new Error('not the investing file');X=j;return j}).catch(e=>{XP=null;throw e}));
+const coload=t=>CO[t]?Promise.resolve(CO[t]):(COP[t]||(COP[t]=fetch(A.dir+encodeURIComponent(t)+'.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(j=>{if(!j||!j.profile)throw new Error('not a company file');CO[t]=j;return j}).catch(e=>{delete COP[t];throw e})));
+/* ---------- formatting: signs as well as colour, a real minus sign, tabular numerals ---------- */
+const MIN='−',MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const num=(v,d=0)=>v==null?'n/a':(v<0?MIN:'')+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const sgn=(v,d=1,suf='%')=>v==null?'n/a':(v>0?'+':v<0?MIN:'')+Math.abs(v).toFixed(d)+suf;
+const spc=(v,d=1)=>v==null?'n/a':sgn(v*100,d);
+const cls=v=>v==null?'':v>0?'up':v<0?'dn':'';
+const usd=v=>{if(v==null)return'n/a';const a=Math.abs(v),s=v<0?MIN:'';return s+'$'+(a>=1e12?(a/1e12).toFixed(2)+' trillion':a>=1e9?(a/1e9).toFixed(1)+' billion':a>=1e6?(a/1e6).toFixed(1)+' million':num(a))};
+const dt=s=>{if(!s)return'';const[y,m,d]=String(s).slice(0,10).split('-');return MO[m-1]+' '+(+d)+', '+y};
+const mon=s=>{const[y,m]=s.split('-');return MO[m-1]+' '+y};
+const mshort=s=>MO[s.split('-')[1]-1];
+const fyl=s=>'FY'+s.slice(0,4);
+const qn=s=>s.slice(4)+' '+s.slice(0,4);
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const days=(a,b)=>Math.round((Date.parse(b.slice(0,10)+'T12:00:00Z')-Date.parse(a.slice(0,10)+'T12:00:00Z'))/864e5);
+const et=s=>{try{return new Date(s).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'})+' ET'}catch(e){return''}};
+const fyeText=c=>{if(!c)return'not stated';const[m,d]=c.split('-').map(Number);return(d>=28?'the end of ':d>=20?'late ':d<=10?'early ':'mid-')+MONTHS[m-1]};
+const TYPES={general:'General company',bank:'Bank',insurer:'Insurer',utility:'Utility',reit:'Real-estate trust'};
+const AREAS=['growth','profitability','health'];
+const TIER={Core:'Counts in full',Adjust:'Counts half','Display only':'Shown only'};
+const STTXT={pass:'✓ Pass',fail:'✕ Fail',nd:'– Not available',na:'Does not apply'};
+const FORM={'10-K':'Annual report','10-Q':'Quarterly report','8-K':'Company news','DEF 14A':'Proxy statement','8-K/A':'Company news, amended','10-K/A':'Annual report, amended','10-Q/A':'Quarterly report, amended','3':'First insider report','4':'Insider trade report','5':'Yearly insider report','4/A':'Insider trade report, amended','S-1':'Registration to list shares','S-1/A':'Registration to list shares, amended','F-1':'Registration to list shares (foreign company)','424B4':'Listing prospectus','20-F':'Annual report (foreign company)','6-K':'Company news (foreign company)'};
+const WIDE='the 500 largest US companies by the market value they report to the SEC';
+const asof=(...p)=>`<div class="asof">${p.filter(Boolean).map(x=>`<span>${x}</span>`).join('')}</div>`;
+const T=(label,slug)=>`<button type="button" class="term" data-term="${slug}">${label}</button>`;
+/* ---------- "How to read" explainers for the Markets page (plain English; general meaning only, never a call on shares) ---------- */
+const HW=(k,name)=>`<button type="button" class="howto" data-how="${k}" aria-haspopup="dialog" aria-label="How to read: ${name}">How to read</button>`;
+let NOW={};
+/* ---------- TradingView boxes: prices and charts shown by TradingView under its own licences (delayed). This site's scripts never read them. ---------- */
+const TVSYM=(ex,t)=>{const s=t.replace(/-/g,'.');return ex==='Nasdaq'?'NASDAQ:'+s:ex==='NYSE'?'NYSE:'+s:s};
+const tvbox=(symbols,h)=>`<div class="tvbox" style="height:${h}px" data-tv="${E(JSON.stringify({symbols,chartOnly:false,width:'100%',height:'100%',locale:'en',colorTheme:'dark',isTransparent:true,autosize:true,showVolume:false,showMA:false,hideDateRanges:false,hideMarketStatus:false,hideSymbolLogo:true,scalePosition:'right',scaleMode:'Normal',fontSize:'10',noTimeScale:false,valuesTracking:'1',changeMode:'price-and-percent',chartType:'area',lineWidth:2,lineType:0,dateRanges:['1d|1','1m|1D','3m|60','12m|1D','60m|1W','all|1M']}))}"></div>`;
+function tvMount(){document.querySelectorAll('.iv .tvbox[data-tv]:not([data-done])').forEach(b=>{b.dataset.done='1';let cfg;try{cfg=JSON.parse(b.dataset.tv)}catch(err){return}
+ const w=document.createElement('div');w.className='tradingview-widget-container';w.style.height='100%';
+ w.innerHTML='<div class="tradingview-widget-container__widget" style="height:calc(100% - 24px)"></div><div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank">Prices and chart by TradingView</a></div>';
+ const sc=document.createElement('script');sc.src='https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js';sc.async=true;sc.text=JSON.stringify(cfg);w.appendChild(sc);b.appendChild(w)})}
+new MutationObserver(()=>{if(document.querySelector('.iv .tvbox[data-tv]:not([data-done])'))tvMount()}).observe(document.body,{childList:true,subtree:true});
+const HOW={
+t10:{t:'10-year Treasury yield',what:'The interest rate the US government pays when it borrows money for ten years. Buyers and sellers of government bonds set it every trading day; the Federal Reserve does not set it directly.',
+ read:['It is a rate per year. 5% means the government pays about $5 a year for every $100 it borrows.','Higher means borrowing costs more across the economy: mortgage, car-loan and business-loan rates tend to move with it.','Lower means borrowing is cheaper, and savings accounts and new bonds tend to pay less.'],
+ watch:['The direction over several months matters more than one day\'s move.','A fast rise makes new mortgages and loans more expensive, which can slow home buying and business spending.','A fast fall often happens when people expect the economy to slow or the Fed to cut its own rate.']},
+curve:{t:'Treasury yield curve',what:'The government\'s borrowing rate for every loan length, from one month to thirty years, side by side. Each line is one day, so you can compare today with a month ago and a year ago.',
+ read:['Read left to right: short loans on the left, long loans on the right. The higher the line, the higher the yearly rate.','Normal shape: the line rises to the right. Lending for longer usually pays more, because the lender waits longer for the money back.','Inverted shape: the line falls to the right, so short loans pay more than long ones.','The table under the chart gives the exact changes in percentage points. One point is one percent, so 4.00% to 4.50% is a rise of 0.50 points.'],
+ watch:['An inverted curve has come before several past US recessions, but not every time, and the wait between the two has ranged from months to years. It is a warning light, not a forecast.','The quick check is the gap between the 10-year rate and a short one (2-year or 3-month): positive is the normal shape, negative is inverted.']},
+ten:{t:'10-year yield over time',what:'The same 10-year rate as the tile at the top of the page, drawn over time so you can see the trend.',
+ read:['Use the 1, 5 and 10 year buttons to change how far back the line goes. Point at or tap the line to read any date.','Look at the overall direction and where today sits against the past, not the day-to-day wiggles.','The two boxes under the chart are gaps between long and short loan rates. Positive is the normal shape; negative means the curve is inverted.'],
+ watch:['A long climb means borrowing has been getting more expensive across the economy.','A sharp drop over a few weeks often goes with worries about the economy slowing.']},
+infl:{t:'Inflation, year over year',what:'How much more the same basket of everyday things (food, rent, fuel, clothes, medical care and more) costs than a year earlier. It comes from the Consumer Price Index, which the Bureau of Labor Statistics publishes every month.',
+ read:['+3.0% means something that cost $100 a year ago costs about $103 now.','A smaller number does not mean prices are falling. Going from 4% to 3% means prices are still rising, just more slowly.','Only a number below zero means prices fell over the year, which is rare.'],
+ watch:['The Federal Reserve aims for inflation of about 2% a year over time (it uses a slightly different price index to judge it).','Inflation well above 2% for a long time usually keeps the Fed\'s interest rate high. Inflation close to 2% gives it room to cut.','If your pay rises more slowly than inflation, your money buys less than it did a year ago.']},
+inflc:{base:'infl',t:'Inflation chart',
+ read:['Each bar is one month, compared with the same month a year earlier. A taller bar means prices were rising faster.','Look across the bars: bars getting shorter means price rises are slowing; bars getting taller means they are speeding up.','An empty bar means a figure was not published, so no yearly change can be worked out. The site leaves the gap instead of guessing.']},
+core:{t:'Core inflation',what:'The same inflation measure with food and energy left out.',
+ read:['Food and fuel prices jump around with weather, harvests and oil prices. Leaving them out shows the slower, steadier trend underneath.','Read the bars the same way as the inflation chart: each bar is one month against a year earlier, and taller means prices rising faster.','The line under the chart gives the latest month on its own, adjusted for normal seasonal swings (for example, holiday shopping).'],
+ watch:['The Fed watches core inflation closely, because it shows whether price rises are spreading through the economy or fading.','When core is above the headline figure, price rises outside food and energy are doing most of the pushing.']},
+unemp:{t:'Unemployment rate',what:'The share of people who want a job and are looking for one, but do not have one. It comes from a monthly survey of about 60,000 households.',
+ read:['4.0% means 4 out of every 100 people in the workforce are looking for work.','People who have given up looking are not counted, so the rate can fall even when jobs are hard to find.','A move of 0.1 point from one month to the next is often just survey noise.'],
+ watch:['A steady rise over several months is one of the clearer signs that the economy is slowing.','A low, steady rate means most people who want work are finding it.']},
+unempc:{base:'unemp',t:'Unemployment chart',read:['Each bar is one month\'s rate, over the last 13 months, so the first and last bars are the same month a year apart.','Look at the shape across the bars rather than at one month: a staircase upward means more people are out of work.','Point at or tap a bar to see its month and value.']},
+jobs:{t:'Jobs added',what:'How many jobs employers added or cut during the month, in thousands. It comes from a monthly survey of businesses and government offices.',
+ read:['+165K means employers had about 165,000 more jobs on their books than a month earlier.','A negative number means jobs were lost that month.','The first figure for a month is often revised by tens of thousands over the next two months, so one month is a rough reading.'],
+ watch:['Look at the average of the last three months rather than one month.','Steady gains mean businesses are hiring. A run of small or negative numbers means hiring has slowed.']},
+jobsc:{base:'jobs',t:'Jobs chart',read:['Each bar is one month\'s change in jobs, over the last year. Bars above the zero line are months with more jobs; bars below are months with fewer.','Look for the pattern: mostly tall bars means strong hiring; shrinking bars mean hiring is cooling.','Point at or tap a bar to see its month and value.']},
+gdp:{t:'Real GDP growth',what:'GDP (gross domestic product) is the value of everything the US economy produces. Real GDP growth is how much that grew after taking out price rises, so it measures more actual goods and services, not just higher prices.',
+ read:['Each figure is one quarter\'s growth scaled up to a yearly pace (an "annual rate"). +4.0% means the economy grew at a pace that would add 4% over a full year.','Below zero means the economy shrank that quarter.','Single quarters swing around; several quarters in a row tell you more.'],
+ watch:['Two shrinking quarters in a row is a popular rule of thumb for a recession, but in the US the official call is made later by a panel of economists (at the National Bureau of Economic Research) who look at much more than GDP.','Each quarter\'s figure is revised twice in the following months, and again in later years.']},
+gdpc:{base:'gdp',t:'GDP growth chart',read:['Each bar is one quarter (three months), shown at a yearly pace. Bars above zero are growth; bars below are quarters when the economy shrank.','Look at several bars together. One weak or strong quarter is common; a run of them is what matters.']},
+idx:{t:'Stock market indexes',what:'An index follows a basket of companies\' share prices as one number. The S&P 500 covers about 500 of the largest US companies, with bigger companies counting for more. The Nasdaq 100 covers 100 of the largest companies on the Nasdaq exchange other than banks and other financial firms, so technology weighs heavily. The Dow Jones Industrial Average follows 30 large, well-known companies, and counts each by its share price rather than its size.',
+ read:['The box shows funds that track each index (SPY, QQQ and DIA), because the indexes themselves cannot be shown here. A fund\'s percentage change is almost the same as its index\'s; its price in dollars is not the index level.','The price matters less than the change. The percentage beside it is the move over the period you pick.','Use the buttons under the chart to switch between a day, a month, three months, a year, five years and all available history.','Each tab is one index. Pick a name to switch. Prices are delayed, not live.'],
+ watch:['The S&P 500 is the usual yardstick for "the market". Funds and portfolios are normally compared with it.','A fall of 10% from a recent high is often called a correction, and 20% a bear market. Both have happened many times before.','Over short periods indexes swing a lot; the five-year and all-history views show the longer path.']},
+fed:{t:'Next Fed meeting',what:'The Federal Reserve\'s rate-setting committee meets eight times a year to set its main interest rate. That rate feeds through to what banks charge, and so to loans and savings for everyone.',
+ read:['The tile shows the dates of the next meeting. The decision is published at 2 PM Eastern on the last day.','Some meetings also publish projections: each official\'s estimate for growth, unemployment, inflation and the interest rate.'],
+ watch:['Whether the Fed raises, cuts or holds its rate, and what it says about the months ahead.','Raising makes borrowing more expensive, which is used to cool inflation. Cutting makes borrowing cheaper, which is used to support jobs and growth.']}};
+function howOpen(k){const h=HOW[k],d=q('#ivhow');if(!h||!d)return;const b=h.base?HOW[h.base]:h,what=h.base?b.what:h.what,watch=h.base?b.watch:h.watch,now=NOW[k]||NOW[h.base];
+ q('#ivhowh').textContent=h.t;
+ q('#ivhowb').innerHTML=`<p>${E(what)}</p><h4>How to read it</h4><ul>${h.read.map(x=>`<li>${E(x)}</li>`).join('')}</ul><h4>What people watch for</h4><ul>${watch.map(x=>`<li>${E(x)}</li>`).join('')}</ul>${now?`<div class="now"><b>Right now:</b> ${now}<small>Worked out by this site from the figures on this page. A description of the latest numbers, not a forecast.</small></div>`:''}`;
+ if(d.showModal)d.showModal();else d.setAttribute('open','');q('#ivhowh').focus({preventScroll:true});d.scrollTop=0}
+const head=(sec,h1,p)=>`<div class="ivhead"><div class="eyebrow"><span>AllThingsInvesting · ${sec}</span></div><h1>${h1}</h1>${p?`<p>${p}</p>`:''}</div>`;
+const ix=t=>X.companies.find(c=>c.t===t);
+const lsm=(L,why)=>L?`<span class="lsm" aria-label="Grade ${L}">${L}</span>`:`<span class="lsm ng" title="${E(why||'Fewer than three of the main checks could be worked out')}">Not graded</span>`;
+const flabel=f=>{const it=(f.items||[]).map(x=>/^\d/.test(x)?'item '+x:x);return(FORM[f.form]||'Form '+f.form)+(it.length?': '+it.join(', '):'')+(f.period&&/^10-/.test(f.form)?' for the period ended '+dt(f.period):'')};
+const box=v=>q('#v-inv-'+v);
+const title=s=>{document.title=s+' · AllThingsInvesting'};
+/* a block whose date is older than it should be says so, in words */
+const older=(d,max,what)=>d&&days(d,today())>max?`<p class="means warn"><b>Showing an older figure.</b> The newest ${what} on file ${/s$/.test(what)?'are':'is'} from ${dt(d)}. A newer one may have been published since.</p>`:'';
+function freshness(){let h='';const b=(X.built||'').slice(0,10),sk=[...(X.skipped||[]),...((X.economy||{}).skipped||[])].filter(x=>typeof x==='string');
+ if(b&&days(b,today())>2)h+=`<p class="means warn"><b>Showing older data.</b> These pages were last refreshed on ${dt(b)}. Newer figures may have been published since.</p>`;
+ if(sk.length)h+=`<p class="means warn"><b>Some figures could not be refreshed</b> in the latest update, so the last good copy is shown: ${sk.map(E).join('; ')}.</p>`;return h}
+/* ---------- glossary: every term used on the pages ---------- */
+const G={
+'treasury-yield':['Treasury yield','The yearly interest rate the US government pays to borrow money for a set time. The 10-year yield is the one most loan and mortgage rates follow.'],
+'yield-curve':['Yield curve','A line showing the Treasury yield for each loan length, from one month to thirty years. Normally it slopes up, because lending for longer usually pays more.'],
+'spread':['Spread (10-year minus 2-year)','The gap between two yields, in percentage points. When the short-term yield is higher than the long-term one the gap is negative, which is called an inverted curve.'],
+'percentage-point':['Percentage point','The plain difference between two percentages. From 4% to 5% is one percentage point.'],
+'cpi':['Consumer Price Index (CPI)','A government measure of the price of a fixed basket of everyday goods and services. Its yearly change is the usual inflation figure.'],
+'inflation':['Inflation','How fast prices are rising. 3% a year means something that cost $100 a year ago costs about $103 now.'],
+'core-inflation':['Core inflation','Inflation with food and energy left out, because those prices jump around. It shows the steadier trend.'],
+'seasonally-adjusted':['Seasonally adjusted','A figure with the normal calendar pattern removed (for example holiday hiring), so one month can be compared with the next.'],
+'unemployment-rate':['Unemployment rate','The share of people who want a job and are looking for one but do not have one.'],
+'payrolls':['Payrolls','The number of jobs on employers\' books, counted each month. The monthly change is the "jobs number" in the news.'],
+'gdp':['GDP (gross domestic product)','The total value of everything the country produces. "Real" GDP removes the effect of rising prices.'],
+'annual-rate':['Annual rate','A quarter\'s growth scaled up to what it would be if it carried on for a full year. US GDP growth is always quoted this way.'],
+'fed-meeting':['Fed meeting','Eight times a year the Federal Reserve\'s rate-setting committee meets and decides whether to raise, lower or hold its interest rate.'],
+'revised':['Revised figures','Government statistics are first estimates. They are often changed in later months as more complete records arrive.'],
+'sec':['SEC and EDGAR','The Securities and Exchange Commission is the US markets regulator. EDGAR is its public library of everything companies must file.'],
+'10-k':['10-K (annual report)','The full yearly report a US company must file with the SEC, with audited financial statements.'],
+'10-q':['10-Q (quarterly report)','The shorter report filed after each of the first three quarters of a company\'s year. There is no separate fourth-quarter report.'],
+'8-k':['8-K (company news)','A filing a company must make within days of an important event, such as results, a new chief executive or a big deal.'],
+'proxy':['Proxy statement (DEF 14A)','The document sent before the yearly shareholder meeting. It covers board elections and how much top managers are paid.'],
+'form-4':['Form 4 (insider trade report)','A filing an insider must make within two business days of buying or selling the company\'s shares.'],
+'insider':['Insider','A director, a senior officer, or anyone who owns more than 10% of a company.'],
+'10b5-1':['Pre-set trading plan (Rule 10b5-1)','A plan an insider sets up in advance to sell or buy on fixed dates. Trades under a plan say little about what the insider thinks today.'],
+'fiscal-year':['Fiscal year','The twelve months a company uses for its accounts. It does not have to match the calendar year: Apple\'s ends in late September.'],
+'cik':['SEC company number (CIK)','The number the SEC gives each company that files with it.'],
+'sic':['Industry code (SIC)','The SEC\'s own industry label for a company. It is broad and sometimes dated: Apple is filed under "Electronic Computers".'],
+'sector-type':['Company type','One of five groups this site uses to choose the right checks: general company, bank, insurer, utility or real-estate trust.'],
+'peer-group':['Peer group','The companies a figure is compared with: others of the same company type on this site\'s list. The page always names the group and its size.'],
+'peer-median':['Peer median','The middle value in the peer group: half are above it and half below. So about half of any group fails a "better than the median" check by design.'],
+'public-float':['Public float','The market value of shares held by outside investors, as the company states it on its annual report for one day months earlier. It is not today\'s market value.'],
+'revenue':['Sales (revenue)','All the money a company took in from customers before any costs.'],
+'cost-of-revenue':['Cost of sales','What it cost to make or buy the things the company sold.'],
+'gross-profit':['Gross profit','Sales minus the cost of sales.'],
+'operating-income':['Operating profit','Profit from the main business after running costs, before interest and tax.'],
+'operating-margin':['Operating margin','Operating profit as a share of sales. 30% means 30 cents of every sales dollar is left after running costs.'],
+'pretax-income':['Profit before tax','Profit after all costs and interest, before income tax.'],
+'interest-expense':['Interest expense','What the company paid lenders in interest during the period.'],
+'net-income':['Profit (net income)','What is left for shareholders after every cost, interest and tax.'],
+'eps':['Earnings per share (EPS)','Profit divided by the number of shares. "Diluted" counts shares that could be created from employee awards.'],
+'diluted-shares':['Diluted shares','The average number of shares over the period, including those that employee awards could turn into.'],
+'op-cash-flow':['Cash from operations','Actual cash the business brought in from its normal activity. It can differ from profit because of accounting timing.'],
+'capex':['Capital spending (capex)','Cash spent on long-lasting things such as buildings, equipment and data centers.'],
+'dcf':['Discounted cash flow','A way to estimate what a business is worth: add up the spare cash it may bring in over the coming years, counting each future dollar as worth less than a dollar today. The answer depends entirely on the guesses that go in, which is why three stories are shown.'],
+'fcf-margin':['Free-cash-flow margin','Of each dollar of sales, how many cents are left as free cash flow. Here it is the last three years added together, so one odd year counts less.'],
+'discount-rate':['Discount rate','How much less a dollar a year from now is counted than a dollar today. Here: the 10-year Treasury yield plus 4.5 points for the extra risk of owning a share instead of a government bond. A higher rate gives a lower value.'],
+'beyond-forecast':['Value after the forecast years','A cash-flow estimate stops forecasting year by year at some point and adds one figure for every year after that, assuming steady slow growth forever. When most of the value sits there, small changes in the guesses move it a lot.'],
+'fcf':['Free cash flow','Cash from operations minus capital spending: the cash left to pay down debt, buy back shares or pay dividends.'],
+'da':['Depreciation and amortization','The yearly accounting charge for wear and ageing of long-lasting assets. No cash leaves when it is recorded.'],
+'stock-comp':['Stock-based pay','Pay given to employees as shares instead of cash. It costs shareholders through a higher share count.'],
+'buybacks':['Share buybacks','Cash a company spends buying its own shares, which reduces the share count.'],
+'dividends':['Dividends','Cash paid out to shareholders, usually every quarter.'],
+'total-assets':['Total assets','Everything the company owns, at accounting value.'],
+'current-assets':['Short-term assets','Cash and things expected to turn into cash within a year.'],
+'current-liabilities':['Short-term bills','What the company must pay within a year.'],
+'current-ratio':['Current ratio','Short-term assets divided by short-term bills. Above 1 means the first covers the second.'],
+'total-debt':['Total debt','Money borrowed, both short-term and long-term.'],
+'net-debt':['Net debt','Total debt minus cash. A negative figure means more cash than debt.'],
+'equity':['Shareholders\' equity','Assets minus everything owed: the accounting value that belongs to shareholders. Large buybacks can shrink it.'],
+'retained-earnings':['Retained earnings','All past profit the company kept instead of paying out.'],
+'goodwill':['Goodwill','The extra a company paid, over the accounting value, for businesses it bought. It is an accounting entry, not cash.'],
+'net-interest-income':['Net interest income','What a bank earns in interest on loans and investments, minus the interest it pays on deposits and borrowing.'],
+'deposits':['Deposits','Money customers keep at a bank. The bank owes it back, and lends most of it out in the meantime.'],
+'loan-loss':['Reserves and charges for bad loans','Money a bank sets aside for loans it expects will not be repaid. The yearly charge is the amount added in that year.'],
+'premiums':['Premiums and claims','Premiums are what customers pay an insurer for cover. Claims are what the insurer pays out when things go wrong.'],
+'ffo':['Funds from operations','A profit measure for real-estate trusts that adds back property depreciation and leaves out gains from selling property. The figure here is this site\'s approximation.'],
+'roa':['Return on assets','Profit divided by the average assets used to earn it.'],
+'roe':['Return on equity','Profit divided by average shareholders\' equity. It can look huge when buybacks have made equity small.'],
+'gross-profitability':['Gross profit over assets','Gross profit divided by total assets: how much the business earns from what it owns, before running costs.'],
+'interest-cover':['Interest cover','Operating profit divided by interest expense: how many times over the company could pay its interest bill.'],
+'debt-to-assets':['Debt to assets','Total debt as a share of total assets.'],
+'stock-split':['Stock split','When a company divides each share into several. Nothing about the business changes; past per-share figures are adjusted so years stay comparable.'],
+'restated':['Restated','A figure the company changed in a later filing. This site shows the latest filed value.'],
+'derived':['Worked out by this site','A figure this site calculated from filed numbers by a published formula, instead of a number the company reported directly.'],
+'letter-grade':['Letter grade','A to F for one area, from the share of that area\'s checks the company passed. It describes reported numbers; it is not a forecast.'],
+'check':['Check','One pass-or-fail question with a published rule, such as "Did sales grow last year?".'],
+'tier':['How much a check counts','"Counts in full", "counts half", or "shown only" (displayed but left out of the grade).'],
+'not-graded':['Not graded','Shown when fewer than three full-weight checks could be worked out for an area. The page says which checks are missing.'],
+'not-available':['Not available','The number is not in the SEC\'s standard data feed for this company. It is never shown as zero.'],
+'does-not-apply':['Does not apply','The check or line makes no sense for this type of company. Banks, for example, have no capital-spending line.'],
+'bull-bear':['Bull case and bear case','The points in a company\'s favour and the points against it. Here both are assembled by a script from the passed and failed checks.'],
+'needs-price':['Needs price data','Share prices appear only inside TradingView\'s boxes, which this site\'s own scripts cannot read. Until a price-data company gives permission to use prices, anything worked out from a price is held back.']};
+/* ---------- the checks: rule in words, why it is here, what the evidence shows. Names and results come from the data; this is the method text. ---------- */
+const NOEV='None gathered.',PEERV='The peer comparison is this site\'s own choice and is untested.';
+const CK={
+G1:{a:'growth',n:'Sales grew last year',tier:'Core',rule:'Sales in the latest fiscal year are higher than the year before.',why:'The simplest sign that the business is getting bigger.',ev:'No research gathered that links this to later share returns. It describes the business only.'},
+G2:{a:'growth',n:'Sales beat inflation over three years',tier:'Core',rule:'The yearly sales growth rate over three years is higher than the yearly rise in consumer prices over the same three years.',why:'Growth slower than inflation means the company is selling less in real terms.',ev:NOEV},
+G3:{a:'growth',n:'Per-share earnings are higher than three years ago',tier:'Core',rule:'Profit divided by the share count is above its level three fiscal years earlier. Real-estate trusts use funds from operations in place of profit.',why:'What matters to an owner is profit per share, not profit in total.',ev:'None gathered for this exact form.'},
+G4:{a:'growth',n:'Free cash flow per share is higher than three years ago',tier:'Adjust',rule:'Free cash flow divided by the share count is above its level three fiscal years earlier. Not used for banks and insurers; shown only for utilities and real-estate trusts.',why:'Cash is harder to flatter with accounting choices than profit.',ev:NOEV},
+G5:{a:'growth',n:'Growth was not paid for with new shares',tier:'Core',rule:'The share count rose by no more than 2% in the year. Utilities and real-estate trusts are compared with their peers instead.',why:'Issuing many new shares spreads the company over more owners.',ev:'Supported in past samples: companies that issued more shares had lower later returns (Pontiff and Woodgate 2008). A lead, not proof.'},
+G6:{a:'growth',n:'The balance sheet did not balloon',tier:'Adjust',rule:'Total assets grew no faster than three-quarters of the peer group. Shown only for banks.',why:'Very fast expansion is often followed by disappointment.',ev:'Found in 1968 to 2003 data (Cooper, Gulen and Schill 2008). Effects like this shrank after they were published.'},
+P1:{a:'profitability',n:'The company made a profit',tier:'Core',rule:'Profit in the latest fiscal year is above zero.',why:'The starting point for any view of profitability.',ev:'One of nine signals tested together on low-priced stocks from 1976 to 1996 (Piotroski 2000).'},
+P2:{a:'profitability',n:'The business brought in cash',tier:'Core',rule:'Cash from operations in the latest fiscal year is above zero. Not used for banks.',why:'A business that makes an accounting profit but no cash needs a closer look.',ev:'A Piotroski signal.'},
+P3:{a:'profitability',n:'Cash backs up the profit',tier:'Adjust',rule:'Cash from operations is larger than profit. Not used for banks.',why:'Profit made mostly of accounting entries is lower quality than profit that arrived as cash.',ev:'Found in 1962 to 1991 data (Sloan 1996), then faded to nearly nothing in later US data (Green, Hand and Soliman 2011).'},
+P4:{a:'profitability',n:'Gross profit is high for the assets used',tier:'Core',rule:'Gross profit divided by total assets is at or above the peer median. Does not apply to companies that report no gross profit line.',why:'It shows how productive the company\'s assets are before running costs.',ev:'The best-supported check on the list (Novy-Marx 2013; part of a standard academic model). Still a lead from past data, not proof.'},
+P5:{a:'profitability',n:'Return on assets is at or above peers',tier:'Core',rule:'Profit divided by total assets is at or above the peer median.',why:'A healthy bank earns about 1% on assets and a software company many times that, so the comparison is with similar companies.',ev:PEERV},
+P6:{a:'profitability',n:'The operating margin held or improved',tier:'Adjust',rule:'Operating profit as a share of sales is at or above the year before.',why:'A shrinking margin means costs are rising faster than sales.',ev:'In the spirit of one Piotroski signal (his uses gross margin).'},
+H1:{a:'health',n:'Debt is small next to the cash the business makes',tier:'Core',rule:'The company has more cash than debt, or its net debt is no more than three years of cash from operations. Utilities and real-estate trusts are compared with their peers instead.',why:'A common lender\'s rule of thumb for how heavy the debt is.',ev:'The figure 3 is a convention. No return evidence gathered.'},
+H2:{a:'health',n:'Profit covers the interest bill',tier:'Core',rule:'The company reported no debt, its total debt is less than one year of cash from operations, or operating profit is at least three times interest expense. Utilities and real-estate trusts are compared with their peers instead.',why:'It shows how much room there is before interest payments become a strain.',ev:'A convention. No return evidence gathered.'},
+H3:{a:'health',n:'Short-term assets cover short-term bills',tier:'Adjust',rule:'Short-term assets divided by short-term bills is 1 or more. Does not apply when the balance sheet is not split into short-term and long-term items.',why:'A quick look at whether the next year\'s bills are covered.',ev:'The level of 1 is a convention. Some strong retailers run below it on purpose.'},
+H4:{a:'health',n:'Debt did not rise faster than assets',tier:'Adjust',rule:'Debt as a share of assets is at or below the year before.',why:'Rising borrowing relative to size is worth noticing.',ev:'Piotroski\'s leverage signal.'},
+H5:{a:'health',n:'Free cash flow was positive in most recent years',tier:'Core',rule:'Free cash flow was above zero in at least three of the last five fiscal years. Counts in full for every company type except banks and insurers, where it is not used.',why:'A company that keeps producing spare cash depends less on lenders.',ev:NOEV},
+G4b:{a:'growth',f:'bank',n:'Book value per share is higher than three years ago',tier:'Core',rule:'Shareholders\' equity divided by the share count is above its level three fiscal years earlier.',why:'For a bank, equity per share is the usual yardstick of what has been built up for owners.',ev:NOEV},
+P4b:{a:'profitability',f:'bank',n:'Return on equity is at or above peers',tier:'Core',rule:'Profit divided by shareholders\' equity is at or above the peer median for banks.',why:'Banks are compared on what they earn for each dollar of owners\' money.',ev:PEERV},
+P7b:{a:'profitability',f:'bank',n:'Costs take a smaller share of revenue than at peers',tier:'Core',rule:'Running costs as a share of revenue are at or below the peer median for banks.',why:'It shows how much of each revenue dollar is used up before bad loans and tax.',ev:PEERV},
+P8b:{a:'profitability',f:'bank',n:'Loan-loss charges are not unusually high',tier:'Adjust',rule:'The year\'s charge for bad loans, as a share of revenue, is no higher than at three-quarters of peer banks.',why:'An unusually large charge means the bank expects more loans to go unpaid.',ev:PEERV},
+H1b:{a:'health',f:'bank',n:'Thicker cushion than peers',tier:'Core',rule:'Shareholders\' equity as a share of total assets is at or above the peer median for banks.',why:'Equity is what absorbs losses before depositors and lenders are affected.',ev:PEERV},
+H2b:{a:'health',f:'bank',n:'Loans are funded by deposits',tier:'Core',rule:'Loans are no more than 100% of deposits.',why:'Deposits are a steadier source of money than borrowing in the markets.',ev:'The level of 100% is a convention. No return evidence gathered.'},
+H3b:{a:'health',f:'bank',n:'Profit in each of the last five years',tier:'Core',rule:'The bank reported a profit in all five of the last five fiscal years.',why:'A loss year at a bank usually means loans went bad.',ev:NOEV},
+H4b:{a:'health',f:'bank',n:'Reserves for bad loans at or above peers',tier:'Adjust',rule:'Reserves for bad loans, as a share of loans, are at or above the peer median for banks.',why:'Larger reserves mean more has already been set aside for loans that fail.',ev:PEERV},
+H5b:{a:'health',f:'bank',n:'Dividends leave room',tier:'Adjust',rule:'Dividends declared are no more than 60% of earnings per share.',why:'A bank paying out most of its profit keeps less to absorb losses.',ev:'The level of 60% is a convention. No return evidence gathered.'},
+P7i:{a:'profitability',f:'insurer',n:'Claims take a smaller share of premiums than at peers',tier:'Core',rule:'Claims as a share of premiums earned are at or below the peer median for insurers.',why:'It is the basic measure of whether the insurance itself pays.',ev:PEERV},
+H1i:{a:'health',f:'insurer',n:'Thicker cushion than peers',tier:'Core',rule:'Shareholders\' equity as a share of total assets is at or above the peer median for insurers.',why:'Equity is what pays claims when they run higher than expected.',ev:PEERV},
+H2i:{a:'health',f:'insurer',n:'Premiums are not stretched over thin capital',tier:'Core',rule:'Premiums earned are no more than three times shareholders\' equity.',why:'Writing a lot of insurance on a small base of capital leaves little room for a bad year.',ev:'The figure 3 is a convention. No return evidence gathered.'},
+H3i:{a:'health',f:'insurer',n:'Profit in at least four of the last five years',tier:'Core',rule:'The insurer reported a profit in at least four of the last five fiscal years.',why:'Insurers have bad years by nature; one is allowed.',ev:NOEV}};
+/* ---------- charts: HTML bars keep text at real size on phones; one axis each; hover or focus shows the value ---------- */
+function bars(vals,labs,fmt,o={}){const v=vals.filter(x=>x!=null);if(!v.length)return`<p class="note">Not available: ${E(o.na||'no figures on file')}.</p>`;
+ const mx=Math.max(0,...v),mn=Math.min(0,...v),span=(mx-mn)||1,zero=(0-mn)/span*100,hi=Math.max(...v),lo=Math.min(...v);
+ const lastOk=vals.reduce((a,x,i)=>x!=null?i:a,-1),lab=new Set(),near=vals.length>8?1:0;[lastOk,vals.lastIndexOf(hi),vals.lastIndexOf(lo),vals.findIndex(x=>x!=null)].forEach(i=>{if(i>=0&&![...lab].some(j=>j!==i&&Math.abs(j-i)<=near))lab.add(i)});const show=i=>o.all||lab.has(i);
+ return`<div class="bars" role="img" aria-label="${E(o.label||'')}">${mn<0?`<i class="zero" style="bottom:${zero}%"></i>`:''}${vals.map((x,i)=>{if(x==null)return`<div class="col" tabindex="0" data-tip="${E(labs[i])}: not available${o.na?' ('+E(o.na)+')':''}"><i class="ivb na" style="bottom:${zero}%;height:18%"></i><span class="lab" style="bottom:calc(${zero}% + 20%)">n/a</span></div>`;
+  const h=Math.abs(x)/span*100,pos=x>=0;return`<div class="col" tabindex="0" data-tip="${E((o.tips||labs)[i])}: ${E(fmt(x))}"><i class="ivb${pos?'':' neg'}" style="${pos?`bottom:${zero}%`:`top:${100-zero}%`};height:${h}%"></i>${show(i)?`<span class="lab" style="${pos?`bottom:calc(${zero+h}% + 3px)`:`top:calc(${100-zero+h}% + 3px)`}">${fmt(x)}</span>`:''}</div>`}).join('')}</div><div class="barx" aria-hidden="true">${labs.map(l=>`<span>${E(l)}</span>`).join('')}</div>`}
+function lines(el,series,o={}){if(!el)return;const n=series[0].v.length;if(n<2){el.innerHTML='<p class="note">Not enough points to draw a line.</p>';return}
+ const W=Math.max(280,el.clientWidth),H=o.h||210,L=38,R=o.r||52,Tp=12,B=24,all=series.flatMap(s=>s.v);let lo=Math.min(...all),hi=Math.max(...all);const pad=(hi-lo)*.12||.2;const pos=lo>=0;lo=Math.floor((lo-pad)*4)/4;hi=Math.ceil((hi+pad)*4)/4;if(pos&&lo<0)lo=0;
+ const xs=o.xs||series[0].v.map((_,i)=>i),x0=xs[0],x1=xs[n-1]-x0||1,Xp=i=>L+(W-L-R)*(xs[i]-x0)/x1,Y=v=>Tp+(H-Tp-B)*(1-(v-lo)/(hi-lo)),tk=[];for(let i=0;i<=4;i++)tk.push(lo+(hi-lo)*i/4);
+ const xl=o.xl||[];let last=-99;
+ el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${E(o.label||'')}">${tk.map(t=>`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="rgba(255,255,255,.07)"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end">${t.toFixed(2)}</text>`).join('')}
+ ${xl.map((l,i)=>{if(!l)return'';const x=Xp(i);if(x-last<(o.gap||34))return'';last=x;return`<text x="${x.toFixed(1)}" y="${H-6}" text-anchor="middle">${E(l)}</text>`}).join('')}
+ ${series.map(s=>`<path d="${s.v.map((v,i)=>(i?'L':'M')+Xp(i).toFixed(1)+' '+Y(v).toFixed(1)).join('')}" fill="none" stroke="${s.c}" stroke-width="2" stroke-linejoin="round" ${s.dash?`stroke-dasharray="${s.dash}"`:''}/>`).join('')}
+ ${series.map(s=>s.dots?s.v.map((v,i)=>`<circle cx="${Xp(i)}" cy="${Y(v)}" r="4" fill="${s.c}" stroke="#111518" stroke-width="2"/>`).join(''):'').join('')}
+ ${series.map(s=>s.end?`<text class="dl" x="${Xp(n-1)+8}" y="${Y(s.v[n-1])+4}">${s.end}</text>`:'').join('')}
+ <line class="xh" y1="${Tp}" y2="${H-B}" stroke="rgba(255,255,255,.3)" visibility="hidden"/><rect class="ivhit" x="${L}" y="${Tp}" width="${W-L-R}" height="${H-Tp-B}" fill="transparent"/></svg>`;
+ const hit=el.querySelector('.ivhit'),xh=el.querySelector('.xh');
+ const mv=e=>{const b=hit.getBoundingClientRect(),want=x0+x1*Math.max(0,Math.min(1,(e.clientX-b.left)/b.width));let i=0,best=Infinity;for(let k=0;k<n;k++){const d=Math.abs(xs[k]-want);if(d<best){best=d;i=k}}
+  xh.setAttribute('x1',Xp(i));xh.setAttribute('x2',Xp(i));xh.setAttribute('visibility','visible');tip(e.clientX,e.clientY,E(o.tipl?o.tipl(i):xl[i])+'<br>'+series.map(s=>`${E(s.name)}: <b>${s.v[i].toFixed(2)}%</b>`).join('<br>'))};
+ hit.addEventListener('pointermove',mv);hit.addEventListener('pointerdown',mv);hit.addEventListener('pointerleave',()=>{xh.setAttribute('visibility','hidden');tip()})}
+function tip(x,y,h){const t=q('#ivtip');if(!t)return;if(!h){t.style.display='none';return}t.innerHTML=h;t.style.display='block';const w=t.offsetWidth;t.style.left=Math.max(8,Math.min(document.documentElement.clientWidth-w-8,x+12))+'px';t.style.top=Math.max(8,y-t.offsetHeight-12)+'px'}
+const tipat=e=>{const c=e.target.closest&&e.target.closest('.iv [data-tip]');if(c){const b=c.getBoundingClientRect();tip(b.left+b.width/2,b.top,E(c.dataset.tip))}return c};
+document.addEventListener('pointerover',tipat);document.addEventListener('focusin',tipat);
+document.addEventListener('pointerout',e=>{if(e.target.closest&&e.target.closest('.iv [data-tip]'))tip()});document.addEventListener('focusout',()=>tip());
+addEventListener('resize',()=>{if(redraw)redraw()});
+/* ---------- search: a real combobox over the company list ---------- */
+function combo(bx,o){const id=bx.id;bx.innerHTML=`<label class="vh" for="${id}-i">${o.label||'Search by ticker or company name'}</label><input id="${id}-i" type="search" role="combobox" aria-expanded="false" aria-controls="${id}-l" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="${E(o.ph)}"><ul id="${id}-l" role="listbox" hidden></ul>`;
+ const i=bx.querySelector('input'),l=bx.querySelector('ul');let sel=-1,res=[];
+ const close=()=>{l.hidden=true;i.setAttribute('aria-expanded','false');i.removeAttribute('aria-activedescendant')};
+ const draw=()=>{const s=i.value.trim().toLowerCase();if(!s||!X){close();return}
+  res=[...X.companies.filter(c=>c.t.toLowerCase().startsWith(s)),...X.companies.filter(c=>!c.t.toLowerCase().startsWith(s)&&c.n.toLowerCase().includes(s))].slice(0,8);sel=res.length?0:-1;
+  l.innerHTML=res.length?res.map((c,k)=>`<li role="option" id="${id}-o${k}" aria-selected="${k===sel}" data-k="${k}"><b>${E(c.t)}</b><span>${E(c.n)}</span><small>${TYPES[c.type]||''}</small></li>`).join(''):`<li class="none">${o.none(E(i.value.trim()))}</li>`;
+  l.hidden=false;i.setAttribute('aria-expanded','true');if(sel>=0)i.setAttribute('aria-activedescendant',id+'-o0')};
+ i.addEventListener('input',()=>{if(o.typed)o.typed();draw()});i.addEventListener('focus',draw);
+ i.addEventListener('keydown',e=>{if(l.hidden)return;if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!res.length)return;sel=(sel+(e.key==='ArrowDown'?1:-1)+res.length)%res.length;l.querySelectorAll('li').forEach((x,k)=>x.setAttribute('aria-selected',k===sel));i.setAttribute('aria-activedescendant',id+'-o'+sel)}
+  else if(e.key==='Enter'&&sel>=0){e.preventDefault();const c=res[sel];close();o.choose(c,i)}else if(e.key==='Escape'){close()}});
+ l.addEventListener('pointerdown',e=>{const li=e.target.closest('li[data-k]');if(li){e.preventDefault();const c=res[+li.dataset.k];close();o.choose(c,i)}});
+ i.addEventListener('blur',()=>setTimeout(close,120));return i}
+const gostock=(c,i)=>{i.value='';i.blur();location.hash='inv-stock-'+c.t};
+const nomatch=s=>`No match for "${s}" on this site's company list. Funds (ETFs) and smaller companies are not covered yet.`;
+/* =====================================================  MARKETS  ===================================================== */
+const MS={r:1,f:'all',n:12};
+const fedrange=(m,yr)=>{const a=m.start.split('-'),b=m.end.split('-');return MO[a[1]-1]+' '+(+a[2])+'–'+(a[1]===b[1]?'':MO[b[1]-1]+' ')+(+b[2])+(yr?', '+b[0]:'')};
+const indays=d=>{const k=days(today(),d);return k>1?'In '+k+' days':k===1?'Tomorrow':k===0?'Starts today':'Under way now'};
+const mseq=(end,n)=>{let[y,m]=end.split('-').map(Number);const o=[];for(let i=0;i<n;i++){o.unshift(y+'-'+String(m).padStart(2,'0'));m--;if(!m){m=12;y--}}return o};
+function markets(){const Bx=box('markets'),e=X.economy||{},y=e.yield_curve,inf=e.inflation,un=e.unemployment,pay=e.payrolls,gdp=e.gdp,fed=e.fed,td=today();
+ const none=(k,why)=>`<div class="ivt"><span class="k">${k}</span><span class="v na">Not available</span><span class="w">${why||'This figure did not arrive in the latest update.'}</span></div>`;
+ const i10=y?y.tenors.indexOf('10 Yr'):-1,ly=inf&&inf.latest_yoy,ups=fed&&fed.meetings?fed.meetings.filter(m=>m.end>=td):[],nx=ups[0],src=E(e.source||'U.S. Bureau of Labor Statistics'),ret=e.retrieved?'Retrieved '+dt(e.retrieved):'';
+ NOW={};const p1=v=>v.toFixed(1)+'%',p2=v=>v.toFixed(2)+'%';
+ try{if(y&&i10>=0){const c=y.latest[i10],H0=(y.ten_year_history||[]).map(x=>x[1]),H=[...H0.slice(0,-260),...H0.slice(-260).filter((_,i)=>i%5===0)].filter(v=>v!=null),below=H.length?Math.round(H.filter(v=>v<c).length/H.length*100):null,yv=y.year_ago?y.year_ago.values[i10]:null;
+   NOW.t10=NOW.ten=`the 10-year rate is <b>${p2(c)}</b> (${dt(y.as_of)})${yv!=null?`, ${c>yv?'up':c<yv?'down':'unchanged'} from ${p2(yv)} a year earlier`:''}.${H.length?` Over the last ten years it ranged from ${p2(Math.min(...H))} to ${p2(Math.max(...H))}; today's rate is higher than ${below}% of the weekly readings in that time.`:''}`;
+   const d2=y.spread_10y_2y,d3=y.spread_10y_3m;NOW.curve=`the 10-year rate is ${d2==null?'n/a':sgn(d2,2,' points')} against the 2-year and ${d3==null?'n/a':sgn(d3,2,' points')} against the 3-month. ${d2>0&&d3>0?'Both gaps are positive, so the curve has its normal upward shape.':d2<0&&d3<0?'Both gaps are negative, so the curve is inverted.':'One gap is positive and one negative, so the curve is partly inverted.'}`}}catch(err){}
+ try{if(ly&&ly.yoy!=null){const yh=Object.fromEntries(inf.yoy_history||[]),prev=yh[mseq(ly.month,13)[0]];
+   NOW.infl=`prices in ${mon(ly.month)} were <b>${sgn(ly.yoy,1)}</b> on a year earlier${prev!=null?`; twelve months before that the figure was ${sgn(prev,1)}`:''}. That is ${Math.abs(ly.yoy-2)<.25?'close to':ly.yoy>2?(ly.yoy-2).toFixed(1)+' points above':(2-ly.yoy).toFixed(1)+' points below'} the Fed's 2% aim (which it judges with a different index).`;
+   const ch=inf.core_yoy_history||[];if(ch.length){const L=ch[ch.length-1],P=Object.fromEntries(ch)[mseq(L[0],13)[0]];NOW.core=`core inflation in ${mon(L[0])} was <b>${sgn(L[1],1)}</b>${P!=null?`, against ${sgn(P,1)} a year earlier`:''}.${ly.yoy!=null&&L[0]===ly.month?` Headline inflation the same month was ${sgn(ly.yoy,1)}, so core was ${L[1]>ly.yoy?'higher':L[1]<ly.yoy?'lower':'the same'}.`:''}`}}}catch(err){}
+ try{if(un&&un.rate!=null){const U=(un.history||[]).filter(x=>x[1]!=null),Y=U.find(x=>x[0]===mseq(un.month,13)[0]),V=U.map(x=>x[1]);
+   NOW.unemp=`the rate was <b>${un.rate.toFixed(1)}%</b> in ${mon(un.month)}${Y?`, against ${Y[1].toFixed(1)}% a year earlier`:''}.${V.length>12?` Over the ${Math.round(U.length/12)} years shown in the data it ranged from ${Math.min(...V).toFixed(1)}% to ${Math.max(...V).toFixed(1)}%.`:''}`}}catch(err){}
+ try{if(pay&&pay.history){const H=pay.history,C=[];for(let i=1;i<H.length;i++){if(mseq(H[i][0],2)[0]===H[i-1][0]&&H[i][1]!=null&&H[i-1][1]!=null)C.push([H[i][0],Math.round(H[i][1]-H[i-1][1])])}
+   const av=a=>a.length?Math.round(a.reduce((s,x)=>s+x[1],0)/a.length):null,a3=av(C.slice(-3)),a12=av(C.slice(-12)),L=C[C.length-1];
+   if(L)NOW.jobs=`employers ${L[1]>=0?'added':'cut'} <b>${Math.abs(L[1]).toLocaleString()}K</b> jobs in ${mon(L[0])}. Average of the last three months: ${sgn(a3,0,'K')} a month; average of the last twelve: ${sgn(a12,0,'K')} a month.`}}catch(err){}
+ try{if(gdp&&gdp.history){const Q=gdp.history.filter(x=>x[1]!=null),L=Q[Q.length-1],a4=Q.slice(-4).reduce((s,x)=>s+x[1],0)/Math.min(4,Q.length),neg=Q.filter(x=>x[1]<0).length;
+   NOW.gdp=`the economy grew at a <b>${sgn(L[1],1)}</b> yearly pace in ${qn(L[0])}. The average of the last four quarters was ${sgn(a4,1)}. In the ${Q.length} quarters on file, ${neg?neg+' showed the economy shrinking':'none showed the economy shrinking'}.`}}catch(err){}
+ if(nx)NOW.fed=`the next meeting is ${fedrange(nx,1)}, ${indays(nx.start).toLowerCase()}.${nx.projections?' It is one of the meetings that publishes projections.':''}${nx.tentative?' The date is tentative.':''}`;
+ let h=head('Markets','The economy in six numbers','Interest rates, prices, jobs and growth, straight from the US government agencies that publish them, with a plain-language line beside each. Index levels and share prices appear only in boxes provided by TradingView, and nothing on this site is worked out from them. <a href="#inv-learn-sources">Why?</a>')+freshness();
+ h+=`<div class="ivts">
+  ${y&&i10>=0?`<div class="ivt"><span class="k">${T('10-year Treasury yield','treasury-yield')}</span><span class="v">${y.latest[i10].toFixed(2)}%</span><span class="w">What the US government pays to borrow for ten years. Mortgage and loan rates tend to follow it.</span>${asof('<b>As of</b> '+dt(y.as_of),E(y.source))}${HW('t10','10-year Treasury yield')}</div>`:none('10-year Treasury yield')}
+  ${ly&&ly.yoy!=null?`<div class="ivt"><span class="k">${T('Inflation','inflation')} · year over year</span><span class="v">${sgn(ly.yoy,1)}</span><span class="w">Prices in ${mon(ly.month)} against a year earlier.${inf.month&&inf.month!==ly.month?` ${mon(inf.month)} has no yearly figure.`:''}</span>${asof('<b>As of</b> '+mon(ly.month),'Worked out from BLS data')}${HW('infl','inflation')}</div>`:none('Inflation · year over year')}
+  ${un&&un.rate!=null?`<div class="ivt"><span class="k">${T('Unemployment rate','unemployment-rate')}</span><span class="v">${un.rate.toFixed(1)}%</span><span class="w">Share of people looking for work who do not have a job.</span>${asof('<b>As of</b> '+mon(un.month),'BLS')}${HW('unemp','unemployment rate')}</div>`:none('Unemployment rate')}
+  ${pay&&pay.change!=null?`<div class="ivt"><span class="k">${T('Jobs added','payrolls')} · month</span><span class="v">${sgn(pay.change,0,'')}<small>K</small></span><span class="w">Change in the number of jobs on employers' books, in thousands.</span>${asof('<b>As of</b> '+mon(pay.month),'Worked out from BLS data')}${HW('jobs','jobs added')}</div>`:none('Jobs added · month')}
+  ${gdp&&gdp.real_growth_annual_rate!=null?`<div class="ivt"><span class="k">${T('Real GDP growth','gdp')}</span><span class="v">${sgn(gdp.real_growth_annual_rate,1)}</span><span class="w">Growth of the whole economy in the quarter, at an ${T('annual rate','annual-rate')}, after inflation.</span>${asof('<b>As of</b> '+qn(gdp.quarter),'BEA')}${HW('gdp','real GDP growth')}</div>`:none('Real GDP growth')}
+  ${nx?`<div class="ivt"><span class="k">Next ${T('Fed meeting','fed-meeting')}</span><span class="v">${fedrange(nx)}</span><span class="w">${indays(nx.start)}.${nx.projections?' New economic projections are published at this meeting.':''}${nx.tentative?' The date is tentative.':''}</span>${asof('<b>Calendar read</b> '+dt(e.built||X.built),'Federal Reserve Board')}${HW('fed','next Fed meeting')}</div>`:none('Next Fed meeting','No upcoming meeting is on the calendar this site holds.')}
+ </div>`;
+ /* stock market indexes, shown by TradingView */
+ h+=`<h2 class="sec">Stock market</h2><p class="note">The three best-known US stock market indexes, followed through the funds that track them. TradingView does not allow the indexes themselves to be shown on other websites.</p>
+ <div class="card">${HW('idx','stock market indexes')}${tvbox([['S&P 500 (fund: SPY)','AMEX:SPY|1D'],['Nasdaq 100 (fund: QQQ)','NASDAQ:QQQ|1D'],['Dow (fund: DIA)','AMEX:DIA|1D']],400)}
+ <p class="note" style="margin-top:8px">Fund prices, delayed, shown by TradingView. Each fund holds the shares in its index, so its price moves almost exactly in step with the index, but its price is not the index level. This site does not store these figures or use them in anything it works out. Naming a fund here is not a recommendation to buy it.</p></div>`;
+ /* interest rates */
+ h+=`<h2 class="sec">Interest rates</h2><p class="note">What the US government pays to borrow, by length of loan.</p>`;
+ if(y){const d2=y.spread_10y_2y,d3=y.spread_10y_3m,ya=y.year_ago,ma=y.month_ago,nup=ya?y.latest.filter((v,i)=>v>ya.values[i]).length:null,nt=y.latest.length;
+  const shape=d2>0&&d3>0?'the 10-year yield is above the shorter ones, so lending for longer pays more. That is the usual shape.':d2<0&&d3<0?'the 10-year yield is below the shorter ones, so lending for a short time pays more than lending for ten years. That is called an inverted curve.':'the line does not slope steadily: some shorter loans pay more than the 10-year one.';
+  const yr=nup==null?'':nup===nt?' Every yield is higher than a year ago.':nup===0?' No yield is higher than a year ago.':` ${nup} of the ${nt} yields are higher than a year ago.`;
+  const gap=(v,pos,neg)=>v>0?pos:v<0?neg:'No gap: both pay the same.';
+  h+=older(y.as_of,5,'Treasury yields')+`<div class="g2">
+  <div class="card"><h3>${T('Treasury yield curve','yield-curve')}</h3><p class="sub">Yield for each loan length, now against a month ago and a year ago.</p>${HW('curve','Treasury yield curve')}
+   <div class="ivleg"><span><i></i>${dt(y.as_of)}</span>${ma?`<span><i class="b"></i>${dt(ma.date)}</span>`:''}${ya?`<span><i class="c"></i>${dt(ya.date)}</span>`:''}</div>
+   <div class="lc" id="ivcurve"></div>
+   <p class="means"><b>What this means:</b> ${shape}${yr}</p>
+   <div class="tbx" style="margin-top:10px"><table class="plain"><caption class="vh">Treasury yields by loan length, percent</caption><thead><tr><th>Loan length</th>${y.tenors.map(t=>`<th>${E(t)}</th>`).join('')}</tr></thead><tbody>
+    <tr class="strong"><td>${dt(y.as_of)}</td>${y.latest.map(v=>`<td>${v.toFixed(2)}</td>`).join('')}</tr>
+    ${ma?`<tr><td>Change in a month<small>percentage points</small></td>${y.latest.map((v,i)=>{const d=v-ma.values[i];return`<td class="${cls(+d.toFixed(2))}">${sgn(d,2,'')}</td>`}).join('')}</tr>`:''}
+    ${ya?`<tr><td>Change in a year<small>percentage points</small></td>${y.latest.map((v,i)=>{const d=v-ya.values[i];return`<td class="${cls(+d.toFixed(2))}">${sgn(d,2,'')}</td>`}).join('')}</tr>`:''}</tbody></table></div>
+   ${asof('<b>As of</b> '+dt(y.as_of),'Source: '+E(y.source))}</div>
+  <div class="card"><h3>10-year yield over time</h3><p class="sub">In percent. Daily for the last year, weekly before that.</p>${HW('ten','10-year yield over time')}
+   <div class="chips" role="group" aria-label="Time range" id="ivrange">${[[1,'1 year'],[5,'5 years'],[10,'10 years']].map(([k,n])=>`<button type="button" class="chip" aria-pressed="${MS.r===k}" data-r="${k}">${n}</button>`).join('')}</div>
+   <div class="lc" id="ivten"></div>
+   <div class="ivts" style="margin-top:12px"><div class="ivt"><span class="k">${T('10-year minus 2-year','spread')}</span><span class="v">${sgn(d2,2,'')}<small> pts</small></span><span class="w">${gap(d2,'Positive: the 10-year loan pays more than the 2-year one.','Negative: the 2-year loan pays more. This is called an inverted curve.')}</span></div>
+   <div class="ivt"><span class="k">10-year minus 3-month</span><span class="v">${sgn(d3,2,'')}<small> pts</small></span><span class="w">${gap(d3,'Positive: the 10-year loan pays more than the 3-month one.','Negative: the 3-month loan pays more than the 10-year one.')}</span></div></div>
+   ${asof('<b>As of</b> '+dt(y.as_of),'Source: '+E(y.source),'Gaps worked out by this site')}</div></div>`}
+ else h+=`<div class="empty"><b>Treasury yields are not available.</b> They did not arrive in the latest update.</div>`;
+ /* prices */
+ h+=`<h2 class="sec">Prices</h2><p class="note">How fast everyday prices are rising.</p>`;
+ if(inf&&inf.month){const ms=mseq(inf.month,14),yh=Object.fromEntries(inf.yoy_history||[]),ch=Object.fromEntries(inf.core_yoy_history||[]),lab=ms.map(mshort),tips=ms.map(mon),gaps=ms.filter(m=>yh[m]==null),lc=[...ms].reverse().find(m=>ch[m]!=null),pm=mseq(inf.month,2)[0];
+  h+=`<div class="g2">
+  <div class="card"><h3>${T('Inflation','inflation')}, year over year</h3><p class="sub">All items (${T('CPI','cpi')}), percent change from the same month a year earlier.</p>${HW('inflc','inflation chart')}
+   ${bars(ms.map(m=>yh[m]==null?null:yh[m]),lab,v=>v.toFixed(1)+'%',{label:'Inflation by month',tips,na:'no yearly change can be worked out'})}
+   ${gaps.length?`<p class="means"><b>Why ${gaps.length>1?'are '+gaps.length+' bars':'is one bar'} empty?</b> ${gaps.map(mon).join(' and ')}: either no price index was published for that month, or none was published for the same month a year earlier, so a yearly change cannot be worked out. The site shows the gap instead of guessing.</p>`:''}
+   ${asof('<b>As of</b> '+mon(inf.month)+(inf.index!=null?' (index '+inf.index.toFixed(3)+')':''),'Source: '+src,ret,'Yearly change worked out by this site')}</div>
+  <div class="card"><h3>${T('Core inflation','core-inflation')}, year over year</h3><p class="sub">The same measure with food and energy left out.</p>${HW('core','core inflation')}
+   ${bars(ms.map(m=>ch[m]==null?null:ch[m]),lab,v=>v.toFixed(1)+'%',{label:'Core inflation by month',tips,na:'no yearly change can be worked out'})}
+   ${inf.mom!=null?`<p class="means"><b>Latest month on its own:</b> prices ${inf.mom>0?'rose':inf.mom<0?'fell':'did not change'}${inf.mom?' '+sgn(inf.mom,1):''} from ${mshort(pm)} to ${mon(inf.month)} (${T('seasonally adjusted','seasonally-adjusted')}).</p>`:''}
+   ${asof(lc?'<b>As of</b> '+mon(lc)+' ('+sgn(ch[lc],1)+')':'','Source: '+src,ret)}</div></div>`}
+ else h+=`<div class="empty"><b>Inflation figures are not available.</b> They did not arrive in the latest update.</div>`;
+ /* jobs and growth */
+ h+=`<h2 class="sec">Jobs and growth</h2><p class="note">Whether people are finding work and whether the economy is getting bigger.</p><div class="g3">`;
+ if(un&&un.history){const U=un.history.slice(-13);h+=`<div class="card"><h3>${T('Unemployment rate','unemployment-rate')}</h3><p class="sub">Percent, by month.</p>${HW('unempc','unemployment chart')}${bars(U.map(x=>x[1]),U.map(x=>mshort(x[0])),v=>v.toFixed(1)+'%',{label:'Unemployment rate by month',tips:U.map(x=>mon(x[0])),na:'not published'})}${asof('<b>As of</b> '+mon(un.month),'Source: '+src,ret)}</div>`}
+ else h+=`<div class="card"><h3>Unemployment rate</h3><p class="note">Not available in the latest update.</p></div>`;
+ if(pay&&pay.history){const H=pay.history,C=[];for(let i=1;i<H.length;i++){const nextm=mseq(H[i][0],2)[0]===H[i-1][0];C.push([H[i][0],nextm&&H[i][1]!=null&&H[i-1][1]!=null?Math.round(H[i][1]-H[i-1][1]):null])}const P=C.slice(-12);
+  h+=`<div class="card"><h3>${T('Jobs added or lost','payrolls')}</h3><p class="sub">Change on the month, thousands. Total jobs: ${num(pay.thousands/1000,1)} million.</p>${HW('jobsc','jobs chart')}${bars(P.map(x=>x[1]),P.map(x=>mshort(x[0])),v=>sgn(v,0,'K'),{label:'Monthly change in jobs',tips:P.map(x=>mon(x[0])),na:'the month before was not published'})}${asof('<b>As of</b> '+mon(pay.month),'Source: '+src,'Change worked out by this site')}</div>`}
+ else h+=`<div class="card"><h3>Jobs added or lost</h3><p class="note">Not available in the latest update.</p></div>`;
+ if(gdp&&gdp.history){const Q=gdp.history.slice(-8);h+=`<div class="card"><h3>${T('Real GDP growth','gdp')}</h3><p class="sub">Quarter on quarter, at an annual rate.${gdp.nominal_millions?' Size of the economy: $'+(gdp.nominal_millions/1e6).toFixed(2)+' trillion a year.':''}</p>${HW('gdpc','GDP growth chart')}${bars(Q.map(x=>x[1]),Q.map(x=>x[0].slice(4)+" '"+x[0].slice(2,4)),v=>sgn(v,1),{label:'Real GDP growth by quarter',all:true,tips:Q.map(x=>qn(x[0]))})}${asof('<b>As of</b> '+qn(gdp.quarter),'Source: '+E(gdp.source))}</div>`}
+ else h+=`<div class="card"><h3>Real GDP growth</h3><p class="note">Not available in the latest update.</p></div>`;
+ h+=`</div><p class="means"><b>These numbers get ${T('revised','revised')}.</b> Each is the latest published value on the date shown. Earlier months may have changed since they were first released.</p>`;
+ /* coming up */
+ const rel=Array.isArray(e.releases)?e.releases.filter(r=>r&&r.date&&(r.name||r.label)&&r.date>=td):[];
+ h+=`<h2 class="sec">What is coming up</h2><div class="g2">
+  <div class="card"><h3>Federal Reserve meetings</h3><p class="sub">The Fed sets its interest rate at these meetings.</p>
+   ${ups.length?`<div class="tbx"><table class="plain l"><caption class="vh">Upcoming Federal Reserve meetings</caption><thead><tr><th>Meeting</th><th>Note</th></tr></thead><tbody>${ups.slice(0,4).map((m,i)=>`<tr class="${i?'':'strong'}"><td>${fedrange(m,1)}</td><td>${([i?'':'Next · '+indays(m.start).toLowerCase(),m.projections?'with economic projections':'',m.tentative?'tentative':''].filter(Boolean).join(' · ')||'–').replace(/^./,c=>c.toUpperCase())}</td></tr>`).join('')}</tbody></table></div>`:'<p class="note">No upcoming meeting is on the calendar this site holds.</p>'}
+   <div class="pend" style="margin-top:10px"><b>Fed interest rate · not shown yet</b>This site's scripts do not collect the Fed's current interest-rate range yet, so it is left out instead of being typed in by hand.</div>
+   ${asof('<b>Calendar read</b> '+dt(e.built||X.built),fed&&fed.source?'Source: '+E(fed.source):'')}</div>
+  <div class="card"><h3>Next data releases</h3><p class="sub">When the next inflation, jobs and GDP figures come out.</p>
+   ${rel.length?`<div class="tbx"><table class="plain l"><thead><tr><th>Release</th><th>Date</th></tr></thead><tbody>${rel.slice(0,6).map(r=>`<tr><td>${E(r.name||r.label)}</td><td>${dt(r.date)}</td></tr>`).join('')}</tbody></table></div>`:`<div class="pend"><b>Release dates · not available</b>${E(e.releases_note||'Next release dates are not shown yet.')} Inflation and jobs figures normally come out once a month at 8:30 AM ET.</div>`}</div></div>`;
+ /* filings feed */
+ h+=`<h2 class="sec">Company news from SEC filings</h2><p class="note">The newest reports and announcements that covered companies have filed with the ${T('SEC','sec')}. Each row links to the filing itself on sec.gov. No text is copied from the filing.</p>
+ <div class="chips" role="group" aria-label="Filter filings" id="ivffilt">${[['all','All'],['rep','Annual and quarterly reports'],['news','Company news (8-K)'],['mine','My holdings']].map(([k,n])=>`<button type="button" class="chip" aria-pressed="${MS.f===k}" data-f="${k}">${n}</button>`).join('')}</div>
+ <ul class="feed" id="ivfeed"></ul><p id="ivfmore" style="margin-top:10px"></p>
+ ${asof('<b>As of</b> '+dt(X.built),'Source: U.S. Securities and Exchange Commission (EDGAR)','Times are US Eastern')}
+ ${X.coverage?`<p class="note" style="margin-top:8px">${E(X.coverage)}</p>`:''}`;
+ Bx.innerHTML=h;title('Markets');
+ const draw=()=>{if(!y||box('markets').hidden)return;const X8=y.tenors.map(t=>t.replace(' Mo','m').replace(' Yr','y')),S=[];
+  if(y.year_ago)S.push({name:dt(y.year_ago.date),v:y.year_ago.values,c:'#6f7881',dash:'2 4'});if(y.month_ago)S.push({name:dt(y.month_ago.date),v:y.month_ago.values,c:'#aeb7bf',dash:'6 4'});
+  S.push({name:dt(y.as_of),v:y.latest,c:'#7c9cff',dots:true,end:y.latest[y.latest.length-1].toFixed(2)+'%'});
+  lines(q('#ivcurve'),S,{xl:X8,gap:20,label:'Treasury yield curve on '+dt(y.as_of)+': from '+y.latest[0]+'% at one month to '+y.latest[y.latest.length-1]+'% at thirty years'});
+  const all=y.ten_year_history||[],cut=(+y.as_of.slice(0,4)-MS.r)+y.as_of.slice(4),ty=all.filter(x=>x[0]>=cut&&x[1]!=null);let pk='';
+  const xl=ty.map(x=>{const k=MS.r===1?x[0].slice(0,7):x[0].slice(0,4);if(k!==pk){const first=!pk;pk=k;if(first)return'';return MS.r===1?MO[x[0].slice(5,7)-1]:x[0].slice(0,4)}return''});
+  if(ty.length>1)lines(q('#ivten'),[{name:'10-year yield',v:ty.map(x=>x[1]),c:'#7c9cff',end:ty[ty.length-1][1].toFixed(2)+'%'}],{xs:ty.map(x=>Date.parse(x[0])),xl,gap:MS.r===1?38:44,tipl:i=>dt(ty[i][0]),label:'10-year Treasury yield from '+dt(ty[0][0])+' ('+ty[0][1]+'%) to '+dt(ty[ty.length-1][0])+' ('+ty[ty.length-1][1]+'%)'});
+  else q('#ivten').innerHTML='<p class="note">No history on file for this range.</p>'};
+ draw();redraw=draw;
+ const rg=q('#ivrange');if(rg)rg.onclick=ev=>{const b=ev.target.closest('.chip');if(!b)return;MS.r=+b.dataset.r;qa('#ivrange .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()};
+ const feed=()=>{const mine=pfload().holdings.map(x=>x.t),f=MS.f,L=(X.filings||[]).filter(x=>f==='all'||(f==='rep'&&/^10-/.test(x.form))||(f==='news'&&/^8-K/.test(x.form))||(f==='mine'&&mine.includes(x.t)));
+  q('#ivfeed').innerHTML=L.length?L.slice(0,MS.n).map(x=>`<li><span><span class="ivft">${E(x.form)}</span></span><span><a class="co" href="#inv-stock-${E(x.t)}">${E((ix(x.t)||x).n)}</a> <span class="tier">${E(x.t)}</span><span class="what">${E(flabel(x))}</span></span><span class="when">${dt(x.filed)}${x.accepted?' · '+et(x.accepted):''}<a class="out" href="${E(x.url)}" target="_blank" rel="noopener noreferrer">Read on sec.gov</a></span></li>`).join(''):`<li style="display:block" class="note">${f==='mine'?(mine.length?'None of your holdings is in the latest batch of filings.':'You have not added any holdings yet. <a href="#inv-portfolio">Open Portfolio</a>'):'No filings of this kind in the latest batch.'}</li>`;
+  q('#ivfmore').innerHTML=L.length>MS.n?`<button type="button" class="btn" id="ivfmb">Show ${Math.min(12,L.length-MS.n)} more <span class="tier">· ${MS.n} of ${L.length}</span></button>`:'';const mb=q('#ivfmb');if(mb)mb.onclick=()=>{MS.n+=12;feed()}};
+ feed();q('#ivffilt').onclick=ev=>{const b=ev.target.closest('.chip');if(!b)return;MS.f=b.dataset.f;MS.n=12;qa('#ivffilt .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));feed()}}
+/* =====================================================  GRADER  ===================================================== */
+let GT='all';
+function grader(){const Bx=box('grader'),n=X.companies.length,gd=X.companies.map(c=>c.gd||'').sort().pop()||X.built;
+ Bx.innerHTML=head('Grader','Grade a company','Type a company and see how its reported numbers stand on growth, profitability and financial health, with every check shown. The page is the same for every visitor.')+freshness()+`
+ <div class="sbox big" id="ivgsearch"></div>
+ <p class="note" style="margin-top:8px">${E(X.coverage||'')} Funds (ETFs) and smaller companies are not covered yet.</p>
+ <div class="g3" style="margin-top:22px">
+  <div class="card"><h3>What you get</h3><p class="sub" style="margin:6px 0 0">Three letter grades. Behind each: pass-or-fail checks with the sentence that explains the result, a script-written case for and against, three value stories (bear, base and bull) with a box to compare a price you type in, ten years of financial statements, the share count and the newest filings.</p></div>
+  <div class="card"><h3>What a grade is</h3><p class="sub" style="margin:6px 0 0">A summary of what the company reported to the SEC. It is not a forecast, and it says nothing about whether the share price is high or low. A test on 2014 to 2025 data found no reliable link between these grades and the next year's share returns. <a href="#inv-learn-grades">How the grades are made</a> · <a href="#inv-record">The test</a></p></div>
+  <div class="card"><h3>What is held back</h3><p class="sub" style="margin:6px 0 0">Valuation, risk and momentum grades need share prices this site can work with, and it has no permission for that yet. There is no overall grade. Value estimates are left out for banks, insurers, utilities and real-estate trusts for now.</p></div>
+ </div>
+ <h2 class="sec">Companies covered</h2><p class="note">${n} companies, in the order of the list. Filter by ${T('company type','sector-type')}.</p>
+ <div class="chips" role="group" aria-label="Company type" id="ivgtype">${['all',...Object.keys(TYPES),'lst'].map(k=>`<button type="button" class="chip" aria-pressed="${GT===k}" data-k="${k}">${k==='lst'?'Recent listings':TYPES[k]||'All'}</button>`).join('')}</div>
+ <div class="tbx tall" id="ivgtbl" tabindex="0" role="region" aria-label="Covered companies, scrollable table"></div>
+ <p class="scrollcue">Swipe the table sideways for the grades →</p>
+ ${asof('<b>Grades as of</b> '+dt(gd),'Source: company filings with the SEC (EDGAR)','Grades worked out by this site')}`;
+ title('Grader');combo(q('#ivgsearch'),{ph:'Type a ticker or company name, for example AAPL or Apple',choose:gostock,none:nomatch});
+ const draw=()=>{const L=X.companies.filter(c=>GT==='all'||(GT==='lst'?c.lst:c.type===GT));q('#ivgtbl').innerHTML=L.length?`<table class="plain"><caption class="vh">Covered companies and their grades</caption><thead><tr><th>Company</th><th>Type</th><th>Growth</th><th>Profitability</th><th>Financial health</th><th>Year graded</th></tr></thead><tbody>${L.map(c=>{const g=c.g||[];return`<tr><td><a class="cn" href="#inv-stock-${E(c.t)}">${E(c.n)}</a><small>${E(c.t)}${c.ex?' · '+E(c.ex):''}</small></td><td class="tx">${c.new?'Newly listed':TYPES[c.type]||''}${c.lst&&c.ipo?`<small>Listed ${dt(c.ipo)}</small>`:''}</td><td>${lsm(g[0])}</td><td>${lsm(g[1])}</td><td>${lsm(g[2])}</td><td>${c.fy?fyl(c.fy)+`<small>ended ${dt(c.fy)}</small>`:`<span class="na">${c.new?'No annual figures yet':'Not available'}</span>`}</td></tr>`}).join('')}</tbody></table>`:`<p class="note" style="padding:14px">No ${(TYPES[GT]||'').toLowerCase()} on the list yet.</p>`};
+ draw();q('#ivgtype').onclick=ev=>{const b=ev.target.closest('.chip');if(!b)return;GT=b.dataset.k;qa('#ivgtype .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()}}
+/* =====================================================  COMPANY PAGE  ===================================================== */
+const STABS=[['grades','Grades'],['value','Value estimates'],['financials','Financials'],['shares','Share count'],['filings','Filings'],['insiders','Insider trades']];
+const SK={t:null,focus:false};
+/* "See the live quote" goes to the stock exchange's own page for the company; no link when the exchange is neither Nasdaq nor the NYSE */
+const quote=(ex,t)=>{const s=t.replace(/-/g,'.');return ex==='Nasdaq'?['https://www.nasdaq.com/market-activity/stocks/'+s.toLowerCase(),'Nasdaq']:ex==='NYSE'?['https://www.nyse.com/quote/XNYS:'+s,'the NYSE']:null};
+const sthead=(I,P)=>{const ex=(P&&P.exchange)||I.ex,qt=quote(ex,I.t);return`<a class="back" href="#inv-grader">← Grader</a>
+ <div class="sth"><div><div class="eyebrow"><span>${TYPES[I.type]||'Company'}</span></div><h1>${E(I.n)}</h1>
+  <div class="tk"><b>${E(I.t)}</b>${ex?`<span>${E(ex)}</span>`:''}${I.ind?`<span>${T('Industry','sic')}: ${E(I.ind)}</span>`:''}${P&&P.fiscal_year_end?`<span>${T('Fiscal year','fiscal-year')} ends ${fyeText(P.fiscal_year_end)}</span>`:''}</div></div>
+  </div>${P?`<div class="tvcard"><div class="tvhd"><b>Share price</b><span>Delayed, not live. Shown by TradingView; nothing on this site is worked out from it.${qt?` <a class="out" href="${qt[0]}" target="_blank" rel="noopener noreferrer">Live quote on ${qt[1]}</a>`:''}</span></div>${tvbox([[I.n+' ('+I.t+')',TVSYM(ex,I.t)+'|1D']],320)}</div>`:''}`};
+function stock(t,tab){const Bx=box('stock'),I=ix(t),my=seq;if(SK.t!==t)scrollTo(0,0);SK.t=t;
+ if(!I){Bx.innerHTML=`<a class="back" href="#inv-grader">← Grader</a><div class="empty"><b>"${E(t)}" is not on this site's company list.</b><br>${E(X.coverage||'')} Funds (ETFs), foreign companies and smaller companies are not covered yet. Check the spelling of the ticker, or <a href="#inv-grader">search by company name</a>.</div>`;title(t);return}
+ title(I.n);
+ if(!CO[t])Bx.innerHTML=sthead(I)+`<div aria-busy="true" aria-label="Loading ${E(I.n)}"><div class="letters" style="margin-top:14px">${'<div class="lg"><span class="sk" style="width:64px;height:64px;grid-row:1/span 2"></span><span class="sk" style="height:14px;width:50%"></span><span class="sk" style="height:12px;width:85%"></span></div>'.repeat(3)}</div></div>`;
+ coload(t).then(C=>{if(my!==seq||!here())return;try{drawstock(I,C,tab)}catch(err){console.error(err);Bx.innerHTML=sthead(I)+oops}},err=>{if(my!==seq||!here())return;Bx.innerHTML=sthead(I)+`<div class="empty" role="alert" style="margin-top:14px"><b>Couldn't load ${E(I.n)}'s page.</b> The company file did not arrive (${E(err.message)}). The rest of the site is working, and your saved holdings are not affected.<br><button type="button" class="btn" data-ivretry style="margin:10px 8px 0 0">Try again</button><a href="#inv-grader">Back to the Grader</a></div>`})}
+const oops=`<div class="empty" role="alert" style="margin-top:14px"><b>This page could not be drawn.</b> Something in the data was not in the shape this page expects, so nothing is shown instead of something wrong. <button type="button" class="btn" data-ivretry style="margin-left:6px">Try again</button></div>`;
+function drawstock(I,C,tab){const Bx=box('stock'),P=C.profile||{},Gd=C.grades||{},k10=C.latest_10k,NL=C.new_listing,TB=NL?[['grades','Overview'],['filings','Filings'],['insiders','Insider trades']]:STABS;
+ if(!TB.some(([k])=>k===tab))tab='grades';
+ Bx.innerHTML=sthead(I,P)+(NL?asof(NL.ipo?'<b>Listing prospectus filed</b> '+dt(NL.ipo):'<b>Newly listed</b>','<b>Checked</b> '+dt(C.built),E(C.sources||'Source: SEC EDGAR')):asof('<b>Grades as of</b> '+dt(I.gd||C.built),Gd.fy_end?'<b>Based on</b> the annual report for the year ended '+dt(Gd.fy_end)+(k10&&k10.filed?', filed '+dt(k10.filed):''):'',E(C.sources||'Source: SEC EDGAR')))+`
+ <div class="utabs" role="tablist" aria-label="${E(I.n)}">${TB.map(([k,n])=>`<button type="button" role="tab" id="ivst-${k}" aria-selected="${k===tab}" tabindex="${k===tab?0:-1}" aria-controls="ivspane" data-h="inv-stock-${E(I.t)}${k==='grades'?'':'-'+k}">${n}</button>`).join('')}</div>
+ <div id="ivspane" role="tabpanel" aria-labelledby="ivst-${tab}"></div>`;
+ const tabs=qa('#v-inv-stock .utabs [role=tab]');tabs.forEach((b,i)=>{b.onclick=()=>{SK.focus=true;location.hash=b.dataset.h};b.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();SK.focus=true;location.hash=tabs[(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length].dataset.h}}});
+ if(SK.focus){SK.focus=false;const b=q('#ivst-'+tab);if(b)b.focus({preventScroll:true})}
+ const Pn=q('#ivspane');
+ if(tab==='grades')Pn.innerHTML=gradesPane(I,C);
+ else if(tab==='value'){Pn.innerHTML=valuePane(I,C);valueWire(C)}
+ else if(tab==='financials'){Pn.innerHTML=finPane(I,C);finWire(C)}
+ else if(tab==='shares')Pn.innerHTML=sharesPane(I,C);
+ else if(tab==='filings')Pn.innerHTML=filingsPane(C);
+ else Pn.innerHTML=insidersPane(C)}
+const TW={Core:1,Adjust:.5};
+function listingPane(I,C){const NL=C.new_listing,P=C.profile||{},F=C.filings||[],pro=F.find(f=>f.form==='424B4')||F.find(f=>/^(S-1|F-1)/.test(f.form)),so=C.shares_outstanding;
+ return`<div class="card vskip" style="margin-top:14px"><p style="margin:0"><b>${E(NL.why)}</b></p>
+ <p class="note" style="margin:8px 0 0">It is covered here because many people hold it. ${pro?`The listing prospectus is the best place to read its business, its risks and its past figures: <a class="out" href="${E(pro.url)}" target="_blank" rel="noopener noreferrer">${E(FORM[pro.form]||pro.form)}, filed ${dt(pro.filed)}</a>.`:''}</p></div>
+ <h2 class="sec">What there is so far</h2><dl class="facts">
+  ${NL.ipo?`<div><dt>Listing prospectus filed</dt><dd>${dt(NL.ipo)}</dd></div>`:''}
+  ${P.exchange?`<div><dt>Listed on</dt><dd>${E(P.exchange)}</dd></div>`:''}
+  <div><dt>${T('Industry code','sic')}</dt><dd>${P.sic?E(P.sic)+' · ':''}${E(P.industry||'Not available')}</dd></div>
+  ${so&&so.v?`<div><dt>Shares outstanding</dt><dd>${(so.v/1e6).toLocaleString('en-US',{maximumFractionDigits:0})} million<small>As stated by the company for ${dt(so.as_of)}</small></dd></div>`:''}
+  <div><dt>Filings on record</dt><dd>${F.length}<small><a href="#inv-stock-${E(I.t)}-filings">See them all</a></small></dd></div>
+  ${P.sec_page?`<div><dt>${T('SEC company number','cik')}</dt><dd>${E(P.cik)}<small><a class="out" href="${E(P.sec_page)}" target="_blank" rel="noopener noreferrer">All filings on sec.gov</a></small></dd></div>`:''}</dl>
+ <h2 class="sec">Newest filings</h2><ul class="nl">${F.slice(0,6).map(f=>`<li><a class="out" href="${E(f.url)}" target="_blank" rel="noopener noreferrer">${E(FORM[f.form]||f.form)}</a> · ${dt(f.filed)}${(f.items||[]).length?' · '+E(f.items.join(', ')):''}</li>`).join('')||'<li>None yet.</li>'}</ul>
+ <p class="ivhold">${HOLD.includes(I.t)?'The writer of this site holds a position in this company.':'The writer of this site holds no position in this company.'}</p>
+ <p class="note">${E(C.note||'')} Not advice.</p>`}
+function gradesPane(I,C){if(C.new_listing)return listingPane(I,C);const Gd=C.grades||{},AR=Gd.areas||{},cs=Gd.cases||{},pg=Gd.peer_group||{},P=C.profile||{};let h='';
+ const st=a=>{const L=(AR[a]||{}).checks||[];return{L,np:L.filter(c=>c.res==='pass').length,nf:L.filter(c=>c.res==='fail').length,nw:L.filter(c=>c.res==='nd').length}};
+ const ung=AREAS.filter(a=>AR[a]&&!AR[a].letter).length;
+ h+=`<div class="letters">${AREAS.map(a=>{const v=AR[a];if(!v)return'';const s=st(a),Lt=v.letter;
+  return`<button type="button" class="lg" data-scroll="ivarea-${a}"><span class="L${Lt?'':' ng'}"${Lt?` aria-label="Grade ${Lt}"`:''}>${Lt||'Not graded'}</span><span class="a">${E(v.label)}</span><span class="c">${Lt?`${s.np} of ${s.np+s.nf} checks passed${s.nw?`, ${s.nw} could not be worked out`:''}`:E(v.not_graded||'Fewer than three of the main checks could be worked out.')}</span>
+  <span class="ivseg" aria-hidden="true">${s.L.map(c=>`<i class="${c.res}${c.tier==='Adjust'?' h':''}"></i>`).join('')}</span></button>`}).join('')}</div>
+ <p class="means"><b>How to read this:</b> each ${T('letter','letter-grade')} is the share of that area's ${T('checks','check')} the company passed, using its latest annual report. There is no overall grade on purpose. A grade describes reported numbers. It is not a forecast and does not look at the share price. A test on 2014 to 2025 data found no reliable link between the grades and the next year's share returns (<a href="#inv-record">the test</a>).</p>
+ ${ung?`<p class="means"><b>Why ${ung===3?'no letters':'is an area not graded'}?</b> A letter needs at least three full-weight checks. When a number is ${T('not available','not-available')} in the SEC's standard data feed, or a peer group is too small, the check is left out, and an area with fewer than three gets no letter. Missing numbers are never treated as zero. The checks that could be worked out are listed below.</p>`:''}
+ <div class="letters" style="margin-top:10px">${[['Valuation','Is the share price high or low next to profits and cash?'],['Risk','How much has the share price swung?'],['Momentum','Which way has the share price been moving?']].map(([a,x])=>`<div class="lg b"><span class="L ng">Needs price data</span><span class="a">${a}</span><span class="c">${x} Not graded: this site may not show share prices yet.</span></div>`).join('')}</div>`;
+ /* the case for and against: sentences come from the grader, never written here */
+ const li=L=>L.map(x=>`<li>${E(x.text)}</li>`).join(''),by={};(cs.not_checked||[]).forEach(x=>{(by[x.why]=by[x.why]||[]).push(x.name)});
+ h+=`<h2 class="sec">The case for and the case against</h2><p class="note">${T('Bull case and bear case','bull-bear')}: up to three passed checks and up to three failed checks, in the words of the checks themselves.</p>
+ <div class="cases"><div class="card case bull"><h3><span class="ic" aria-hidden="true">+</span>Bull case · in its favour</h3><ul>${(cs.bull||[]).length?li(cs.bull):`<li>${E(cs.bull_empty||'No passed checks in the three graded areas.')}</li>`}</ul></div>
+ <div class="card case bear"><h3><span class="ic" aria-hidden="true">${MIN}</span>Bear case · against it</h3><ul>${(cs.bear||[]).length?li(cs.bear):`<li>${E(cs.bear_empty||'No failed checks in the three graded areas.')}</li>`}</ul></div></div>
+ ${(cs.also||[]).length?`<p class="note" style="margin-top:10px"><b class="fgb">Also worth knowing (shown only, not graded):</b> ${cs.also.map(x=>E(x.text)).join(' ')}</p>`:''}
+ ${Object.keys(by).length?`<div class="notck"><b>Not checked</b><ul>${Object.entries(by).map(([w,n])=>`<li>${n.map(E).join('; ')}<small>${E(w)}</small></li>`).join('')}</ul></div>`:''}
+ <p class="byscript">Generated by script from the company's SEC filings as of ${dt(C.built||X.built)}. Not advice.</p>
+ <h2 class="sec">Every check, with its result</h2><p class="note">Pass, fail or not available, the sentence behind it, and ${T('how much it counts','tier')}.</p>`;
+ const row=c=>{const wait=c.res==='nd'&&/^Too few comparable/.test(c.text||''),p=c.peer;let bar='';
+  if(p&&c.val!=null&&p.p25!=null&&p.p75!=null&&p.med!=null){const lo0=Math.min(p.p25,c.val),hi0=Math.max(p.p75,c.val),pad=((hi0-lo0)||Math.abs(hi0)||1)*.08,lo=lo0-pad,hi=hi0+pad,Xp=x=>(x-lo)/(hi-lo)*100;
+   bar=`<div class="peer" role="img" aria-label="Against ${p.n} ${E(p.group)}: ${c.val<p.p25?'below the middle half':c.val>p.p75?'above the middle half':'inside the middle half'}, ${c.val>=p.med?'at or above':'below'} the median"><i class="band" style="left:${Xp(p.p25).toFixed(1)}%;width:${(Xp(p.p75)-Xp(p.p25)).toFixed(1)}%"></i><i class="med" style="left:${Xp(p.med).toFixed(1)}%"></i><i class="dot" style="left:${Xp(c.val).toFixed(1)}%"></i></div><small>dot: this company · grey band: middle half of ${p.n} ${E(p.group)} · line: median</small>`}
+  return`<div class="ck${bar?' pr':''}"><div><span class="ivst ${E(c.res)}">${wait?'– No peer group':STTXT[c.res]||E(c.res)}</span><div class="tier" style="margin-top:6px">${TIER[c.tier]||E(c.tier)}</div></div>
+  <div><div class="nm">${E(c.name)}</div><div class="ex">${E(c.text)}</div>${CK[c.id]?`<a class="how" href="#inv-how-${c.id}">How this check works</a>`:''}</div>${bar?`<div class="num">${bar}</div>`:''}</div>`};
+ for(const a of AREAS){const v=AR[a];if(!v)continue;const s=st(a),done=s.L.filter(c=>(c.res==='pass'||c.res==='fail')&&TW[c.tier]),den=done.reduce((x,c)=>x+TW[c.tier],0),pts=done.filter(c=>c.res==='pass').reduce((x,c)=>x+TW[c.tier],0),core=done.filter(c=>c.tier==='Core').length;
+  const wait=s.L.filter(c=>c.res==='nd'&&/^Too few comparable/.test(c.text||'')).length,pctv=v.score!=null?Math.round(v.score*100):null,ok=den>0&&v.score!=null&&Math.abs(pts/den-v.score)<.006;
+  h+=`<details class="area" id="ivarea-${a}" open><summary><h3>${E(v.label)}</h3>${v.letter?`<span class="tier">${ok?`${pts} of ${den} points = `:''}${pctv}%</span><span class="lsm" aria-label="Grade ${v.letter}">${v.letter}</span>`:'<span class="lsm ng">Not graded</span>'}</summary>
+  ${wait?`<p class="means inarea"><b>${wait} ${wait>1?'checks wait':'check waits'} for a peer group.</b> ${pg.n!=null&&pg.label?`Only ${pg.n} ${E(pg.label)} so far, which is too few to set a peer figure. `:''}A waiting check is left out of the grade. It is never counted as a fail.</p>`:''}
+  ${s.L.map(row).join('')}
+  <div class="ck one"><p class="note">${v.letter?`<b class="fgb">Grade:</b> ${ok?`${pts} of ${den} points is `:''}${pctv}%, which is ${/^[AF]/.test(v.letter)?'an':'a'} ${v.letter}. A full-weight pass is 1 point and a half-weight pass is half a point. Checks marked shown only, not available or does not apply are left out. A is 90% or more, B 70%, C 50%, D 30%.`:`<b class="fgb">Not graded:</b> ${E(v.not_graded||'')} ${core} of the 3 needed could be worked out here.`}</p></div></details>`}
+ const pf=C.public_float;
+ h+=`<h2 class="sec">Company facts</h2><dl class="facts">
+  ${P.exchange?`<div><dt>Listed on</dt><dd>${E(P.exchange)}</dd></div>`:''}<div><dt>${T('Industry code','sic')}</dt><dd>${P.sic?E(P.sic)+' · ':''}${E(P.industry||I.ind||'Not available')}<small>The SEC's own label; broad and sometimes dated</small></dd></div>
+  <div><dt>${T('Company type','sector-type')}</dt><dd>${TYPES[C.type||I.type]||'Not available'}<small>Decides which checks apply</small></dd></div><div><dt>${T('Fiscal year','fiscal-year')} end</dt><dd>${fyeText(P.fiscal_year_end)}${Gd.fy_end?`<small>Latest: ${dt(Gd.fy_end)}</small>`:''}</dd></div>
+  ${pf&&pf.v?`<div><dt>${T('Public float','public-float')}</dt><dd>${usd(pf.v)}<small>As stated by the company on its annual report, for ${dt(pf.as_of)}; not a current market value</small></dd></div>`:''}
+  ${P.cik?`<div><dt>${T('SEC company number','cik')}</dt><dd>${E(P.cik)}${P.sec_page?`<small><a class="out" href="${E(P.sec_page)}" target="_blank" rel="noopener noreferrer">All filings on sec.gov</a></small>`:''}</dd></div>`:''}
+  ${P.website&&/^https?:\/\//.test(P.website)?`<div><dt>Company website</dt><dd><a class="out" href="${E(P.website)}" target="_blank" rel="noopener noreferrer">${E(P.website.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))}</a></dd></div>`:''}
+  <div><dt>What the company does</dt><dd>Not available<small>The SEC feed carries no description. Read "Item 1. Business" in the annual report.</small></dd></div></dl>
+ <p class="ivhold">${HOLD.includes(I.t)?'The writer of this site holds a position in this company.':'The writer of this site holds no position in this company.'}</p>
+ ${C.note?`<p class="note">${E(C.note)}</p>`:''}
+ ${asof('<b>As of</b> '+dt(C.built||X.built),E(C.sources||'Source: SEC EDGAR'))}`;return h}
+/* ---- value estimates: bear, base and bull stories (investing/inv_value.py, method version 2, worked out from SEC filings with no share price).
+   The typed-in price is the visitor's own: worked out in this browser, never sent, never saved. ---- */
+const VTEST={ /* past-data test of method version 2, from briefs/investing/study/value_results_log.md (3 Dec 2026) */
+ range:'The stories do not tell you where the market price will sit. At past quarter ends the price fell between the bear and bull stories about half the time from 2014 to 2021 and about 6 times in 10 from 2022 to 2025, which is no more often than a range of the same width that knew nothing about the company. Before 2022 prices mostly sat below the base story; since then mostly above it.',
+ link:'No reliable link was found between where the price sat and the next year\'s share returns, so a price below the bear story is not a sign of a bargain, and one above the bull story is not a warning.'};
+const VC={bear:['Bear story','A hard few years',`Sales growth halves, and the share of sales kept as spare cash drops to the company's own worst year of the last five, then wins back half of the loss.`],
+ base:['Base story','Recent trends carry on',`Sales keep growing at their pace of the last three years (held between 0% and 15% a year), and the share of sales kept as spare cash stays where it has been.`],
+ bull:['Bull story','Things go better',`Sales grow faster and for longer, and the share of sales kept as spare cash rises to the company's own best year of the last five.`]};
+const vmoney=v=>v==null||!isFinite(v)?'–':(v<0?MIN:'')+'$'+(Math.abs(v)>=100?Math.round(Math.abs(v)).toLocaleString('en-US'):Math.abs(v).toFixed(2));
+const vpc=v=>v==null||!isFinite(v)?'–':(v<0?MIN:'')+Math.abs(v*100).toFixed(1)+'%';
+const vct=v=>(v<0?MIN:'')+Math.round(Math.abs(v)*100)+'¢';
+const vmat=(P,y)=>{for(let i=1;i<P.length;i++)if(y<=P[i][0])return P[i-1][1]+(P[i][1]-P[i-1][1])*(y-P[i-1][0])/(P[i][0]-P[i-1][0]);return P[P.length-1][1]};
+function vdcf(rev0,g,hi,end,P,lt,r){let pv=0,rev=rev0,last=0;for(let y=1;y<=end;y++){const gy=y<=hi?g:g+(lt-g)*(y-hi)/(end-hi);rev*=1+gy;last=rev*vmat(P,y);pv+=last/(1+r)**y}return pv+last*(1+lt)/(r-lt)/(1+r)**end}
+const vbase=(V,g)=>{const I=V.inputs,b=V.cases.base;return(vdcf(I.revenue,g,b.growth_years,b.fade_end,b.margin_path||[[0,b.margin_start]],b.long_run,b.discount)-I.net_debt)/I.shares};
+/* sales growth for years 1 to 5 that makes the base story equal the price; same search range as inv_value.implied_growth */
+function vimplied(V,p){let lo=-.3,hi=.8;if(vbase(V,lo)>p)return{off:'low'};if(vbase(V,hi)<p)return{off:'high'};for(let i=0;i<60;i++){const m=(lo+hi)/2;if(vbase(V,m)<p)lo=m;else hi=m}return{g:(lo+hi)/2}}
+function vstory(k,c,I){const L=[],y0=+String(I.fy_end).slice(0,4)-4,ms=c.margin_start,P=c.margin_path||[[0,ms],[5,c.margin_end]],fcf=T('free cash flow','fcf');
+ L.push(`Sales grow ${vpc(c.growth)} a year for ${c.growth_years} years, then slow evenly to ${vpc(c.long_run)} a year by year ${c.fade_end}, and grow at that rate after that.`);
+ if(k==='bear'&&P.length>2&&P[1][1]<ms-.0005)L.push(`Of each $1 of sales, the ${fcf} left drops from ${vct(ms)} to ${vct(P[1][1])} by year 2 (its worst single year since ${y0}), then recovers to ${vct(P[2][1])} by year 5 and stays there.`);
+ else if(k==='bull'&&c.margin_end>ms+.0005)L.push(`Of each $1 of sales, the ${fcf} left rises from ${vct(ms)} to ${vct(c.margin_end)} by year 5, its best single year since ${y0}, and stays there.`);
+ else L.push(`Of each $1 of sales, ${vct(ms)} is left as ${fcf}, the same as over the last three years${k==='base'?'':` (its ${k==='bear'?'worst':'best'} recent year was no ${k==='bear'?'lower':'higher'})`}.`);
+ if(k==='base')L.push(`Each future year's cash is counted at ${vpc(c.discount)} a year less (the ${T('discount rate','discount-rate')}): the 10-year Treasury yield of ${I.ten_year.toFixed(2)}% plus 4.5 points for the risk of owning a share. All three stories use this rate.`);
+ return L}
+function vtestText(){if(!VTEST)return`<p class="means"><b>Has this worked in the past?</b> Not tested yet.</p>`;const t=VTEST;
+ return`<p class="means"><b>How these estimates did on past data (2014 to 2025):</b> ${E(t.range)} ${E(t.link)} <a href="#inv-record">The test</a>.</p>`}
+function valuePane(I,C){const V=C.value;
+ if(!V||V.skip)return`<h2 class="sec">Value estimates</h2><div class="card vskip" style="margin-top:12px"><p style="margin:0"><b>${E((V&&V.skip)||'Not estimated: no value figures in this company file.')}</b></p>
+  <p class="note" style="margin:8px 0 0">This page works out three ${T('cash-flow estimates','dcf')} from a company's sales and spare cash. That way of valuing a business does not fit every company. Banks, insurers, utilities and real-estate trusts are left out for now. They are also left out when the filings miss a needed figure or the business has spent more cash than it brought in. The grades and financial statements are still shown.</p></div>`;
+ const Iv=V.inputs,K=V.cases,fy=Iv.fy_end;let h='';
+ h+=`<h2 class="sec">Three stories for what the business could be worth</h2>
+ <p class="note">Each story is a ${T('discounted cash-flow estimate','dcf')} per share, worked out only from ${E(I.n)}'s own filings and today's Treasury yield. No share price goes in. They are estimates that depend on the guesses written under each one. None is a price target, and none is advice. Read all three and judge which story you find most believable.</p>
+ <div class="vcases">${['bear','base','bull'].map(k=>{const c=K[k],[nm,gist,why]=VC[k];return`<div class="card vcase ${k}"><span class="k">${nm} · ${gist}</span><span class="v">${c.per_share>0?vmoney(c.per_share)+'<small>a share</small>':'$0<small>or less: debt above the business\'s value</small>'}</span>
+  <p class="gist">${why}</p><ul>${vstory(k,c,Iv).map(x=>`<li>${x}</li>`).join('')}</ul>
+  <span class="tvs">${c.beyond_share!=null?`${Math.round(c.beyond_share*100)}% of this from ${T('after year '+c.fade_end,'beyond-forecast')}`:''}</span></div>`}).join('')}</div>
+ ${vtestText()}
+ <h2 class="sec">Compare a share price you see</h2>
+ <div class="card vprice"><label for="ivvprice">Type a share price in dollars</label>
+  <div class="row"><input id="ivvprice" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="for example 150" aria-describedby="ivvpricehelp"><button type="button" class="btn" id="ivvpriceclr" hidden>Clear</button></div>
+  <p class="note" id="ivvpricehelp" style="margin:0">Use the price in the TradingView box above, your broker's app or any quote. The comparison is worked out in your browser. The price is not sent anywhere and not saved.</p>
+  <div class="vrange" id="ivvrange" role="img" aria-label="The three stories on a line: bear ${vmoney(K.bear.per_share)}, base ${vmoney(K.base.per_share)}, bull ${vmoney(K.bull.per_share)}"></div>
+  <p class="vleg" aria-hidden="true"><span><i class="bear"></i>Bear ${vmoney(K.bear.per_share)}</span><span><i class="base"></i>Base ${vmoney(K.base.per_share)}</span><span><i class="bull"></i>Bull ${vmoney(K.bull.per_share)}</span></p>
+  <div class="vout" id="ivvout" aria-live="polite"></div></div>
+ <h2 class="sec">The starting figures</h2><p class="note">From the annual report for the year ended ${dt(fy)}. Every story starts from these.</p>
+ <dl class="vstart">
+  <div><dt>${T('Sales','revenue')}, latest year</dt><dd>${usd(Iv.revenue)}</dd></div>
+  <div><dt>Sales growth, last three years</dt><dd>${vpc(Iv.growth_recent)} a year${Iv.growth_recent>.15||Iv.growth_recent<0?`<small>The stories use ${Iv.growth_recent>.15?'15%':'0%'}: the base story holds it between 0% and 15%</small>`:''}</dd></div>
+  <div><dt>${T('Free-cash-flow margin','fcf-margin')}, last three years</dt><dd>${vct(Iv.margin)} of each $1</dd></div>
+  <div><dt>Worst and best single year, last five</dt><dd>${Iv.worst_margin!=null?vct(Iv.worst_margin)+' and ':''}${vct(Iv.best_margin)}</dd></div>
+  <div><dt>Typical for its peers</dt><dd>${Iv.peer_margin!=null?vct(Iv.peer_margin)+' of each $1':'Not available'}${Iv.peer_label?`<small>Median of ${E(Iv.peer_label)}</small>`:''}</dd></div>
+  <div><dt>${T('Net debt','net-debt')}</dt><dd>${usd(Iv.net_debt)}<small>Debt ${usd(Iv.debt)} minus cash ${usd(Iv.cash)}</small></dd></div>
+  <div><dt>${T('Diluted shares','diluted-shares')}</dt><dd>${(Iv.shares/1e6).toLocaleString('en-US',{maximumFractionDigits:0})} million<small>A share split since ${dt(fy)} would make the per-share figures wrong until the next report</small></dd></div>
+  <div><dt>${T('10-year Treasury yield','treasury-yield')}</dt><dd>${Iv.ten_year.toFixed(2)}%<small>As of ${dt(V.ten_as_of)}</small></dd></div></dl>
+ ${(Iv.flags||[]).length?`<p class="note"><b class="fgb">Note:</b> ${Iv.flags.map(E).join('; ')}.</p>`:''}
+ <details class="area" style="margin-top:18px"><summary><h3>How the three stories are worked out</h3></summary><div style="padding:0 16px 14px">
+  <p class="note">For each future year: sales × the share kept as free cash flow = that year's spare cash. Each year's cash is discounted back to today. One figure is added for every year after the forecast, growing slowly forever. Then net debt is taken off and the result is split across the diluted shares. The rules are the same for every company. This is the second version: in the first, the bear and bull stories were about seven times apart, partly from rules that had nothing to do with the company, so it was rebuilt around each company's own record (<a href="#inv-record">the test</a>).</p>
+  <table class="plain"><thead><tr><th></th><th>Bear</th><th>Base</th><th>Bull</th></tr></thead><tbody>
+  <tr><td>Sales growth</td><td>Half of recent growth for 5 years, slowing to 2.5% by year 10</td><td>Recent growth, held between 0% and 15%, for 5 years, slowing to 2.5% by year 10</td><td>1.5 times recent growth (at least 2 points more, at most 20%) for 7 years, slowing to 2.5% by year 12</td></tr>
+  <tr><td>Share of sales kept as free cash flow</td><td>Drops to its own worst year of the last five by year 2, then wins back half the drop by year 5</td><td>Stays at its three-year figure</td><td>Rises to its own best year of the last five by year 5</td></tr>
+  <tr><td>Growth after that, forever</td><td colspan="3">2.5% a year in all three</td></tr>
+  <tr><td>Discount rate</td><td colspan="3">10-year Treasury yield + 4.5 points in all three, so the gap between the stories comes only from the business</td></tr></tbody></table>
+  <p class="note">Each company's stories come from its own last five years, so a company that has had a steady five years gets three stories close together, and one that has swung gets them far apart. What this leaves out: a company's last five years may not include a real downturn, so its bear story can be milder than a true bad case. One-off cash items are not removed, so a single odd year moves the three-year margin. Stock-based pay is not taken off free cash flow. Every company gets the same risk add-on, whatever its business.</p></div></details>
+ <p class="byscript">Generated by script from the company's SEC filings and the U.S. Treasury's yield as of ${dt(V.ten_as_of)}. Estimates, not targets. Not advice.</p>`;
+ return h}
+function valueWire(C){const V=C.value,inp=q('#ivvprice');if(!inp||!V||V.skip)return;const K=V.cases,out=q('#ivvout'),rg=q('#ivvrange'),clr=q('#ivvpriceclr');
+ const draw=p=>{const vs=[K.bear.per_share,K.base.per_share,K.bull.per_share],all=p!=null?vs.concat(p):vs,lo0=Math.min(...all),hi0=Math.max(...all),pad=(hi0-lo0||Math.abs(hi0)||1)*.06,lo=lo0-pad,hi=hi0+pad,X=v=>((v-lo)/(hi-lo)*100).toFixed(2)+'%';
+  rg.innerHTML=`<i class="rail"></i><i class="span" style="left:${X(vs[0])};width:calc(${X(vs[2])} - ${X(vs[0])})"></i>${['bear','base','bull'].map((k,i)=>`<i class="mk ${k}" style="left:${X(vs[i])}"></i>`).join('')}${p!=null?`<i class="px" style="left:${X(p)}"></i><span class="pxl" style="left:${X(p)};transform:translateX(${(p-lo)/(hi-lo)<.2?'-10%':(p-lo)/(hi-lo)>.8?'-90%':'-50%'})">Your price ${vmoney(p)}</span>`:''}`};
+ const go=()=>{const raw=inp.value.replace(/[$,\s]/g,''),p=raw===''?null:Number(raw);clr.hidden=raw==='';
+  if(raw===''){out.innerHTML='';draw(null);return}
+  if(!isFinite(p)||p<=0||p>1e6){out.innerHTML='<p class="note">Type a price above zero, in dollars, for example 150 or 42.50.</p>';draw(null);return}
+  draw(p);const[b,m,u]=[K.bear.per_share,K.base.per_share,K.bull.per_share],where=p<b?'below the bear story':p<m?'between the bear and base stories':p<=u?'between the base and bull stories':'above the bull story';
+  const im=vimplied(V,p),gr=V.inputs.growth_recent;
+  out.innerHTML=`<p>At <b>${vmoney(p)}</b>, the price is <b>${where}</b>.</p>
+  <p>${im.g!=null?`For the base story to come out at ${vmoney(p)}, sales would need to ${im.g<0?'shrink':'grow'} about <b>${vpc(Math.abs(im.g))} a year</b> for the next five years (then slow to 2.5% by year 10), with everything else as in the base story. Over the last three years they grew ${vpc(gr)} a year${gr>.15?' (the base story holds it at 15%)':gr<0?' (the base story holds it at 0%)':''}.`
+   :im.off==='low'?`Even if sales shrank 30% a year for five years, the base story would still come out above ${vmoney(p)}, so no growth rate in this model matches that price.`
+   :`Even with sales growing 80% a year for five years, the base story would stay below ${vmoney(p)}, so the price assumes more than this model can describe (for example a much higher share of sales kept as cash).`}</p>
+  <p class="note">Where a price sits says which story the market's price is closest to today. It does not make the share cheap or expensive, and none of these stories is a forecast.</p>`};
+ inp.addEventListener('input',go);clr.onclick=()=>{inp.value='';go();inp.focus()};draw(null)}
+/* ---- financial statements: ten fiscal years and twelve quarters; sticky header, fixed first column, own scroll box ----
+   row: [field, label, glossary slug, bold, kind ('ps' per share, 'sh' share count), worked-out mark, type-specific (never listed as missing)] */
+const ROWS={income:[['revenue','Sales (revenue)','revenue',1],['cost_of_revenue','Cost of sales','cost-of-revenue'],['gross_profit','Gross profit','gross-profit',1],['net_interest_income','Net interest income','net-interest-income',0,0,0,1],['noninterest_income','Other income (fees and trading)',0,0,0,0,1],['premiums_earned','Premiums earned','premiums',0,0,0,1],['claims_incurred','Claims','premiums',0,0,0,1],['noninterest_expense','Running costs',0,0,0,0,1],['credit_loss_provision','Charge for bad loans','loan-loss',0,0,0,1],['operating_income','Operating profit','operating-income',1],['interest_expense','Interest expense','interest-expense'],['pretax_income','Profit before tax','pretax-income'],['income_tax','Income tax'],['net_income','Profit (net income)','net-income',1],['eps_diluted','Earnings per share, diluted ($)','eps',0,'ps'],['diluted_shares','Diluted shares (millions)','diluted-shares',0,'sh'],['gains_on_property_sales','Gains on property sales',0,0,0,0,1],['real_estate_impairment','Property write-downs',0,0,0,0,1],['ffo_approx','Funds from operations, approximate','ffo',0,0,1,1]],
+ balance:[['cash','Cash','net-debt'],['current_assets','Short-term assets','current-assets'],['loans_net','Loans, after reserves',0,0,0,0,1],['loan_loss_allowance','Reserves for bad loans','loan-loss',0,0,0,1],['goodwill','Goodwill','goodwill'],['total_assets','Total assets','total-assets',1],['current_liabilities','Short-term bills','current-liabilities'],['deposits','Deposits','deposits',0,0,0,1],['total_debt','Total debt','total-debt',1],['total_liabilities','Total owed (liabilities)'],['preferred_equity','Preferred shares',0,0,0,0,1],['equity',"Shareholders' equity",'equity',1],['retained_earnings','Retained earnings','retained-earnings']],
+ cash:[['op_cash_flow','Cash from operations','op-cash-flow',1],['capex','Capital spending','capex'],['free_cash_flow','Free cash flow','fcf',1,0,1],['depreciation_amortization','Depreciation and amortization','da'],['stock_comp','Stock-based pay','stock-comp'],['buybacks','Share buybacks','buybacks'],['dividends_paid','Dividends paid','dividends'],['dividends_per_share','Dividends per share ($)','dividends',0,'ps']]};
+const SNAME={income:'Income statement',balance:'Balance sheet',cash:'Cash flow'};
+const FS={per:'annual',st:'income',chg:false};
+/* fiscal quarter label from the quarter's end date and the company's fiscal year end (MM-DD); 52/53-week years end a few days either side of a month end */
+const fq=(end,fye)=>{let[y,m,d]=end.split('-').map(Number);if(d<=10){m--;if(!m){m=12;y--}}let fm=+String(fye||'12-31').slice(0,2);if(+String(fye||'12-31').slice(3)<=10){fm--;if(!fm)fm=12}
+ const k=(m-fm+12)%12,Q=k===0?4:Math.min(3,Math.max(1,Math.round(k/3)));return'Q'+Q+' FY'+String(k===0||m<fm?y:y+1).slice(2)};
+function finPane(I,C){const An=C.annual||{},ends=C.fy_ends||[],lab=ends.map(e=>"'"+e.slice(2,4)),tips=ends.map(fyl),Q=C.quarters||[];
+ const has=k=>An[k]&&An[k].some(x=>x!=null),third=has('free_cash_flow')?['free_cash_flow','Free cash flow','fcf']:['equity',"Shareholders' equity",'equity'];
+ const chart=([k,name,slug])=>{const a=An[k]||ends.map(()=>null),mx=Math.max(0,...a.filter(x=>x!=null).map(Math.abs)),u=mx>=1e9?[1e9,'B','billions']:[1e6,'M','millions'];
+  return`<div class="card"><h3>${T(name,slug)}</h3><p class="sub">By fiscal year, $ ${u[2]}.</p>${bars(a.map(v=>v==null?null:v/u[0]),lab,v=>(v<0?MIN:'')+'$'+Math.abs(v).toFixed(Math.abs(v)<10?1:0)+u[1],{label:name+' by fiscal year',tips,na:'not in the standard filing data'})}</div>`};
+ return`<div class="g3">${[['revenue','Sales','revenue'],['net_income','Profit','net-income'],third].map(chart).join('')}</div>
+ <div class="fctl"><div class="chips" role="group" aria-label="Period" id="ivfper"><button type="button" class="chip" data-k="annual">${ends.length} fiscal years</button><button type="button" class="chip" data-k="quarters"${Q.length?'':' disabled'}>${Q.length||12} quarters</button></div>
+  <div class="chips" role="group" aria-label="Statement" id="ivfst">${Object.keys(SNAME).map(k=>`<button type="button" class="chip" data-k="${k}">${SNAME[k]}</button>`).join('')}</div>
+  <button type="button" class="chip" id="ivfchg" aria-pressed="false">Show change from a year earlier</button></div>
+ <div id="ivftable"></div>
+ <p class="scrollcue">Swipe the table sideways for earlier periods →</p>
+ <p class="note" style="margin-top:8px">† ${T('Worked out by this site','derived')} from filed numbers. Fourth quarters are never filed on their own: each is the fiscal year minus the first nine months. "Not available" means the number is not in the SEC's standard data feed for that period; it is never shown as zero.</p>
+ ${asof('<b>As of</b> '+dt(C.built||X.built),ends.length?'<b>Latest annual report</b> year ended '+dt(ends[ends.length-1]):'',Q.length?'<b>Latest quarter</b> ended '+dt(Q[Q.length-1].end):'',E(C.sources||'Source: SEC EDGAR'),'Latest filed values, including restatements')}`}
+function finWire(C){const Q=C.quarters||[],An=C.annual||{},fye=(C.profile||{}).fiscal_year_end;if(FS.per==='quarters'&&!Q.length)FS.per='annual';
+ const draw=()=>{const qm=FS.per==='quarters',ends=(qm?Q.map(r=>r.end):(C.fy_ends||[])).slice().reverse(),n=ends.length,lag=qm?4:1,notes=[];
+  const get=(k,i)=>{if(qm){const r=Q[n-1-i];return r&&r[k]!=null?r[k]:null}const a=An[k];return a&&a[n-1-i]!=null?a[n-1-i]:null},drv=i=>qm&&Q[n-1-i]&&Q[n-1-i].derived;
+  const mark=(k,e)=>{if(qm)return'';const f=(C.flags||{})[k],t=f&&f[e];if(!t)return'';let j=notes.indexOf(t);if(j<0){notes.push(t);j=notes.length-1}return`<sup class="fl" title="${E(t)}">${String.fromCharCode(97+j)}</sup>`};
+  qa('#ivfper .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===FS.per));qa('#ivfst .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===FS.st));q('#ivfchg').setAttribute('aria-pressed',FS.chg);
+  const shown=[],gone=[];ROWS[FS.st].forEach(r=>{const vals=ends.map((_,i)=>get(r[0],i));if(vals.some(x=>x!=null))shown.push([r,vals]);else if(!r[6])gone.push(r[1])});
+  const cell=(r,vals,i)=>{const x=vals[i],k=r[0];if(x==null)return`<td class="na" title="${drv(i)&&(k==='eps_diluted'||k==='diluted_shares')?'Not filed for a fourth quarter on its own':'Not in the standard filing data for this period'}">Not available</td>`;
+   let c='';if(FS.chg){const p=vals[i+lag];c=p==null||!(p>0)?'<small>n/a</small>':`<small class="${cls(x/p-1)}">${spc(x/p-1)}</small>`}return`<td>${r[4]==='ps'?num(x,2):num(x/1e6,0)}${mark(k,ends[i])}${c}</td>`};
+  q('#ivftable').innerHTML=shown.length?`<div class="tbx tall" tabindex="0" role="region" aria-label="${SNAME[FS.st]}, scrollable table"><table><caption class="vh">${SNAME[FS.st]} by ${qm?'quarter':'fiscal year'}, millions of US dollars unless marked</caption>
+  <thead><tr><th>${SNAME[FS.st]}<small>$ millions</small></th>${ends.map((e,i)=>`<th>${qm?fq(e,fye)+(drv(i)?' †':''):fyl(e)}<small>${dt(e)}</small></th>`).join('')}</tr></thead><tbody>
+  ${shown.map(([r,vals])=>`<tr class="${r[3]?'strong':''}"><td>${r[2]?T(r[1],r[2]):r[1]}${r[5]?' †':''}</td>${vals.map((_,i)=>cell(r,vals,i)).join('')}</tr>`).join('')}</tbody></table></div>
+  ${notes.length?`<p class="note fln">${notes.map((t,j)=>`<span><sup>${String.fromCharCode(97+j)}</sup> ${E(t.charAt(0).toUpperCase()+t.slice(1))}.</span>`).join(' ')}</p>`:''}
+  ${gone.length?`<p class="note fln">No figure on file for these periods: ${gone.map(E).join(', ')}.</p>`:''}`:`<div class="empty"><b>No ${SNAME[FS.st].toLowerCase()} figures on file</b> for these periods.</div>`};
+ draw();q('#ivfper').onclick=e=>{const b=e.target.closest('.chip');if(b&&!b.disabled){FS.per=b.dataset.k;draw()}};q('#ivfst').onclick=e=>{const b=e.target.closest('.chip');if(b){FS.st=b.dataset.k;draw()}};q('#ivfchg').onclick=()=>{FS.chg=!FS.chg;draw()}}
+function sharesPane(I,C){const An=C.annual||{},ends=C.fy_ends||[],sh=An.diluted_shares||[],n=sh.length,last=n?sh[n-1]:null,so=C.shares_outstanding,sofresh=so&&so.v&&so.as_of&&days(so.as_of,today())<=550;
+ const big=v=>v>=1e9?[(v/1e9).toFixed(2),' billion']:[(v/1e6).toFixed(1),' million'],basic=Object.values((C.flags||{}).diluted_shares||{}).includes('basic share count');
+ const c1=last!=null&&n>1&&sh[n-2]>0?last/sh[n-2]-1:null,c5=last!=null&&n>5&&sh[n-6]>0?last/sh[n-6]-1:null,bb=(An.buybacks||[]).slice(-5),bb5=bb.some(x=>x!=null)?bb.reduce((a,b)=>a+(b||0),0):null,sc=An.stock_comp||[],sp=C.splits||[];
+ const chg=v=>v==null?'':v<0?'Fewer shares: each one owns a little more of the company.':v>0?'More shares: each one owns a little less of the company.':'No change.';
+ const tl=(k,v,w)=>`<div class="ivt"><span class="k">${k}</span>${v}<span class="w">${w}</span></div>`,nav=w=>`<span class="v na">Not available</span>`;
+ if(last==null&&!sh.some(x=>x!=null))return`<div class="empty"><b>Share counts are not in the standard filing data for ${E(I.n)}.</b> Some companies report them only by share class, which the SEC's standard feed leaves out. Nothing is estimated in their place.</div>
+  ${sofresh?`<div class="ivts" style="margin-top:12px">${tl('Shares outstanding',`<span class="v">${big(so.v)[0]}<small>${big(so.v)[1]}</small></span>`,'Counted on '+dt(so.as_of)+', from the cover of a company report.')}</div>`:''}${asof('<b>As of</b> '+dt(C.built||X.built),E(C.sources||'Source: SEC EDGAR'))}`;
+ const U=Math.max(...sh.filter(x=>x!=null))>=1e9?[1e9,'B','billions']:[1e6,'M','millions'],L5=ends.slice(-5).reverse(),r5=a=>a.slice(-5).reverse().map(v=>v==null?'<td class="na">Not available</td>':`<td>${num(v/1e6)}</td>`).join('');
+ return`<div class="ivts">${tl(T(basic?'Shares':'Diluted shares','diluted-shares')+' · latest year',last!=null?`<span class="v">${big(last)[0]}<small>${big(last)[1]}</small></span>`:nav(),'Average over the fiscal year ended '+dt(ends[n-1])+'.')}
+ ${tl('Change in 1 year',c1!=null?`<span class="v ${cls(-c1)}">${spc(c1)}</span>`:nav(),c1!=null?chg(c1):'Needs the share count for the last two years.')}
+ ${tl('Change in 5 years',c5!=null?`<span class="v ${cls(-c5)}">${spc(c5)}</span>`:nav(),c5!=null?(bb5?`Over the last five years the company spent ${usd(bb5)} on ${T('buybacks','buybacks')}.`:chg(c5)):'Needs the share count for the latest year and five years earlier.')}
+ ${tl('Shares outstanding',sofresh?`<span class="v">${big(so.v)[0]}<small>${big(so.v)[1]}</small></span>`:nav(),sofresh?'Counted on '+dt(so.as_of)+', from the cover of a company report.':so&&so.as_of?'The newest count in the standard filing data is from '+dt(so.as_of)+', too old to show.':'Not in the standard filing data for this company.')}</div>
+ ${basic?`<p class="means"><b>Basic share count.</b> This company's filing data carries only a basic count, which leaves out the shares that employee awards could turn into.</p>`:''}
+ <div class="g2" style="margin-top:12px"><div class="card"><h3>Share count by fiscal year</h3><p class="sub">${basic?'Shares':'Diluted shares'}, ${U[2]}. Adjusted for ${T('stock splits','stock-split')} so years compare.</p>${bars(sh.map(v=>v==null?null:v/U[0]),ends.map(e=>"'"+e.slice(2,4)),v=>v.toFixed(v<10?2:v<100?1:0)+U[1],{label:'Share count by fiscal year',tips:ends.map(fyl),na:'not in the standard filing data'})}</div>
+ <div class="card"><h3>Buybacks and stock-based pay</h3><p class="sub">${T('Buybacks','buybacks')} shrink the share count; ${T('stock-based pay','stock-comp')} adds to it.</p>
+ <div class="tbx"><table class="plain"><caption class="vh">Buybacks and stock-based pay, last five fiscal years, millions of US dollars</caption><thead><tr><th>$ millions</th>${L5.map(e=>`<th>${fyl(e)}</th>`).join('')}</tr></thead><tbody><tr><td>Share buybacks</td>${r5(An.buybacks||ends.map(()=>null))}</tr><tr><td>Stock-based pay</td>${r5(sc.length?sc:ends.map(()=>null))}</tr></tbody></table></div>
+ <h3 style="margin-top:14px">Stock splits</h3>${sp.length?`<ul class="note" style="padding-left:18px;margin:6px 0 0">${sp.slice().reverse().map(s=>`<li>${E(s.ratio)}-for-1, ${dt(s.date)}</li>`).join('')}</ul>`:'<p class="note" style="margin-top:6px">None on file.</p>'}</div></div>
+ ${asof('<b>As of</b> '+dt(C.built||X.built),E(C.sources||'Source: SEC EDGAR'),'Changes worked out by this site')}`}
+const isnew=d=>d&&days(d,today())<=14&&days(d,today())>=0;
+const frow=(x,co)=>`<li><span><span class="ivft">${E(x.form)}</span></span><span>${co||`<span class="co">${E(FORM[x.form]||'Form '+x.form)}</span>`}${isnew(x.filed)?' <span class="ivst new">New</span>':''}<span class="what">${E(co?flabel(x):(x.items||[]).length?(x.items||[]).map(i=>/^\d/.test(i)?'item '+i:i).join(', '):x.period?(/^[345]/.test(x.form)?'Trade or event date ':'Period ended ')+dt(x.period):'')}</span></span><span class="when">${dt(x.filed)}${x.accepted?' · '+et(x.accepted):''}<a class="out" href="${E(x.url)}" target="_blank" rel="noopener noreferrer">Read on sec.gov</a></span></li>`;
+function filingsPane(C){const L=C.filings||[];return`<p class="note">The newest annual reports (${T('10-K','10-k')}), quarterly reports (${T('10-Q','10-q')}), company news (${T('8-K','8-k')}) and ${T('proxy statements','proxy')} on file. Each links to the document on sec.gov. "New" marks anything filed in the last 14 days.</p>
+ ${L.length?`<ul class="feed" style="margin-top:10px">${L.map(x=>frow(x)).join('')}</ul>`:'<div class="empty" style="margin-top:10px">No filings of these kinds are on file for this company.</div>'}
+ ${asof('<b>As of</b> '+dt(C.built||X.built),'Source: SEC EDGAR','Times are US Eastern')}`}
+function insidersPane(C){const L=C.insider_filings||[];return`<p class="note">Reports that ${T('insiders','insider')} (directors, senior officers and large owners) filed with the SEC about their own trades, mostly on ${T('Form 4','form-4')}. Shown for information; not part of any grade.</p>
+ <p class="means"><b>How to read this:</b> insider sales are common and are often planned long in advance, for taxes or to spread out savings. A sale on its own says little.</p>
+ ${Array.isArray(C.insiders)&&C.insiders.length?'':`<div class="pend"><b>Trade details · not available yet</b>${E(C.insiders_note||'The details of each insider trade are not loaded yet. The filings themselves are linked.')}</div>`}
+ ${L.length?`<h2 class="sec">${L.length} newest insider reports</h2><ul class="feed" style="margin-top:10px">${L.map(x=>frow(x)).join('')}</ul>`:'<div class="empty" style="margin-top:10px">No insider reports are on file for this company.</div>'}
+ ${asof('<b>As of</b> '+dt(C.built||X.built),'Source: SEC EDGAR (Forms 3, 4 and 5)','Insiders must file within two business days of a trade')}`}
+/* =====================================================  PORTFOLIO (this browser only)  =====================================================
+   Saved under its own key, apart from the sports pages' saved data: localStorage "inv-portfolio" = {"v":1,"holdings":[{"t":"AAPL","sh":12,"added":"2026-12-02"}]} */
+const PKEY='inv-portfolio';
+function pfload(){try{const p=JSON.parse(localStorage.getItem(PKEY)||'null');if(p&&Array.isArray(p.holdings))return{v:1,holdings:p.holdings.filter(x=>x&&typeof x.t==='string'&&x.sh>0)}}catch(e){}return{v:1,holdings:[]}}
+function pfsave(p){try{localStorage.setItem(PKEY,JSON.stringify(p));return true}catch(e){return false}}
+const pfok=()=>{try{localStorage.setItem(PKEY+'-test','1');localStorage.removeItem(PKEY+'-test');return true}catch(e){return false}};
+const shf=v=>v.toLocaleString('en-US',{maximumFractionDigits:4}),tkclean=s=>String(s).toUpperCase().replace(/[^A-Z0-9-]/g,'').slice(0,8);
+/* every ticker the SEC lists (companies and funds), split by first letter and loaded only when an uncovered ticker is typed:
+   {TICKER:["c",name,CIK] or ["f",fund name,series ID]} */
+const LK={},lkget=t=>{const k=/^[A-Z]/.test(t)?t[0]:'0';return(LK[k]||(LK[k]=fetch(A.dir+'lk/'+k+'.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).catch(e=>{delete LK[k];throw e}))).then(m=>m[t]||null)};
+const tkform=s=>{const x=String(s).trim().toUpperCase().replace(/[./]/g,'-');return/^[A-Z][A-Z0-9]{0,5}(-[A-Z0-9]{1,2})?$/.test(x)?x:null};
+const securl=r=>r.k==='f'?'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK='+encodeURIComponent(r.id):'https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK='+String(r.id).padStart(10,'0');
+const MIXC=['#338ced','#e76624','#00a888','#d28e05','#e24d8b','#8b96a0'];
+function portfolio(msg){const Bx=box('portfolio'),P=pfload(),H=P.holdings,ok=pfok();title('Portfolio');
+ let h=head('Portfolio','Your holdings',"Add the shares and funds you own to see each company's grades, your mix by industry, and which holdings have filed something new. Any US-listed stock or fund can be added by its ticker.")+`
+ <div class="priv"><span aria-hidden="true">●</span><span><b>Stays in this browser.</b> Your holdings are saved only on this device and are never sent to this site or anyone else. Clearing your browser data removes them, so export a copy if you want to keep one.</span></div>
+ ${ok?'':`<div class="empty" role="alert" style="margin-bottom:12px"><b>Holdings can't be saved in this browser.</b> Private browsing or a blocked-storage setting stops this page from saving. Nothing you add here will be remembered.</div>`}
+ ${msg?`<div class="empty" role="status" style="margin-bottom:12px">${msg}</div>`:''}
+ <form class="pform" id="ivpform" novalidate><div class="pfl"><span id="ivpcl">Company or fund</span><div class="sbox" id="ivpsearch"></div></div><label for="ivpsh">Number of shares<input id="ivpsh" type="number" min="0" step="any" inputmode="decimal" placeholder="for example 10"></label><button class="btn fill" type="submit">Add holding</button></form>
+ <p class="note" id="ivperr" role="alert" style="color:var(--red);min-height:1.4em;margin-top:6px"></p>`;
+ if(!H.length)h+=`<div class="empty"><b>No holdings yet.</b><br>Choose a company above, or type any stock or fund ticker (for example VOO), and enter how many shares you own. Fractions are fine.</div>`;
+ else{const rows=H.map(x=>({...x,I:ix(x.t)})),ind={},cov=rows.filter(r=>r.I&&!r.I.new),nout=H.length-cov.length;cov.forEach(r=>{const k=r.I.ind||'No industry label';ind[k]=(ind[k]||0)+1});let mix=Object.entries(ind).sort((a,b)=>b[1]-a[1]);const nind=mix.length;if(mix.length>5)mix=[...mix.slice(0,4),['Other industries ('+(mix.length-4)+')',mix.slice(4).reduce((t,x)=>t+x[1],0)]];
+  const held=H.map(x=>x.t),seen={},fresh=[...(X.filings||[]),...rows.filter(r=>r.I&&r.I.lf).map(r=>({...r.I.lf,t:r.I.t}))].filter(f=>held.includes(f.t)&&isnew(f.filed)&&!seen[f.url]&&(seen[f.url]=1)).sort((a,b)=>b.filed.localeCompare(a.filed));
+  const col=(k,i)=>k.startsWith('Other industries')?MIXC[5]:MIXC[i];
+  h+=`<div class="pfh"><h2 class="sec">${H.length} holding${H.length>1?'s':''}</h2><span class="sw" title="Needs price data"><i aria-hidden="true"></i><span>Compare with the market <span class="tier">· off · needs price data</span></span></span></div>
+  <div class="tbx tall" tabindex="0" role="region" aria-label="Your holdings, scrollable table"><table><caption class="vh">Your holdings</caption><thead><tr><th>Company</th><th>Shares</th><th>Growth</th><th>Profitability</th><th>Financial health</th><th>Latest filing</th><th>Value</th><th>Gain or loss</th><th><span class="vh">Remove</span></th></tr></thead><tbody>
+  ${rows.map((r,i)=>{const I=r.I;if(!I)return`<tr><td>${r.n?`<a class="cn out" href="${E(securl(r))}" target="_blank" rel="noopener noreferrer">${E(r.n)}</a>`:E(r.t)}<small>${E(r.t)} · ${r.k==='f'?'Fund':r.k==='c'?'Not covered yet':'Looking up…'}</small></td><td>${shf(r.sh)}</td><td class="na" colspan="6">${r.k==='f'?'A fund (ETF or mutual fund). Funds are not graded yet; the name links to its SEC filings, including what it holds.':r.k==='c'?'Listed, but not on this site\'s company list (a smaller, foreign or newly listed company). The name links to its SEC filings.':''}</td><td><button type="button" class="rm" data-rm="${i}" aria-label="Remove ${E(r.n||r.t)}">✕</button></td></tr>`;
+   const g=I.g||[],lf=I.lf;return`<tr><td><a class="cn" href="#inv-stock-${E(I.t)}">${E(I.n)}</a><small>${E(I.t)}</small></td><td>${shf(r.sh)}</td>${I.new?'<td class="na" colspan="3">Newly listed: no annual figures yet</td>':`<td>${lsm(g[0])}</td><td>${lsm(g[1])}</td><td>${lsm(g[2])}</td>`}
+   <td class="tx">${lf?`${isnew(lf.filed)?'<span class="ivst new">New</span> ':''}<a class="out" href="${E(lf.url)}" target="_blank" rel="noopener noreferrer">${E(lf.form)}</a><small>${dt(lf.filed)}</small>`:'<span class="na">Not available</span>'}</td><td class="na">Needs price data</td><td class="na">Needs price data</td><td><button type="button" class="rm" data-rm="${i}" aria-label="Remove ${E(I.n)}">✕</button></td></tr>`}).join('')}</tbody></table></div>
+  <p class="scrollcue">Swipe the table sideways for filings and value →</p>
+  <div class="g2" style="margin-top:14px"><div class="card"><h3>Mix by industry</h3><p class="sub">Counted by number of holdings, not by dollars. A mix by value needs price data.</p>
+   <div class="mix" role="img" aria-label="${E(mix.map(([k,v])=>k+': '+v).join(', '))}">${mix.map(([k,v],i)=>`<i style="flex:${v};background:${col(k,i)}"></i>`).join('')}</div>
+   ${cov.length?'':'<p class="note">None of your holdings is on this site\'s company list yet, so there is no industry mix to show.</p>'}
+   <ul class="mixl">${mix.map(([k,v],i)=>`<li><i style="background:${col(k,i)}"></i><span>${E(k)}</span><b>${v} of ${cov.length}</b></li>`).join('')}</ul>
+   ${cov.length?`<p class="means"><b>What this means:</b> ${mix[0][1]>=2&&mix[0][1]/cov.length>=.5?`${mix[0][1]} of your ${cov.length} covered companies carry the same industry label, so they may rise and fall together.`:'your covered companies are spread over '+nind+' industry label'+(nind>1?'s':'')+'.'} The labels are the SEC's and are broad.${nout?` ${nout} holding${nout>1?'s are':' is'} left out: funds, newly listed and uncovered companies have no label here, and a fund usually holds many industries at once.`:''}</p>`:''}
+   ${asof('<b>As of</b> '+dt(X.built),'Industry labels: SEC EDGAR')}</div>
+  <div class="card"><h3>New filings in your holdings</h3><p class="sub">Filed in the last 14 days.</p>
+   ${fresh.length?`<ul class="feed">${fresh.slice(0,10).map(f=>frow(f,`<a class="co" href="#inv-stock-${E(f.t)}">${E((ix(f.t)||{n:f.t}).n)}</a>`)).join('')}</ul>`:'<p class="note">Nothing new in the last 14 days.</p>'}
+   ${asof('<b>As of</b> '+dt(X.built),'Source: SEC EDGAR')}</div></div>
+  <div class="pend" style="margin-top:12px"><b>Needs price data · not available yet</b>The value of each holding, gain or loss, total value, and the "Compare with the market" switch all need share prices this site can work with. It has no permission for that yet (the prices in TradingView's boxes cannot be read by this site). Nothing is estimated in the meantime.</div>`}
+ h+=`<h2 class="sec">Keep a copy</h2><div class="pfb"><button type="button" class="btn" id="ivpexp" ${H.length?'':'disabled'}>Export to a file</button><input type="file" id="ivpimp" accept="application/json,.json" class="vh"><label class="btn" for="ivpimp">Import from a file</label><button type="button" class="btn" id="ivpclr" ${H.length?'':'disabled'}>Remove all holdings</button></div>
+ <p class="note" style="margin-top:8px">The export is a small file you can load on another device or browser. Importing replaces what is saved here.</p>`;
+ Bx.innerHTML=h;let chosen=null;const err=s=>{q('#ivperr').textContent=s};
+ const pi=combo(q('#ivpsearch'),{label:'Company: ticker or name',ph:'Ticker or company name',typed:()=>{chosen=null},choose:(c,i)=>{chosen=c.t;i.value=c.t+' · '+c.n;q('#ivpsh').focus()},none:()=>'Not on this site\'s company list. Type the exact ticker (for example VOO or SPY) to add a fund or any other US-listed stock; it will show without grades.'});
+ const add=(t,sh,meta)=>{const p=pfload(),ex=p.holdings.find(x=>x.t===t);if(ex)Object.assign(ex,{sh},meta||{});else p.holdings.push({t,sh,added:today(),...(meta||{})});
+  if(!pfsave(p)){err('This browser is blocking saved data (private mode?), so the holding could not be saved.');return}portfolio(ex?`Updated ${E(t)} to ${shf(sh)} shares.`:`Added ${E(meta&&meta.n?meta.n+' ('+t+')':ix(t)?ix(t).n+' ('+t+')':t)}.`)};
+ q('#ivpform').onsubmit=e=>{e.preventDefault();const raw=pi.value.trim(),hit=X.companies.find(c=>c.t===raw.toUpperCase()||c.n.toLowerCase()===raw.toLowerCase()),sh=parseFloat(q('#ivpsh').value);
+  if(!raw&&!chosen){err('Choose a company, or type a ticker, first.');pi.focus();return}if(!(sh>0)||!isFinite(sh)){err('Enter how many shares you own, as a number above zero.');q('#ivpsh').focus();return}
+  if(chosen||hit){add(chosen||hit.t,sh);return}
+  const t=tkform(raw);if(!t){err(`"${raw}" is not on this site's company list. To add a fund or another stock, type its exact ticker, for example VOO.`);pi.focus();return}
+  err('');lkget(t).then(m=>{if(!m){err(`${t} is not a ticker the SEC lists for a US-listed stock or fund. Check the spelling (class shares use a dash, for example BRK-B).`);pi.focus();return}add(t,sh,{k:m[0],n:m[1],id:m[2]})},()=>{err('The ticker list could not be loaded, so the holding was not added. Check your connection and try again.')})};
+ /* holdings saved before the lookup existed: name them once */
+ const bare=H.filter(x=>!ix(x.t)&&!x.k);if(bare.length&&!portfolio.filling){portfolio.filling=1;Promise.all(bare.map(x=>lkget(x.t).then(m=>m&&[x.t,m],()=>null))).then(res=>{const p=pfload();let ch=0;res.forEach(r=>{if(!r)return;const h=p.holdings.find(x=>x.t===r[0]);if(h&&!h.k){Object.assign(h,{k:r[1][0],n:r[1][1],id:r[1][2]});ch=1}});portfolio.filling=0;if(ch&&pfsave(p)&&here())portfolio()})}
+ qa('#v-inv-portfolio [data-rm]').forEach(b=>b.onclick=()=>{const p=pfload(),r=p.holdings.splice(+b.dataset.rm,1)[0];pfsave(p);portfolio(r?`Removed ${E(r.t)}.`:'')});
+ q('#ivpexp').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify({app:'AllThingsInvesting',...pfload(),exported:new Date().toISOString()},null,1)],{type:'application/json'}));a.href=u;a.download='allthingsinvesting-holdings.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)};
+ q('#ivpimp').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>portfolio(pfimport(r.result));r.onerror=()=>portfolio('That file could not be read, so nothing was changed.');r.readAsText(f)};
+ q('#ivpclr').onclick=()=>{if(confirm('Remove all holdings saved in this browser? This cannot be undone unless you exported a copy.')){pfsave({v:1,holdings:[]});portfolio('All holdings removed.')}}}
+/* import: accepts only this page's own export shape; anything else changes nothing */
+function pfimport(text){try{const j=JSON.parse(text);if(!j||!Array.isArray(j.holdings))throw 0;const seen={},hs=j.holdings.filter(x=>x&&typeof x.t==='string'&&+x.sh>0&&isFinite(+x.sh)).map(x=>({t:tkclean(x.t),sh:+x.sh,added:/^\d{4}-\d\d-\d\d/.test(x.added||'')?String(x.added).slice(0,10):today(),...(/^[cf]$/.test(x.k)&&typeof x.n==='string'?{k:x.k,n:x.n.slice(0,120),id:String(x.id||'').slice(0,20)}:{})})).filter(x=>x.t&&!seen[x.t]&&(seen[x.t]=1)).slice(0,500);
+  if(!pfsave({v:1,holdings:hs}))return'This browser is blocking saved data, so the file could not be loaded.';return`Imported ${hs.length} holding${hs.length===1?'':'s'}.`}catch(x){return'That file is not an AllThingsInvesting export, so nothing was changed.'}}
+/* =====================================================  TRACK RECORD (honest empty state)  ===================================================== */
+function record(){title('Track record');box('record').innerHTML=head('Track record','No live record yet, and two tests on past data','A track record means checking what was said against what happened afterwards, using real prices. This site has no permission yet to use share prices in its own calculations, so there is no live record. Two tests on past data have been run, one for the grades and one for the value estimates, and both are below. Nothing here has been shown to predict anything.')+`
+ <div class="empty"><b>No live results yet.</b> The live record starts when two things are in place: permission from a price-data company to use prices, and grades that have been public for long enough to be checked against what happened next.</div>
+ <h2 class="sec" id="ivrec-grades">The grades on past data, 2014 to 2025 <span class="kind ctx">Past data, not live</span></h2>
+ <div class="prose"><p><b>Result: no reliable link found.</b> None of the three grades lined up reliably with how the shares did over the next 12 months.</p>
+ <ul><li><b>How it was run.</b> At every quarter end from March 2014 to September 2025, the 500 largest companies were graded using only the reports they had filed with the SEC by that date, so no later information leaked in. Each grade was then set against the company's share return over the following 12 months, dividends included, compared with the average company.</li>
+ <li><b>Rules first.</b> The pass rule was written down before any result was seen. The years 2022 to 2025 were held back and looked at only once, after the earlier result was recorded.</li>
+ <li><b>What happened.</b> Growth grades went with slightly better returns from 2014 to 2021, mostly in 2017 to 2020. From 2022 they went the other way. Profitability and Financial health showed no steady link in either period.</li>
+ <li><b>What it cannot show.</b> The share prices used for the test cover only companies still trading today, so companies that were later bought out or went bust (about one in six of the earlier entries) are missing. Depending on how they did, that could hide a small link or create one. So this test does not show that the grades are useless either. It shows they should not be read as a forecast.</li>
+ <li><b>Nothing was tuned.</b> The grading rules were not changed after seeing the result.</li></ul>
+ <p class="note">The test used a private, personal-use price file. Those prices are not shown on this site.</p></div>
+ <h2 class="sec" id="ivrec-value">The value estimates on past data, 2014 to 2025 <span class="kind ctx">Past data, not live, exploratory</span></h2>
+ <div class="prose"><p><b>Result: the stories did not tell where the market price would sit, and no reliable link was found between where the price sat and later returns.</b> They are shown as stories to compare, not as a measure of whether a share is cheap or dear.</p>
+ <ul><li><b>How it was run.</b> At the same quarter ends and for the same companies as the grade test, the three stories were worked out using only reports filed by that date and the Treasury yield on that date. Each was set against that day's share price, and the gap was set against the next 12 months' return compared with the average company.</li>
+ <li><b>First version, rejected.</b> The bear and bull stories were typically about seven times apart. The price fell between them 75% of the time (2014 to 2021) and 81% (2022 to 2025), but a range of the same width that knew nothing about the company did nearly as well (70% and 78%). Part of the width came from rules unrelated to the company, such as a higher discount rate in the bear story and pulling every company's margin to its industry's typical level.</li>
+ <li><b>Second version, shown now.</b> Each story is built from the company's own last five years, with the same discount rate in all three. The bull value is now typically about three times the bear value. The price fell between them 49% and 63% of the time, against 51% and 62% for a range that knew nothing about the company. So the range still says nothing about where the price will be.</li>
+ <li><b>Later returns.</b> In neither version did shares priced well below their base story go on to do better than the rest.</li>
+ <li><b>How far to trust this.</b> The first version's rules and pass test were written down before any result was seen. The second version was designed after seeing those results, so it counts as exploratory, and the 2022 to 2025 returns had already been seen twice. Fixes to the SEC share data (wrong split ratios and share counts filed in the wrong units) were made at the same time. The same survivorship gap as the grade test applies: companies that later disappeared have no prices.</li>
+ <li><b>Left out.</b> Banks, insurers, utilities and real-estate trusts get no estimate, nor do companies missing a needed figure, spending more cash than they bring in, or with a share split or merger not yet in their annual figures.</li></ul></div>
+ <h2 class="sec">What will be measured, written down in advance</h2><p class="note">Setting the rules before the results exist is the point. They will not be changed to flatter the outcome.</p>
+ <div class="g3"><div class="card"><h3>Grades against later results</h3><p class="sub" style="margin:6px 0 0">Did companies with higher grades go on to do better than companies with lower grades? Counted from the day each grade was first published, never backdated.</p></div>
+ <div class="card"><h3>Shown in full</h3><p class="sub" style="margin:6px 0 0">Every graded company stays in the count, including the ones that did badly. The share that beat the general market comes first, then the typical result, then the average.</p></div>
+ <div class="card"><h3>Labelled for what it is</h3><p class="sub" style="margin:6px 0 0">Any test on past data or pretend money will be labelled as that on the chart itself, and kept apart from anything measured live.</p></div></div>
+ <div class="g2" style="margin-top:12px"><div class="pend"><b>Needs price data · not available yet</b>Grades against later share returns</div><div class="pend"><b>Needs price data · not available yet</b>Pretend-money portfolio, measured against the general market</div></div>
+ <p class="means"><b>Until then:</b> treat every grade as a description of what a company reported, not as a forecast. <a href="#inv-learn-grades">How the grades are made</a> lists what the research behind each check does and does not show.</p>
+ ${asof('<b>As of</b> '+dt(X.built))}`}
+/* =====================================================  LEARN  ===================================================== */
+const LSUB=[['Glossary','inv-learn-glossary'],['How the grades are made','inv-learn-grades'],['Sources and updates','inv-learn-sources'],['About and disclosures','inv-learn-about']];
+const AREAN={growth:'Growth',profitability:'Profitability',health:'Financial health'};
+let LS=null;
+function learn(sub,anchor){const Bx=box('learn'),H1={glossary:'Plain-language glossary',grades:'How the grades are made',sources:'Sources and update times',about:'About and disclosures'};title(H1[sub]);
+ let h=`<div class="ivhead"><div class="eyebrow"><span>AllThingsInvesting · Learn</span></div><h1>${H1[sub]}</h1></div>
+ <div class="tbsub" role="group" aria-label="Learn">${LSUB.map(([n,x])=>`<a href="#${x}" aria-current="${x==='inv-learn-'+sub}">${n}</a>`).join('')}</div>`;
+ const howc=([id,c])=>`<div class="howc" id="ivhow-${id}"><h4><code>${id}</code>${E(c.n)}<span class="tier">${TIER[c.tier]}</span></h4><dl><div><dt>The rule, in words</dt><dd>${E(c.rule)}</dd></div><div><dt>Why it is here</dt><dd>${E(c.why)}</dd></div></dl><dl><div><dt>What the evidence does and does not show</dt><dd>${E(c.ev)}</dd></div></dl></div>`;
+ if(sub==='glossary'){h+=`<p class="note">Every term used on these pages, in a sentence or two. Dotted-underlined words anywhere on the site open the same definitions.</p>
+  <div class="sbox" style="max-width:420px;margin:12px 0"><label class="vh" for="ivgq">Filter the glossary</label><input id="ivgq" type="search" placeholder="Filter terms, for example cash" autocomplete="off"></div>
+  <dl class="gl" id="ivgl">${Object.entries(G).sort((a,b)=>a[1][0].localeCompare(b[1][0])).map(([k,[t,d]])=>`<div id="ivterm-${k}"><dt>${E(t)}</dt><dd>${E(d)}</dd></div>`).join('')}</dl><p class="note" id="ivgnone" hidden style="margin-top:10px">No term matches. Try a shorter word.</p>`}
+ else if(sub==='grades'){h+=`<div class="prose"><p>Each company gets three letter grades: <b>Growth</b>, <b>Profitability</b> and <b>Financial health</b>. Each letter comes from a handful of pass-or-fail checks. Every check has a published rule, and the company page shows the result and the sentence behind it.</p>
+  <ul><li><b>A grade describes what the company reported</b> to the SEC in its latest annual report. It is not a forecast.</li><li><b>No overall grade.</b> Three letters, side by side. Rolling them into one would hide more than it shows.</li><li><b>The same page for every visitor.</b> Nothing here answers whether a share suits any one person.</li><li><b>No share price is used.</b> Valuation, risk and momentum grades need prices and are held back.</li><li><b>None of this is proven.</b> This site tested the three grades on past data from 2014 to 2025 and found no reliable link to the next year's share returns (<a href="#inv-record">the test</a>). Where published research exists, each check says what it found and whether it held up.</li></ul></div>
+  <h2 class="sec">From checks to a letter</h2>
+  <div class="g2"><div class="card"><p class="sub" style="margin:0 0 8px">A full-weight check is worth 1 point and a half-weight check half a point. The score is points passed divided by points that could be worked out.</p>
+  <div class="tbx"><table class="plain l"><caption class="vh">Score needed for each letter</caption><thead><tr><th>Score</th><th>Letter</th></tr></thead><tbody><tr><td>90% or more</td><td>A</td></tr><tr><td>70% to 89%</td><td>B</td></tr><tr><td>50% to 69%</td><td>C</td></tr><tr><td>30% to 49%</td><td>D</td></tr><tr><td>Below 30%</td><td>F</td></tr></tbody></table></div></div>
+  <div class="card"><p class="sub" style="margin:0"><b class="fgb">Not graded.</b> If fewer than three full-weight checks could be worked out, the area shows "Not graded" with the reason. Missing numbers are left out of the sum; they are never counted as a fail or as zero.</p><p class="sub" style="margin:10px 0 0"><b class="fgb">No plus or minus.</b> Six checks cannot support that much precision.</p><p class="sub" style="margin:10px 0 0"><b class="fgb">Peer checks.</b> A check against the ${T('peer median','peer-median')} is failed by about half of any group by design. It means "below the typical peer", not "bad". When a peer group is too small, the check waits and is left out.</p><p class="sub" style="margin:10px 0 0"><b class="fgb">The cut-offs are a design choice</b> with no research behind them.</p></div></div>
+  <h2 class="sec">Company types</h2><p class="note">Banks, insurers, utilities and real-estate trusts work differently from other companies, so some checks are swapped or marked "does not apply" for them. The company page always says which type was used.</p>
+  <div class="tbx"><table class="plain l wr"><caption class="vh">Company types and why each gets its own checks</caption><thead><tr><th>Type</th><th>Why it gets its own checks</th></tr></thead><tbody>
+  <tr><td>Bank</td><td>Debt is a bank's raw material, there is no capital-spending line, and cash flow swings with lending.</td></tr><tr><td>Insurer</td><td>Profit depends on claims against premiums; most money sits in investments.</td></tr>
+  <tr><td>Utility</td><td>Regulated and heavy spending by design, so debt is compared with other utilities.</td></tr><tr><td>Real-estate trust</td><td>Property depreciation pushes reported profit down; trusts pay out most of their cash.</td></tr><tr><td>General company</td><td>Everything else.</td></tr></tbody></table></div>
+  <p class="note" style="margin-top:8px">The bank and insurer checks are the least settled part of the method.</p>`;
+  for(const a of AREAS)h+=`<h2 class="sec">${AREAN[a]}</h2><div class="how">${Object.entries(CK).filter(([,c])=>c.a===a&&!c.f).map(howc).join('')}</div>`;
+  for(const[f,nm]of[['bank','banks'],['insurer','insurers']])h+=`<h2 class="sec">Checks swapped in for ${nm}</h2><p class="note">Used in place of the general checks that make no sense for ${nm}.</p><div class="how">${Object.entries(CK).filter(([,c])=>c.f===f).map(howc).join('')}</div>`;
+  h+=`<h2 class="sec">How much weight the evidence can bear</h2><div class="prose"><p>The published findings come from past samples, mostly of US shares and mostly ending before 2010. Patterns like these tended to weaken after they were published. The best-supported checks here (gross profit over assets, and not issuing new shares) are <b>leads</b>. The rest are descriptions. None is proven, and this site will not call one proven until it has been tested against real prices on data it had not seen. One such test has been run on the grades as a whole, and it found no reliable link (<a href="#inv-record">the test</a>).</p></div>
+  <h2 class="sec">The bull case and bear case</h2><div class="prose"><p>Both are written by a script, not a person. Each check has one fixed sentence for a pass and one for a fail, with the company's numbers filled in. The bull case lists up to three passed checks and the bear case up to three failed ones, full-weight checks first. The sentences never say buy, sell or hold, never call a share cheap or dear, and never talk about the future.</p></div>
+  <h2 class="sec">Held back for now</h2><div class="g2"><div class="pend"><b>Needs price data</b>Valuation, Risk and Momentum grades.</div><div class="pend"><b>Being tested</b>An estimate of what a share is worth, and a published bankruptcy-warning score. Neither is shown until its method has been checked.</div></div>`}
+ else if(sub==='sources'){const e=X.economy||{};h+=`<p class="note">Everything on these pages comes from US government sources, collected by a script. Each block shows its own "as of" date, so you can always see how fresh a figure is.</p>
+  <div class="tbx" style="margin-top:12px"><table class="plain l wr"><caption class="vh">Sources and how often each updates</caption><thead><tr><th>What</th><th>Source</th><th>The source updates</th></tr></thead><tbody>
+  ${[['Company financial statements, share counts, grades','U.S. Securities and Exchange Commission (EDGAR)','When a company files an annual or quarterly report'],['Filings list and insider reports','U.S. Securities and Exchange Commission (EDGAR)','Any time; insider forms within two business days of a trade'],['Treasury yields and the yield curve','U.S. Department of the Treasury','Business days, about 4 PM ET'],['Inflation (CPI), unemployment, payrolls','U.S. Bureau of Labor Statistics','Once a month, 8:30 AM ET'],['GDP','U.S. Bureau of Economic Analysis','About once a month'],['Fed meeting dates','Board of Governors of the Federal Reserve System','After each meeting'],['List of covered companies','SEC EDGAR (public float on annual reports)','Once a year']].map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+  <h2 class="sec">Which companies are covered</h2><div class="prose">${X.coverage?`<p><b>${E(X.coverage)}</b></p>`:''}<p>The aim is ${WIDE}. Every company states the market value of its publicly held shares on the cover of its annual report; this site ranks companies by that figure. The figure is months old when read and leaves out shares held by founders and insiders, so the list is this site's own and is not any index provider's list.</p></div>
+  <h2 class="sec">Where share prices come from</h2><div class="prose"><p>Every free source of share prices that was checked allows personal use only, not use on a public website. So the prices and charts on this site appear only inside boxes provided by TradingView, which shows them under its own licences and delays them. This site's scripts cannot read those prices, so nothing here is worked out from a price: no valuation grade, no portfolio value, no comparison with a share price. Those wait until a price-data company gives written permission. Each company page also links to the stock exchange's own quote page.</p>
+ <p>When a page with a TradingView box opens, your browser loads that box from TradingView's servers. TradingView says its widgets set no cookies, and that it sees your IP address, the page's address and the symbol shown.</p></div>
+  <h2 class="sec">Known gaps</h2><div class="prose"><ul><li>The SEC's standard data feed leaves out some numbers for some companies (for example Berkshire Hathaway's share count). Those show as "not available".</li><li>Government statistics are revised. The pages show the latest published value and the date it was retrieved.</li><li>When no consumer price index was published for a month, year-over-year inflation cannot be worked out for that month, or for the same month a year later.</li><li>The details of each insider trade are not loaded yet; the insider reports themselves are linked.</li><li>Peer groups for banks, insurers, utilities and real-estate trusts are too small to use until the full company list is built, so their peer checks wait.</li><li>A company's "sales" line can mean slightly different things from one company to the next.</li></ul></div>
+  <div class="asof"><span>Sources: ${(X.credits||[]).map(E).join(' · ')}</span>${e.retrieved?`<span>BLS data retrieved ${dt(e.retrieved)}</span>`:''}<span>Pages built ${dt(X.built)}</span></div>`}
+ else{h+=`<div class="g2">
+  <div class="card"><h3>Who writes this</h3><p class="sub" style="margin:6px 0 0">One person: a new investor learning in public. Not a financial adviser, broker or analyst, and not registered as one.</p></div>
+  <div class="card"><h3>General information, not personal advice</h3><p class="sub" style="margin:6px 0 0">Every visitor sees the same pages. Nothing here takes account of your money, goals or circumstances, and nothing here is a recommendation to buy or sell anything.</p></div>
+  <div class="card"><h3>Built by scripts, with AI help, checked by a person</h3><p class="sub" style="margin:6px 0 0">Scripts collect the data and work out every grade by published rules. AI tools helped write the scripts and the wording. A person reviews the method and spot-checks the results against the original filings.</p></div>
+  <div class="card"><h3>The data can be wrong</h3><p class="sub" style="margin:6px 0 0">It comes from US government sources and is shown as received. Companies make filing mistakes, feeds leave things out, and figures get revised. Check the original filing before relying on a number.</p></div>
+  <div class="card"><h3>Money</h3><p class="sub" style="margin:6px 0 0">The site is free, carries no adverts, and is paid nothing by any company, broker or promoter. If that ever changes it will be said here first and beside each affected link.</p></div>
+  <div class="card"><h3>Separate from the sports pages</h3><p class="sub" style="margin:6px 0 0">AllThingsInvesting shares a home with AllThingsSports but nothing else: different data, different methods, separate records.</p></div></div>
+  <h2 class="sec">The writer's holdings</h2><div class="prose"><p>${HOLD.length?'The writer of this site holds a position in: '+HOLD.map(t=>`<a href="#inv-stock-${E(t)}">${E(t)}</a>`).join(', ')+'. Each of those company pages says so.':'The writer of this site holds no position in any company covered on these pages. Every company page carries the same line.'}</p></div>
+  <h2 class="sec">Report an error</h2><div class="prose"><p>If a number looks wrong, say which page and which number, and where you saw the right one. <a class="out" href="${ISSUE}" target="_blank" rel="noopener noreferrer">Open an issue on GitHub</a></p></div>
+  <h2 class="sec" id="ivcorr">Corrections log</h2><p class="note">Every correction made after publication is listed here with its date, what was wrong and what it was changed to.</p>
+  <div class="empty" style="margin-top:8px"><b>No corrections yet.</b></div>
+  ${asof('<b>Pages built</b> '+dt(X.built))}`}
+ Bx.innerHTML=h;if(LS!==sub&&!anchor)scrollTo(0,0);LS=sub;
+ if(sub==='glossary'){q('#ivgq').oninput=e=>{const s=e.target.value.trim().toLowerCase();let n=0;qa('#ivgl>div').forEach(d=>{const on=!s||d.textContent.toLowerCase().includes(s);d.hidden=!on;n+=on});q('#ivgnone').hidden=n>0}}
+ if(anchor){const el=document.getElementById(anchor);if(el){el.classList.add('on');el.setAttribute('tabindex','-1');el.scrollIntoView({block:'start'});el.focus({preventScroll:true})}}}
+/* ---------- footer and credits (investing only; the sports footer is hidden while body.inv) ---------- */
+function foot(){const e=X.economy||{};q('#ivfoot').innerHTML=`<div class="ivfin">
+ <div><h4>AllThingsInvesting</h4><p>General information for learning, written by a new investor with help from scripts and AI, and checked by a person. It is not personal advice and nobody here is a financial adviser. The same pages are shown to every visitor.</p><p style="margin-top:8px"><a href="#inv-learn-about">About and disclosures</a> · <a href="${ISSUE}" target="_blank" rel="noopener noreferrer">Report an error</a> · <a href="#inv-learn-about">Corrections log</a></p></div>
+ <div><h4>Where the data comes from</h4><ul>${(X.credits||[]).map(c=>`<li>Source: ${E(c)}</li>`).join('')}</ul></div>
+ <div><h4>Good to know</h4><ul>${e.retrieved?`<li>BLS data retrieved on ${dt(e.retrieved)}</li>`:''}<li>Government figures are often revised after first release</li><li>Share prices are shown only in TradingView's boxes, delayed</li><li><a href="#inv-learn-sources">Sources and update times</a></li><li><a href="#home">AllThingsSports</a></li></ul></div></div>
+ <p class="ivffine">Data comes from US government sources and can contain errors or arrive late. No agency endorses this site. Grades describe what companies reported; they are not forecasts and not a reason to buy or sell anything.</p>`}
+/* ---------- glossary dialog, in-page jumps and retry ---------- */
+document.addEventListener('click',e=>{const t=e.target;if(!t.closest)return;
+ const hw=t.closest('.iv .howto');if(hw){e.preventDefault();howOpen(hw.dataset.how);return}
+ const hd=q('#ivhow');if(hd&&hd.open&&(t.closest('#ivhowx')||t===hd)){if(hd.close)hd.close();else hd.removeAttribute('open');return}
+ const b=t.closest('.iv .term');if(b){const g=G[b.dataset.term],d=q('#ivdlg');if(!g||!d)return;e.preventDefault();q('#ivdlgh').textContent=g[0];q('#ivdlgp').textContent=g[1];q('#ivdlgm').setAttribute('href','#inv-term-'+b.dataset.term);if(d.showModal)d.showModal();else d.setAttribute('open','');return}
+ const d=q('#ivdlg');if(d&&d.open&&(t.closest('#ivdlgx')||t.closest('#ivdlgm')||t===d)){if(d.close)d.close();else d.removeAttribute('open')}
+ const s=t.closest('.iv [data-scroll]');if(s){const el=document.getElementById(s.dataset.scroll);if(el){if(el.tagName==='DETAILS')el.open=true;el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}}
+ if(t.closest('.iv [data-ivretry]'))route(location.hash.slice(1))});
+/* ---------- routes: ASCII letters, digits and hyphens only ---------- */
+const here=()=>{const h=location.hash.slice(1)||(window.HUBSTART||'');return h==='investing'||h.startsWith('inv-')};
+let chromed=false;function chrome(){if(chromed)return;chromed=true;combo(q('#ivsearch'),{ph:'Search ticker or company',choose:gostock,none:nomatch});foot()}
+function go(v,fn){const my=++seq;tip();redraw=null;const run=()=>{show('inv-'+v);try{chrome();fn()}catch(err){console.error(err);box(v).innerHTML=oops}};
+ if(X){run();return}
+ show('investing');q('#v-investing').innerHTML=`<div class="ivp" aria-busy="true"><div class="eyebrow"><span>TheBrogram · Investing</span></div><p class="note" style="margin-top:14px">Loading…</p></div>`;
+ load().then(()=>{if(my===seq&&here())run()},()=>{if(my===seq&&here()){show('investing');investing()}})}
+function route(h){let m;
+ if(h==='investing'||h==='inv-markets')go('markets',markets);
+ else if(h==='inv-grader')go('grader',grader);
+ else if(m=h.match(/^inv-stock-([A-Za-z0-9-]+?)(?:-(value|financials|shares|filings|insiders))?$/))go('stock',()=>stock(m[1].toUpperCase(),m[2]||'grades'));
+ else if(h==='inv-portfolio')go('portfolio',()=>portfolio());
+ else if(h==='inv-record')go('record',record);
+ else if(m=h.match(/^inv-learn(?:-(glossary|grades|sources|about))?$/))go('learn',()=>learn(m[1]||'glossary'));
+ else if(m=h.match(/^inv-term-([a-z0-9-]+)$/))go('learn',()=>learn('glossary','ivterm-'+m[1]));
+ else if(m=h.match(/^inv-how-([A-Z][0-9][a-z]?)$/))go('learn',()=>learn('grades','ivhow-'+m[1]));
+ else go('markets',()=>{title('Page not found');box('markets').innerHTML='<div class="empty"><b>That page does not exist.</b> <a href="#inv-markets">Go to Markets</a></div>'})}
+return{route,A}})();
+/* ===================== end AllThingsInvesting ===================== */
 function route(){const h=location.hash.slice(1)||(window.HUBSTART||''),m=h.match(/^week-(\d+)$/),p=h.match(/^player-([\w-]+)$/),gm=h.match(/^game-([\w-]+)$/),gg=gm&&G.find(x=>slug(x.id)===gm[1]);
   if(h===''||h==='home'){show('home');home()}
   else if(h==='about'){show('about');about()}
-  else if(h==='investing'){show('investing');investing()}
+  else if(h==='investing'||/^inv-/.test(h)){IV.route(h)}
   else if(gg){cur=gg.week;show('weeks');week(cur,gg.id)}
   else if(/^cash(-bets|-build)?$/.test(h)){location.replace('#tracker'+h.slice(4));return}
   else if(/^cash-(nfl|cfb|nba)$/.test(h)){show('cash');cash(h.slice(5))}

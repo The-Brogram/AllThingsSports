@@ -21,6 +21,8 @@ PAGES = [
      "Chances for every Champions League match from expected goals, with the table, results and scouting notes."),
     ("fantasy", "fantasy", "NFL fantasy football rankings",
      "Weekly NFL fantasy rankings and start or sit help from the same simulations behind our NFL predictions."),
+    ("investing", "inv-markets", "AllThingsInvesting: stock grades, value stories and the economy",
+     "Plain-English grades for the 500 largest US companies from their SEC filings, bear, base and bull value stories, the economy in six numbers, and a private portfolio list."),
 ]
 VIEWPORT = '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
 RESET = ('<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}'
@@ -34,7 +36,7 @@ def build(hub):
     rest = page[head_end:]
     files = {}
     for folder, start, title, desc in PAGES:
-        t, d, url = html.escape(title + " · AllThingsSports"), html.escape(desc), SITE_URL + folder + "/"
+        t, d, url = html.escape(title if title.startswith("AllThings") else title + " · AllThingsSports"), html.escape(desc), SITE_URL + folder + "/"
         head = (f'<!doctype html><html lang="en"><head><meta charset="utf-8">{VIEWPORT}<base href="../"><title>{t}</title>'
                 f'<meta name="description" content="{d}"><link rel="canonical" href="{url}">'
                 f'<meta property="og:title" content="{t}"><meta property="og:description" content="{d}"><meta property="og:url" content="{url}">'

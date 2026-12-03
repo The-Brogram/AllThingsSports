@@ -357,6 +357,14 @@ def main():
         files.update(hub_ucl.build(HUB))
     except Exception as e:  # noqa: BLE001  a soccer data problem must not stop the hub from building
         print("UCL hub data skipped:", repr(e))
+    try:  # AllThingsInvesting: economy, company grades, value stories, filings (SEC and US agency data only, no share prices).
+        # Built on this computer (needs the SEC contact line in investing/data/sec_contact.txt); GitHub's runs skip it and keep
+        # the last published copy.
+        sys.path.insert(0, os.path.join(ROOT, "investing"))
+        import hub_investing
+        files.update(hub_investing.build(HUB))
+    except Exception as e:  # noqa: BLE001  an investing data problem must not stop the hub from building
+        print("Investing data skipped:", repr(e))
     try:  # Home page: parlay and picks of the day, typed in on this computer with picks_desk.py
         src = os.path.join(ROOT, "picks", "picks.json")
         if os.path.exists(src):
