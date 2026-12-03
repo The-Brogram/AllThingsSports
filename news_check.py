@@ -28,7 +28,7 @@ import re
 import sys
 from datetime import datetime, timedelta, timezone
 
-TOPICS = ["Fed & rates", "Economy", "Markets", "Big companies", "Policy & trade", "Energy & commodities", "World"]
+TOPICS = ["Fed & rates", "Economy", "Markets", "Big companies", "Energy & commodities", "Crypto", "Policy & trade", "World"]
 KEEP_EDITIONS = 6          # three weekdays of morning + evening
 KEEP_DAYS = 7
 # Wall Street words a new investor should not have to look up. Plain swaps are suggested in the error.

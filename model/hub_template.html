@@ -1145,6 +1145,16 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 .iv .nwbar h2.sec{margin:0}
 .iv .nwed{font:500 12px var(--mono);color:var(--ivdim)}
 .iv .nwlist{display:grid;gap:12px}
+.iv .nwgrid{display:grid;grid-template-columns:200px minmax(0,1fr);gap:22px;align-items:start;scroll-margin-top:calc(var(--tbh) + 14px)}
+.iv .nwside{position:sticky;top:calc(var(--tbh) + 14px);display:flex;flex-direction:column;gap:2px;border-right:1px solid var(--line);padding-right:12px}
+.iv .nwside h3{font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ivdim);margin:4px 10px 8px}
+.iv .nwside button{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;text-align:left;font:500 14px var(--body);color:var(--mut);background:none;border:0;border-radius:8px;padding:9px 10px;cursor:pointer;min-height:38px}
+.iv .nwside button:hover{color:var(--hi);background:var(--pan)}
+.iv .nwside button[aria-pressed=true]{color:var(--hi);background:var(--iv-d);box-shadow:inset 3px 0 0 var(--iv)}
+.iv .nwside button small{font:600 11px var(--mono);color:var(--ivdim)}
+.iv .nwside button.nwz{opacity:.55}
+.iv .nwside button:focus-visible{outline:2px solid var(--iv);outline-offset:1px}
+@media (max-width:759px){.iv .nwgrid{grid-template-columns:minmax(0,1fr);gap:12px}.iv .nwside{position:static;flex-direction:row;overflow-x:auto;scrollbar-width:none;border-right:0;padding:0 0 2px;gap:6px}.iv .nwside::-webkit-scrollbar{display:none}.iv .nwside h3{display:none}.iv .nwside button{flex:0 0 auto;width:auto;border:1px solid var(--line);border-radius:999px;padding:6px 12px;min-height:36px;font-size:13.5px}.iv .nwside button[aria-pressed=true]{box-shadow:none;border-color:var(--iv)}}
 .iv .nw{border:1px solid var(--line);border-radius:var(--r);background:var(--pan);padding:16px 18px;min-width:0}
 .iv .nw.nwlead{border-color:var(--iv-l)}
 .iv .nw .nwk{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:500 11.5px var(--mono);color:var(--ivdim);margin-bottom:6px}
@@ -2466,6 +2476,7 @@ const indays=d=>{const k=days(today(),d);return k>1?'In '+k+' days':k===1?'Tomor
 const mseq=(end,n)=>{let[y,m]=end.split('-').map(Number);const o=[];for(let i=0;i<n;i++){o.unshift(y+'-'+String(m).padStart(2,'0'));m--;if(!m){m=12;y--}}return o};
 /* ---------- News: plain-language summaries written twice each weekday by a cloud routine (invnews.json), each linked to its reports ---------- */
 let NX=null,NXP=null,NTOP='All';
+const NTOPS=['Fed & rates','Economy','Markets','Big companies','Energy & commodities','Crypto','Policy & trade','World'];
 const nload=()=>NXP||(NXP=fetch('invnews.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{NX=j&&Array.isArray(j.editions)?j:{editions:[]};return NX}).catch(()=>{NXP=null;NX={editions:[]};return NX}));
 const ago=s=>{const t=Date.parse(s);if(!t)return'';const m=Math.round((Date.now()-t)/6e4);return m<60?Math.max(m,1)+' min ago':m<1440?Math.round(m/60)+' h ago':dt(s)};
 const edname=e=>(e.edition==='evening'?'After the close':'Before the open')+', '+new Date(e.written).toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'long',month:'short',day:'numeric'});
@@ -2477,20 +2488,22 @@ function news(){const Bx=box('news');title('News');
  const top=`<h2 class="sec">Stock market</h2><p class="note">The three best-known US stock market indexes, followed through the funds that track them. TradingView does not allow the indexes themselves to be shown on other websites.</p>`;
  const IDX=top.replace('<h2 class="sec">','<h2 class="sec" style="margin-top:26px">')+`<div class="card">${HW('idx','stock market indexes')}${tvbox([['S&P 500 (fund: SPY)','AMEX:SPY|1D'],['Nasdaq 100 (fund: QQQ)','NASDAQ:QQQ|1D'],['Dow (fund: DIA)','AMEX:DIA|1D']],400)}
  <p class="note" style="margin-top:8px">Fund prices, delayed, shown by TradingView. Each fund holds the shares in its index, so its price moves almost exactly in step with the index, but its price is not the index level. This site does not store these figures or use them in anything it works out. Naming a fund here is not a recommendation to buy it.</p></div>`;
- const intro=head('News','The market news that matters, in plain words','The day\'s biggest stories for the stock market: the Fed and interest rates, the economy, the largest companies, government policy and big market moves. Each one is summarized in everyday language with a link to the full report. Updated before the market opens and after it closes, Monday to Friday.');
+ const intro=head('News','The market news that matters, in plain words','The day\'s biggest stories for the stock market: the Fed and interest rates, the economy, the largest companies, energy, crypto, government policy and big market moves. Each one is summarized in everyday language with a link to the full report. Updated before the market opens and after it closes, Monday to Friday.');
  const draw=()=>{const eds=(NX&&NX.editions)||[],cur=eds[0];let h=intro+IDX;
   if(!cur){h+=`<div class="nwbar"><h2 class="sec">Today's market news</h2></div><div class="empty"><b>The first news roundup is on its way.</b> It is posted at about 8 AM Eastern on weekdays, before the market opens, and again after it closes.</div>`;Bx.innerHTML=h;return}
-  const tops=['All',...((NX.topics||[]).filter(t=>eds.some(e=>e.items.some(i=>i.topic===t))))];if(!tops.includes(NTOP))NTOP='All';
+  const tops=['All',...NTOPS,...((NX.topics||[]).filter(t=>!NTOPS.includes(t)&&eds.some(e=>e.items.some(i=>i.topic===t))))];if(!tops.includes(NTOP))NTOP='All';
+  const cnt=t=>eds.reduce((n,e)=>n+e.items.filter(i=>t==='All'||i.topic===t).length,0);
   const stale=Date.now()-Date.parse(cur.written)>4*864e5;
   h+=`<div class="nwbar"><h2 class="sec">${stale?'Latest':'Today\'s'} market news</h2><span class="nwed">${E(edname(cur))} · updated ${E(ago(cur.written))}</span></div>
   ${stale?'<p class="note" style="color:var(--iv-a)">No new roundup in the last four days. These are the latest stories on file.</p>':''}
-  <div class="chips nwchips" role="group" aria-label="Filter by topic">${tops.map(t=>`<button type="button" class="chip" data-nwtop="${E(t)}" aria-pressed="${t===NTOP}">${E(t)}</button>`).join('')}</div>`;
+  <div class="nwgrid"><nav class="nwside" aria-label="News topics"><h3>Topics</h3>${tops.map(t=>{const n=cnt(t);return`<button type="button" data-nwtop="${E(t)}" aria-pressed="${t===NTOP}"${n?'':' class="nwz"'}>${E(t)}<small>${n||''}</small></button>`}).join('')}</nav><div class="nwmain">`;
   const pick=L=>L.map((it,i)=>[it,i]).filter(([it])=>NTOP==='All'||it.topic===NTOP);
-  const now=pick(cur.items);h+=`<div class="nwlist">${now.length?now.map(([it,i])=>nwcard(it,i,NTOP==='All')).join(''):'<p class="note">No story on this topic in this roundup.</p>'}</div>`;
+  const now=pick(cur.items),older=eds.slice(1).some(e=>pick(e.items).length);h+=`<div class="nwlist">${now.length?now.map(([it,i])=>nwcard(it,i,NTOP==='All')).join(''):`<div class="empty"><b>No ${E(NTOP)} story in this roundup.</b> ${older?'Earlier roundups below have some.':'Stories appear here when something in this area is big enough to move the market.'}</div>`}</div>`;
   eds.slice(1).forEach(e=>{const L=pick(e.items);if(L.length)h+=`<details class="nwold"><summary>${E(edname(e))} · ${L.length} ${L.length===1?'story':'stories'}</summary><div class="nwlist">${L.map(([it,i])=>nwcard(it,i,false)).join('')}</div></details>`});
+  h+='</div></div>';
   h+=`<p class="note" style="margin-top:18px">How this is made: an AI (Claude) reads the day's reporting from established news outlets and official releases (the Federal Reserve, the Bureau of Labor Statistics, the Treasury and others), picks the stories most likely to move the market, and writes each summary in its own words. Every story links to the reports it is built from: read those for the full picture. Summaries can contain mistakes; <a href="${ISSUE}" target="_blank" rel="noopener">report one</a>. This is news, not advice to buy or sell anything.</p>`;
   Bx.innerHTML=h};
- Bx.onclick=e=>{const b=e.target.closest('[data-nwtop]');if(!b)return;NTOP=b.dataset.nwtop;draw()};
+ Bx.onclick=e=>{const b=e.target.closest('[data-nwtop]');if(!b)return;NTOP=b.dataset.nwtop;draw();const g=q('#v-inv-news .nwgrid');if(g&&g.getBoundingClientRect().top<0)g.scrollIntoView({block:'start'})};
  if(NX)draw();else{Bx.innerHTML=intro+IDX+'<p class="note" style="margin-top:24px">Loading the news…</p>';nload().then(()=>{if(q('#v-inv-news')&&!q('#v-inv-news').hidden)draw()})}}
 function markets(){const Bx=box('markets'),e=X.economy||{},y=e.yield_curve,inf=e.inflation,un=e.unemployment,pay=e.payrolls,gdp=e.gdp,fed=e.fed,td=today();
  const none=(k,why)=>`<div class="ivt"><span class="k">${k}</span><span class="v na">Not available</span><span class="w">${why||'This figure did not arrive in the latest update.'}</span></div>`;
