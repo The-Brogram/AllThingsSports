@@ -1094,6 +1094,48 @@ body.inv .tbt a[aria-current=true]::after{background:var(--iv)}
 @media (max-width:900px){.iv .g2,.iv .g3{grid-template-columns:minmax(0,1fr)}}
 .iv .ivts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px}
 .iv .ivrw{position:relative}
+.iv .ltareas{margin:0 0 12px}.iv .ltareas .chip{color:var(--mut);text-decoration:none;display:inline-flex;align-items:center;gap:6px}.iv .ltareas .chip small{font:600 10.5px var(--mono);opacity:.75}
+.iv .ltareas .chip[aria-current=page]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.iv .ltbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 14px}
+.iv .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;padding:3px;background:var(--pan);gap:2px}
+.iv .seg button{font:600 13px var(--body);color:var(--mut);background:none;border:0;border-radius:7px;padding:7px 13px;cursor:pointer;min-height:34px}
+.iv .seg button[aria-pressed=true]{background:var(--iv-d);color:var(--hi);box-shadow:inset 0 0 0 1px var(--iv-l)}
+.iv .seg button:focus-visible{outline:2px solid var(--iv);outline-offset:1px}
+.iv .ltq{flex:1 1 220px;max-width:340px;margin:0}
+.iv .ltintro{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 24px;margin:6px 0 4px}
+.iv .ltintro h2{font:600 clamp(20px,2.4vw,25px)/1.2 var(--disp);margin:0 0 4px}.iv .ltintro p{margin:0;color:var(--mut);max-width:70ch}
+.iv .ltprog{min-width:180px;font-size:13px;color:var(--mut)}.iv .ltprog b{color:var(--fg)}.iv .ltprog i{display:block;height:6px;border-radius:3px;background:var(--line);margin-top:6px;overflow:hidden}.iv .ltprog i b{display:block;height:100%;background:var(--iv);border-radius:3px;transition:width .3s}
+.iv h3.ltg{font:600 11.5px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--iv);margin:24px 0 10px}
+.iv .lts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:10px;margin:0}
+.iv .lt{border:1px solid var(--line);border-radius:var(--r);background:var(--pan);padding:14px 16px;scroll-margin-top:calc(var(--tbh) + 14px)}
+.iv .lt.on{border-color:var(--iv);background:var(--iv-d)}
+.iv .lth{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:4px}.iv .lth dt{font:600 15.5px var(--body)}
+.iv .lt dd{margin:0;color:var(--fg);line-height:1.55;font-size:14.5px}
+.iv .lt .ex,.iv .fce{display:block;margin:8px 0 0;font-size:13.5px;color:var(--mut);line-height:1.5}.iv .lt .ex b,.iv .fce b{font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--iv-a);margin-right:6px}
+.iv .lta{font-size:12px;color:var(--iv)}
+.iv .lv{font:600 10px var(--mono);text-transform:uppercase;letter-spacing:.07em;border-radius:4px;padding:2px 6px;white-space:nowrap}.iv .lv-b{color:var(--grn,#2fd27a);background:rgba(47,210,122,.1)}.iv .lv-n{color:var(--iv);background:var(--iv-d)}
+.iv .ltstudy{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:12px 0 14px}.iv .ltstudy .note{margin:0}
+.iv .btn.lnk{background:none;border-color:transparent;color:var(--mut);text-decoration:underline}
+.iv .fcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.iv .fcw{display:flex;flex-direction:column;gap:6px}
+.iv .fc{display:grid;perspective:1200px;width:100%;background:none;border:0;padding:0;margin:0;text-align:left;cursor:pointer;color:inherit;font:inherit;border-radius:var(--r)}
+.iv .fc:focus-visible{outline:2px solid var(--iv);outline-offset:3px}
+.iv .fci{display:grid;transition:transform .5s cubic-bezier(.3,.7,.3,1);transform-style:preserve-3d;min-height:200px}
+.iv .fc[aria-pressed=true] .fci{transform:rotateY(180deg)}
+.iv .fcf,.iv .fcb{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1px solid var(--line);border-radius:var(--r);background:var(--pan);padding:16px;display:flex;flex-direction:column;gap:8px}
+.iv .fcf{justify-content:center;align-items:flex-start}.iv .fcf b{font:600 clamp(18px,2vw,21px)/1.25 var(--disp);letter-spacing:-.01em}
+.iv .fcg{font:500 10.5px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ivdim)}
+.iv .fch{margin-top:auto;font-size:12px;color:var(--ivdim)}
+.iv .fcw.got .fcf{border-color:rgba(47,210,122,.45)}.iv .fcw.got .fch{color:var(--grn,#2fd27a)}.iv .fcw.learning .fcf{border-color:rgba(224,160,67,.5)}.iv .fcw.learning .fch{color:var(--iv-a)}
+.iv .fcb{transform:rotateY(180deg);border-color:var(--iv-l);background:linear-gradient(var(--iv-d),var(--iv-d)),var(--pan)}
+.iv .fcd{font-size:14.5px;line-height:1.55}
+.iv .fc:hover .fcf{border-color:var(--iv-l)}
+.iv .fcm{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.iv .fcm button{font:600 12.5px var(--body);min-height:36px;border-radius:8px;border:1px solid var(--line);background:var(--pan);color:var(--mut);cursor:pointer}
+.iv .fcm button[data-mk="1"][aria-pressed=true]{color:var(--grn,#2fd27a);border-color:rgba(47,210,122,.5);background:rgba(47,210,122,.08)}
+.iv .fcm button[data-mk="2"][aria-pressed=true]{color:var(--iv-a);border-color:rgba(224,160,67,.5);background:rgba(224,160,67,.08)}
+.iv .dlgex{color:var(--mut);font-size:13.5px}
+@media (prefers-reduced-motion:reduce){.iv .fci{transition:none}}
 .iv .nwbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin:30px 0 6px}
 .iv .nwbar h2.sec{margin:0}
 .iv .nwed{font:500 12px var(--mono);color:var(--ivdim)}
@@ -1510,7 +1552,7 @@ body.inv .tbt a[aria-current=true]::after{background:var(--iv)}
 <footer class="sitef" id="foot"></footer>
 <footer class="sitef" id="ivfoot" aria-label="AllThingsInvesting"></footer>
 <dialog id="ivhow" aria-labelledby="ivhowh"><div class="kick">How to read</div><h3 id="ivhowh" tabindex="-1"></h3><div id="ivhowb"></div><div class="row"><button type="button" class="btn" id="ivhowx">Close</button></div></dialog>
-<dialog id="ivdlg" aria-labelledby="ivdlgh"><h3 id="ivdlgh"></h3><p id="ivdlgp"></p><div class="row"><a id="ivdlgm" href="#inv-learn-glossary">See it in the glossary</a><button type="button" class="btn" id="ivdlgx">Close</button></div></dialog>
+<dialog id="ivdlg" aria-labelledby="ivdlgh"><h3 id="ivdlgh"></h3><p id="ivdlgp"></p><p id="ivdlge" class="dlgex"></p><div class="row"><a id="ivdlgm" href="#inv-learn">See it in Learn</a><button type="button" class="btn" id="ivdlgx">Close</button></div></dialog>
 <div id="ivtip" role="status"></div>
 </div></div>
 <script>
@@ -2246,7 +2288,8 @@ const HOLD=[];
 const ISSUE='https://github.com/The-Brogram/AllThingsSports/issues/new';
 const A={src:'investing.json',dir:'inv/'};
 let X=null,XP=null,seq=0,redraw=null;const CO={},COP={};
-const load=()=>XP||(XP=fetch(A.src).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(j=>{if(!j||!Array.isArray(j.companies))throw new Error('not the investing file');X=j;return j}).catch(e=>{XP=null;throw e}));
+const lload=()=>fetch('invlearn.json').then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{if(j&&j.terms){LT=j;for(const[k,v]of Object.entries(j.terms))G[k]=[v.t,v.d,v.ex]}});
+const load=()=>XP||(XP=Promise.all([fetch(A.src).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}),lload()]).then(([j])=>{if(!j||!Array.isArray(j.companies))throw new Error('not the investing file');X=j;return j}).catch(e=>{XP=null;throw e}));
 const coload=t=>CO[t]?Promise.resolve(CO[t]):(COP[t]||(COP[t]=fetch(A.dir+encodeURIComponent(t)+'.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(j=>{if(!j||!j.profile)throw new Error('not a company file');CO[t]=j;return j}).catch(e=>{delete COP[t];throw e})));
 /* ---------- formatting: signs as well as colour, a real minus sign, tabular numerals ---------- */
 const MIN='−',MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -2335,87 +2378,8 @@ function freshness(){let h='';const b=(X.built||'').slice(0,10),sk=[...(X.skippe
  if(b&&days(b,today())>2)h+=`<p class="means warn"><b>Showing older data.</b> These pages were last refreshed on ${dt(b)}. Newer figures may have been published since.</p>`;
  if(sk.length)h+=`<p class="means warn"><b>Some figures could not be refreshed</b> in the latest update, so the last good copy is shown: ${sk.map(E).join('; ')}.</p>`;return h}
 /* ---------- glossary: every term used on the pages ---------- */
-const G={
-'treasury-yield':['Treasury yield','The yearly interest rate the US government pays to borrow money for a set time. The 10-year yield is the one most loan and mortgage rates follow.'],
-'yield-curve':['Yield curve','A line showing the Treasury yield for each loan length, from one month to thirty years. Normally it slopes up, because lending for longer usually pays more.'],
-'spread':['Spread (10-year minus 2-year)','The gap between two yields, in percentage points. When the short-term yield is higher than the long-term one the gap is negative, which is called an inverted curve.'],
-'percentage-point':['Percentage point','The plain difference between two percentages. From 4% to 5% is one percentage point.'],
-'cpi':['Consumer Price Index (CPI)','A government measure of the price of a fixed basket of everyday goods and services. Its yearly change is the usual inflation figure.'],
-'inflation':['Inflation','How fast prices are rising. 3% a year means something that cost $100 a year ago costs about $103 now.'],
-'core-inflation':['Core inflation','Inflation with food and energy left out, because those prices jump around. It shows the steadier trend.'],
-'seasonally-adjusted':['Seasonally adjusted','A figure with the normal calendar pattern removed (for example holiday hiring), so one month can be compared with the next.'],
-'unemployment-rate':['Unemployment rate','The share of people who want a job and are looking for one but do not have one.'],
-'payrolls':['Payrolls','The number of jobs on employers\' books, counted each month. The monthly change is the "jobs number" in the news.'],
-'gdp':['GDP (gross domestic product)','The total value of everything the country produces. "Real" GDP removes the effect of rising prices.'],
-'annual-rate':['Annual rate','A quarter\'s growth scaled up to what it would be if it carried on for a full year. US GDP growth is always quoted this way.'],
-'fed-meeting':['Fed meeting','Eight times a year the Federal Reserve\'s rate-setting committee meets and decides whether to raise, lower or hold its interest rate.'],
-'revised':['Revised figures','Government statistics are first estimates. They are often changed in later months as more complete records arrive.'],
-'sec':['SEC and EDGAR','The Securities and Exchange Commission is the US markets regulator. EDGAR is its public library of everything companies must file.'],
-'10-k':['10-K (annual report)','The full yearly report a US company must file with the SEC, with audited financial statements.'],
-'10-q':['10-Q (quarterly report)','The shorter report filed after each of the first three quarters of a company\'s year. There is no separate fourth-quarter report.'],
-'8-k':['8-K (company news)','A filing a company must make within days of an important event, such as results, a new chief executive or a big deal.'],
-'proxy':['Proxy statement (DEF 14A)','The document sent before the yearly shareholder meeting. It covers board elections and how much top managers are paid.'],
-'form-4':['Form 4 (insider trade report)','A filing an insider must make within two business days of buying or selling the company\'s shares.'],
-'insider':['Insider','A director, a senior officer, or anyone who owns more than 10% of a company.'],
-'10b5-1':['Pre-set trading plan (Rule 10b5-1)','A plan an insider sets up in advance to sell or buy on fixed dates. Trades under a plan say little about what the insider thinks today.'],
-'fiscal-year':['Fiscal year','The twelve months a company uses for its accounts. It does not have to match the calendar year: Apple\'s ends in late September.'],
-'cik':['SEC company number (CIK)','The number the SEC gives each company that files with it.'],
-'sic':['Industry code (SIC)','The SEC\'s own industry label for a company. It is broad and sometimes dated: Apple is filed under "Electronic Computers".'],
-'sector-type':['Company type','One of five groups this site uses to choose the right checks: general company, bank, insurer, utility or real-estate trust.'],
-'peer-group':['Peer group','The companies a figure is compared with: others of the same company type on this site\'s list. The page always names the group and its size.'],
-'peer-median':['Peer median','The middle value in the peer group: half are above it and half below. So about half of any group fails a "better than the median" check by design.'],
-'public-float':['Public float','The market value of shares held by outside investors, as the company states it on its annual report for one day months earlier. It is not today\'s market value.'],
-'revenue':['Sales (revenue)','All the money a company took in from customers before any costs.'],
-'cost-of-revenue':['Cost of sales','What it cost to make or buy the things the company sold.'],
-'gross-profit':['Gross profit','Sales minus the cost of sales.'],
-'operating-income':['Operating profit','Profit from the main business after running costs, before interest and tax.'],
-'operating-margin':['Operating margin','Operating profit as a share of sales. 30% means 30 cents of every sales dollar is left after running costs.'],
-'pretax-income':['Profit before tax','Profit after all costs and interest, before income tax.'],
-'interest-expense':['Interest expense','What the company paid lenders in interest during the period.'],
-'net-income':['Profit (net income)','What is left for shareholders after every cost, interest and tax.'],
-'eps':['Earnings per share (EPS)','Profit divided by the number of shares. "Diluted" counts shares that could be created from employee awards.'],
-'diluted-shares':['Diluted shares','The average number of shares over the period, including those that employee awards could turn into.'],
-'op-cash-flow':['Cash from operations','Actual cash the business brought in from its normal activity. It can differ from profit because of accounting timing.'],
-'capex':['Capital spending (capex)','Cash spent on long-lasting things such as buildings, equipment and data centers.'],
-'dcf':['Discounted cash flow','A way to estimate what a business is worth: add up the spare cash it may bring in over the coming years, counting each future dollar as worth less than a dollar today. The answer depends entirely on the guesses that go in, which is why three stories are shown.'],
-'fcf-margin':['Free-cash-flow margin','Of each dollar of sales, how many cents are left as free cash flow. Here it is the last three years added together, so one odd year counts less.'],
-'discount-rate':['Discount rate','How much less a dollar a year from now is counted than a dollar today. Here: the 10-year Treasury yield plus 4.5 points for the extra risk of owning a share instead of a government bond. A higher rate gives a lower value.'],
-'beyond-forecast':['Value after the forecast years','A cash-flow estimate stops forecasting year by year at some point and adds one figure for every year after that, assuming steady slow growth forever. When most of the value sits there, small changes in the guesses move it a lot.'],
-'fcf':['Free cash flow','Cash from operations minus capital spending: the cash left to pay down debt, buy back shares or pay dividends.'],
-'da':['Depreciation and amortization','The yearly accounting charge for wear and ageing of long-lasting assets. No cash leaves when it is recorded.'],
-'stock-comp':['Stock-based pay','Pay given to employees as shares instead of cash. It costs shareholders through a higher share count.'],
-'buybacks':['Share buybacks','Cash a company spends buying its own shares, which reduces the share count.'],
-'dividends':['Dividends','Cash paid out to shareholders, usually every quarter.'],
-'total-assets':['Total assets','Everything the company owns, at accounting value.'],
-'current-assets':['Short-term assets','Cash and things expected to turn into cash within a year.'],
-'current-liabilities':['Short-term bills','What the company must pay within a year.'],
-'current-ratio':['Current ratio','Short-term assets divided by short-term bills. Above 1 means the first covers the second.'],
-'total-debt':['Total debt','Money borrowed, both short-term and long-term.'],
-'net-debt':['Net debt','Total debt minus cash. A negative figure means more cash than debt.'],
-'equity':['Shareholders\' equity','Assets minus everything owed: the accounting value that belongs to shareholders. Large buybacks can shrink it.'],
-'retained-earnings':['Retained earnings','All past profit the company kept instead of paying out.'],
-'goodwill':['Goodwill','The extra a company paid, over the accounting value, for businesses it bought. It is an accounting entry, not cash.'],
-'net-interest-income':['Net interest income','What a bank earns in interest on loans and investments, minus the interest it pays on deposits and borrowing.'],
-'deposits':['Deposits','Money customers keep at a bank. The bank owes it back, and lends most of it out in the meantime.'],
-'loan-loss':['Reserves and charges for bad loans','Money a bank sets aside for loans it expects will not be repaid. The yearly charge is the amount added in that year.'],
-'premiums':['Premiums and claims','Premiums are what customers pay an insurer for cover. Claims are what the insurer pays out when things go wrong.'],
-'ffo':['Funds from operations','A profit measure for real-estate trusts that adds back property depreciation and leaves out gains from selling property. The figure here is this site\'s approximation.'],
-'roa':['Return on assets','Profit divided by the average assets used to earn it.'],
-'roe':['Return on equity','Profit divided by average shareholders\' equity. It can look huge when buybacks have made equity small.'],
-'gross-profitability':['Gross profit over assets','Gross profit divided by total assets: how much the business earns from what it owns, before running costs.'],
-'interest-cover':['Interest cover','Operating profit divided by interest expense: how many times over the company could pay its interest bill.'],
-'debt-to-assets':['Debt to assets','Total debt as a share of total assets.'],
-'stock-split':['Stock split','When a company divides each share into several. Nothing about the business changes; past per-share figures are adjusted so years stay comparable.'],
-'restated':['Restated','A figure the company changed in a later filing. This site shows the latest filed value.'],
-'derived':['Worked out by this site','A figure this site calculated from filed numbers by a published formula, instead of a number the company reported directly.'],
-'letter-grade':['Letter grade','A to F for one area, from the share of that area\'s checks the company passed. It describes reported numbers; it is not a forecast.'],
-'check':['Check','One pass-or-fail question with a published rule, such as "Did sales grow last year?".'],
-'tier':['How much a check counts','"Counts in full", "counts half", or "shown only" (displayed but left out of the grade).'],
-'not-graded':['Not graded','Shown when fewer than three full-weight checks could be worked out for an area. The page says which checks are missing.'],
-'not-available':['Not available','The number is not in the SEC\'s standard data feed for this company. It is never shown as zero.'],
-'does-not-apply':['Does not apply','The check or line makes no sense for this type of company. Banks, for example, have no capital-spending line.'],
-'bull-bear':['Bull case and bear case','The points in a company\'s favour and the points against it. Here both are assembled by a script from the passed and failed checks.'],
-'needs-price':['Needs price data','Share prices appear only inside TradingView\'s boxes, which this site\'s own scripts cannot read. Until a price-data company gives permission to use prices, anything worked out from a price is held back.']};
+/* Terms: invlearn.json (program/investing/learn_terms.json), loaded with investing.json. G[key]=[term, definition, example]. */
+const G={};let LT=null;
 /* ---------- the checks: rule in words, why it is here, what the evidence shows. Names and results come from the data; this is the method text. ---------- */
 const NOEV='None gathered.',PEERV='The peer comparison is this site\'s own choice and is untested.';
 const CK={
@@ -2966,16 +2930,64 @@ function record(){title('Track record');box('record').innerHTML=head('Track reco
  <p class="means"><b>Until then:</b> treat every grade as a description of what a company reported, not as a forecast. <a href="#inv-learn-grades">How the grades are made</a> lists what the research behind each check does and does not show.</p>
  ${asof('<b>As of</b> '+dt(X.built))}`}
 /* =====================================================  LEARN  ===================================================== */
-const LSUB=[['Glossary','inv-learn-glossary'],['How the grades are made','inv-learn-grades'],['Sources and updates','inv-learn-sources'],['About and disclosures','inv-learn-about']];
+/* ---------- Learn: terms by subject, in Learn mode (term, definition, example) or Study mode (flip cards with Got it / Still learning, saved in this browser) ---------- */
+const LKEY='atiLearn',LDEF={mode:'learn',area:'money',lv:'all',show:'all',known:{}};
+let LST=(()=>{try{const o=Object.assign({},LDEF,JSON.parse(localStorage.getItem(LKEY)||'{}'));if(!o.known||typeof o.known!=='object')o.known={};return o}catch(e){return Object.assign({},LDEF,{known:{}})}})();
+const lsave=()=>{try{localStorage.setItem(LKEY,JSON.stringify(LST))}catch(e){}};
+let LQ='',SHUF={};const FLIP=new Set();
+const LVN={b:'Beginner',n:'Next step'};
+const areaOf=k=>LT&&LT.terms[k]&&LT.terms[k].a;
+function terms(area,anchor){const host=q('#ivlt');if(!host)return;
+ if(!LT){host.innerHTML='<div class="empty"><b>The terms did not load.</b> <button type="button" class="btn" data-ivretry>Try again</button></div>';return}
+ const A=LT.areas,ids=A.map(a=>a.id);
+ if(anchor){const k=anchor.replace(/^ivterm-/,'');if(areaOf(k)){area=areaOf(k);LST.mode='learn';LQ='';LST.lv='all'}}
+ if(!ids.includes(area))area=ids.includes(LST.area)?LST.area:ids[0];LST.area=area;lsave();
+ const AR=A.find(a=>a.id===area),all=Object.entries(LT.terms),inA=all.filter(([k,v])=>v.a===area);
+ const known=L=>L.filter(([k])=>LST.known[k]===1).length;
+ const lv=v=>LVN[v.lv]?`<span class="lv lv-${v.lv}">${LVN[v.lv]}</span>`:'';
+ const card=([k,v],qq)=>`<div class="lt" id="ivterm-${k}"><div class="lth"><dt>${E(v.t)}</dt>${lv(v)}${qq?`<a class="lta" href="#inv-learn-${v.a}">${E((A.find(a=>a.id===v.a)||{}).name||'')}</a>`:''}</div><dd>${E(v.d)}</dd>${v.ex?`<p class="ex"><b>Example</b> ${E(v.ex)}</p>`:''}</div>`;
+ const flip=([k,v])=>{const m=LST.known[k],f=FLIP.has(k);return`<div class="fcw${m===1?' got':m===2?' learning':''}"><button type="button" class="fc" data-fc="${k}" aria-pressed="${f}" aria-label="${E(v.t)}. ${f?'Showing the definition. Press to see the term.':'Press to see the definition.'}"><span class="fci"><span class="fcf" aria-hidden="${f}"><span class="fcg">${E(v.g||'')}</span><b>${E(v.t)}</b>${lv(v)}<span class="fch">${m===1?'✓ Got it':m===2?'↻ Still learning':'Tap to flip'}</span></span><span class="fcb" aria-hidden="${!f}"><span class="fcd">${E(v.d)}</span>${v.ex?`<span class="fce"><b>Example</b> ${E(v.ex)}</span>`:''}</span></span></button><div class="fcm"><button type="button" data-mk="1" data-k="${k}" aria-pressed="${m===1}">✓ Got it</button><button type="button" data-mk="2" data-k="${k}" aria-pressed="${m===2}">↻ Still learning</button></div></div>`};
+ const draw=()=>{const study=LST.mode==='study',qq=LQ.trim().toLowerCase();
+  let L=qq?all.filter(([k,v])=>(v.t+' '+v.d+' '+(v.ex||'')).toLowerCase().includes(qq)):inA;
+  if(LST.lv!=='all')L=L.filter(([k,v])=>v.lv===LST.lv);
+  if(study&&!qq){if(LST.show==='learning')L=L.filter(([k])=>LST.known[k]===2);else if(LST.show==='new')L=L.filter(([k])=>!LST.known[k]);
+   if(SHUF[area]){const o=SHUF[area];L=[...L].sort((x,y)=>o.indexOf(x[0])-o.indexOf(y[0]))}}
+  const kn=known(inA),pct=inA.length?Math.round(kn/inA.length*100):0;
+  let h=`<div class="ltareas nwchips" aria-label="Subjects">${A.map(a=>{const T=all.filter(([k,v])=>v.a===a.id),n=known(T);return`<a class="chip" href="#inv-learn-${a.id}" aria-current="${a.id===area&&!qq?'page':'false'}">${E(a.name)}${n?`<small>${n}/${T.length}</small>`:''}</a>`}).join('')}</div>
+  <div class="ltbar"><div class="seg" role="group" aria-label="Mode"><button type="button" data-lmode="learn" aria-pressed="${!study}">Learn</button><button type="button" data-lmode="study" aria-pressed="${study}">Study</button></div>
+   <div class="seg" role="group" aria-label="Level"><button type="button" data-llv="all" aria-pressed="${LST.lv==='all'}">All levels</button><button type="button" data-llv="b" aria-pressed="${LST.lv==='b'}">Beginner</button><button type="button" data-llv="n" aria-pressed="${LST.lv==='n'}">Next step</button></div>
+   <div class="sbox ltq"><label class="vh" for="ivlq">Search every term</label><input id="ivlq" type="search" placeholder="Search every term" autocomplete="off" value="${E(LQ)}"></div></div>`;
+  if(qq)h+=`<p class="note">${L.length} ${L.length===1?'term matches':'terms match'} "${E(LQ)}" across every subject.${L.length?'':' Try a shorter word.'}</p>`;
+  else h+=`<div class="ltintro"><div><h2>${E(AR.name)}</h2><p>${E(AR.blurb||'')}</p></div><div class="ltprog" title="Cards you marked Got it in Study mode"><span><b>${kn}</b> of ${inA.length} known</span><i><b style="width:${pct}%"></b></i></div></div>`;
+  if(study&&!qq)h+=`<div class="ltstudy"><span class="note">Tap a card to flip it, then mark it.</span><div class="seg" role="group" aria-label="Show cards"><button type="button" data-lshow="all" aria-pressed="${LST.show==='all'}">All</button><button type="button" data-lshow="learning" aria-pressed="${LST.show==='learning'}">Still learning</button><button type="button" data-lshow="new" aria-pressed="${LST.show==='new'}">Not marked</button></div><button type="button" class="btn" data-lshuf>Shuffle</button><button type="button" class="btn" data-lflip>Flip all back</button>${inA.some(([k])=>LST.known[k])?`<button type="button" class="btn lnk" data-lreset>Reset this subject</button>`:''}</div>`;
+  if(!L.length&&!qq)h+=`<div class="empty"><b>No cards here.</b> ${study&&LST.show==='learning'?'Nothing is marked Still learning.':study&&LST.show==='new'?'Every card in this subject is marked.':'No term at this level.'}</div>`;
+  else if(qq)h+=`<dl class="lts">${L.map(x=>card(x,1)).join('')}</dl>`;
+  else if(study)h+=`<div class="fcs">${L.map(flip).join('')}</div>`;
+  else{const gs=(AR.groups||[]).filter(g=>L.some(([k,v])=>v.g===g)),rest=L.filter(([k,v])=>!gs.includes(v.g));
+   h+=gs.map(g=>`<h3 class="ltg">${E(g)}</h3><dl class="lts">${L.filter(([k,v])=>v.g===g).map(x=>card(x)).join('')}</dl>`).join('')+(rest.length?`<dl class="lts">${rest.map(x=>card(x)).join('')}</dl>`:'')}
+  h+=`<p class="note" style="margin-top:18px">General explanations for learning, written with AI help and checked before publishing. Rules such as tax limits change, so check the official source before acting on one. Spot a mistake? <a href="${ISSUE}" target="_blank" rel="noopener">Report it</a>. Study marks are saved only in this browser.</p>`;
+  host.innerHTML=h;
+  {const ac=host.querySelector('.ltareas [aria-current=page]');if(ac)ac.parentNode.scrollLeft=ac.offsetLeft-ac.parentNode.offsetLeft-16}
+  const inp=q('#ivlq');inp.oninput=()=>{LQ=inp.value;const pos=inp.selectionStart;draw();const n=q('#ivlq');n.focus();try{n.setSelectionRange(pos,pos)}catch(e){}}};
+ host.onclick=e=>{const b=e.target.closest('button');if(!b||!host.contains(b))return;
+  if(b.dataset.lmode){LST.mode=b.dataset.lmode;FLIP.clear();lsave();draw()}
+  else if(b.dataset.llv){LST.lv=b.dataset.llv;lsave();draw()}
+  else if(b.dataset.lshow){LST.show=b.dataset.lshow;lsave();draw()}
+  else if(b.dataset.fc!=null){const k=b.dataset.fc,on=!FLIP.has(k);on?FLIP.add(k):FLIP.delete(k);const v=LT.terms[k];b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',`${v.t}. ${on?'Showing the definition. Press to see the term.':'Press to see the definition.'}`);b.querySelector('.fcf').setAttribute('aria-hidden',on);b.querySelector('.fcb').setAttribute('aria-hidden',!on)}
+  else if(b.dataset.mk){const k=b.dataset.k,m=+b.dataset.mk;if(LST.known[k]===m)delete LST.known[k];else LST.known[k]=m;lsave();FLIP.delete(k);draw();const n=q(`[data-fc="${k}"]`);if(n)n.focus({preventScroll:true})}
+  else if(b.hasAttribute('data-lshuf')){const o=inA.map(x=>x[0]);for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}SHUF[area]=o;FLIP.clear();draw()}
+  else if(b.hasAttribute('data-lflip')){FLIP.clear();draw()}
+  else if(b.hasAttribute('data-lreset')){if(confirm('Clear your Got it and Still learning marks for '+AR.name+'?')){inA.forEach(([k])=>delete LST.known[k]);lsave();draw()}}};
+ draw();
+ if(anchor){const el=document.getElementById(anchor);if(el){el.classList.add('on');el.setAttribute('tabindex','-1');el.scrollIntoView({block:'center'});el.focus({preventScroll:true})}}}
+const LSUB=[['Terms','inv-learn'],['How the grades are made','inv-learn-grades'],['Sources and updates','inv-learn-sources'],['About and disclosures','inv-learn-about']];
 const AREAN={growth:'Growth',profitability:'Profitability',health:'Financial health'};
 let LS=null;
-function learn(sub,anchor){const Bx=box('learn'),H1={glossary:'Plain-language glossary',grades:'How the grades are made',sources:'Sources and update times',about:'About and disclosures'};title(H1[sub]);
+function learn(sub,anchor,area){const Bx=box('learn'),H1={glossary:'Learn the words of investing',grades:'How the grades are made',sources:'Sources and update times',about:'About and disclosures'};title(H1[sub]);
  let h=`<div class="ivhead"><div class="eyebrow"><span>AllThingsInvesting · Learn</span></div><h1>${H1[sub]}</h1></div>
- <div class="tbsub" role="group" aria-label="Learn">${LSUB.map(([n,x])=>`<a href="#${x}" aria-current="${x==='inv-learn-'+sub}">${n}</a>`).join('')}</div>`;
+ <div class="tbsub" role="group" aria-label="Learn">${LSUB.map(([n,x])=>`<a href="#${x}" aria-current="${x==='inv-learn-'+sub||(x==='inv-learn'&&sub==='glossary')}">${n}</a>`).join('')}</div>`;
  const howc=([id,c])=>`<div class="howc" id="ivhow-${id}"><h4><code>${id}</code>${E(c.n)}<span class="tier">${TIER[c.tier]}</span></h4><dl><div><dt>The rule, in words</dt><dd>${E(c.rule)}</dd></div><div><dt>Why it is here</dt><dd>${E(c.why)}</dd></div></dl><dl><div><dt>What the evidence does and does not show</dt><dd>${E(c.ev)}</dd></div></dl></div>`;
- if(sub==='glossary'){h+=`<p class="note">Every term used on these pages, in a sentence or two. Dotted-underlined words anywhere on the site open the same definitions.</p>
-  <div class="sbox" style="max-width:420px;margin:12px 0"><label class="vh" for="ivgq">Filter the glossary</label><input id="ivgq" type="search" placeholder="Filter terms, for example cash" autocomplete="off"></div>
-  <dl class="gl" id="ivgl">${Object.entries(G).sort((a,b)=>a[1][0].localeCompare(b[1][0])).map(([k,[t,d]])=>`<div id="ivterm-${k}"><dt>${E(t)}</dt><dd>${E(d)}</dd></div>`).join('')}</dl><p class="note" id="ivgnone" hidden style="margin-top:10px">No term matches. Try a shorter word.</p>`}
+ if(sub==='glossary'){h+=`<div id="ivlt"></div>`}
  else if(sub==='grades'){h+=`<div class="prose"><p>Each company gets three letter grades: <b>Growth</b>, <b>Profitability</b> and <b>Financial health</b>. Each letter comes from a handful of pass-or-fail checks. Every check has a published rule, and the company page shows the result and the sentence behind it.</p>
   <ul><li><b>A grade describes what the company reported</b> to the SEC in its latest annual report. It is not a forecast.</li><li><b>No overall grade.</b> Three letters, side by side. Rolling them into one would hide more than it shows.</li><li><b>The same page for every visitor.</b> Nothing here answers whether a share suits any one person.</li><li><b>No share price is used.</b> Valuation, risk and momentum grades need prices and are held back.</li><li><b>None of this is proven.</b> This site tested the three grades on past data from 2014 to 2025 and found no reliable link to the next year's share returns (<a href="#inv-record">the test</a>). Where published research exists, each check says what it found and whether it held up.</li></ul></div>
   <h2 class="sec">From checks to a letter</h2>
@@ -3013,7 +3025,7 @@ function learn(sub,anchor){const Bx=box('learn'),H1={glossary:'Plain-language gl
   <div class="empty" style="margin-top:8px"><b>No corrections yet.</b></div>
   ${asof('<b>Pages built</b> '+dt(X.built))}`}
  Bx.innerHTML=h;if(LS!==sub&&!anchor)scrollTo(0,0);LS=sub;
- if(sub==='glossary'){q('#ivgq').oninput=e=>{const s=e.target.value.trim().toLowerCase();let n=0;qa('#ivgl>div').forEach(d=>{const on=!s||d.textContent.toLowerCase().includes(s);d.hidden=!on;n+=on});q('#ivgnone').hidden=n>0}}
+ if(sub==='glossary'){terms(area,anchor);return}
  if(anchor){const el=document.getElementById(anchor);if(el){el.classList.add('on');el.setAttribute('tabindex','-1');el.scrollIntoView({block:'start'});el.focus({preventScroll:true})}}}
 /* ---------- footer and credits (investing only; the sports footer is hidden while body.inv) ---------- */
 function foot(){const e=X.economy||{};q('#ivfoot').innerHTML=`<div class="ivfin">
@@ -3025,7 +3037,7 @@ function foot(){const e=X.economy||{};q('#ivfoot').innerHTML=`<div class="ivfin"
 document.addEventListener('click',e=>{const t=e.target;if(!t.closest)return;
  const hw=t.closest('.iv .howto');if(hw){e.preventDefault();howOpen(hw.dataset.how);return}
  const hd=q('#ivhow');if(hd&&hd.open&&(t.closest('#ivhowx')||t===hd)){if(hd.close)hd.close();else hd.removeAttribute('open');return}
- const b=t.closest('.iv .term');if(b){const g=G[b.dataset.term],d=q('#ivdlg');if(!g||!d)return;e.preventDefault();q('#ivdlgh').textContent=g[0];q('#ivdlgp').textContent=g[1];q('#ivdlgm').setAttribute('href','#inv-term-'+b.dataset.term);if(d.showModal)d.showModal();else d.setAttribute('open','');return}
+ const b=t.closest('.iv .term');if(b){const g=G[b.dataset.term],d=q('#ivdlg');if(!g||!d)return;e.preventDefault();q('#ivdlgh').textContent=g[0];q('#ivdlgp').textContent=g[1];{const x=q('#ivdlge');if(x){x.textContent=g[2]?'Example: '+g[2]:'';x.hidden=!g[2]}}q('#ivdlgm').setAttribute('href','#inv-term-'+b.dataset.term);if(d.showModal)d.showModal();else d.setAttribute('open','');return}
  const d=q('#ivdlg');if(d&&d.open&&(t.closest('#ivdlgx')||t.closest('#ivdlgm')||t===d)){if(d.close)d.close();else d.removeAttribute('open')}
  const s=t.closest('.iv [data-scroll]');if(s){const el=document.getElementById(s.dataset.scroll);if(el){if(el.tagName==='DETAILS')el.open=true;el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}}
  if(t.closest('.iv [data-ivretry]'))route(location.hash.slice(1))});
@@ -3044,6 +3056,7 @@ function route(h){let m;
  else if(h==='inv-portfolio')go('portfolio',()=>portfolio());
  else if(h==='inv-record')go('record',record);
  else if(m=h.match(/^inv-learn(?:-(glossary|grades|sources|about))?$/))go('learn',()=>learn(m[1]||'glossary'));
+ else if(m=h.match(/^inv-learn-(money|start|stocks|funds|bonds|economy|company|trading|site)$/))go('learn',()=>learn('glossary',null,m[1]));
  else if(m=h.match(/^inv-term-([a-z0-9-]+)$/))go('learn',()=>learn('glossary','ivterm-'+m[1]));
  else if(m=h.match(/^inv-how-([A-Z][0-9][a-z]?)$/))go('learn',()=>learn('grades','ivhow-'+m[1]));
  else go('markets',()=>{title('Page not found');box('markets').innerHTML='<div class="empty"><b>That page does not exist.</b> <a href="#inv-markets">Go to Markets</a></div>'})}

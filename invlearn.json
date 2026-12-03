@@ -1,0 +1,2507 @@
+{
+ "about": "AllThingsInvesting Learn: terms by subject. Source file program/investing/learn_terms.json; published as invlearn.json.",
+ "areas": [
+  {
+   "id": "money",
+   "name": "Money basics",
+   "blurb": "How to handle everyday money: budgeting, saving, interest, credit and debt, and keeping cash safe. Start here.",
+   "groups": [
+    "Budgeting & saving",
+    "Interest & growth",
+    "Credit & debt",
+    "Keeping money safe"
+   ]
+  },
+  {
+   "id": "start",
+   "name": "Getting started investing",
+   "blurb": "The big ideas behind investing, the main account types, and the costs and taxes that come with them.",
+   "groups": [
+    "Risk & return",
+    "Building a portfolio",
+    "Account types",
+    "Costs & taxes",
+    "Help & protection"
+   ]
+  },
+  {
+   "id": "stocks",
+   "name": "Stocks",
+   "blurb": "What owning a share means, how companies are sized and grouped, the main market indexes, and how stocks pay you back.",
+   "groups": [
+    "What a stock is",
+    "Company size & listing",
+    "Market indexes",
+    "How the market moves",
+    "Dividends & value"
+   ]
+  },
+  {
+   "id": "funds",
+   "name": "Funds & ETFs",
+   "blurb": "Baskets of investments in one purchase: index funds, ETFs, mutual funds, what they cost and how to read them.",
+   "groups": [
+    "Fund basics",
+    "Index and active funds",
+    "Kinds of funds",
+    "Costs and taxes",
+    "Prices and fine print"
+   ]
+  },
+  {
+   "id": "bonds",
+   "name": "Bonds & interest rates",
+   "blurb": "Lending money for interest: how bonds work, why their prices move with rates, and the main kinds.",
+   "groups": [
+    "Bond basics",
+    "Yields and the yield curve",
+    "Risk and credit quality",
+    "Kinds of bonds",
+    "Cash-like choices"
+   ]
+  },
+  {
+   "id": "economy",
+   "name": "The economy & the Fed",
+   "blurb": "The numbers behind the news: growth, inflation, jobs, and how the Federal Reserve sets interest rates.",
+   "groups": [
+    "Measuring the economy",
+    "Prices and inflation",
+    "Jobs",
+    "The Fed and interest rates",
+    "Government taxes and spending"
+   ]
+  },
+  {
+   "id": "company",
+   "name": "Reading a company",
+   "blurb": "The reports companies file and what the numbers in them mean. These are the words used on the Grader pages.",
+   "groups": [
+    "Filings & reports",
+    "Income statement",
+    "Cash flow",
+    "Balance sheet",
+    "Ratios & industry measures"
+   ]
+  },
+  {
+   "id": "trading",
+   "name": "Trading & orders",
+   "blurb": "How buying and selling actually happens: prices, order types, trading hours, and the riskier tools such as margin and options.",
+   "groups": [
+    "Prices & quotes",
+    "Order types",
+    "Trading hours & settlement",
+    "Margin & short selling",
+    "Options & safeguards"
+   ]
+  },
+  {
+   "id": "site",
+   "name": "On this site",
+   "blurb": "Words this site uses in its own way, for its grades, checks and value stories.",
+   "groups": [
+    "Company details",
+    "Grades and checks",
+    "Value stories",
+    "When a number is missing"
+   ]
+  }
+ ],
+ "terms": {
+  "take-home-pay": {
+   "t": "Take-home pay (net pay)",
+   "d": "The money that actually lands in your bank account from a paycheck, after taxes and other deductions such as health insurance or retirement savings are taken out.",
+   "ex": "Say your job pays $4,000 a month before anything is taken out. After $800 in taxes and $200 for insurance, your take-home pay is $3,000.",
+   "lv": "b",
+   "g": "Budgeting & saving",
+   "a": "money"
+  },
+  "budget": {
+   "t": "Budget",
+   "d": "A plan for how you will use the money coming in each month: what goes to bills, to everyday spending and to savings. It helps you see where money goes before it is gone.",
+   "ex": "Say you take home $3,000 a month. A budget might set $1,200 for rent, $400 for food, $300 for savings and spread the rest across other costs.",
+   "lv": "b",
+   "g": "Budgeting & saving",
+   "a": "money"
+  },
+  "fixed-and-variable-expenses": {
+   "t": "Fixed and variable expenses",
+   "d": "Fixed expenses cost about the same every month, like rent or a car payment. Variable expenses change from month to month, like groceries, gas or eating out.",
+   "ex": "Say rent is $1,200 every month, a fixed expense. Groceries might be $350 one month and $450 the next, a variable expense.",
+   "lv": "b",
+   "g": "Budgeting & saving",
+   "a": "money"
+  },
+  "50-30-20-rule": {
+   "t": "50/30/20 rule",
+   "d": "A simple budgeting rule of thumb: about half of take-home pay for needs, 30% for wants and 20% for savings or paying down debt. It is a starting guide, not a strict law.",
+   "ex": "Say you take home $3,000 a month. The rule would suggest about $1,500 for needs, $900 for wants and $600 for savings or extra debt payments.",
+   "lv": "b",
+   "g": "Budgeting & saving",
+   "a": "money"
+  },
+  "pay-yourself-first": {
+   "t": "Pay yourself first",
+   "d": "A saving habit where you move money into savings as soon as you are paid, before spending on anything else, often with an automatic transfer.",
+   "ex": "Say $200 moves from checking to savings automatically every payday. Over a year of monthly paydays, that is $2,400 saved without having to remember.",
+   "lv": "b",
+   "g": "Budgeting & saving",
+   "a": "money"
+  },
+  "emergency-fund": {
+   "t": "Emergency fund",
+   "d": "Money set aside only for surprise costs or a lost paycheck, such as a car repair or a medical bill. Many guides suggest enough to cover three to six months of basic costs, kept somewhere easy to reach.",
+   "ex": "Say your rent, food and bills come to $2,000 a month. Three to six months of cover would be an emergency fund of $6,000 to $12,000.",
+   "lv": "b",
+   "g": "Budgeting & saving",
+   "a": "money"
+  },
+  "savings-account": {
+   "t": "Savings account",
+   "d": "A bank or credit union account for money you are not spending right away. It pays interest, which is a small fee the bank pays you for keeping your money there.",
+   "ex": "Say you keep $1,000 in a savings account that pays 2% a year. After one year you would have about $1,020.",
+   "lv": "b",
+   "g": "Budgeting & saving",
+   "a": "money"
+  },
+  "high-yield-savings-account": {
+   "t": "High-yield savings account",
+   "d": "A savings account that pays a higher interest rate than a typical savings account. Many are offered by online banks. The rate can go up or down over time.",
+   "ex": "Say a regular savings account pays 0.5% a year and a high-yield one pays 4%. On $5,000, that is about $25 versus $200 in interest over a year.",
+   "lv": "n",
+   "g": "Budgeting & saving",
+   "a": "money"
+  },
+  "sinking-fund": {
+   "t": "Sinking fund",
+   "d": "Money you set aside a little at a time for a cost you know is coming, like holiday gifts, car insurance or a trip, so it does not catch you off guard.",
+   "ex": "Say car insurance costs $600 every six months. Saving $100 a month into a sinking fund means the bill is covered when it arrives.",
+   "lv": "n",
+   "g": "Budgeting & saving",
+   "a": "money"
+  },
+  "net-worth": {
+   "t": "Net worth",
+   "d": "Everything you own that has money value (cash, investments, a home, a car) minus everything you owe (loans, credit card balances). It can be negative when debts are bigger than what you own.",
+   "ex": "Say you have $5,000 in savings and a car worth $10,000, and you owe $8,000 on a student loan. Your net worth is $7,000.",
+   "lv": "n",
+   "g": "Budgeting & saving",
+   "a": "money"
+  },
+  "interest": {
+   "t": "Interest",
+   "d": "The price of using someone else's money. When you borrow, you pay interest to the lender. When you save in a bank, the bank pays interest to you.",
+   "ex": "Say you borrow $1,000 at 10% interest a year. After one year you owe the $1,000 back plus $100 in interest.",
+   "lv": "b",
+   "g": "Interest & growth",
+   "a": "money"
+  },
+  "simple-interest": {
+   "t": "Simple interest",
+   "d": "Interest figured only on the original amount you saved or borrowed. Interest earned in past years does not earn more interest.",
+   "ex": "Say you save $1,000 at 5% simple interest. You earn $50 every year, so after three years you have $1,150.",
+   "lv": "n",
+   "g": "Interest & growth",
+   "a": "money"
+  },
+  "compound-interest": {
+   "t": "Compound interest",
+   "d": "Interest earned on your original money plus on the interest it has already earned. Over many years this snowball effect can make savings grow much faster than simple interest.",
+   "ex": "Say you save $1,000 at 5% a year, compounded yearly. After year one you have $1,050; year two pays 5% on $1,050, giving $1,102.50. After 30 years it is about $4,300.",
+   "lv": "b",
+   "g": "Interest & growth",
+   "a": "money"
+  },
+  "compounding-frequency": {
+   "t": "Compounding frequency",
+   "d": "How often interest is added to your balance, such as daily, monthly or yearly. The more often it is added, the sooner that new interest starts earning interest of its own.",
+   "ex": "Say two accounts both pay 6% a year on $1,000. Compounded yearly, you get $60; compounded monthly, you get about $61.70.",
+   "lv": "n",
+   "g": "Interest & growth",
+   "a": "money"
+  },
+  "apr": {
+   "t": "APR (annual percentage rate)",
+   "d": "The yearly cost of borrowing money, shown as a percent. It includes the interest rate and, for many loans, certain fees. It is the number to compare when looking at loans and credit cards.",
+   "ex": "Say a credit card has a 24% APR and you carry a $1,000 balance for a whole year without paying it down. You would owe roughly $240 or more in interest.",
+   "lv": "b",
+   "g": "Interest & growth",
+   "a": "money"
+  },
+  "apy": {
+   "t": "APY (annual percentage yield)",
+   "d": "The yearly amount a savings account or CD really pays, shown as a percent, counting the effect of compounding. It is the number to compare when looking at savings accounts.",
+   "ex": "Say an account pays 5% interest compounded monthly. Its APY is about 5.12%, so $1,000 left for a year grows to about $1,051.",
+   "lv": "b",
+   "g": "Interest & growth",
+   "a": "money"
+  },
+  "rule-of-72": {
+   "t": "Rule of 72",
+   "d": "A quick way to estimate how long money takes to double: divide 72 by the yearly growth rate. It is a shortcut, not an exact answer.",
+   "ex": "Say savings grow at 6% a year. 72 divided by 6 is 12, so the money would double in about 12 years.",
+   "lv": "n",
+   "g": "Interest & growth",
+   "a": "money"
+  },
+  "purchasing-power": {
+   "t": "Purchasing power",
+   "d": "How much a dollar can actually buy. When prices rise over time, each dollar buys less, so cash that earns little or no interest slowly loses purchasing power.",
+   "ex": "Say a cart of groceries costs $100 today and prices rise 3% a year. In ten years the same cart costs about $134, but $100 under a mattress is still $100.",
+   "lv": "b",
+   "g": "Interest & growth",
+   "a": "money"
+  },
+  "real-return": {
+   "t": "Real return",
+   "d": "What your money earned after taking rising prices into account. It is roughly the interest rate or return you got minus the rate at which prices went up.",
+   "ex": "Say your savings earn 4% in a year while prices rise 3%. Your real return is about 1%, meaning you can buy only a little more than before.",
+   "lv": "n",
+   "g": "Interest & growth",
+   "a": "money"
+  },
+  "credit": {
+   "t": "Credit",
+   "d": "The ability to borrow money now and pay it back later, usually with interest. Credit cards, car loans, student loans and mortgages are all forms of credit.",
+   "ex": "Say a store lets you take home a $600 couch and pay $100 a month for six months. That is using credit.",
+   "lv": "b",
+   "g": "Credit & debt",
+   "a": "money"
+  },
+  "credit-report": {
+   "t": "Credit report",
+   "d": "A record of how you have handled borrowing: your loans and cards, balances, and whether you paid on time. Three national credit bureaus (Equifax, Experian and TransUnion) keep these reports.",
+   "ex": "Say you paid a phone bill 60 days late two years ago. That late payment can still show on your credit report today.",
+   "lv": "b",
+   "g": "Credit & debt",
+   "a": "money"
+  },
+  "credit-score": {
+   "t": "Credit score",
+   "d": "A three-digit number that sums up your credit report and tells lenders how likely you are to repay. The most common FICO scores run from 300 to 850, and higher is better. Paying on time matters most.",
+   "ex": "Say two people apply for the same car loan. The one with a 780 score may be offered a lower interest rate than the one with a 600 score.",
+   "lv": "b",
+   "g": "Credit & debt",
+   "a": "money"
+  },
+  "credit-utilization": {
+   "t": "Credit utilization",
+   "d": "The share of your available credit card limits that you are using right now. Using a smaller share usually helps your credit score.",
+   "ex": "Say your cards have a total limit of $5,000 and you owe $1,000 on them. Your credit utilization is 20%.",
+   "lv": "n",
+   "g": "Credit & debt",
+   "a": "money"
+  },
+  "credit-card": {
+   "t": "Credit card",
+   "d": "A card that lets you borrow up to a set limit to pay for things. If you pay the full statement balance by the due date, most cards charge no interest; any balance you carry over is charged interest at the card's APR.",
+   "ex": "Say you spend $500 on a card. Pay all $500 by the due date and you pay no interest; pay only $100 and interest is charged on the remaining $400.",
+   "lv": "b",
+   "g": "Credit & debt",
+   "a": "money"
+  },
+  "minimum-payment": {
+   "t": "Minimum payment",
+   "d": "The smallest amount a lender lets you pay each month on a credit card without a late fee. Paying only the minimum keeps the account in good standing but can leave you paying interest for years.",
+   "ex": "Say you owe $2,000 at 24% APR and pay only a small minimum each month. It could take many years to pay off and cost well over $1,000 in interest.",
+   "lv": "b",
+   "g": "Credit & debt",
+   "a": "money"
+  },
+  "principal": {
+   "t": "Principal",
+   "d": "The amount you originally borrowed, or the part of a loan balance that is still owed, not counting interest. Payments usually cover interest first and then reduce the principal.",
+   "ex": "Say you take a $10,000 car loan. The $10,000 is the principal. If a $300 payment includes $50 of interest, $250 goes to lowering the principal.",
+   "lv": "b",
+   "g": "Credit & debt",
+   "a": "money"
+  },
+  "secured-and-unsecured-debt": {
+   "t": "Secured and unsecured debt",
+   "d": "Secured debt is backed by something the lender can take if you stop paying, like a car or a house. Unsecured debt, like most credit cards, has nothing backing it, so it usually charges more interest.",
+   "ex": "Say you stop paying a car loan. The lender can take back the car. With a credit card, there is no item to take, but the debt still hurts your credit.",
+   "lv": "n",
+   "g": "Credit & debt",
+   "a": "money"
+  },
+  "debt-to-income-ratio": {
+   "t": "Debt-to-income ratio",
+   "d": "How much of your monthly income before taxes goes to debt payments, shown as a percent. Lenders use it to judge whether you can handle another loan.",
+   "ex": "Say you earn $5,000 a month before taxes and pay $1,500 a month on loans and cards. Your debt-to-income ratio is 30%.",
+   "lv": "n",
+   "g": "Credit & debt",
+   "a": "money"
+  },
+  "debt-avalanche": {
+   "t": "Debt avalanche",
+   "d": "A way to pay off several debts: pay the minimum on all of them and put any extra money toward the one with the highest interest rate first. It usually costs the least interest overall.",
+   "ex": "Say you have a card at 25% and a loan at 7%. With the avalanche, extra money goes to the 25% card until it is paid off.",
+   "lv": "n",
+   "g": "Credit & debt",
+   "a": "money"
+  },
+  "debt-snowball": {
+   "t": "Debt snowball",
+   "d": "A way to pay off several debts: pay the minimum on all of them and put any extra money toward the smallest balance first. Quick wins can help people stay motivated, though it may cost more interest.",
+   "ex": "Say you owe $500 on one card and $5,000 on another. With the snowball, extra money clears the $500 card first, then rolls to the bigger one.",
+   "lv": "n",
+   "g": "Credit & debt",
+   "a": "money"
+  },
+  "checking-account": {
+   "t": "Checking account",
+   "d": "A bank account for everyday money: getting paid, paying bills and using a debit card. It usually pays little or no interest because it is built for money moving in and out.",
+   "ex": "Say your $3,000 paycheck goes into checking. Rent, groceries and your phone bill come out of it during the month.",
+   "lv": "b",
+   "g": "Keeping money safe",
+   "a": "money"
+  },
+  "overdraft": {
+   "t": "Overdraft",
+   "d": "When you spend more than is in your checking account and the bank covers the difference. Banks may charge a fee each time, so a small purchase can end up costing a lot.",
+   "ex": "Say you have $20 in checking and buy a $25 meal. The bank covers the extra $5, but if it charges a $30 fee, that $5 cost you $35.",
+   "lv": "b",
+   "g": "Keeping money safe",
+   "a": "money"
+  },
+  "fdic-insurance": {
+   "t": "FDIC insurance",
+   "d": "Protection from a US government agency for money in deposit accounts at member banks, such as checking, savings and CDs, if the bank fails. It covers up to $250,000 per depositor, per bank, per ownership category. Stocks and funds are not covered.",
+   "ex": "Say your bank fails while you have $10,000 in savings there. FDIC insurance covers the full $10,000 because it is under the $250,000 limit.",
+   "lv": "b",
+   "g": "Keeping money safe",
+   "a": "money"
+  },
+  "ncua-insurance": {
+   "t": "NCUA insurance (credit unions)",
+   "d": "The credit union version of FDIC insurance. A US government agency protects deposits at federally insured credit unions, with the same $250,000 coverage per member, per credit union, per ownership category.",
+   "ex": "Say you keep $8,000 in a federally insured credit union savings account. If the credit union fails, NCUA insurance covers the full $8,000.",
+   "lv": "n",
+   "g": "Keeping money safe",
+   "a": "money"
+  },
+  "credit-freeze": {
+   "t": "Credit freeze",
+   "d": "A lock you place on your credit report at each of the three credit bureaus so new lenders cannot check it. That makes it hard for a thief to open accounts in your name. It is free and you can lift it when needed.",
+   "ex": "Say a scammer steals your personal details and applies for a credit card as you. With a freeze on, the lender cannot see your report, so the application usually fails.",
+   "lv": "n",
+   "g": "Keeping money safe",
+   "a": "money"
+  },
+  "saving-vs-investing": {
+   "t": "Saving vs investing",
+   "d": "Saving keeps money safe and easy to reach, usually in a bank, earning a small amount of interest. Investing buys things like stocks or funds that can grow more over time but can also lose value.",
+   "ex": "Say you put $1,000 in savings and $1,000 in a stock fund. A year later savings might hold $1,030, while the fund could be worth $1,150 or $850.",
+   "lv": "b",
+   "g": "Risk & return",
+   "a": "start"
+  },
+  "return": {
+   "t": "Return",
+   "d": "How much an investment gained or lost over a period, usually shown as a percent of what you put in. It counts both price changes and any payments such as dividends or interest.",
+   "ex": "Say you invest $1,000 and a year later it is worth $1,080. Your return is $80, or 8%.",
+   "lv": "b",
+   "g": "Risk & return",
+   "a": "start"
+  },
+  "risk-and-return": {
+   "t": "Risk and return",
+   "d": "The basic tradeoff in investing: investments that can earn more over time also tend to swing more and can lose more. Lower-risk choices usually earn less. Higher risk never ensures higher returns.",
+   "ex": "Say one investment rarely moves and earns about 3% a year, while another averages more but has dropped 30% in a bad year. The second carries more risk.",
+   "lv": "b",
+   "g": "Risk & return",
+   "a": "start"
+  },
+  "risk-tolerance": {
+   "t": "Risk tolerance",
+   "d": "How much ups and downs in value you can handle, both in money terms and emotionally, without needing to sell at a bad time.",
+   "ex": "Say your $10,000 account drops to $7,000 in a rough market. Someone with high risk tolerance can wait it out; someone with low tolerance might lose sleep or sell.",
+   "lv": "b",
+   "g": "Risk & return",
+   "a": "start"
+  },
+  "time-horizon": {
+   "t": "Time horizon",
+   "d": "How long until you expect to need the money you are investing. A longer time horizon gives investments more time to recover from drops; money needed soon is usually kept in safer places.",
+   "ex": "Say you are saving for a house in two years and for retirement in 40 years. The house money has a short time horizon; retirement money has a long one.",
+   "lv": "b",
+   "g": "Risk & return",
+   "a": "start"
+  },
+  "diversification": {
+   "t": "Diversification",
+   "d": "Spreading money across many different investments so one bad result does less damage. It lowers risk but cannot remove it, and it does not stop losses in a market-wide drop.",
+   "ex": "Say you put $1,000 into one company and it fails: you lose it all. Spread across 100 companies, one failure costs you about $10.",
+   "lv": "b",
+   "g": "Risk & return",
+   "a": "start"
+  },
+  "asset-class": {
+   "t": "Asset class",
+   "d": "A broad type of investment whose members tend to behave alike. The main ones are stocks, bonds and cash; real estate and commodities (raw materials like gold or oil) are others.",
+   "ex": "Say you own shares of three companies, a government bond and a savings account. That is three asset classes: stocks, bonds and cash.",
+   "lv": "b",
+   "g": "Building a portfolio",
+   "a": "start"
+  },
+  "asset-allocation": {
+   "t": "Asset allocation",
+   "d": "How you split your money among asset classes such as stocks, bonds and cash. It depends on your goals, time horizon and risk tolerance, and it drives much of how a portfolio behaves.",
+   "ex": "Say you invest $10,000 with $7,000 in stock funds, $2,000 in bond funds and $1,000 in cash. Your asset allocation is 70/20/10.",
+   "lv": "b",
+   "g": "Building a portfolio",
+   "a": "start"
+  },
+  "portfolio": {
+   "t": "Portfolio",
+   "d": "All of your investments taken together, across every account you have.",
+   "ex": "Say you have $3,000 in a workplace retirement plan, $2,000 in an IRA and $1,000 in a brokerage account. Your portfolio is worth $6,000.",
+   "lv": "b",
+   "g": "Building a portfolio",
+   "a": "start"
+  },
+  "rebalancing": {
+   "t": "Rebalancing",
+   "d": "Buying and selling to bring your mix of investments back to the split you planned, after market moves have pushed it off. It can be done on a schedule or when the mix drifts too far.",
+   "ex": "Say you planned 60% stocks and 40% bonds on $10,000. Stocks rise and the mix becomes 70/30. Rebalancing sells some stock and buys bonds to get back to 60/40.",
+   "lv": "n",
+   "g": "Building a portfolio",
+   "a": "start"
+  },
+  "dollar-cost-averaging": {
+   "t": "Dollar-cost averaging",
+   "d": "Investing the same dollar amount on a regular schedule no matter what prices are doing. You buy more shares when prices are low and fewer when they are high. It does not prevent losses.",
+   "ex": "Say you invest $100 a month. At $10 a share you get 10 shares; next month at $20 you get 5. You own 15 shares for $200.",
+   "lv": "b",
+   "g": "Building a portfolio",
+   "a": "start"
+  },
+  "lump-sum-investing": {
+   "t": "Lump-sum investing",
+   "d": "Putting a large amount of money into the market all at once instead of spreading it out over time. Money goes to work sooner, but you take the full hit if prices drop right after.",
+   "ex": "Say you receive $12,000. Lump-sum investing puts all $12,000 in today; dollar-cost averaging might put in $1,000 a month for a year.",
+   "lv": "n",
+   "g": "Building a portfolio",
+   "a": "start"
+  },
+  "buy-and-hold": {
+   "t": "Buy and hold",
+   "d": "An approach where you buy investments and keep them for many years, riding through ups and downs, instead of trading often to try to time the market.",
+   "ex": "Say you buy a broad stock fund for $5,000 and keep it for 20 years, through good and bad years, without selling.",
+   "lv": "n",
+   "g": "Building a portfolio",
+   "a": "start"
+  },
+  "brokerage-account": {
+   "t": "Brokerage account",
+   "d": "An account at an investment firm (a broker) used to buy and sell stocks, funds and bonds. A regular brokerage account has no special tax breaks, and you can take money out at any time.",
+   "ex": "Say you open a brokerage account, deposit $500 and buy shares of a fund. Selling at a gain later means paying tax on that gain.",
+   "lv": "b",
+   "g": "Account types",
+   "a": "start"
+  },
+  "tax-advantaged-account": {
+   "t": "Tax-advantaged account",
+   "d": "An account where the government gives a tax break to encourage saving for retirement, health costs or education. In return there are rules on how much goes in and when money can come out.",
+   "ex": "Say you invest $1,000 a year in a tax-advantaged retirement account. Your growth is not taxed each year the way it would be in a regular brokerage account.",
+   "lv": "b",
+   "g": "Account types",
+   "a": "start"
+  },
+  "401k": {
+   "t": "401(k)",
+   "d": "A retirement savings plan offered by many employers. Money comes straight out of your paycheck, often before income tax, and is invested. There is a yearly limit set by the IRS.",
+   "ex": "Say you earn $50,000 and put 5% into your 401(k). That is $2,500 a year going into investments, usually before income tax is taken out.",
+   "lv": "b",
+   "g": "Account types",
+   "a": "start"
+  },
+  "employer-match": {
+   "t": "Employer match",
+   "d": "Extra money an employer adds to your workplace retirement plan when you put money in yourself, up to a set limit. It is part of your pay that you get only if you contribute.",
+   "ex": "Say your employer matches 100% of what you put in, up to 4% of a $50,000 salary. If you put in $2,000, they add another $2,000.",
+   "lv": "b",
+   "g": "Account types",
+   "a": "start"
+  },
+  "vesting": {
+   "t": "Vesting",
+   "d": "The schedule that decides when money your employer put into your retirement plan becomes fully yours. Money you put in yourself is always yours; employer money may require staying for a few years.",
+   "ex": "Say your plan vests 25% a year over four years. If you leave after two years with $4,000 of employer money, you keep $2,000.",
+   "lv": "n",
+   "g": "Account types",
+   "a": "start"
+  },
+  "traditional-ira": {
+   "t": "Traditional IRA",
+   "d": "An individual retirement account you open yourself. Contributions may lower your income tax now, depending on your income and workplace plan, and withdrawals in retirement are taxed as income.",
+   "ex": "Say you put $3,000 into a traditional IRA and can deduct it. Your taxable income drops by $3,000 this year, and you pay tax when you take money out later.",
+   "lv": "b",
+   "g": "Account types",
+   "a": "start"
+  },
+  "roth-ira": {
+   "t": "Roth IRA",
+   "d": "A retirement account funded with money you already paid tax on. Growth and withdrawals in retirement are tax-free if IRS rules are met (generally age 59 and a half and five years since your first Roth contribution). Income limits apply to contributing.",
+   "ex": "Say you put $3,000 into a Roth IRA and it grows to $20,000 by retirement. If you follow the rules, the whole $20,000 can come out tax-free.",
+   "lv": "b",
+   "g": "Account types",
+   "a": "start"
+  },
+  "roth-401k": {
+   "t": "Roth 401(k)",
+   "d": "A version of the 401(k) offered by some employers where your contributions go in after income tax instead of before. Qualified withdrawals in retirement, including the growth, are tax-free.",
+   "ex": "Say you put $2,000 into a Roth 401(k). You pay income tax on that $2,000 this year, but qualified withdrawals years later, gains included, are not taxed.",
+   "lv": "n",
+   "g": "Account types",
+   "a": "start"
+  },
+  "early-withdrawal-penalty": {
+   "t": "Early withdrawal penalty",
+   "d": "An extra tax for taking money out of a retirement account before the age the rules allow, usually age 59 and a half. It is generally 10% of the amount, on top of regular income tax, with some exceptions.",
+   "ex": "Say you take $10,000 out of a traditional IRA at age 35. On top of income tax, you would generally owe a $1,000 penalty.",
+   "lv": "n",
+   "g": "Account types",
+   "a": "start"
+  },
+  "hsa": {
+   "t": "HSA (health savings account)",
+   "d": "An account for medical costs. You can add money only while covered by an HSA-eligible health plan, usually one with a high deductible. Money goes in before federal tax, can be invested, and comes out tax-free for qualified medical costs. Unused money stays.",
+   "ex": "Say you put $1,000 into an HSA and later pay a $300 doctor bill from it. You paid no tax on the money going in or coming out.",
+   "lv": "n",
+   "g": "Account types",
+   "a": "start"
+  },
+  "529-plan": {
+   "t": "529 plan",
+   "d": "A savings plan for education costs, usually run by a state. Investment growth is tax-free when the money is used for qualified education costs such as college tuition. Other withdrawals face tax and usually a penalty on the growth.",
+   "ex": "Say parents put $10,000 into a 529 plan when a child is born, and it grows to $25,000. Used for college tuition, the $15,000 of growth is not taxed.",
+   "lv": "n",
+   "g": "Account types",
+   "a": "start"
+  },
+  "rollover": {
+   "t": "Rollover",
+   "d": "Moving retirement money to a similar account, such as an old 401(k) to a traditional IRA, without paying tax. A direct transfer is simplest; if the money is paid to you, tax may be withheld and you generally have 60 days to put it back.",
+   "ex": "Say you leave a job with $20,000 in its 401(k). A rollover moves the $20,000 into an IRA, and it keeps its tax break.",
+   "lv": "n",
+   "g": "Account types",
+   "a": "start"
+  },
+  "commission": {
+   "t": "Commission",
+   "d": "A fee a broker charges for carrying out a trade. Many online brokers now charge no commission on regular stock and fund trades, but other costs can still apply.",
+   "ex": "Say a broker charges a $5 commission per trade. Buying a stock and later selling it would cost $10 in commissions.",
+   "lv": "b",
+   "g": "Costs & taxes",
+   "a": "start"
+  },
+  "capital-gain": {
+   "t": "Capital gain (and loss)",
+   "d": "The profit when you sell an investment for more than you paid. Selling for less than you paid is a capital loss. Gains in a regular brokerage account are taxed when you sell, not while you hold.",
+   "ex": "Say you buy shares for $1,000 and sell them for $1,400. You have a $400 capital gain. Selling for $800 would be a $200 capital loss.",
+   "lv": "b",
+   "g": "Costs & taxes",
+   "a": "start"
+  },
+  "short-term-capital-gain": {
+   "t": "Short-term capital gain",
+   "d": "A gain on an investment you held for one year or less before selling. It is taxed at the same rates as your regular income, such as your paycheck.",
+   "ex": "Say you buy a stock in March and sell it in October of the same year for a $500 profit. That $500 is a short-term gain, taxed like wages.",
+   "lv": "n",
+   "g": "Costs & taxes",
+   "a": "start"
+  },
+  "long-term-capital-gain": {
+   "t": "Long-term capital gain",
+   "d": "A gain on an investment you held for more than one year before selling. It is taxed at lower rates than regular income for most people.",
+   "ex": "Say you buy a fund in January 2025 and sell it in March 2026 for a $500 profit. Because you held it more than a year, it is a long-term gain.",
+   "lv": "n",
+   "g": "Costs & taxes",
+   "a": "start"
+  },
+  "cost-basis": {
+   "t": "Cost basis",
+   "d": "What you paid for an investment, including certain fees. It is used to work out your gain or loss when you sell.",
+   "ex": "Say you buy 10 shares at $50 each plus a $5 fee. Your cost basis is $505. Selling for $700 gives a gain of $195.",
+   "lv": "n",
+   "g": "Costs & taxes",
+   "a": "start"
+  },
+  "wash-sale": {
+   "t": "Wash sale",
+   "d": "An IRS rule: if you sell an investment at a loss and buy the same or a substantially identical one within 30 days before or after the sale, you cannot claim that loss yet. It is usually added to the new shares' cost basis instead.",
+   "ex": "Say you sell a stock at a $300 loss on June 1 and buy it back on June 15. The $300 loss is not deductible now; it is added to the new shares' cost.",
+   "lv": "n",
+   "g": "Costs & taxes",
+   "a": "start"
+  },
+  "tax-loss-harvesting": {
+   "t": "Tax-loss harvesting",
+   "d": "Selling investments that are down in value to record a loss that can offset taxable gains, and possibly some regular income, on your tax return. It applies to regular brokerage accounts and must follow the wash sale rule.",
+   "ex": "Say you have a $1,000 gain on one fund and a $600 loss on another. Selling the losing fund can cut your taxable gain to $400.",
+   "lv": "n",
+   "g": "Costs & taxes",
+   "a": "start"
+  },
+  "robo-advisor": {
+   "t": "Robo-advisor",
+   "d": "An online service that builds and manages a portfolio for you using a computer program, based on answers you give about your goals and risk tolerance. It usually rebalances automatically and charges a yearly fee.",
+   "ex": "Say you answer a short quiz, deposit $5,000 and the service puts it into a mix of funds. At a 0.25% yearly fee, that costs about $12.50 a year.",
+   "lv": "b",
+   "g": "Help & protection",
+   "a": "start"
+  },
+  "fiduciary": {
+   "t": "Fiduciary",
+   "d": "A person or firm legally required to act in your best interest, putting your needs ahead of their own pay. Registered investment advisers are fiduciaries; brokers follow a similar but narrower best-interest rule, and other salespeople may follow looser rules, so asking is reasonable.",
+   "ex": "Say an adviser manages your account for a yearly fee and must keep putting your interests first. A salesperson paid per product sold may face looser rules, so ask how each is paid.",
+   "lv": "n",
+   "g": "Help & protection",
+   "a": "start"
+  },
+  "sipc": {
+   "t": "SIPC protection",
+   "d": "Protection for customers of a member brokerage firm that fails with customer cash or investments missing. It covers up to $500,000 per customer, including up to $250,000 in cash. It does not cover losses from investments falling in value.",
+   "ex": "Say your broker goes out of business and $20,000 of your shares are missing. SIPC protection can restore them. If your shares simply drop by $5,000, that loss is not covered.",
+   "lv": "b",
+   "g": "Help & protection",
+   "a": "start"
+  },
+  "stock": {
+   "t": "Stock",
+   "d": "A small piece of ownership in a company. Owners can gain if the company grows and its stock price rises, and can lose money if the price falls.",
+   "ex": "Say a bakery company is split into 1,000 equal pieces. Owning 10 of them means you own 1% of the company.",
+   "lv": "b",
+   "g": "What a stock is",
+   "a": "stocks"
+  },
+  "share": {
+   "t": "Share",
+   "d": "One single unit of a company's stock. The price you see quoted is the price of one share.",
+   "ex": "Say a stock trades at $50 a share. Buying 4 shares costs $200, before any fees.",
+   "lv": "b",
+   "g": "What a stock is",
+   "a": "stocks"
+  },
+  "ticker": {
+   "t": "Ticker symbol",
+   "d": "A short code of letters that stands for a company's stock on an exchange, used to look it up or place a trade.",
+   "ex": "Say a company called Example Foods trades under the ticker EXF. Typing EXF into a brokerage app brings up its price.",
+   "lv": "b",
+   "g": "What a stock is",
+   "a": "stocks"
+  },
+  "exchange": {
+   "t": "Stock exchange",
+   "d": "A regulated marketplace where buyers and sellers trade shares. The New York Stock Exchange and the Nasdaq are the two largest in the US.",
+   "ex": "Say you place an order to buy 5 shares. Your broker sends it to an exchange, where it is matched with someone selling 5 shares.",
+   "lv": "b",
+   "g": "What a stock is",
+   "a": "stocks"
+  },
+  "public-company": {
+   "t": "Public company",
+   "d": "A company whose shares anyone can buy on a stock exchange. It must file regular financial reports with the SEC, the US agency that oversees the stock market.",
+   "ex": "Say a public company earns $10 million this quarter. It must report that publicly, and anyone can buy its shares the same day.",
+   "lv": "b",
+   "g": "What a stock is",
+   "a": "stocks"
+  },
+  "private-company": {
+   "t": "Private company",
+   "d": "A company whose shares are not traded on an exchange. It is owned by founders, workers or private investors, and does not have to publish its finances for the public.",
+   "ex": "Say a family owns a restaurant chain worth $50 million. You cannot buy a piece of it through a regular brokerage account.",
+   "lv": "b",
+   "g": "What a stock is",
+   "a": "stocks"
+  },
+  "ipo": {
+   "t": "Initial public offering (IPO)",
+   "d": "The first time a private company sells shares to the public and lists them on an exchange. It raises money for the company and lets early owners sell later.",
+   "ex": "Say a company sells 10 million new shares at $20 each in its IPO. It raises $200 million, and the shares start trading the next day.",
+   "lv": "b",
+   "g": "What a stock is",
+   "a": "stocks"
+  },
+  "stock-split": {
+   "t": "Stock split",
+   "d": "When a company divides each share into several. Nothing about the business changes, and past per-share figures are adjusted so years stay comparable.",
+   "ex": "Say you own 10 shares at $300. After a 3-for-1 split you own 30 shares at $100. Still $3,000 in total.",
+   "lv": "n",
+   "g": "What a stock is",
+   "a": "stocks"
+  },
+  "buybacks": {
+   "t": "Share buybacks",
+   "d": "Cash a company spends buying back its own shares, which lowers the number of shares left. Each remaining share then stands for a slightly bigger piece of the company.",
+   "ex": "Say a company has 100 million shares and buys back 5 million. Each of the 95 million left now owns a slightly larger slice of profits.",
+   "lv": "n",
+   "g": "What a stock is",
+   "a": "stocks"
+  },
+  "market-cap": {
+   "t": "Market value (market cap)",
+   "d": "What the stock market says a whole company is worth: the share price times the number of shares. It changes every time the price moves.",
+   "ex": "Say a company has 50 million shares at $40 each. Its market value is $2 billion.",
+   "lv": "b",
+   "g": "Company size & listing",
+   "a": "stocks"
+  },
+  "large-cap": {
+   "t": "Large-cap stock",
+   "d": "A stock of a company with a very large market value, usually a well-known, established business. There is no official cutoff; the line differs between index makers and changes over time.",
+   "ex": "Say a company is worth $300 billion. Almost every index maker would call it large cap.",
+   "lv": "b",
+   "g": "Company size & listing",
+   "a": "stocks"
+  },
+  "mid-cap": {
+   "t": "Mid-cap stock",
+   "d": "A stock of a company in the middle size range by market value, bigger than small companies but smaller than the giants. The exact range depends on who is drawing the lines.",
+   "ex": "Say one company is worth $5 billion and another $500 billion. The first is far more likely to be called mid cap.",
+   "lv": "n",
+   "g": "Company size & listing",
+   "a": "stocks"
+  },
+  "small-cap": {
+   "t": "Small-cap stock",
+   "d": "A stock of a company with a fairly small market value. These often have more room to grow but tend to swing in price more than large companies.",
+   "ex": "Say a company is worth $800 million. Many index makers would call it small cap, and its price might move 5% on an ordinary day.",
+   "lv": "n",
+   "g": "Company size & listing",
+   "a": "stocks"
+  },
+  "public-float": {
+   "t": "Public float",
+   "d": "The market value of shares held by outside investors (not insiders), as stated on the cover of the company's annual report. It is measured on one day, the last business day of its second fiscal quarter, so it is not today's value.",
+   "ex": "Say an annual report says outside holders owned $4 billion of shares last June. Today the company might be worth $3 billion or $6 billion.",
+   "lv": "n",
+   "g": "Company size & listing",
+   "a": "stocks"
+  },
+  "sector": {
+   "t": "Sector",
+   "d": "A broad group of companies in the same line of business, such as technology, health care, energy or banks. Stocks in a sector often rise and fall together.",
+   "ex": "Say oil prices jump 20%. Many energy-sector stocks may rise together, while airlines, which buy fuel, may fall.",
+   "lv": "b",
+   "g": "Company size & listing",
+   "a": "stocks"
+  },
+  "index": {
+   "t": "Market index",
+   "d": "A list of stocks chosen by set rules, with one number that tracks how their prices move together. It gives a quick picture of how a part of the market is doing.",
+   "ex": "Say an index of 100 stocks moves from 1,000 to 1,050. That 5% rise means its stocks, taken together, went up about 5%.",
+   "lv": "b",
+   "g": "Market indexes",
+   "a": "stocks"
+  },
+  "cap-weighted": {
+   "t": "Market-value weighting (cap-weighted)",
+   "d": "A way to build an index where bigger companies count for more. A company's share of the index follows its market value, often counting only the shares available to trade.",
+   "ex": "Say an index holds a $900 billion company and a $100 billion one. The bigger one makes up 90% of the index, so its moves matter most.",
+   "lv": "n",
+   "g": "Market indexes",
+   "a": "stocks"
+  },
+  "sp-500": {
+   "t": "S&P 500",
+   "d": "An index of about 500 large US companies, weighted by market value. It is the most common measure of how the US stock market is doing.",
+   "ex": "Say the news reports the S&P 500 fell 1% today. That means the large US companies in it lost about 1% of their value, taken together.",
+   "lv": "b",
+   "g": "Market indexes",
+   "a": "stocks"
+  },
+  "nasdaq-composite": {
+   "t": "Nasdaq Composite",
+   "d": "An index of nearly all the stocks listed on the Nasdaq exchange, several thousand in all, weighted by market value. Technology companies make up a big part of it.",
+   "ex": "Say tech stocks have a strong day. The Nasdaq Composite might rise 2% while an index with fewer tech names rises 1%.",
+   "lv": "n",
+   "g": "Market indexes",
+   "a": "stocks"
+  },
+  "nasdaq-100": {
+   "t": "Nasdaq-100",
+   "d": "An index of about 100 of the largest companies listed on the Nasdaq exchange, leaving out banks and other financial companies. It leans heavily toward technology.",
+   "ex": "Say a bank and a software company each list on the Nasdaq. Only the software company could be in the Nasdaq-100.",
+   "lv": "n",
+   "g": "Market indexes",
+   "a": "stocks"
+  },
+  "dow": {
+   "t": "Dow Jones Industrial Average (the Dow)",
+   "d": "An index of 30 large, well-known US companies. Unlike most indexes, it is weighted by share price, so a stock with a higher price counts for more.",
+   "ex": "Say one Dow stock costs $400 and another $40. A 1% move in the $400 stock moves the Dow ten times as much.",
+   "lv": "b",
+   "g": "Market indexes",
+   "a": "stocks"
+  },
+  "bull-market": {
+   "t": "Bull market",
+   "d": "A long stretch when stock prices rise broadly. A common rule of thumb dates one from a low point after prices have climbed 20% or more.",
+   "ex": "Say an index falls to 1,000, then climbs to 1,200 over a year. That 20% rise fits the usual definition of a bull market.",
+   "lv": "b",
+   "g": "How the market moves",
+   "a": "stocks"
+  },
+  "bear-market": {
+   "t": "Bear market",
+   "d": "A long stretch of falling stock prices, commonly defined as a drop of 20% or more from a recent high. Bear markets have often come with or before recessions, though not always.",
+   "ex": "Say an index peaks at 5,000 and slides to 3,900. That 22% drop counts as a bear market.",
+   "lv": "b",
+   "g": "How the market moves",
+   "a": "stocks"
+  },
+  "correction": {
+   "t": "Correction",
+   "d": "A drop of 10% or more from a recent high, but less than 20%. Corrections happen fairly often and can be short.",
+   "ex": "Say a stock index falls from 2,000 to 1,780. That 11% fall is called a correction.",
+   "lv": "b",
+   "g": "How the market moves",
+   "a": "stocks"
+  },
+  "volatility": {
+   "t": "Volatility",
+   "d": "How much and how fast a price swings up and down. A more volatile stock has bigger moves both ways, so its value is harder to predict over short stretches.",
+   "ex": "Say stock A moves about 0.5% on a typical day and stock B about 3%. Stock B is the more volatile one.",
+   "lv": "b",
+   "g": "How the market moves",
+   "a": "stocks"
+  },
+  "growth-stock": {
+   "t": "Growth stock",
+   "d": "A stock of a company expected to grow sales or profits faster than most. Buyers often pay a high price for each dollar of today's profit, betting on future growth.",
+   "ex": "Say a company's sales grew 30% last year and its stock costs 50 times its yearly profit per share. Many would call it a growth stock.",
+   "lv": "b",
+   "g": "How the market moves",
+   "a": "stocks"
+  },
+  "value-stock": {
+   "t": "Value stock",
+   "d": "A stock that looks cheap compared with the company's profits, assets or dividends, often a slower-growing or out-of-favor business. Cheap prices can also reflect real problems.",
+   "ex": "Say a steady company's stock costs 9 times its yearly profit per share while similar companies cost 20 times. Many would call it a value stock.",
+   "lv": "b",
+   "g": "How the market moves",
+   "a": "stocks"
+  },
+  "dividends": {
+   "t": "Dividends",
+   "d": "Cash a company pays out to its shareholders from its profits, usually every quarter. Companies can raise, cut or stop dividends at any time.",
+   "ex": "Say a company pays $0.50 a share each quarter and you own 100 shares. You get $50 every three months, or $200 a year.",
+   "lv": "b",
+   "g": "Dividends & value",
+   "a": "stocks"
+  },
+  "ex-dividend-date": {
+   "t": "Ex-dividend date",
+   "d": "The cutoff day for a dividend: you must already own the shares before this date to receive the next payment. Buy on the date or later and the seller gets it.",
+   "ex": "Say the ex-dividend date is Thursday. Shares bought Wednesday get the dividend; shares bought Thursday do not.",
+   "lv": "n",
+   "g": "Dividends & value",
+   "a": "stocks"
+  },
+  "dividend-yield": {
+   "t": "Dividend yield",
+   "d": "A year of dividends divided by the share price, shown as a percent. It tells you how much cash a stock pays each year for its price.",
+   "ex": "Say a stock costs $100 and pays $3 a year in dividends. Its dividend yield is 3%.",
+   "lv": "b",
+   "g": "Dividends & value",
+   "a": "stocks"
+  },
+  "payout-ratio": {
+   "t": "Payout ratio",
+   "d": "The share of a company's profit it pays out as dividends. A ratio near or above 100% means it pays out about all it earns, or more, which can be hard to keep up.",
+   "ex": "Say a company earns $4 a share and pays $2 in dividends. Its payout ratio is 50%.",
+   "lv": "n",
+   "g": "Dividends & value",
+   "a": "stocks"
+  },
+  "price-to-earnings": {
+   "t": "Price-to-earnings ratio (P/E)",
+   "d": "The share price divided by the company's profit per share over a year. It shows how many dollars buyers pay for each dollar of yearly profit.",
+   "ex": "Say a stock costs $60 and the company earned $3 a share last year. Its P/E is 20.",
+   "lv": "b",
+   "g": "Dividends & value",
+   "a": "stocks"
+  },
+  "dcf": {
+   "t": "Discounted cash flow",
+   "d": "A way to estimate what a business is worth: add up the spare cash it may bring in over coming years, counting each future dollar as worth less than one today. The guesses drive the answer, so this site shows low, middle and high versions.",
+   "ex": "Say a business may bring in $10 million a year for 10 years. Counting later dollars as worth less, those years might add up to about $65 million today.",
+   "lv": "n",
+   "g": "Dividends & value",
+   "a": "stocks"
+  },
+  "discount-rate": {
+   "t": "Discount rate",
+   "d": "How much less a dollar a year from now is counted than a dollar today. Here: the 10-year Treasury yield plus 4.5 points for the extra risk of owning a share instead of a government bond. A higher rate gives a lower value.",
+   "ex": "Say the 10-year Treasury yield is 4%. This site's discount rate is then 8.5%, so $100 due in a year counts as about $92 today.",
+   "lv": "n",
+   "g": "Dividends & value",
+   "a": "stocks"
+  },
+  "beyond-forecast": {
+   "t": "Value after the forecast years",
+   "d": "A cash-flow estimate forecasts year by year only so far, then adds one figure for every year after that, assuming steady slow growth forever. When most of the value sits there, small changes in the guesses move it a lot.",
+   "ex": "Say an estimate gives $40 million for the first 10 years and $60 million for all later years. Most of the value rests on the long-run guess.",
+   "lv": "n",
+   "g": "Dividends & value",
+   "a": "stocks"
+  },
+  "fund": {
+   "t": "Fund (pooled investment)",
+   "d": "A pot of money from many investors that a professional firm invests together. Each investor owns a slice of everything the fund holds.",
+   "ex": "Say 1,000 people each put in $1,000. The fund invests the $1 million in 200 stocks, and each person owns 0.1% of the whole basket.",
+   "lv": "b",
+   "g": "Fund basics",
+   "a": "funds"
+  },
+  "mutual-fund": {
+   "t": "Mutual fund",
+   "d": "A fund you buy from and sell back to the fund company itself, rather than trading with other investors. Orders are filled once a day, at a price set after the market closes.",
+   "ex": "Say you put in an order at 11 a.m. to buy $500 of a mutual fund. You get that day's closing price, worked out after the market closes.",
+   "lv": "b",
+   "g": "Fund basics",
+   "a": "funds"
+  },
+  "etf": {
+   "t": "Exchange-traded fund (ETF)",
+   "d": "A fund whose shares trade on a stock exchange like a single stock. You can buy or sell during the trading day at the going market price.",
+   "ex": "Say an ETF holding 500 stocks trades at $50 a share. You can buy 2 shares at 10 a.m. for $100 and sell them at 2 p.m. the same day.",
+   "lv": "b",
+   "g": "Fund basics",
+   "a": "funds"
+  },
+  "holdings": {
+   "t": "Holdings",
+   "d": "The list of investments a fund owns, such as stocks, bonds or cash, and how much of each. Funds publish this list regularly.",
+   "ex": "Say a fund's holdings show 5% in Company A and 3% in Company B. Of every $100 in the fund, $5 sits in A and $3 in B.",
+   "lv": "b",
+   "g": "Fund basics",
+   "a": "funds"
+  },
+  "diversified-fund": {
+   "t": "Built-in diversification",
+   "d": "A single fund share can spread your money across dozens or thousands of investments, so one company's trouble hurts less. It does not protect against the whole market falling.",
+   "ex": "Say a fund holds 400 stocks equally and one goes to zero. The fund loses about 0.25%, while owning only that stock would lose everything.",
+   "lv": "b",
+   "g": "Fund basics",
+   "a": "funds"
+  },
+  "fund-manager": {
+   "t": "Fund manager",
+   "d": "The person or team that runs a fund: deciding what it buys and sells, or making sure it follows its index. They are paid from the fund's fees.",
+   "ex": "Say a fund's manager decides to sell a bank stock and buy a drug maker. Every investor in the fund now owns a slice of the new holding.",
+   "lv": "b",
+   "g": "Fund basics",
+   "a": "funds"
+  },
+  "index-fund": {
+   "t": "Index fund",
+   "d": "A fund that tries to copy a market index by holding the same investments in about the same amounts. It aims to match the index, not beat it.",
+   "ex": "Say an S&P 500 index fund holds the companies in that index. If the index rises 8% in a year, the fund rises a bit under 8% after costs.",
+   "lv": "b",
+   "g": "Index and active funds",
+   "a": "funds"
+  },
+  "passive-investing": {
+   "t": "Passive investing",
+   "d": "Investing that follows set rules, usually an index, instead of a manager picking investments. It tends to trade less and charge lower fees.",
+   "ex": "Say a passive fund follows an index of 1,000 stocks. When a company joins the index, the fund buys it; no one decides it looks like a bargain.",
+   "lv": "b",
+   "g": "Index and active funds",
+   "a": "funds"
+  },
+  "active-fund": {
+   "t": "Active fund",
+   "d": "A fund where managers pick investments, trying to do better than a chosen index. It usually costs more, and many active funds trail their index over long periods.",
+   "ex": "Say an active fund aims to beat the S&P 500. If the index gains 10% and the fund 8% after fees, it fell 2 points short.",
+   "lv": "b",
+   "g": "Index and active funds",
+   "a": "funds"
+  },
+  "benchmark": {
+   "t": "Benchmark",
+   "d": "The index a fund compares itself with to judge how it is doing. An index fund tries to match it; an active fund tries to beat it.",
+   "ex": "Say a small-company fund uses a small-company index as its benchmark. If the index rose 6% and the fund 7%, it beat its benchmark by 1 point.",
+   "lv": "b",
+   "g": "Index and active funds",
+   "a": "funds"
+  },
+  "tracking-error": {
+   "t": "Tracking error",
+   "d": "How far an index fund's returns drift from the index it copies. Fees, cash held and trading costs cause it; a smaller gap means closer copying.",
+   "ex": "Say an index returns 10.0% in a year and the fund that copies it returns 9.8%. The 0.2-point gap comes mostly from the fund's fees and costs.",
+   "lv": "n",
+   "g": "Index and active funds",
+   "a": "funds"
+  },
+  "stock-fund": {
+   "t": "Stock fund",
+   "d": "A fund that invests mainly in company stocks. Some hold the whole market, others focus on big or small companies, one country or one style.",
+   "ex": "Say a total-market stock fund holds 3,000 US companies. One purchase gives you a small piece of all of them.",
+   "lv": "b",
+   "g": "Kinds of funds",
+   "a": "funds"
+  },
+  "bond-fund": {
+   "t": "Bond fund",
+   "d": "A fund that holds many bonds, which are loans to governments or companies. Unlike a single bond, it has no end date, so its price keeps moving with interest rates.",
+   "ex": "Say a bond fund holds 1,000 bonds and pays out the interest monthly. If rates rise, the fund's share price usually falls.",
+   "lv": "b",
+   "g": "Kinds of funds",
+   "a": "funds"
+  },
+  "target-date-fund": {
+   "t": "Target-date fund",
+   "d": "A fund built around a year, usually when you plan to retire. It holds mostly stocks early on and shifts toward bonds and cash as that year nears. It can still lose money, even near the date.",
+   "ex": "Say a 2060 fund holds 90% stocks today. By 2060 it might hold about 40% stocks and the rest in bonds and cash.",
+   "lv": "b",
+   "g": "Kinds of funds",
+   "a": "funds"
+  },
+  "sector-fund": {
+   "t": "Sector fund",
+   "d": "A fund that invests in one part of the economy, such as health care, energy or technology. It is less spread out, so it can swing more than a broad fund.",
+   "ex": "Say a technology fund holds 60 tech companies. If tech stocks fall 25%, the fund likely falls about the same, even if the rest of the market holds steady.",
+   "lv": "b",
+   "g": "Kinds of funds",
+   "a": "funds"
+  },
+  "international-fund": {
+   "t": "International fund",
+   "d": "A fund that invests in companies or bonds outside your home country. Returns also depend on currency moves and on the other countries' economies and rules.",
+   "ex": "Say a foreign stock rises 5% in its own currency, but that currency falls 5% against the dollar. A US investor ends up about even.",
+   "lv": "n",
+   "g": "Kinds of funds",
+   "a": "funds"
+  },
+  "leveraged-etf": {
+   "t": "Leveraged ETF",
+   "d": "An ETF that uses borrowing or contracts to aim for a multiple, such as 2 or 3 times, of an index's move for one single day. Held longer, results can stray far from that multiple, and losses can be large.",
+   "ex": "Say an index rises 10% one day, then falls 10% the next. It is down 1%. A 2x fund rises 20%, then falls 20%: down 4%.",
+   "lv": "n",
+   "g": "Kinds of funds",
+   "a": "funds"
+  },
+  "inverse-etf": {
+   "t": "Inverse ETF",
+   "d": "An ETF that aims to move the opposite way to an index for one single day, rising when the index falls. Like leveraged ETFs, results over longer periods can differ a lot from the opposite of the index.",
+   "ex": "Say an index falls 2% today. A fund aiming for the inverse of that index should rise about 2% today, before fees.",
+   "lv": "n",
+   "g": "Kinds of funds",
+   "a": "funds"
+  },
+  "closed-end-fund": {
+   "t": "Closed-end fund",
+   "d": "A fund that sells a set number of shares once, then trades on an exchange. Because shares are not created or cashed in on demand, its price can sit well above or below the value of what it owns.",
+   "ex": "Say a closed-end fund's holdings are worth $20 a share but its shares trade at $18. It trades at a 10% discount.",
+   "lv": "n",
+   "g": "Kinds of funds",
+   "a": "funds"
+  },
+  "expense-ratio": {
+   "t": "Expense ratio",
+   "d": "The yearly fee a fund charges, shown as a percent of the money you have in it. It is taken out of the fund's value bit by bit, so you never see a bill.",
+   "ex": "Say a fund charges 0.10% a year and you hold $10,000. You pay about $10 a year; at 1.00%, you would pay about $100.",
+   "lv": "b",
+   "g": "Costs and taxes",
+   "a": "funds"
+  },
+  "sales-load": {
+   "t": "Sales load",
+   "d": "A sales charge some mutual funds take when you buy (front-end) or sell (back-end), usually to pay the person who sold you the fund. Many funds charge none.",
+   "ex": "Say a fund has a 5% front-end load and you invest $10,000. $500 goes to the sales charge and $9,500 gets invested.",
+   "lv": "b",
+   "g": "Costs and taxes",
+   "a": "funds"
+  },
+  "12b-1-fee": {
+   "t": "12b-1 fee",
+   "d": "A yearly fee some mutual funds charge to pay for marketing and selling the fund. It is included in the expense ratio.",
+   "ex": "Say a fund's expense ratio is 0.75%, including a 0.25% 12b-1 fee. A quarter of a point each year goes to selling costs.",
+   "lv": "n",
+   "g": "Costs and taxes",
+   "a": "funds"
+  },
+  "share-classes": {
+   "t": "Fund share classes",
+   "d": "Different versions of the same mutual fund, often labeled with letters, that hold the same investments but charge different fees and loads.",
+   "ex": "Say Class A shares charge a 5% load and a 0.80% yearly fee, and Class I charges no load and 0.50%. Same holdings, different costs.",
+   "lv": "n",
+   "g": "Costs and taxes",
+   "a": "funds"
+  },
+  "turnover": {
+   "t": "Turnover",
+   "d": "How much of a fund's holdings it sells and replaces in a year, as a percent. Higher turnover means more trading costs and often more taxable gains.",
+   "ex": "Say a fund with $100 million replaces $30 million of its holdings in a year. Its turnover is 30%.",
+   "lv": "n",
+   "g": "Costs and taxes",
+   "a": "funds"
+  },
+  "capital-gain-distribution": {
+   "t": "Capital-gain distribution",
+   "d": "Profits a fund made selling investments, paid out to its shareholders, usually near the end of the year. In a regular taxable account it is taxable even if you reinvest it.",
+   "ex": "Say your fund pays a $1-a-share gain distribution and you own 200 shares. You owe tax on $200, even if you bought the shares just last month.",
+   "lv": "n",
+   "g": "Costs and taxes",
+   "a": "funds"
+  },
+  "fund-dividend": {
+   "t": "Fund income distribution",
+   "d": "Dividends and interest a fund collects from its holdings, passed on to its shareholders, often monthly or quarterly. You can take it as cash or reinvest it in more shares.",
+   "ex": "Say a fund pays $0.20 a share each quarter and you own 500 shares. You receive $100 in cash, or $100 worth of new fund shares if you reinvest.",
+   "lv": "n",
+   "g": "Costs and taxes",
+   "a": "funds"
+  },
+  "net-asset-value": {
+   "t": "Net asset value (NAV)",
+   "d": "What one share of a fund is worth: everything the fund owns, minus what it owes, divided by the number of shares. Mutual funds work it out once each trading day.",
+   "ex": "Say a fund owns $105 million of investments, owes $5 million and has 4 million shares. Its NAV is $25 a share.",
+   "lv": "b",
+   "g": "Prices and fine print",
+   "a": "funds"
+  },
+  "premium-discount": {
+   "t": "Fund premium or discount",
+   "d": "The gap between an ETF's or closed-end fund's market price and the value of what it holds (its NAV). For large, heavily traded ETFs the gap is usually tiny.",
+   "ex": "Say an ETF's holdings are worth $50.00 a share but it trades at $50.10. It is at a 0.2% premium, so buyers pay slightly more than the holdings are worth.",
+   "lv": "n",
+   "g": "Prices and fine print",
+   "a": "funds"
+  },
+  "prospectus": {
+   "t": "Prospectus",
+   "d": "The official document a fund must give investors, describing its goal, strategy, risks, fees and past returns. A shorter summary version is often available.",
+   "ex": "Say you compare two funds. Each prospectus has a fee table showing what each charges a year on each $10,000 invested.",
+   "lv": "b",
+   "g": "Prices and fine print",
+   "a": "funds"
+  },
+  "fund-fact-sheet": {
+   "t": "Fund fact sheet",
+   "d": "A short summary, often one or two pages, that a fund company publishes with a fund's fees, top holdings, returns and size. It is updated regularly, often monthly or quarterly.",
+   "ex": "Say a fact sheet lists a fund's top 10 holdings at 35% of its money. More than a third of the fund rests on 10 companies.",
+   "lv": "n",
+   "g": "Prices and fine print",
+   "a": "funds"
+  },
+  "past-performance": {
+   "t": "Past performance",
+   "d": "How a fund did in earlier years. Funds must warn that it does not promise future results, and a fund that led one period often trails in the next.",
+   "ex": "Say a fund gained 30% last year while its index gained 15%. That says little about whether it will beat the index next year.",
+   "lv": "b",
+   "g": "Prices and fine print",
+   "a": "funds"
+  },
+  "bond": {
+   "t": "Bond",
+   "d": "A loan you make to a government or company. They promise to pay you interest along the way and give your money back on a set date.",
+   "ex": "Say you lend a city $1,000 by buying its bond. It pays you $40 a year for 10 years, then hands back the $1,000.",
+   "lv": "b",
+   "g": "Bond basics",
+   "a": "bonds"
+  },
+  "issuer": {
+   "t": "Issuer",
+   "d": "The government, agency or company that sells a bond and borrows the money. Its ability to pay decides how safe the bond is.",
+   "ex": "Say a phone company needs $500 million for new towers. It sells bonds to investors, so the phone company is the issuer.",
+   "lv": "b",
+   "g": "Bond basics",
+   "a": "bonds"
+  },
+  "face-value": {
+   "t": "Face value (par)",
+   "d": "The amount the issuer promises to pay back when the bond ends. Corporate bonds usually have a $1,000 face value; Treasuries can be bought in $100 steps. Interest is figured on face value.",
+   "ex": "Say a bond has a face value of $1,000. Whether you paid $950 or $1,050 for it, you get $1,000 back at the end.",
+   "lv": "b",
+   "g": "Bond basics",
+   "a": "bonds"
+  },
+  "coupon": {
+   "t": "Coupon",
+   "d": "The fixed yearly interest a bond pays, stated as a percentage of face value. Most US bonds pay it in two halves, every six months.",
+   "ex": "Say a $1,000 bond has a 5% coupon. It pays $50 a year: $25 every six months until it ends.",
+   "lv": "b",
+   "g": "Bond basics",
+   "a": "bonds"
+  },
+  "maturity": {
+   "t": "Maturity",
+   "d": "The date a bond ends and the issuer pays back the face value. Bonds can mature in a few weeks or in 30 years or more.",
+   "ex": "Say a bond bought in 2026 matures in 2036. You collect interest for 10 years, and in 2036 you get the face value back.",
+   "lv": "b",
+   "g": "Bond basics",
+   "a": "bonds"
+  },
+  "price-and-rates": {
+   "t": "Why bond prices fall when rates rise",
+   "d": "A bond's coupon is fixed. When new bonds start paying more, an older bond paying less is worth less, so its price drops until its yield matches. When rates fall, older bonds rise in price.",
+   "ex": "Say your bond pays 3% and new bonds now pay 5%. No one pays full price for 3%, so your bond might sell for around $900 instead of $1,000.",
+   "lv": "b",
+   "g": "Bond basics",
+   "a": "bonds"
+  },
+  "yield": {
+   "t": "Yield",
+   "d": "The yearly return a bond gives, as a percentage of the price you pay. A lower price means a higher yield for the same interest payments.",
+   "ex": "Say a bond pays $50 a year. Buy it for $1,000 and the yield is 5%. Buy it for $800 and the yield is 6.25%.",
+   "lv": "b",
+   "g": "Yields and the yield curve",
+   "a": "bonds"
+  },
+  "yield-to-maturity": {
+   "t": "Yield to maturity (YTM)",
+   "d": "The total yearly return if you buy a bond today and hold it to the end. It counts every interest payment plus any gain or loss between your price and the face value.",
+   "ex": "Say a $1,000 bond pays $40 a year, ends in 5 years, and you pay $950. Interest plus the $50 gain at the end works out to a bit over 5% a year.",
+   "lv": "n",
+   "g": "Yields and the yield curve",
+   "a": "bonds"
+  },
+  "basis-point": {
+   "t": "Basis point",
+   "d": "One hundredth of a percentage point, or 0.01%. Bond yields and rate changes are often quoted this way because the moves are small.",
+   "ex": "Say a yield goes from 4.00% to 4.25%. That is a rise of 25 basis points, or a quarter of a percentage point.",
+   "lv": "n",
+   "g": "Yields and the yield curve",
+   "a": "bonds"
+  },
+  "treasury-yield": {
+   "t": "Treasury yield",
+   "d": "The yearly interest rate the US government pays to borrow money for a set length of time. The 10-year yield is the one that long-term rates, such as 30-year mortgage rates, tend to follow.",
+   "ex": "Say the 10-year Treasury yield rises from 4% to 5%. Mortgage rates usually climb around the same time, so home loans cost more.",
+   "lv": "b",
+   "g": "Yields and the yield curve",
+   "a": "bonds"
+  },
+  "yield-curve": {
+   "t": "Yield curve",
+   "d": "A line showing the Treasury yield for each loan length, from one month to thirty years. Normally it slopes up, because lending for longer usually pays more.",
+   "ex": "Say a 3-month bill yields 3%, a 2-year note 3.5% and a 10-year note 4%. Plotted in order, the line rises: a normal curve.",
+   "lv": "n",
+   "g": "Yields and the yield curve",
+   "a": "bonds"
+  },
+  "spread": {
+   "t": "Spread (10-year minus 2-year)",
+   "d": "The gap between two yields, in percentage points. When the short-term yield is higher than the long-term one the gap is negative, which is called an inverted curve.",
+   "ex": "Say the 10-year yields 4% and the 2-year yields 3.5%. The spread is +0.5 points. If the 2-year rose to 4.5%, the spread would be -0.5.",
+   "lv": "n",
+   "g": "Yields and the yield curve",
+   "a": "bonds"
+  },
+  "inverted-yield-curve": {
+   "t": "Inverted yield curve",
+   "d": "When short-term Treasury yields are higher than long-term ones, so the curve slopes down. It has come before many US recessions, but not every inversion was followed by one, and the timing varies.",
+   "ex": "Say 2-year notes yield 5% and 10-year notes yield 4%. Lenders are paid more for 2 years than 10, a sign many expect rates to fall later.",
+   "lv": "n",
+   "g": "Yields and the yield curve",
+   "a": "bonds"
+  },
+  "duration": {
+   "t": "Duration",
+   "d": "A measure, in years, of how much a bond's price moves when interest rates change. The higher the duration, the bigger the price swing.",
+   "ex": "Say a bond fund has a duration of 6 years. If rates rise 1 percentage point, its price falls about 6%. If rates fall 1 point, it rises about 6%.",
+   "lv": "n",
+   "g": "Yields and the yield curve",
+   "a": "bonds"
+  },
+  "interest-rate-risk": {
+   "t": "Interest rate risk",
+   "d": "The chance a bond's price drops because interest rates go up. Longer bonds carry more of it. Holding to maturity avoids the loss if the issuer pays in full.",
+   "ex": "Say you own a 20-year bond and rates jump. Selling now could mean a loss of $150 per $1,000, though holding to the end still returns $1,000.",
+   "lv": "b",
+   "g": "Risk and credit quality",
+   "a": "bonds"
+  },
+  "credit-rating": {
+   "t": "Credit rating",
+   "d": "A grade from a rating agency (such as S&P, Moody's or Fitch) on how likely an issuer is to pay its debts on time. Grades run from AAA, the safest, down to the lowest grades for issuers already in default.",
+   "ex": "Say one company is rated AA and another B. The AA company is judged far more likely to pay, so its bonds usually pay a lower rate.",
+   "lv": "b",
+   "g": "Risk and credit quality",
+   "a": "bonds"
+  },
+  "investment-grade": {
+   "t": "Investment grade",
+   "d": "Bonds rated BBB- or higher by S&P and Fitch (Baa3 or higher by Moody's). Agencies judge these issuers fairly likely to pay on time.",
+   "ex": "Say a utility's bonds are rated A. That is investment grade, so many pension funds and insurers are allowed to buy them.",
+   "lv": "n",
+   "g": "Risk and credit quality",
+   "a": "bonds"
+  },
+  "high-yield-bond": {
+   "t": "High-yield bond (junk bond)",
+   "d": "A bond rated below investment grade. The issuer is judged more likely to miss payments, so it must pay a higher interest rate to attract lenders.",
+   "ex": "Say a strong company borrows at 5% and a shaky one at 9%. The shaky company's bonds are high-yield: more income, more chance of loss.",
+   "lv": "b",
+   "g": "Risk and credit quality",
+   "a": "bonds"
+  },
+  "default": {
+   "t": "Default",
+   "d": "When a borrower misses an interest payment or cannot repay the face value on time. Bondholders may get back only part of their money, or nothing.",
+   "ex": "Say a company with $1,000 bonds goes bankrupt. After court, bondholders might recover $400 per bond and lose the other $600.",
+   "lv": "b",
+   "g": "Risk and credit quality",
+   "a": "bonds"
+  },
+  "credit-spread": {
+   "t": "Credit spread",
+   "d": "The extra yield a bond pays over a Treasury of the same length, to make up for the risk the issuer might not pay. It widens when investors get nervous.",
+   "ex": "Say a 5-year Treasury yields 4% and a 5-year company bond yields 6%. The credit spread is 2 percentage points, or 200 basis points.",
+   "lv": "n",
+   "g": "Risk and credit quality",
+   "a": "bonds"
+  },
+  "treasury-bills": {
+   "t": "Treasury bills (T-bills)",
+   "d": "Short-term US government debt lasting from a few weeks up to one year. They pay no coupon; you buy them below face value and get the full face value at the end.",
+   "ex": "Say you pay $980 for a $1,000 one-year T-bill. At maturity you get $1,000, so the $20 difference is your interest.",
+   "lv": "b",
+   "g": "Kinds of bonds",
+   "a": "bonds"
+  },
+  "treasury-notes": {
+   "t": "Treasury notes",
+   "d": "US government debt lasting 2 to 10 years. Notes pay a fixed coupon every six months and return the face value at the end.",
+   "ex": "Say you buy a $1,000 five-year note with a 4% coupon. You get $20 every six months for five years, then your $1,000.",
+   "lv": "n",
+   "g": "Kinds of bonds",
+   "a": "bonds"
+  },
+  "treasury-bonds": {
+   "t": "Treasury bonds",
+   "d": "The longest US government debt, lasting 20 or 30 years. They pay a fixed coupon every six months. Their long life makes their prices swing the most when rates move.",
+   "ex": "Say you buy a $1,000 30-year Treasury bond paying 4.5%. You get $45 a year until it matures, but its price may rise or fall a lot along the way.",
+   "lv": "n",
+   "g": "Kinds of bonds",
+   "a": "bonds"
+  },
+  "tips": {
+   "t": "TIPS (Treasury Inflation-Protected Securities)",
+   "d": "US government bonds whose face value moves with inflation, measured by the Consumer Price Index. The fixed coupon is paid on that adjusted amount. If prices fall, face value can drop, but at maturity you get at least the original amount.",
+   "ex": "Say you own $1,000 of TIPS paying 2% and prices rise 3% in a year. Face value grows to $1,030, and interest is figured on $1,030.",
+   "lv": "n",
+   "g": "Kinds of bonds",
+   "a": "bonds"
+  },
+  "i-bonds": {
+   "t": "I bonds (Series I savings bonds)",
+   "d": "US savings bonds bought from TreasuryDirect, up to a yearly limit. Their rate mixes a fixed rate with an inflation rate reset every six months. They must be held a year; cashing in before five years costs three months' interest.",
+   "ex": "Say you buy $1,000 of I bonds. If you cash them in after two years, you lose the last three months' interest; after five years, nothing is lost.",
+   "lv": "n",
+   "g": "Kinds of bonds",
+   "a": "bonds"
+  },
+  "municipal-bond": {
+   "t": "Municipal bond (muni)",
+   "d": "A bond sold by a state, city or local agency to pay for things like schools and roads. Its interest is usually free from federal income tax, and often from state tax for residents.",
+   "ex": "Say a muni pays 3% tax-free and you pay 30% tax. A taxable bond would need to pay about 4.3% to leave you the same after tax.",
+   "lv": "n",
+   "g": "Kinds of bonds",
+   "a": "bonds"
+  },
+  "corporate-bond": {
+   "t": "Corporate bond",
+   "d": "A bond sold by a company to raise money. It usually pays more than a Treasury of the same length because a company is more likely than the government to fail to pay.",
+   "ex": "Say a 10-year Treasury pays 4% and a car maker's 10-year bond pays 5.5%. The extra 1.5 points pays you for the company's added risk.",
+   "lv": "b",
+   "g": "Kinds of bonds",
+   "a": "bonds"
+  },
+  "zero-coupon-bond": {
+   "t": "Zero-coupon bond",
+   "d": "A bond that pays no interest along the way. You buy it well below face value and receive the full face value at maturity; the difference is your return.",
+   "ex": "Say you pay $600 for a $1,000 zero-coupon bond due in 10 years. You get nothing until year 10, then $1,000.",
+   "lv": "n",
+   "g": "Kinds of bonds",
+   "a": "bonds"
+  },
+  "callable-bond": {
+   "t": "Callable bond",
+   "d": "A bond the issuer can pay off early, on set dates, before it matures. Issuers usually do this when rates fall, so you may get your money back just when new bonds pay less.",
+   "ex": "Say you own a 6% bond callable after 3 years. Rates fall to 4%, the issuer repays you early, and now you can only find bonds paying about 4%.",
+   "lv": "n",
+   "g": "Kinds of bonds",
+   "a": "bonds"
+  },
+  "bond-ladder": {
+   "t": "Bond ladder",
+   "d": "A set of bonds or CDs bought to mature at different times, such as one each year. As each one ends, the money can be reused or spent, which spreads out interest rate risk.",
+   "ex": "Say you split $5,000 into five $1,000 CDs ending in years 1 through 5. Each year one matures and can be rolled into a new 5-year CD.",
+   "lv": "n",
+   "g": "Cash-like choices",
+   "a": "bonds"
+  },
+  "cd": {
+   "t": "CD (certificate of deposit)",
+   "d": "A bank deposit that pays a fixed rate for a set time, such as 6 months or 5 years. Taking money out early usually costs a penalty. At insured banks it is covered by FDIC insurance within its limits.",
+   "ex": "Say you put $1,000 in a 1-year CD paying 4%. After a year you get back about $1,040. Withdraw early and the bank may keep some interest.",
+   "lv": "b",
+   "g": "Cash-like choices",
+   "a": "bonds"
+  },
+  "money-market-fund": {
+   "t": "Money market fund",
+   "d": "A fund that holds very short-term, high-quality debt like T-bills and aims to keep its price at $1 a share. It is not FDIC insured and can lose money, though that is rare.",
+   "ex": "Say you park $2,000 in a money market fund yielding 4%. Over a year you would earn about $80, but the yield changes as short-term rates move.",
+   "lv": "b",
+   "g": "Cash-like choices",
+   "a": "bonds"
+  },
+  "percentage-point": {
+   "t": "Percentage point",
+   "d": "The plain difference between two percentages. Going from 4% to 5% is a rise of one percentage point, which is not the same as a 1% rise.",
+   "ex": "Say a rate goes from 4% to 5%. That is up 1 percentage point, but in relative terms it is a 25% increase, since 1 is a quarter of 4.",
+   "lv": "b",
+   "g": "Measuring the economy",
+   "a": "economy"
+  },
+  "gdp": {
+   "t": "GDP (gross domestic product)",
+   "d": "The total value of all goods and services the country produces in a period. \"Real\" GDP removes the effect of rising prices, so it shows whether the country actually made more.",
+   "ex": "Say the economy produced $100 trillion of goods one year and $105 trillion the next, but prices rose 3%. Real growth was only about 2%.",
+   "lv": "b",
+   "g": "Measuring the economy",
+   "a": "economy"
+  },
+  "annual-rate": {
+   "t": "Annual rate",
+   "d": "A quarter's growth scaled up to what it would be if it kept going for a full year. US GDP growth is quoted this way.",
+   "ex": "Say GDP grew 0.5% in one quarter. Kept up for four quarters, that is about 2%, so the news reports \"2% annual rate.\"",
+   "lv": "n",
+   "g": "Measuring the economy",
+   "a": "economy"
+  },
+  "seasonally-adjusted": {
+   "t": "Seasonally adjusted",
+   "d": "A figure with the normal calendar pattern taken out, such as holiday hiring or summer travel, so one month can be fairly compared with the next.",
+   "ex": "Say stores always add 500,000 workers in December. Seasonal adjustment removes that usual jump, so only hiring beyond the normal pattern shows up.",
+   "lv": "n",
+   "g": "Measuring the economy",
+   "a": "economy"
+  },
+  "revised": {
+   "t": "Revised figures",
+   "d": "Government statistics start as first estimates. They are often changed in later months as fuller records arrive, sometimes by a lot.",
+   "ex": "Say a jobs report first shows 200,000 new jobs. A month later, with more employer records in, it is revised down to 150,000.",
+   "lv": "n",
+   "g": "Measuring the economy",
+   "a": "economy"
+  },
+  "recession": {
+   "t": "Recession",
+   "d": "A broad drop in economic activity that lasts more than a few months, seen in jobs, income, spending and output. In the US, a panel of economists at the NBER, a private research group, decides official dates.",
+   "ex": "Say spending, hiring and factory output all fall for nine months while layoffs rise. That kind of wide, lasting slide is what gets called a recession.",
+   "lv": "b",
+   "g": "Measuring the economy",
+   "a": "economy"
+  },
+  "consumer-confidence": {
+   "t": "Consumer confidence",
+   "d": "Surveys that ask households how they feel about their finances, jobs and the economy. The best known are the Conference Board's index and the University of Michigan's sentiment survey.",
+   "ex": "Say the index drops from 110 to 95 in two months. People are feeling gloomier, which can be an early hint that they will spend less.",
+   "lv": "n",
+   "g": "Measuring the economy",
+   "a": "economy"
+  },
+  "pmi": {
+   "t": "PMI (ISM survey)",
+   "d": "A monthly survey of purchasing managers at companies about orders, output, hiring and prices. The best known US version comes from the Institute for Supply Management (ISM). A reading above 50 means activity is growing; below 50, shrinking.",
+   "ex": "Say the factory PMI reads 47. More managers report things getting worse than better, so factory activity is likely shrinking that month.",
+   "lv": "n",
+   "g": "Measuring the economy",
+   "a": "economy"
+  },
+  "inflation": {
+   "t": "Inflation",
+   "d": "How fast prices are rising across the economy, usually given as a yearly percentage. As it rises, each dollar buys a little less.",
+   "ex": "Say inflation is 3% a year. Something that cost $100 a year ago now costs about $103.",
+   "lv": "b",
+   "g": "Prices and inflation",
+   "a": "economy"
+  },
+  "cpi": {
+   "t": "Consumer Price Index (CPI)",
+   "d": "A government measure of the price of a fixed basket of everyday goods and services, like food, rent, gas and doctor visits. Its yearly change is the most quoted inflation figure.",
+   "ex": "Say the basket cost $1,000 last year and $1,030 this year. CPI inflation is 3%.",
+   "lv": "b",
+   "g": "Prices and inflation",
+   "a": "economy"
+  },
+  "core-inflation": {
+   "t": "Core inflation",
+   "d": "Inflation with food and energy prices left out, because those jump around a lot. It shows the steadier, underlying trend.",
+   "ex": "Say gas prices spike for two months and overall inflation reads 4%. Core inflation might show 3%, a better guide to where prices are heading.",
+   "lv": "n",
+   "g": "Prices and inflation",
+   "a": "economy"
+  },
+  "pce-inflation": {
+   "t": "PCE inflation",
+   "d": "Inflation measured by the personal consumption expenditures price index, from the Commerce Department. It covers more spending than CPI and is the measure the Fed uses for its inflation goal.",
+   "ex": "Say CPI shows 3.2% and PCE shows 2.7% for the same year. They differ because they weigh spending differently; the Fed watches the PCE number.",
+   "lv": "n",
+   "g": "Prices and inflation",
+   "a": "economy"
+  },
+  "deflation": {
+   "t": "Deflation",
+   "d": "When prices across the economy fall over time, the opposite of inflation. It can sound good but often comes with weak demand, falling wages and debts that get harder to repay.",
+   "ex": "Say prices fall 2% a year. A $100 item costs $98 next year, so people may wait to buy, and businesses then cut pay or jobs.",
+   "lv": "n",
+   "g": "Prices and inflation",
+   "a": "economy"
+  },
+  "stagflation": {
+   "t": "Stagflation",
+   "d": "High inflation at the same time as weak growth and rising unemployment. It is hard to fix because the usual cure for one problem can worsen the other.",
+   "ex": "Say prices rise 8% a year while the economy shrinks and unemployment climbs. Raising rates fights the prices but could cost even more jobs.",
+   "lv": "n",
+   "g": "Prices and inflation",
+   "a": "economy"
+  },
+  "unemployment-rate": {
+   "t": "Unemployment rate",
+   "d": "Out of everyone in the labor force (people who have a job or are actively looking for one), the share who have no job but are looking. People not looking for work are not counted.",
+   "ex": "Say 100 people are working or job hunting, and 4 of them are looking but jobless. The unemployment rate is 4%.",
+   "lv": "b",
+   "g": "Jobs",
+   "a": "economy"
+  },
+  "payrolls": {
+   "t": "Payrolls",
+   "d": "The number of jobs on employers' books, estimated each month by the Labor Department's Bureau of Labor Statistics from a survey of employers. The monthly change is the \"jobs number\" in the news.",
+   "ex": "Say employers had 160 million jobs last month and 160.2 million this month. The report says payrolls grew by 200,000.",
+   "lv": "b",
+   "g": "Jobs",
+   "a": "economy"
+  },
+  "jobless-claims": {
+   "t": "Jobless claims",
+   "d": "The weekly count of people filing for unemployment benefits for the first time, reported by the Labor Department. It is one of the quickest signs of whether layoffs are rising.",
+   "ex": "Say claims run near 200,000 a week, then climb to 300,000 over two months. More people are losing jobs, an early warning of a slowdown.",
+   "lv": "n",
+   "g": "Jobs",
+   "a": "economy"
+  },
+  "central-bank": {
+   "t": "Central bank",
+   "d": "A country's public bank that manages its money supply and short-term interest rates and keeps the banking system working. It does not take deposits from the public.",
+   "ex": "Say a country faces rising prices. Its central bank can raise interest rates to cool borrowing and spending.",
+   "lv": "b",
+   "g": "The Fed and interest rates",
+   "a": "economy"
+  },
+  "federal-reserve": {
+   "t": "Federal Reserve (the Fed)",
+   "d": "The central bank of the United States. It sets short-term interest rates, oversees many banks and acts as a lender to banks in a crisis. It makes its rate decisions independently, without needing approval from Congress or the President.",
+   "ex": "Say banks get nervous about lending to each other. The Fed can step in and lend to them so payments keep flowing.",
+   "lv": "b",
+   "g": "The Fed and interest rates",
+   "a": "economy"
+  },
+  "dual-mandate": {
+   "t": "Dual mandate",
+   "d": "The two main goals Congress gave the Fed: as many people working as the economy can support, and stable prices. The two can pull against each other.",
+   "ex": "Say unemployment is low but inflation is high. Fighting prices with higher rates helps one goal but may cost jobs, the other goal.",
+   "lv": "n",
+   "g": "The Fed and interest rates",
+   "a": "economy"
+  },
+  "inflation-target": {
+   "t": "Inflation target",
+   "d": "The Fed aims for inflation of 2% a year over the longer run, measured by the yearly change in PCE prices. It sees that as low enough for stable prices but above zero.",
+   "ex": "Say PCE inflation runs at 3.5%. That is well above the 2% target, so the Fed is likely to keep rates higher.",
+   "lv": "n",
+   "g": "The Fed and interest rates",
+   "a": "economy"
+  },
+  "monetary-policy": {
+   "t": "Monetary policy",
+   "d": "What a central bank does with interest rates and the money supply to steer the economy. Lower rates aim to boost spending and jobs; higher rates aim to slow inflation.",
+   "ex": "Say the economy is slowing. The Fed lowers rates, making car loans and business loans cheaper, to encourage borrowing and spending.",
+   "lv": "b",
+   "g": "The Fed and interest rates",
+   "a": "economy"
+  },
+  "fomc": {
+   "t": "FOMC (Federal Open Market Committee)",
+   "d": "The Fed group that sets US interest rate policy. It has 12 voting members: the 7 Fed governors, the head of the New York Fed and 4 other regional Fed presidents who take turns.",
+   "ex": "Say the FOMC votes 10 to 2 to hold rates. Ten members agreed, and the two who dissented wanted a different move.",
+   "lv": "n",
+   "g": "The Fed and interest rates",
+   "a": "economy"
+  },
+  "fed-meeting": {
+   "t": "Fed meeting",
+   "d": "The rate-setting committee holds eight scheduled meetings a year and decides whether to raise, lower or hold its interest rate. It can also meet in between if needed.",
+   "ex": "Say a meeting ends on a Wednesday afternoon. The Fed posts its decision, its chair holds a press conference, and markets often jump around.",
+   "lv": "b",
+   "g": "The Fed and interest rates",
+   "a": "economy"
+  },
+  "federal-funds-rate": {
+   "t": "Federal funds rate",
+   "d": "The interest rate banks charge each other for overnight loans. The FOMC sets a target range for it, and it affects rates on credit cards, savings and many other loans.",
+   "ex": "Say the Fed sets the range at 4.00% to 4.25%. Banks lend to each other overnight near that rate, and savings and card rates move with it.",
+   "lv": "b",
+   "g": "The Fed and interest rates",
+   "a": "economy"
+  },
+  "rate-hike": {
+   "t": "Rate hike",
+   "d": "When the Fed raises its target for the federal funds rate. Borrowing gets more expensive, which tends to slow spending and inflation.",
+   "ex": "Say the Fed raises rates by a quarter point, from 4.00% to 4.25%. Credit card rates often rise within a month or two.",
+   "lv": "b",
+   "g": "The Fed and interest rates",
+   "a": "economy"
+  },
+  "rate-cut": {
+   "t": "Rate cut",
+   "d": "When the Fed lowers its target for the federal funds rate. Borrowing gets cheaper, which tends to support spending and hiring, while savings accounts often start paying less.",
+   "ex": "Say the Fed cuts by half a point, from 4.5% to 4%. A savings account paying 4% might soon pay closer to 3.5%.",
+   "lv": "b",
+   "g": "The Fed and interest rates",
+   "a": "economy"
+  },
+  "quantitative-easing": {
+   "t": "Quantitative easing (QE)",
+   "d": "When the Fed creates new money to buy large amounts of government bonds and mortgage-backed bonds. The aim is to push down longer-term interest rates when short-term rates are already near zero.",
+   "ex": "Say short-term rates are near 0% and the economy is still weak. The Fed buys $100 billion of bonds a month to bring mortgage rates down.",
+   "lv": "n",
+   "g": "The Fed and interest rates",
+   "a": "economy"
+  },
+  "quantitative-tightening": {
+   "t": "Quantitative tightening (QT)",
+   "d": "The reverse of QE: the Fed shrinks its bond holdings, mostly by not replacing bonds as they mature. This takes money out of the system and can push longer-term rates up.",
+   "ex": "Say $50 billion of the Fed's bonds mature in a month. Under QT it keeps the repayment rather than buying new bonds, and its holdings shrink.",
+   "lv": "n",
+   "g": "The Fed and interest rates",
+   "a": "economy"
+  },
+  "fiscal-policy": {
+   "t": "Fiscal policy",
+   "d": "How the government uses taxes and spending to steer the economy. In the US, Congress and the President decide it, unlike monetary policy, which the Fed runs.",
+   "ex": "Say Congress passes a tax cut and new road spending during a slump. That is fiscal policy meant to put more money into the economy.",
+   "lv": "b",
+   "g": "Government taxes and spending",
+   "a": "economy"
+  },
+  "treasury-department": {
+   "t": "Treasury Department",
+   "d": "The part of the US government that manages its money: it collects taxes through the IRS, pays the bills, prints and mints currency, and borrows by selling Treasury bills, notes and bonds. It is separate from the Fed.",
+   "ex": "Say the government needs $50 billion more than taxes bring in this month. The Treasury Department sells that much in new bills and notes.",
+   "lv": "n",
+   "g": "Government taxes and spending",
+   "a": "economy"
+  },
+  "budget-deficit": {
+   "t": "Budget deficit",
+   "d": "The amount by which government spending is larger than its tax income in a year. The government borrows the gap by selling Treasury debt.",
+   "ex": "Say the government takes in $5 trillion in taxes and spends $6.5 trillion. The deficit for that year is $1.5 trillion.",
+   "lv": "n",
+   "g": "Government taxes and spending",
+   "a": "economy"
+  },
+  "national-debt": {
+   "t": "National debt",
+   "d": "The total the federal government owes, built up from years of deficits minus any surpluses. Interest on it is part of what the government spends each year.",
+   "ex": "Say the debt is $30 trillion and the average rate on it is 3%. The yearly interest bill would be about $900 billion.",
+   "lv": "n",
+   "g": "Government taxes and spending",
+   "a": "economy"
+  },
+  "financial-statements": {
+   "t": "The three financial statements",
+   "d": "The three main reports in a company's accounts: the income statement (sales, costs and profit), the balance sheet (what it owns and owes) and the cash flow statement (cash coming in and going out).",
+   "ex": "Say a shop sold $100,000 of goods last year. The income statement shows that sale, the balance sheet shows the cash it now holds, and the cash flow statement shows when the money arrived.",
+   "lv": "b",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "sec": {
+   "t": "SEC and EDGAR",
+   "d": "The Securities and Exchange Commission is the US government agency that oversees the stock markets. EDGAR is its free public website holding the reports companies must file.",
+   "ex": "Say you want a company's latest yearly report. You can search the company's name on EDGAR and read the full filing for free.",
+   "lv": "b",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "fiscal-year": {
+   "t": "Fiscal year",
+   "d": "The twelve months a company uses for its accounts. It does not have to match the calendar year.",
+   "ex": "Many retailers end their fiscal year in late January, after the holiday rush. Their 'fiscal 2025' can then run from February 2025 to January 2026.",
+   "lv": "b",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "earnings-report": {
+   "t": "Earnings report",
+   "d": "The results a public company releases every three months: its sales, profit and other figures for the quarter, usually with a news release and a call for investors.",
+   "ex": "Say a company reports quarterly sales of $5 billion and profit of $500 million. Its stock price may jump or drop that day depending on what investors expected.",
+   "lv": "b",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "earnings-season": {
+   "t": "Earnings season",
+   "d": "The few weeks after each calendar quarter ends when most large US companies release their quarterly results.",
+   "ex": "Say a quarter ends on March 31. Over roughly the next six weeks, hundreds of large companies report how that quarter went.",
+   "lv": "b",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "guidance": {
+   "t": "Company forecast (guidance)",
+   "d": "A company's own estimate of its future sales or profit, often given with its earnings report. It is a forecast, not a promise, and companies can change or drop it.",
+   "ex": "Say a company expects next year's sales of $9 billion to $10 billion. If it later lowers that range, the stock often falls.",
+   "lv": "n",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "10-k": {
+   "t": "10-K (annual report)",
+   "d": "The full yearly report a US public company must file with the SEC. Its financial statements are checked by an outside auditor.",
+   "ex": "Say a company's year ends December 31. A few weeks to a few months later, it files its 10-K, often over 100 pages long.",
+   "lv": "b",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "10-q": {
+   "t": "10-Q (quarterly report)",
+   "d": "The shorter report filed after each of the first three quarters of a company's year. There is no separate fourth-quarter report, because the 10-K covers it.",
+   "ex": "Say a company's year ends in December. It files 10-Qs for the quarters ending March, June and September, then a 10-K for the full year.",
+   "lv": "n",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "8-k": {
+   "t": "8-K (company news)",
+   "d": "A filing a company must make soon after an important event, usually within four business days. Examples are results, a new chief executive or a big deal.",
+   "ex": "Say a company agrees to buy a rival for $2 billion on a Monday. It would normally file an 8-K about it by the end of that week.",
+   "lv": "n",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "proxy": {
+   "t": "Proxy statement (DEF 14A)",
+   "d": "The document sent to shareholders before the yearly meeting. It covers the votes, such as board elections, and how much top managers are paid.",
+   "ex": "Say you own 10 shares. The proxy statement explains each vote, and you can cast your 10 votes without going to the meeting.",
+   "lv": "n",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "insider": {
+   "t": "Insider",
+   "d": "A company's director, a senior officer, or anyone who owns more than 10% of a company's shares.",
+   "ex": "Say an investor owns 12% of a company. That investor counts as an insider and must report their trades in its shares.",
+   "lv": "n",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "form-4": {
+   "t": "Form 4 (insider trade report)",
+   "d": "A filing an insider must make within two business days of buying or selling the company's shares.",
+   "ex": "Say a company's finance chief sells 1,000 shares on a Monday. A Form 4 showing that sale should appear on EDGAR by Wednesday.",
+   "lv": "n",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "10b5-1": {
+   "t": "Pre-set trading plan (Rule 10b5-1)",
+   "d": "A plan an insider sets up in advance to buy or sell shares on set dates or prices. Trades under a plan say little about what the insider thinks today.",
+   "ex": "Say a director set up a plan last year to sell 500 shares every quarter. A sale this month follows that plan, not fresh news.",
+   "lv": "n",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "restated": {
+   "t": "Restated",
+   "d": "A figure the company changed in a later filing, for example to fix an error or apply a new accounting rule. This site shows the latest filed value.",
+   "ex": "Say a company first reported last year's profit as $100 million, then corrected it to $90 million. This site shows $90 million.",
+   "lv": "n",
+   "g": "Filings & reports",
+   "a": "company"
+  },
+  "income-statement": {
+   "t": "Income statement",
+   "d": "The report that shows a company's sales, its costs and the profit or loss left over for a period, such as a quarter or a year. It is also called the profit and loss statement.",
+   "ex": "Say a company sold $1,000,000 of goods and spent $900,000 in all costs. Its income statement shows a profit of $100,000.",
+   "lv": "b",
+   "g": "Income statement",
+   "a": "company"
+  },
+  "revenue": {
+   "t": "Sales (revenue)",
+   "d": "All the money a company earned from customers in a period, before any costs are taken out.",
+   "ex": "Say a coffee shop sells 50,000 cups at $4 each in a year. Its sales are $200,000.",
+   "lv": "b",
+   "g": "Income statement",
+   "a": "company"
+  },
+  "cost-of-revenue": {
+   "t": "Cost of sales",
+   "d": "What it cost the company to make or buy the things it sold, such as materials and factory wages.",
+   "ex": "Say each $4 cup of coffee costs $1 in beans, milk and the cup. For 50,000 cups, the cost of sales is $50,000.",
+   "lv": "n",
+   "g": "Income statement",
+   "a": "company"
+  },
+  "gross-profit": {
+   "t": "Gross profit",
+   "d": "Sales minus the cost of sales: what is left before paying for things like rent, office staff and advertising.",
+   "ex": "Say sales are $200,000 and the cost of sales is $50,000. Gross profit is $150,000.",
+   "lv": "b",
+   "g": "Income statement",
+   "a": "company"
+  },
+  "operating-income": {
+   "t": "Operating profit",
+   "d": "Profit from the main business after its running costs, such as wages, rent and marketing, but before interest and tax.",
+   "ex": "Say gross profit is $150,000 and running costs are $110,000. Operating profit is $40,000.",
+   "lv": "n",
+   "g": "Income statement",
+   "a": "company"
+  },
+  "interest-expense": {
+   "t": "Interest expense",
+   "d": "What the company paid lenders in interest on its borrowing during the period.",
+   "ex": "Say a company owes $1,000,000 at 5% a year. Its yearly interest expense is about $50,000.",
+   "lv": "n",
+   "g": "Income statement",
+   "a": "company"
+  },
+  "pretax-income": {
+   "t": "Profit before tax",
+   "d": "Profit after all costs and interest, but before income tax.",
+   "ex": "Say operating profit is $40,000 and interest expense is $5,000. Profit before tax is $35,000.",
+   "lv": "n",
+   "g": "Income statement",
+   "a": "company"
+  },
+  "net-income": {
+   "t": "Profit (net income)",
+   "d": "What is left for shareholders after every cost, interest and tax have been paid. It is often called the bottom line.",
+   "ex": "Say profit before tax is $35,000 and income tax is $7,000. Profit is $28,000.",
+   "lv": "b",
+   "g": "Income statement",
+   "a": "company"
+  },
+  "profit-margin": {
+   "t": "Profit margin",
+   "d": "Profit (net income) as a share of sales: how many cents of each sales dollar are left after every cost, interest and tax.",
+   "ex": "Say a company has sales of $200,000 and profit of $20,000. Its profit margin is 10%: 10 cents of every sales dollar.",
+   "lv": "b",
+   "g": "Income statement",
+   "a": "company"
+  },
+  "operating-margin": {
+   "t": "Operating margin",
+   "d": "Operating profit as a share of sales. It shows how much of each sales dollar is left after running costs, before interest and tax.",
+   "ex": "Say sales are $200,000 and operating profit is $40,000. The operating margin is 20%: 20 cents of every sales dollar.",
+   "lv": "n",
+   "g": "Income statement",
+   "a": "company"
+  },
+  "eps": {
+   "t": "Earnings per share (EPS)",
+   "d": "Profit divided by the number of shares. 'Diluted' EPS also counts shares that could be created from things like employee stock awards.",
+   "ex": "Say profit is $10 million and there are 5 million shares. Earnings per share is $2.",
+   "lv": "b",
+   "g": "Income statement",
+   "a": "company"
+  },
+  "diluted-shares": {
+   "t": "Diluted shares",
+   "d": "The average number of shares over the period, plus the extra shares that employee stock awards and similar rights could turn into.",
+   "ex": "Say a company has 100 million shares and employee awards could add 2 million more. Diluted shares are about 102 million.",
+   "lv": "n",
+   "g": "Income statement",
+   "a": "company"
+  },
+  "cash-flow-statement": {
+   "t": "Cash flow statement",
+   "d": "The report that tracks actual cash moving in and out over a period, split into three parts: the day-to-day business, investing (such as buying equipment) and financing (such as borrowing or paying dividends).",
+   "ex": "Say a company starts the year with $50,000 in the bank and ends with $70,000. The cash flow statement shows where the $20,000 increase came from.",
+   "lv": "n",
+   "g": "Cash flow",
+   "a": "company"
+  },
+  "op-cash-flow": {
+   "t": "Cash from operations",
+   "d": "The actual cash the business brought in from its normal activity. It can differ from profit because sales and costs are often recorded before cash changes hands.",
+   "ex": "Say a company books a $10,000 sale in December but the customer pays in January. Profit counts it in December; cash from operations counts it in January.",
+   "lv": "n",
+   "g": "Cash flow",
+   "a": "company"
+  },
+  "capex": {
+   "t": "Capital spending (capex)",
+   "d": "Cash spent on long-lasting things the business uses for years, such as buildings, machines and data centers.",
+   "ex": "Say a bakery buys a new $30,000 oven expected to last ten years. That $30,000 is capital spending.",
+   "lv": "n",
+   "g": "Cash flow",
+   "a": "company"
+  },
+  "fcf": {
+   "t": "Free cash flow",
+   "d": "Cash from operations minus capital spending: the cash left over that can pay down debt, buy back shares or pay dividends.",
+   "ex": "Say cash from operations is $80,000 and capital spending is $30,000. Free cash flow is $50,000.",
+   "lv": "n",
+   "g": "Cash flow",
+   "a": "company"
+  },
+  "fcf-margin": {
+   "t": "Free-cash-flow margin",
+   "d": "Of each dollar of sales, how many cents are left as free cash flow. This site adds up the last three years, so one unusual year counts for less.",
+   "ex": "Say three years of sales total $3 million and free cash flow totals $300,000. The free-cash-flow margin is 10%.",
+   "lv": "n",
+   "g": "Cash flow",
+   "a": "company"
+  },
+  "da": {
+   "t": "Depreciation and amortization",
+   "d": "A yearly accounting charge that spreads the cost of long-lasting assets over the years they are used. It lowers profit, but no cash leaves when it is recorded.",
+   "ex": "Say a $30,000 oven is expected to last ten years. The company records $3,000 of depreciation each year, though it paid the cash upfront.",
+   "lv": "n",
+   "g": "Cash flow",
+   "a": "company"
+  },
+  "stock-comp": {
+   "t": "Stock-based pay",
+   "d": "Pay given to employees as shares or rights to shares instead of cash. No cash leaves, but it costs shareholders because new shares shrink each owner's slice of the company.",
+   "ex": "Say a company gives staff 1 million new shares when 100 million already exist. Each existing share now owns a slightly smaller piece of the company.",
+   "lv": "n",
+   "g": "Cash flow",
+   "a": "company"
+  },
+  "balance-sheet": {
+   "t": "Balance sheet",
+   "d": "A snapshot, on one date, of what a company owns (assets), what it owes (liabilities) and the difference that belongs to shareholders (equity). Assets always equal liabilities plus equity.",
+   "ex": "Say a company owns $500,000 of things and owes $300,000. Its balance sheet shows $200,000 of shareholders' equity.",
+   "lv": "b",
+   "g": "Balance sheet",
+   "a": "company"
+  },
+  "total-assets": {
+   "t": "Total assets",
+   "d": "Everything the company owns, such as cash, buildings, equipment and money customers owe it, at the value shown in its accounts.",
+   "ex": "Say a company has $100,000 in cash, a $300,000 building and $100,000 owed by customers. Total assets are $500,000.",
+   "lv": "b",
+   "g": "Balance sheet",
+   "a": "company"
+  },
+  "current-assets": {
+   "t": "Short-term assets",
+   "d": "Cash and things expected to turn into cash within a year, such as goods waiting to be sold and money customers owe.",
+   "ex": "Say a company has $40,000 in cash, $30,000 of goods on its shelves and $30,000 owed by customers. Short-term assets are $100,000.",
+   "lv": "n",
+   "g": "Balance sheet",
+   "a": "company"
+  },
+  "current-liabilities": {
+   "t": "Short-term bills",
+   "d": "What the company must pay within a year, such as bills from suppliers, wages owed and loans coming due.",
+   "ex": "Say a company owes suppliers $40,000 and has a $20,000 loan due in six months. Short-term bills are $60,000.",
+   "lv": "n",
+   "g": "Balance sheet",
+   "a": "company"
+  },
+  "total-debt": {
+   "t": "Total debt",
+   "d": "All the money a company has borrowed, both loans due within a year and longer-term loans and bonds.",
+   "ex": "Say a company has a $50,000 bank loan due this year and $450,000 of bonds due in eight years. Total debt is $500,000.",
+   "lv": "b",
+   "g": "Balance sheet",
+   "a": "company"
+  },
+  "net-debt": {
+   "t": "Net debt",
+   "d": "Total debt minus cash. A negative figure means the company holds more cash than it owes.",
+   "ex": "Say a company owes $500,000 and holds $200,000 in cash. Net debt is $300,000.",
+   "lv": "n",
+   "g": "Balance sheet",
+   "a": "company"
+  },
+  "equity": {
+   "t": "Shareholders' equity",
+   "d": "Assets minus everything owed: the accounting value that belongs to shareholders. Large share buybacks can shrink it, even to below zero.",
+   "ex": "Say a company owns $500,000 and owes $300,000. Shareholders' equity is $200,000.",
+   "lv": "b",
+   "g": "Balance sheet",
+   "a": "company"
+  },
+  "retained-earnings": {
+   "t": "Retained earnings",
+   "d": "All the past profit a company has kept over the years instead of paying it out to shareholders as dividends.",
+   "ex": "Say a company has made $1 million in total profit since it began and paid $400,000 in dividends. Retained earnings are $600,000.",
+   "lv": "n",
+   "g": "Balance sheet",
+   "a": "company"
+  },
+  "goodwill": {
+   "t": "Goodwill",
+   "d": "The extra a company paid, above the accounting value of what it got, when it bought another business. It is an accounting entry, not cash.",
+   "ex": "Say a company buys a rival for $10 million when the rival's assets minus debts are worth $7 million. It records $3 million of goodwill.",
+   "lv": "n",
+   "g": "Balance sheet",
+   "a": "company"
+  },
+  "current-ratio": {
+   "t": "Current ratio",
+   "d": "Short-term assets divided by short-term bills. Above 1 means the company has more coming in within a year than it must pay out.",
+   "ex": "Say short-term assets are $100,000 and short-term bills are $60,000. The current ratio is about 1.7.",
+   "lv": "n",
+   "g": "Ratios & industry measures",
+   "a": "company"
+  },
+  "debt-to-assets": {
+   "t": "Debt to assets",
+   "d": "Total debt as a share of total assets: how much of what the company owns was paid for with borrowed money.",
+   "ex": "Say a company owns $1 million of assets and has $400,000 of debt. Debt to assets is 40%.",
+   "lv": "n",
+   "g": "Ratios & industry measures",
+   "a": "company"
+  },
+  "interest-cover": {
+   "t": "Interest cover",
+   "d": "Operating profit divided by interest expense: how many times over the company could pay its interest bill from its yearly profit.",
+   "ex": "Say operating profit is $40,000 and interest expense is $5,000. Interest cover is 8 times.",
+   "lv": "n",
+   "g": "Ratios & industry measures",
+   "a": "company"
+  },
+  "roa": {
+   "t": "Return on assets",
+   "d": "Profit divided by the average assets used to earn it: how much profit the company makes from everything it owns.",
+   "ex": "Say a company earned $50,000 of profit and held $1 million of assets on average. Return on assets is 5%.",
+   "lv": "n",
+   "g": "Ratios & industry measures",
+   "a": "company"
+  },
+  "roe": {
+   "t": "Return on equity",
+   "d": "Profit divided by average shareholders' equity. It can look huge when buybacks or losses have made equity small.",
+   "ex": "Say profit is $50,000 and shareholders' equity averaged $250,000. Return on equity is 20%.",
+   "lv": "n",
+   "g": "Ratios & industry measures",
+   "a": "company"
+  },
+  "gross-profitability": {
+   "t": "Gross profit over assets",
+   "d": "Gross profit divided by total assets: how much the business earns from what it owns, before running costs.",
+   "ex": "Say gross profit is $300,000 and total assets are $1 million. Gross profit over assets is 30%.",
+   "lv": "n",
+   "g": "Ratios & industry measures",
+   "a": "company"
+  },
+  "net-interest-income": {
+   "t": "Net interest income",
+   "d": "What a bank earns in interest on its loans and investments, minus the interest it pays on deposits and its own borrowing. It is a bank's main source of income.",
+   "ex": "Say a bank earns $60 million of interest on loans and pays $20 million on deposits. Net interest income is $40 million.",
+   "lv": "n",
+   "g": "Ratios & industry measures",
+   "a": "company"
+  },
+  "deposits": {
+   "t": "Deposits",
+   "d": "Money customers keep at a bank. The bank owes it back to them, and lends much of it out in the meantime.",
+   "ex": "Say customers keep $1 billion at a bank. The bank might lend out $700 million and hold the rest as cash and safe investments.",
+   "lv": "n",
+   "g": "Ratios & industry measures",
+   "a": "company"
+  },
+  "loan-loss": {
+   "t": "Reserves and charges for bad loans",
+   "d": "Money a bank sets aside for loans it expects will not be repaid. The yearly charge is the amount added to that reserve in the year, and it lowers profit.",
+   "ex": "Say a bank expects $10 million of its loans to go unpaid and adds $3 million to its reserve this year. The $3 million charge reduces this year's profit.",
+   "lv": "n",
+   "g": "Ratios & industry measures",
+   "a": "company"
+  },
+  "premiums": {
+   "t": "Premiums and claims",
+   "d": "Premiums are what customers pay an insurance company for coverage. Claims are what the insurer pays out when covered things go wrong.",
+   "ex": "Say an insurer collects $100 million in premiums and pays $70 million in claims. That leaves $30 million before its other costs.",
+   "lv": "n",
+   "g": "Ratios & industry measures",
+   "a": "company"
+  },
+  "ffo": {
+   "t": "Funds from operations (FFO)",
+   "d": "A profit measure for real-estate investment trusts (companies that own and rent out property). It adds back property depreciation and leaves out gains from selling property. The figure here is this site's approximation.",
+   "ex": "Say a property trust reports $50 million of profit after $30 million of depreciation. Its funds from operations are about $80 million.",
+   "lv": "n",
+   "g": "Ratios & industry measures",
+   "a": "company"
+  },
+  "quote": {
+   "t": "Stock quote",
+   "d": "The current trading information for a stock: the last price it traded at, plus the best prices buyers and sellers are offering right now.",
+   "ex": "Say a quote shows last $50.00, bid $49.98, ask $50.02. The last trade was at $50, and buyers and sellers are just a few cents apart.",
+   "lv": "b",
+   "g": "Prices & quotes",
+   "a": "trading"
+  },
+  "bid": {
+   "t": "Bid",
+   "d": "The highest price a buyer is offering to pay for a stock right now. If you sell at market price, you usually get about the bid.",
+   "ex": "Say the bid is $49.98. Selling one share at market price would likely bring in about $49.98.",
+   "lv": "b",
+   "g": "Prices & quotes",
+   "a": "trading"
+  },
+  "ask": {
+   "t": "Ask (offer)",
+   "d": "The lowest price a seller is willing to accept for a stock right now. If you buy at market price, you usually pay about the ask.",
+   "ex": "Say the ask is $50.02. Buying one share at market price would likely cost about $50.02.",
+   "lv": "b",
+   "g": "Prices & quotes",
+   "a": "trading"
+  },
+  "bid-ask-spread": {
+   "t": "Bid-ask spread",
+   "d": "The gap between the bid and the ask. It is a hidden cost of trading: buying at the ask and selling right away at the bid loses the spread.",
+   "ex": "Say the bid is $49.98 and the ask is $50.02. The spread is 4 cents, so buying and instantly selling 100 shares loses about $4.",
+   "lv": "b",
+   "g": "Prices & quotes",
+   "a": "trading"
+  },
+  "volume": {
+   "t": "Volume",
+   "d": "The number of shares traded in a period, usually one day. High volume means many people are buying and selling.",
+   "ex": "Say 2 million shares of a stock changed hands today, against a usual 1 million. Volume is twice its normal level.",
+   "lv": "b",
+   "g": "Prices & quotes",
+   "a": "trading"
+  },
+  "liquidity": {
+   "t": "Liquidity",
+   "d": "How easily something can be bought or sold quickly without moving its price much. Heavily traded stocks are liquid; thinly traded ones are not.",
+   "ex": "Say a large company's stock trades 10 million shares a day with a 1-cent spread, while a tiny company's trades 5,000 shares with a 20-cent spread. The first is far more liquid.",
+   "lv": "n",
+   "g": "Prices & quotes",
+   "a": "trading"
+  },
+  "slippage": {
+   "t": "Slippage",
+   "d": "The difference between the price you expected and the price your trade actually got, often because the price moved or there were too few shares at the expected price.",
+   "ex": "Say you place a market order expecting $50, but it fills at $50.15. Slippage is 15 cents a share.",
+   "lv": "n",
+   "g": "Prices & quotes",
+   "a": "trading"
+  },
+  "market-order": {
+   "t": "Market order",
+   "d": "An order to buy or sell right away at the best price available. It almost always fills, but the exact price is not set in advance.",
+   "ex": "Say the ask is $50.02 and you send a market order to buy 10 shares. You will likely pay around $50.02 each, though a fast-moving price can change that.",
+   "lv": "b",
+   "g": "Order types",
+   "a": "trading"
+  },
+  "limit-order": {
+   "t": "Limit order",
+   "d": "An order to buy at no more than a set price, or sell at no less than a set price. It controls the price, but it may never fill.",
+   "ex": "Say a stock is at $52 and you place a limit order to buy at $50. It fills only if the price falls to $50 or lower.",
+   "lv": "b",
+   "g": "Order types",
+   "a": "trading"
+  },
+  "stop-order": {
+   "t": "Stop order (stop-loss)",
+   "d": "An order that turns into a market order once the stock reaches a set price, called the stop price. It is often used to limit losses, but the fill can be worse than the stop price if the price drops fast.",
+   "ex": "Say you own a stock at $50 and set a stop at $45. If it trades at $45, your shares are sold at the next available price, which might be $44.",
+   "lv": "n",
+   "g": "Order types",
+   "a": "trading"
+  },
+  "stop-limit-order": {
+   "t": "Stop-limit order",
+   "d": "An order that turns into a limit order, not a market order, once the stop price is reached. It sets the worst price you accept, but it may not fill if the price moves past that limit.",
+   "ex": "Say you set a stop at $45 and a limit at $44. Once it trades at $45, you sell only at $44 or better. If it drops straight to $42, you may not sell.",
+   "lv": "n",
+   "g": "Order types",
+   "a": "trading"
+  },
+  "partial-fill": {
+   "t": "Partial fill",
+   "d": "When only part of an order is completed because there were not enough shares available at your price.",
+   "ex": "Say you place a limit order to buy 500 shares at $20, but only 200 are offered at that price. You get 200 shares; the other 300 wait or go unfilled.",
+   "lv": "n",
+   "g": "Order types",
+   "a": "trading"
+  },
+  "day-order": {
+   "t": "Day order",
+   "d": "An order that lasts only for the current trading day. If it has not filled by the close, it is canceled.",
+   "ex": "Say you place a day order to buy at $50 on Tuesday and the price never drops that low. The order is gone when the market closes Tuesday.",
+   "lv": "b",
+   "g": "Order types",
+   "a": "trading"
+  },
+  "good-til-canceled": {
+   "t": "Good-til-canceled (GTC) order",
+   "d": "An order that stays open across many days until it fills or you cancel it. Many brokers cancel these after a set number of days.",
+   "ex": "Say you place a GTC limit order to buy at $45 while the stock is at $50. It waits day after day until the price reaches $45 or the order ends.",
+   "lv": "n",
+   "g": "Order types",
+   "a": "trading"
+  },
+  "regular-hours": {
+   "t": "Regular trading hours",
+   "d": "The main US stock market session, from 9:30 a.m. to 4:00 p.m. Eastern time on weekdays, except market holidays. Most trading happens then.",
+   "ex": "Say you live in California. The regular session runs from 6:30 a.m. to 1:00 p.m. your time.",
+   "lv": "b",
+   "g": "Trading hours & settlement",
+   "a": "trading"
+  },
+  "pre-market": {
+   "t": "Pre-market trading",
+   "d": "Trading before the regular session opens at 9:30 a.m. Eastern. Fewer people trade then, so spreads are often wider and prices can jump around more.",
+   "ex": "Say a company posts good results at 7 a.m. Its stock might trade at $55 in the pre-market, up from $50, before the regular open.",
+   "lv": "n",
+   "g": "Trading hours & settlement",
+   "a": "trading"
+  },
+  "after-hours": {
+   "t": "After-hours trading",
+   "d": "Trading after the regular session closes at 4:00 p.m. Eastern. Like pre-market trading, there are fewer traders, wider spreads and bigger price swings.",
+   "ex": "Say a company reports results at 4:05 p.m. and its stock drops from $50 to $46 in after-hours trading. The next day's open may differ again.",
+   "lv": "n",
+   "g": "Trading hours & settlement",
+   "a": "trading"
+  },
+  "gap": {
+   "t": "Price gap",
+   "d": "When a stock opens the regular session well above or below the previous day's close, often after overnight news, so regular trading skips the prices in between.",
+   "ex": "Say a stock closes at $50 and opens the next morning at $44 after bad news. A stop order at $47 would sell near $44, not $47.",
+   "lv": "n",
+   "g": "Trading hours & settlement",
+   "a": "trading"
+  },
+  "settlement": {
+   "t": "Settlement (T+1)",
+   "d": "The step where the money and the shares actually change hands after a trade. Since May 2024, most US stock trades settle one business day after the trade, called T+1.",
+   "ex": "Say you sell shares on a Monday. The trade settles on Tuesday, and the cash is then fully yours to withdraw.",
+   "lv": "n",
+   "g": "Trading hours & settlement",
+   "a": "trading"
+  },
+  "margin": {
+   "t": "Buying on margin",
+   "d": "Borrowing money from your broker to buy investments, using what is in your account as security. Gains and losses both grow, you pay interest, and you can lose more than you put in.",
+   "ex": "Say you have $5,000 and borrow $5,000 to buy $10,000 of stock. If it falls 20% to $8,000, you have lost $2,000, or 40% of your own money.",
+   "lv": "n",
+   "g": "Margin & short selling",
+   "a": "trading"
+  },
+  "margin-call": {
+   "t": "Margin call",
+   "d": "A demand from your broker to add cash or securities when your own share of a margin account falls below the required minimum. The broker can also sell your holdings without asking, sometimes before any call is made.",
+   "ex": "Say you owe your broker $5,000 and your stock drops from $10,000 to $6,000. Your own share is now $1,000, so the broker may demand more money or sell.",
+   "lv": "n",
+   "g": "Margin & short selling",
+   "a": "trading"
+  },
+  "day-trading": {
+   "t": "Day trading",
+   "d": "Buying and selling the same stock within the same day, trying to profit from small price moves. Studies of day traders find most lose money over time.",
+   "ex": "Say you buy 100 shares at $50 at 10 a.m. and sell them at $50.50 at 2 p.m. That is one day trade, making $50 before costs.",
+   "lv": "n",
+   "g": "Margin & short selling",
+   "a": "trading"
+  },
+  "pattern-day-trader": {
+   "t": "Pattern day trader",
+   "d": "A FINRA label for frequent day traders in margin accounts, who had to keep a high minimum balance. FINRA replaced these rules with new intraday margin rules in 2026, with a transition period, so brokers' requirements are changing.",
+   "ex": "Say you made four day trades in one week in a margin account. Under the old rule, your broker could label you a pattern day trader and require a larger balance.",
+   "lv": "n",
+   "g": "Margin & short selling",
+   "a": "trading"
+  },
+  "short-selling": {
+   "t": "Short selling",
+   "d": "Borrowing shares and selling them, hoping to buy them back later at a lower price and return them. If the price rises instead, losses have no upper limit.",
+   "ex": "Say you short 10 shares at $50, receiving $500. If the price falls to $40, buying back costs $400: a $100 gain. If it rises to $80, you lose $300.",
+   "lv": "n",
+   "g": "Margin & short selling",
+   "a": "trading"
+  },
+  "short-squeeze": {
+   "t": "Short squeeze",
+   "d": "A fast price rise that forces short sellers to buy shares back to limit their losses. Their buying pushes the price up even more.",
+   "ex": "Say many traders shorted a stock at $20. Good news lifts it to $30, they rush to buy back, and the price shoots to $45.",
+   "lv": "n",
+   "g": "Margin & short selling",
+   "a": "trading"
+  },
+  "option": {
+   "t": "Option",
+   "d": "A contract giving the right, but not the duty, to buy or sell a stock at a set price before a set date. A US stock option contract usually covers 100 shares. Buyers can lose everything they paid; some option sellers can lose far more.",
+   "ex": "Say you pay $200 for an option on 100 shares. If the stock does not move your way before it expires, the option can end worthless and you lose the $200.",
+   "lv": "n",
+   "g": "Options & safeguards",
+   "a": "trading"
+  },
+  "call-option": {
+   "t": "Call option",
+   "d": "An option giving the right to buy a stock at a set price before the option expires. Buyers of calls profit if the stock rises enough above that price.",
+   "ex": "Say you buy a call to buy at $50 for $2 a share. If the stock reaches $60, the call is worth at least $10 a share. If it stays below $50, it expires worthless.",
+   "lv": "n",
+   "g": "Options & safeguards",
+   "a": "trading"
+  },
+  "put-option": {
+   "t": "Put option",
+   "d": "An option giving the right to sell a stock at a set price before the option expires. Buyers of puts profit if the stock falls enough below that price.",
+   "ex": "Say you buy a put to sell at $50 for $2 a share. If the stock drops to $40, the put is worth at least $10 a share. If it stays above $50, it expires worthless.",
+   "lv": "n",
+   "g": "Options & safeguards",
+   "a": "trading"
+  },
+  "strike-price": {
+   "t": "Strike price",
+   "d": "The set price at which an option lets its owner buy (for a call) or sell (for a put) the stock.",
+   "ex": "Say you own a call with a $50 strike price. You can buy the stock at $50, even if it now trades at $60.",
+   "lv": "n",
+   "g": "Options & safeguards",
+   "a": "trading"
+  },
+  "expiration-date": {
+   "t": "Expiration date",
+   "d": "The last day an option can be used. After it passes, the option no longer exists, and any value it had is gone.",
+   "ex": "Say your call option expires on June 20 and the stock is below the strike price that day. The option expires worthless.",
+   "lv": "n",
+   "g": "Options & safeguards",
+   "a": "trading"
+  },
+  "option-premium": {
+   "t": "Option premium",
+   "d": "The price paid to buy an option, quoted per share. The buyer pays it to the seller and does not get it back, whatever happens.",
+   "ex": "Say an option is quoted at $1.50. Because one contract usually covers 100 shares, it costs $150 plus any fees.",
+   "lv": "n",
+   "g": "Options & safeguards",
+   "a": "trading"
+  },
+  "trading-halt": {
+   "t": "Trading halt",
+   "d": "A pause in trading of one stock, ordered by an exchange or regulator, often while big news comes out or after a very sharp price move.",
+   "ex": "Say a company is about to announce a merger. The exchange may halt its stock for an hour so everyone can read the news before trading resumes.",
+   "lv": "n",
+   "g": "Options & safeguards",
+   "a": "trading"
+  },
+  "circuit-breaker": {
+   "t": "Market-wide circuit breaker",
+   "d": "A rule that pauses all US stock trading after a big one-day fall in the S&P 500: a 15-minute pause at 7% or 13% drops (before 3:25 p.m. Eastern), and a halt for the rest of the day at a 20% drop.",
+   "ex": "Say the S&P 500 falls 7% soon after the open. Trading across US stock markets stops for 15 minutes to let people catch their breath.",
+   "lv": "n",
+   "g": "Options & safeguards",
+   "a": "trading"
+  },
+  "cik": {
+   "t": "SEC company number (CIK)",
+   "d": "The number the SEC gives each company that files with it.",
+   "lv": "n",
+   "g": "Company details",
+   "a": "site"
+  },
+  "sic": {
+   "t": "Industry code (SIC)",
+   "d": "The SEC's own industry label for a company. It is broad and sometimes dated: Apple is filed under \"Electronic Computers\".",
+   "lv": "n",
+   "g": "Company details",
+   "a": "site"
+  },
+  "sector-type": {
+   "t": "Company type",
+   "d": "One of five groups this site uses to choose the right checks: general company, bank, insurer, utility or real-estate trust.",
+   "lv": "n",
+   "g": "Company details",
+   "a": "site"
+  },
+  "peer-group": {
+   "t": "Peer group",
+   "d": "The companies a figure is compared with: others of the same company type on this site's list. The page always names the group and its size.",
+   "lv": "n",
+   "g": "Grades and checks",
+   "a": "site"
+  },
+  "peer-median": {
+   "t": "Peer median",
+   "d": "The middle value in the peer group: half are above it and half below. So about half of any group fails a \"better than the median\" check by design.",
+   "lv": "n",
+   "g": "Grades and checks",
+   "a": "site"
+  },
+  "derived": {
+   "t": "Worked out by this site",
+   "d": "A figure this site calculated from filed numbers by a published formula, instead of a number the company reported directly.",
+   "lv": "n",
+   "g": "Grades and checks",
+   "a": "site"
+  },
+  "letter-grade": {
+   "t": "Letter grade",
+   "d": "A to F for one area, from the share of that area's checks the company passed. It describes reported numbers; it is not a forecast.",
+   "lv": "n",
+   "g": "Grades and checks",
+   "a": "site"
+  },
+  "check": {
+   "t": "Check",
+   "d": "One pass-or-fail question with a published rule, such as \"Did sales grow last year?\".",
+   "lv": "n",
+   "g": "Grades and checks",
+   "a": "site"
+  },
+  "tier": {
+   "t": "How much a check counts",
+   "d": "How much a check counts toward an area's grade: \"counts in full\", \"counts half\", or \"shown only\" (displayed but left out of the grade).",
+   "lv": "n",
+   "g": "Grades and checks",
+   "a": "site"
+  },
+  "not-graded": {
+   "t": "Not graded",
+   "d": "Shown when fewer than three full-weight checks could be worked out for an area. The page says which checks are missing.",
+   "lv": "n",
+   "g": "When a number is missing",
+   "a": "site"
+  },
+  "not-available": {
+   "t": "Not available",
+   "d": "The number is not in the SEC's standard data feed for this company. It is never shown as zero.",
+   "lv": "n",
+   "g": "When a number is missing",
+   "a": "site"
+  },
+  "does-not-apply": {
+   "t": "Does not apply",
+   "d": "The check or line makes no sense for this type of company. Banks, for example, have no capital-spending line.",
+   "lv": "n",
+   "g": "When a number is missing",
+   "a": "site"
+  },
+  "bull-bear": {
+   "t": "Bull case and bear case",
+   "d": "The points in a company's favor and the points against it. Here both are assembled by a script from the passed and failed checks.",
+   "lv": "n",
+   "g": "Value stories",
+   "a": "site"
+  },
+  "needs-price": {
+   "t": "Needs price data",
+   "d": "Share prices appear only inside TradingView's boxes, which this site's own scripts cannot read. Until a price-data company gives permission to use prices, anything worked out from a price is held back.",
+   "lv": "n",
+   "g": "When a number is missing",
+   "a": "site"
+  }
+ }
+}

@@ -124,7 +124,12 @@ The site repository holds the NHL code, data and outputs under `model/nhl`. Its 
 
 ## AllThingsInvesting (since Dec 3, 2026)
 
-No job of its own yet. Every `season.py` run on this computer rebuilds the investing files (SEC data cached about 20
+News: cloud routine "TheBrogram · Investing news", weekdays about 8:00 AM and 5:00 PM ET (cron `0 13,22 * * 1-5`
+UTC, an hour later in summer time). It commits `invnews.json` at the site root after `news_check.py` passes; GitHub
+Pages serves it directly. `publish_site.py` keeps a copy in `program/investing/data/news.json` for the preview and never
+overwrites the site's copy.
+
+Everything else: no job of its own yet. Every `season.py` run on this computer rebuilds the investing files (SEC data cached about 20
 hours, fund names weekly), so they refresh whenever a sports job builds and publishes the hub. GitHub's runs do not
 have `program/investing/` and keep the last published copy. A nightly GitHub job needs Josh to add an `SEC_CONTACT`
 secret first. To add a well-known new listing, put its ticker in `program/investing/listings.json`.
