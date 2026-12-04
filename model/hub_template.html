@@ -1046,6 +1046,7 @@ h2,.phero h2,.cashtop h2,.cfhead h2{font-weight:600;font-size:clamp(24px,3vw,30p
 .progm em{font:600 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;font-style:normal;color:var(--pa);border:1px solid rgba(107,140,255,.35);border-radius:5px;padding:2px 5px}
 .progm .ck{color:var(--grn);font-size:13px}
 body.inv .tbs,body.inv #foot{display:none}
+body.ivon .tbs{display:flex;flex:1 1 auto}@media (min-width:720px){body.ivon #tbt{display:none}}@media (max-width:719px){body.ivon .tbs{display:none}}body.ivon .tbs a[aria-current=true]{color:var(--hi);background:var(--iv-d);box-shadow:inset 0 0 0 1px var(--iv-l)}
 @media (max-width:959px){body.inv .tb .brand b{display:inline}body.inv .tb .brand::before{margin-right:9px}}
 .ivp{max-width:720px;padding-block:40px 24px}
 .ivp h1{font:600 clamp(30px,5vw,44px)/1.08 var(--disp);letter-spacing:-.02em;margin:10px 0 14px;text-wrap:balance}
@@ -1056,7 +1057,8 @@ body.inv .tbs,body.inv #foot{display:none}
 /* ---- AllThingsInvesting (2026-12-02). Everything is scoped: .iv (the investing sections), #ivsearch, #ivfoot, #ivdlg, #ivtip. One accent: --iv ---- */
 :root{--iv:#7c9cff;--iv-d:rgba(124,156,255,.14);--iv-l:rgba(124,156,255,.4);--iv-a:#e0a043;--ivdim:#7d8790}
 #ivsearch,#ivfoot{display:none}
-body.ivon #ivsearch{display:block;position:relative;margin-left:auto;flex:0 1 320px;min-width:0}
+body.ivon #ivsearch{display:block;position:relative;margin-left:auto;flex:0 1 280px;min-width:150px}
+@media (max-width:1199px){body.ivon #ivsearch{flex-basis:150px;min-width:120px}body.ivon .tbs a{padding:7px 7px}body.ivon .tbr1{gap:12px}}
 body.ivon #ivfoot{display:block}
 body.inv .tbt a[aria-current=true]::after{background:var(--iv)}
 #ivabout{display:none}
@@ -1640,16 +1642,17 @@ const NAV=[
  {k:'fantasy',n:'Fantasy',tabs:[{n:'NFL',v:['fantasy']}],soon:'More sports are on the way.'},
  {k:'about',n:'About',v:['about'],hide:true},
  {k:'investing',n:'Investing',v:['investing'],hide:true},
- {k:'inv',n:'AllThingsInvesting',hide:true,v:['inv-about'],tabs:[{n:'News',v:['inv-news']},{n:'Big Picture',v:['inv-big']},{n:'Markets',v:['inv-markets']},{n:'Grader',v:['inv-grader','inv-stock']},{n:'Portfolio',v:['inv-portfolio']},{n:'Track record',v:['inv-record']},{n:'Learn',v:['inv-learn']}]},
+ {k:'inv',n:'AllThingsInvesting',hide:true,v:['inv-about'],tabs:[{n:'Big Picture',v:['inv-big']},{n:'News',v:['inv-news']},{n:'Markets',v:['inv-markets']},{n:'Grader',v:['inv-grader','inv-stock']},{n:'Portfolio',v:['inv-portfolio']},{n:'Track record',v:['inv-record']},{n:'Learn',v:['inv-learn']}]},
  {k:'tracker',n:'Bet Tracker',right:true,tabs:[{n:'Overview',v:['tracker']},{n:'All bets',v:['tracker-bets']},{n:'Parlay builder',v:['tracker-build']}]}];
 const navto=v=>v==='weeks'?'week-'+cur:v==='cfb-weeks'?(typeof CS!=='undefined'&&CS.wk?'cfb-week-'+CS.wk:'cfb'):v;
 const navfirst=s=>s.tabs?navto(s.tabs[0].v[0]):navto(s.v[0]);
 function navkey(v){const h=location.hash.slice(1);if(v==='tracker'){const m=h.match(/^tracker-(bets|build)$/);return m?'tracker-'+m[1]:'tracker'}if(v!=='cash')return v;const m=h.match(/^cash-(nfl|cfb|nba)$/);return m?'cash-'+m[1]:'cash-nfl'}
 function navsync(v){const key=navkey(v);let S=NAV[0],T=null;
   for(const s of NAV){if(s.v&&s.v.includes(key)){S=s;break}const t=(s.tabs||[]).find(t=>t.v.includes(key));if(t){S=s;T=t;break}}
-  $('#tbs').innerHTML=NAV.filter(s=>!s.hide).map(s=>`${s.right?'<span class="sp"></span>':''}<a href="#${navfirst(s)}" class="${s.k}" aria-current="${s===S}">${s.k!=='home'&&s.k!=='tracker'?'<i></i>':''}${s.n}</a>`).join('');
+  const IVT=S.k==='inv';$('#tbs').setAttribute('aria-label',IVT?'AllThingsInvesting sections':'Sports');
+  $('#tbs').innerHTML=IVT?S.tabs.map(t=>`<a href="#${navto(t.v[0])}" aria-current="${t===T}">${t.n}</a>`).join(''):NAV.filter(s=>!s.hide).map(s=>`${s.right?'<span class="sp"></span>':''}<a href="#${navfirst(s)}" class="${s.k}" aria-current="${s===S}">${s.k!=='home'&&s.k!=='tracker'?'<i></i>':''}${s.n}</a>`).join('');
   const tb=$('#tbt');tb.hidden=!S.tabs;tb.innerHTML=S.tabs?S.tabs.map(t=>`<a href="#${navto(t.v[0])}" aria-current="${t===T}">${t.n}</a>`).join('')+(S.soon?`<span class="note" style="margin-left:auto;font-size:12.5px">${S.soon}</span>`:''):'';
-  document.documentElement.style.setProperty('--tbh',S.tabs?'101px':'57px');
+  document.documentElement.style.setProperty('--tbh',S.tabs&&!(IVT&&!matchMedia('(max-width:719px)').matches)?'101px':'57px');
   document.querySelectorAll('.tbsub').forEach(x=>x.remove());
   if(T&&T.subs){const box=$('#v-'+(key.startsWith('cash')?'cash':key.startsWith('tracker')?'tracker':key));if(box){const d=document.createElement('div');d.className='tbsub';d.setAttribute('role','group');d.setAttribute('aria-label',T.n);
     d.innerHTML=T.subs.map(([n,x])=>`<a href="#${navto(x)}" aria-current="${x===key}">${n}</a>`).join('');box.before(d)}}
@@ -1658,6 +1661,7 @@ function navsync(v){const key=navkey(v);let S=NAV[0],T=null;
   if(SITEPATH){try{const want=new URL(PF[S.k]||'',ROOTURL).pathname,have=location.pathname.replace(/index\.html$/,'');if(want!==have)history.replaceState(null,'',want+location.search+location.hash)}catch(e){}}
   progsync(S.k==='investing'||S.k==='inv');document.body.classList.toggle('ivon',S.k==='inv');
   document.title=(S.k==='home'?'AllThingsSports · Sports predictions, picks and a free bet tracker':S.n+(T?' '+(T.n===T.n.toUpperCase()?T.n:T.n.toLowerCase()):'')+' · AllThingsSports');if(S.k==='investing')document.title='Investing · TheBrogram';if(S.k==='inv')document.title=(T?T.n:'Markets')+' · AllThingsInvesting'}
+matchMedia('(max-width:719px)').addEventListener('change',()=>{if(document.body.classList.contains('ivon'))document.documentElement.style.setProperty('--tbh',matchMedia('(max-width:719px)').matches?'101px':'57px')});
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||a.target)return;const h=a.getAttribute('href');if(h.length<2)return;e.preventDefault();if(location.hash===h)route();else location.hash=h.slice(1)});
 /* ---- the slate as a slim list beside an open game (NBA, NHL, college, Champions League; wide screens only) ---- */
 function railrows(h){let m;
@@ -3134,8 +3138,8 @@ function go(v,fn){const my=++seq;tip();redraw=null;const run=()=>{show('inv-'+v)
  show('investing');q('#v-investing').innerHTML=`<div class="ivp" aria-busy="true"><div class="eyebrow"><span>TheBrogram · Investing</span></div><p class="note" style="margin-top:14px">Loading…</p></div>`;
  load().then(()=>{if(my===seq&&here())run()},()=>{if(my===seq&&here()){show('investing');investing()}})}
 function route(h){let m;
- if(h==='investing'||h==='inv-news')go('news',news);
- else if(m=h.match(/^inv-big(?:-(month|quarter|6m|year|20\d\d))?$/))go('big',()=>big(m[1]||'year'));
+ if(h==='inv-news')go('news',news);
+ else if(h==='investing'||(m=h.match(/^inv-big(?:-(month|quarter|6m|year|20\d\d))?$/)))go('big',()=>big(m&&m[1]||'year'));
  else if(h==='inv-markets')go('markets',markets);
  else if(h==='inv-grader')go('grader',grader);
  else if(m=h.match(/^inv-stock-([A-Za-z0-9-]+?)(?:-(value|financials|shares|filings|insiders))?$/))go('stock',()=>stock(m[1].toUpperCase(),m[2]||'grades'));
