@@ -10,8 +10,94 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-04T08:09:43-05:00",
+ "updated": "2026-12-04T17:10:36-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-04T17:10:36-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks fall as tech sells off; Nasdaq drops 2.4%",
+     "summary": "The S&P 500 fell 1.47% to 7,297. The Nasdaq lost 2.37% and the Dow dropped 0.77%. Technology stocks fell more than 3%. A Wall Street Journal report said OpenAI's sales missed its own goal. Health care, real estate and basic-goods stocks rose.",
+     "why": "Tech companies make up a big share of major stock indexes, so a sharp drop in them can pull down many retirement and index-fund accounts.",
+     "companies": [
+      "NVDA",
+      "ORCL"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+       "published": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "US employers cut 6,000 jobs in November",
+     "summary": "The government said the US lost 6,000 jobs in November. Over the past year, employers added about 67,000 jobs a month on average. The unemployment rate was 4.0%. September and October hiring was revised down by 78,000 jobs in total. Pay rose 0.2% for the month.",
+     "why": "A weaker job market can slow spending and change what the Federal Reserve does with interest rates, which affects loan costs and stock prices.",
+     "companies": [],
+     "official": true,
+     "sources": [
+      {
+       "outlet": "Bureau of Labor Statistics",
+       "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+       "published": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "Traders still expect a Fed rate hike next week",
+     "summary": "The 10-year Treasury yield, which sets the tone for many loan rates, fell about 0.06 percentage points to near 5.02% after the weak jobs data. Traders still saw a better than 94% chance the Fed raises rates by 0.25 percentage points on December 9.",
+     "why": "A Fed rate hike makes borrowing on mortgages, cars and credit cards cost more, and can weigh on stock prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+       "published": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia drops nearly 8% on report of delayed SEC filing",
+     "summary": "Nvidia shares fell nearly 8% on Friday. Semafor reported the chip maker would delay a report it must file with regulators. The stock was already down over 4% before trading opened. On Thursday, CEO Jensen Huang answered Senate questions.",
+     "why": "Nvidia is one of the largest US companies, so a big drop in its shares can drag down major stock indexes and many funds that own it.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+       "published": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Bitcoin falls below $50,000 for the first time in two years",
+     "summary": "Bitcoin dropped about 9.8% on Friday to near $48,200, after falling about 12% on Thursday. Investors feared advances in artificial intelligence could weaken the security behind cryptocurrencies. Bitcoin is far below its record above $126,000 set in October 2025.",
+     "why": "Big swings in bitcoin can hit people who hold it and companies whose business depends on crypto.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance (AFP)",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html",
+       "published": "2026-12-04"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-04T08:09:43-05:00",
