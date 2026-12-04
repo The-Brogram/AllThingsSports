@@ -1,0 +1,19 @@
+date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
+20261203,401873096,KC@LA,prop,Blake Corum,4429096.0,Total Rushing Yards (incl. overtime),under,70.5,,0.6115755872289159,0.08776606341939208,True
+20261203,401873096,KC@LA,prop,Konata Mumpfield,4710855.0,Total Receiving Yards (incl. overtime),under,45.5,,0.6087757021783584,0.08496617836883458,True
+20261203,401873096,KC@LA,prop,Josh Downs,4688813.0,Total Receiving Yards (incl. overtime),under,39.5,,0.5780730566740453,0.05426353286452146,True
+20261203,401873096,KC@LA,prop,Emmett Johnson,4832955.0,Total Rushing Yards (incl. overtime),over,22.5,,0.5713974147562688,0.04758789094674498,True
+20261203,401873096,KC@LA,prop,Blake Corum,4429096.0,Total Receiving Yards (incl. overtime),under,15.5,,0.562997261552771,0.03918773774324713,True
+20261203,401873096,KC@LA,prop,Colby Parkinson,4242557.0,Total Receiving Yards (incl. overtime),under,20.5,,0.5518887057959558,0.028079181986432,True
+20261203,401873096,KC@LA,prop,Xavier Worthy,4683062.0,Total Receiving Yards (incl. overtime),over,17.5,,0.5450521763247309,0.021242652515207072,False
+20261203,401873096,KC@LA,prop,Kenneth Walker III,4567048.0,Total Rushing Yards (incl. overtime),under,61.5,,0.5306906375957561,0.00688111378623224,True
+20261203,401873096,KC@LA,prop,Patrick Mahomes,3139477.0,Total Passing Yards (incl. overtime),under,243.5,,0.5293473391486766,0.005537815339152763,False
+20261203,401873096,KC@LA,prop,Rashee Rice,4428331.0,Total Receiving Yards (incl. overtime),over,42.5,,0.5292119238757391,0.005402400066215285,False
+20261203,401873096,KC@LA,prop,Emmett Johnson,4832955.0,Total Receiving Yards (incl. overtime),over,15.5,,0.5259484073576459,0.0021388835481220836,True
+20261203,401873096,KC@LA,prop,Tyler Higbee,2573401.0,Total Receiving Yards (incl. overtime),under,28.5,,0.5193517711212204,-0.004457752688303396,False
+20261203,401873096,KC@LA,prop,Matthew Stafford,12483.0,Total Passing Yards (incl. overtime),under,214.5,,0.5186638478201124,-0.005145675989411402,False
+20261203,401873096,KC@LA,prop,Kenneth Walker III,4567048.0,Total Receiving Yards (incl. overtime),under,15.5,,0.5180081730543216,-0.0058013507552022725,False
+20261203,401873096,KC@LA,prop,Travis Kelce,15847.0,Total Receiving Yards (incl. overtime),under,47.5,,0.5112655821305069,-0.012543941679016957,False
+20261203,401873096,KC@LA,prop,Kyren Williams,4430737.0,Total Receiving Yards (incl. overtime),over,20.5,,0.5112655821305068,-0.012543941679017068,False
+20261203,401873096,KC@LA,prop,Kyren Williams,4430737.0,Total Rushing Yards (incl. overtime),over,38.5,,0.5013162085089001,-0.022493315300623706,True
+20261203,401873096,KC@LA,game,,,KC moneyline,,,-110.0,,0.06059545454545445,False

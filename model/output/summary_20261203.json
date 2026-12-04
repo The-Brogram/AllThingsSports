@@ -1,0 +1,87 @@
+{
+ "date": "20261203",
+ "week": 13,
+ "built": "2026-12-03 19:10",
+ "games": [
+  {
+   "id": "kc-la",
+   "a": "KC",
+   "h": "LA",
+   "win": "KC",
+   "pw": 0.55555,
+   "pa": 22.519310234954197,
+   "ph": 21.332288227111025,
+   "ma": 21.888209182562136,
+   "mh": 22.16598910413043,
+   "line": "KC -1.5",
+   "total": 43.5,
+   "likely": [
+    {
+     "player": "Tyler Higbee",
+     "team": "LA",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7764804098443246
+    },
+    {
+     "player": "Josh Downs",
+     "team": "KC",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7686550973797245
+    },
+    {
+     "player": "Rashee Rice",
+     "team": "KC",
+     "outcome": "25+ receiving yds",
+     "prob": 0.7369166454474533
+    },
+    {
+     "player": "Patrick Mahomes",
+     "team": "KC",
+     "outcome": "190+ passing yds",
+     "prob": 0.735743432901108
+    },
+    {
+     "player": "Matthew Stafford",
+     "team": "LA",
+     "outcome": "170+ passing yds",
+     "prob": 0.7328808039642989
+    },
+    {
+     "player": "Kyren Williams",
+     "team": "LA",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7260623365503381
+    },
+    {
+     "player": "Travis Kelce",
+     "team": "KC",
+     "outcome": "25+ receiving yds",
+     "prob": 0.713693840652559
+    },
+    {
+     "player": "Xavier Worthy",
+     "team": "KC",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7037402610754316
+    }
+   ],
+   "td": [
+    {
+     "player": "Kenneth Walker III",
+     "team": "KC",
+     "prob": 0.5167280149582307
+    },
+    {
+     "player": "Kyren Williams",
+     "team": "LA",
+     "prob": 0.46992908691931834
+    },
+    {
+     "player": "Blake Corum",
+     "team": "LA",
+     "prob": 0.4129248021534325
+    }
+   ]
+  }
+ ]
+}
