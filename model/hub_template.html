@@ -1156,6 +1156,7 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 .iv .bgsel{font:inherit;color:var(--iv);background:var(--pan);border:1px solid var(--iv-l);border-radius:10px;padding:2px 34px 2px 12px;cursor:pointer;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--iv) 50%),linear-gradient(135deg,var(--iv) 50%,transparent 50%);background-position:calc(100% - 17px) 55%,calc(100% - 11px) 55%;background-size:6px 6px;background-repeat:no-repeat;max-width:100%}
 .iv .bgsel:focus-visible{outline:2px solid var(--iv);outline-offset:2px}
 .iv .bgtl{display:grid;gap:10px}
+.iv .bggrid{margin-top:14px}.iv .bggrid .nwmain>h3.ltg:first-child,.iv .bggrid .nwmain>.empty:first-child{margin-top:0}.iv .bghint{font-size:12px;color:var(--ivdim);margin:-4px 10px 8px}@media (max-width:759px){.iv .bghint{display:none}}
 .iv .bgul{margin:0;padding-left:20px;display:grid;gap:5px;max-width:76ch}.iv .bgul li{font-size:15px;line-height:1.55;color:var(--fg);padding-left:2px}.iv .bgul li::marker{color:var(--iv)}.iv .bgrecap .bgul li{font-size:15.5px}
 @media (max-width:519px){.iv .bgul{padding-left:18px}.iv .bgul li{font-size:14.5px}.iv .bgnow{grid-template-columns:1fr 1fr;gap:8px}.iv .bgnow .ivt{padding:12px}.iv .bgnow .ivt .v{font-size:24px}}
 .iv .nw.bge .nwk .bgd{font:600 11.5px var(--mono);color:var(--fg)}
@@ -2531,7 +2532,8 @@ function news(){const Bx=box('news');title('News');
  Bx.onclick=e=>{const b=e.target.closest('[data-nwtop]');if(!b)return;NTOP=b.dataset.nwtop;draw();const g=q('#v-inv-news .nwgrid');if(g&&g.getBoundingClientRect().top<0)g.scrollIntoView({block:'start'})};
  if(NX)draw();else{Bx.innerHTML=intro+IDX+'<p class="note" style="margin-top:24px">Loading the news…</p>';nload().then(()=>{if(q('#v-inv-news')&&!q('#v-inv-news').hidden)draw()})}}
 /* ---------- Big Picture: dated record since 2020 (invbig.json, weekly cloud routine), what is still in place, recaps ---------- */
-let BG=null,BGP=null;
+let BG=null,BGP=null;const BGM=new Set();
+const MFULL=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const bload=()=>BGP||(BGP=fetch('invbig.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(j=>{BG=j&&Array.isArray(j.events)?j:{events:[],standing:[],recaps:{}};return BG}).catch(()=>{BGP=null;BG={events:[],standing:[],recaps:{}};return BG}));
 const BABBR=/\b(?:Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec|Mr|Mrs|Ms|Dr|St|No|vs|Inc|Co|Corp|Jr|Sr|Gov|Sen|Rep|Gen|Lt|approx|est)\.$/i;
 /* summaries as bullet points: one sentence each; very short sentences join the one before */
@@ -2542,7 +2544,7 @@ function bgrange(p){const td=today(),[y,m]=td.split('-').map(Number);
  if(/^20\d\d$/.test(p))return{from:p+'-01-01',to:p+'-12-31',recap:p,all:false};
  if(p==='month')return{from:td.slice(0,7)+'-01',to:td,all:true};
  if(p==='quarter'){const q=Math.floor((m-1)/3);return{from:y+'-'+String(q*3+1).padStart(2,'0')+'-01',to:td,recap:y+'-Q'+(q+1),all:true}}
- if(p==='6m'){const d=new Date(y,m-1,+td.slice(8,10));d.setMonth(d.getMonth()-6);return{from:iso(d),to:td,all:true}}
+ if(p==='6m'){const d=new Date(y,m-6,1);return{from:iso(d),to:td,all:true}}
  return{from:y+'-01-01',to:td,recap:String(y),all:false}}
 function bgcard(it){const cos=(it.companies||[]).filter(t=>X&&X.companies&&X.companies.some(c=>c.t===t)),maj=it.level==='major';
  return`<article class="nw bge${maj?' bgmaj':''}"><div class="nwk"><span class="bgd">${E(dt(it.date))}</span><span class="ivtopic">${E(it.topic)}</span>${maj?'<span class="bglv">Major</span>':''}${it.official?'<span class="nwo">Official</span>':''}${cos.map(t=>`<a class="tk" href="#inv-stock-${E(t)}">${E(t)}</a>`).join('')}</div>
@@ -2566,16 +2568,30 @@ function big(per){const Bx=box('big');title('Big Picture');
    <p class="note">${E(dt(R.from))} to ${E(dt(R.to))} · ${L.length} ${L.length===1?'event':'events'} on record</p>`;
   if(rc)h+=`<div class="bgrecap"><h3>${/Q/.test(R.recap)?'The quarter':'The year'}${rc.so_far?' so far':''}, in short</h3>${bul(rc.text)}</div>`;
   const byMonth=A=>{const g={};A.forEach(x=>(g[x.date.slice(0,7)]=g[x.date.slice(0,7)]||[]).push(x));return Object.entries(g).map(([k,v])=>`<h3 class="ltg">${E(mon(k))}</h3><div class="bgtl">${v.map(bgcard).join('')}</div>`).join('')};
-  if(!L.length)h+=`<div class="empty"><b>Nothing big enough for this record ${per==='month'?'this month':'in this period'} yet.</b> The day-to-day stories are on the <a href="#inv-news">News</a> tab.</div>`;
-  else if(R.all)h+=byMonth(L);
-  else{const M=L.filter(x=>x.level==='major'),N=L.filter(x=>x.level!=='major');h+=M.length?byMonth(M):'<p class="note">No major event on record yet.</p>';
-   if(N.length)h+=`<details class="nwold bgmore"><summary>${N.length} smaller ${N.length===1?'event':'events'} in this period</summary>${byMonth(N)}</details>`}
+  /* months column (not for "this month"): All plus each month; 6 months and years take several months at once */
+  const yrv=per==='year'||/^20\d\d$/.test(per),multi=per==='6m'||yrv,col=per!=='month'&&L.length>0;
+  const MS=[];{let[yy,mm]=R.from.split('-').map(Number);const[ey,em]=R.to.split('-').map(Number);while(yy<ey||(yy===ey&&mm<=em)){MS.push(yy+'-'+String(mm).padStart(2,'0'));if(++mm>12){mm=1;yy++}}}MS.reverse();
+  const cntM=k=>L.filter(x=>x.date.startsWith(k)).length,cross=MS.length&&MS[0].slice(0,4)!==MS[MS.length-1].slice(0,4);
+  const months=yrv?MS.filter(cntM):MS;[...BGM].forEach(k=>{if(!months.includes(k))BGM.delete(k)});
+  const mname=k=>MFULL[+k.slice(5,7)-1]+(cross?' '+k.slice(0,4):'');
+  const LL=BGM.size?L.filter(x=>BGM.has(x.date.slice(0,7))):L;
+  let body='';
+  if(!L.length)body=`<div class="empty"><b>Nothing big enough for this record ${per==='month'?'this month':'in this period'} yet.</b> The day-to-day stories are on the <a href="#inv-news">News</a> tab.</div>`;
+  else if(!LL.length)body=`<div class="empty"><b>Nothing big enough for this record in ${E(mname([...BGM][0]))}${BGM.size>1?' or the other months picked':''}.</b> Pick another month or All.</div>`;
+  else if(R.all||BGM.size)body=byMonth(LL);
+  else{const M=LL.filter(x=>x.level==='major'),N=LL.filter(x=>x.level!=='major');body=M.length?byMonth(M):'<p class="note">No major event on record yet.</p>';
+   if(N.length)body+=`<details class="nwold bgmore"><summary>${N.length} smaller ${N.length===1?'event':'events'} in this period</summary>${byMonth(N)}</details>`}
+  if(col)h+=`<div class="nwgrid bggrid"><nav class="nwside" aria-label="Months"><h3>Months</h3>${multi?'<p class="bghint">Pick one or more</p>':''}<button type="button" data-bgm="" aria-pressed="${!BGM.size}">All<small>${L.length}</small></button>${months.map(k=>{const n=cntM(k);return`<button type="button" data-bgm="${k}" aria-pressed="${BGM.has(k)}"${n?'':' class="nwz"'}>${E(mname(k))}<small>${n||''}</small></button>`}).join('')}</nav><div class="nwmain">${body}</div></div>`;
+  else h+=body;
   const S=BG.standing||[];
   if(S.length){const st={'in effect':['st-in','In effect'],changed:['st-ch','Changed'],ended:['st-end','Ended']};
    h+=`<h2 class="sec">Still in place</h2><p class="note">Rules, laws and conditions from recent years that still shape the market, with what is true now. Each was last checked on the date shown.</p><div class="bgst">${S.map(s=>{const c=st[s.status]||st['in effect'];return`<article class="nw bgs"><div class="nwk"><span class="bgstat ${c[0]}">${c[1]}</span><span>Since ${E(dt(s.since))}</span><span>Checked ${E(dt(s.checked))}</span></div><h3>${E(s.title)}</h3><p class="bgnote"><b>Now:</b> ${E(s.status_note)}</p><div style="margin-top:8px">${bul(s.summary)}</div>${s.why?`<p class="why"><b>Why it matters:</b> ${E(s.why)}</p>`:''}<div class="src">${(s.sources||[]).map(x=>`<a href="${E(x.url)}" target="_blank" rel="noopener nofollow">${E(x.outlet)} ↗</a><span>${E(dt(x.published))}</span>`).join('')}</div></article>`}).join('')}</div>`}
   h+=`<p class="note" style="margin-top:18px">How this is made: an AI (Claude) reads reporting from established news outlets and official releases, records only events that clearly mattered for markets, and writes each entry in its own words, with links to its sources. A script checks every entry (sources from a list of trusted outlets, dates, plain words, no forecasts) before it is published. ${BG.updated?'Last updated '+E(dt(BG.updated))+'. ':''}Entries can contain mistakes; <a href="${ISSUE}" target="_blank" rel="noopener">report one</a>. This is a record of events, not advice to buy or sell anything.</p>`;
   Bx.innerHTML=h;
-  q('#bgsel').onchange=ev=>{per=ev.target.value;history.replaceState(null,'',location.pathname+location.search+'#inv-big-'+per);draw()}};
+  q('#bgsel').onchange=ev=>{per=ev.target.value;BGM.clear();history.replaceState(null,'',location.pathname+location.search+'#inv-big-'+per);draw()}};
+ Bx.onclick=e=>{const b=e.target.closest('[data-bgm]');if(!b)return;const k=b.dataset.bgm,multi=per==='6m'||per==='year'||/^20\d\d$/.test(per);
+  if(!k)BGM.clear();else if(multi){BGM.has(k)?BGM.delete(k):BGM.add(k)}else{const on=BGM.has(k);BGM.clear();if(!on)BGM.add(k)}
+  draw();const g=q('#v-inv-big .bggrid');if(g&&g.getBoundingClientRect().top<0)g.scrollIntoView({block:'start'})};
  if(BG)draw();else{Bx.innerHTML=intro+'<p class="note" style="margin-top:24px">Loading…</p>';bload().then(()=>{if(q('#v-inv-big')&&!q('#v-inv-big').hidden)draw()})}}
 function markets(){const Bx=box('markets'),e=X.economy||{},y=e.yield_curve,inf=e.inflation,un=e.unemployment,pay=e.payrolls,gdp=e.gdp,fed=e.fed,td=today();
  const none=(k,why)=>`<div class="ivt"><span class="k">${k}</span><span class="v na">Not available</span><span class="w">${why||'This figure did not arrive in the latest update.'}</span></div>`;
