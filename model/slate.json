@@ -512,6 +512,22 @@
      "00-0039049"
     ]
    }
+  },
+  "20261203": {
+   "title": "Chiefs at Rams Game Book",
+   "notes": {
+    "KC": "Kenneth Walker III (groin) returns after missing three games: full practice all week, no game designation, and Andy Reid said he is on track to play (Chiefs.com Dec 2; KCTV5 Nov 30; ESPN's Nate Taylor via FantasyFootballers Dec 1). His touches may be managed and Emmett Johnson (22, 23, 17 carries in Weeks 10-12) keeps a role, so Chiefs rushing numbers are held. Out: WR Jalen Royals (ankle), G Trey Smith (ankle), OT Jaylon Moore (ankle), DT Omarr Norman-Lott (personal/knee). Questionable: OL Joshua Ezeudu (foot), DL Peter Woods (neck/ankle). Mahomes and Kelce practiced fully with no designation.",
+    "LA": "Kyren Williams (toe) was limited all week but has no game designation and Sean McVay said he is expected to play (4for4, Dec 1). Blake Corum out-carried him 32-12 in Week 12 and now tops the depth chart, so the split is unsettled and Rams rushing numbers are held. C Coleman Shelton (hamstring) is the only Ram ruled out; Stafford practiced fully with no designation."
+   },
+   "hold_rushing": [
+    "KC",
+    "LA"
+   ],
+   "out": {
+    "KC": [
+     "00-0040646"
+    ]
+   }
   }
  }
 }
