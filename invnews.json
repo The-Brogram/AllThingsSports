@@ -5,12 +5,123 @@
   "Economy",
   "Markets",
   "Big companies",
-  "Policy & trade",
   "Energy & commodities",
+  "Crypto",
+  "Policy & trade",
   "World"
  ],
- "updated": "2026-12-03T17:25:05-05:00",
+ "updated": "2026-12-04T08:09:43-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-04T08:09:43-05:00",
+   "items": [
+    {
+     "topic": "Economy",
+     "headline": "November jobs report due this morning; economists expect a slower gain",
+     "summary": "The government reports how many jobs employers added in November at 8:30 a.m. Eastern. Economists expect about 90,000 new jobs, down from 165,000 in October. They expect the jobless rate to stay at 4.1%. Pay is forecast to rise 0.3% from October, slower than last month's 0.4%.",
+     "why": "The numbers could change what traders expect the Federal Reserve to do next week, which affects loan rates and stock prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+       "published": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Tech stock futures drop after report that OpenAI is missing sales goals",
+     "summary": "Futures, which are bets on where stocks will open, fell early Friday for tech shares. The Wall Street Journal reported OpenAI is struggling to hit its own sales targets for the fourth quarter. Nasdaq-100 futures were down 1.6% or more. CoreWeave fell about 8% before the open.",
+     "why": "Many chip and AI stocks have been lifted by hopes for AI spending, so doubts about a leading AI company's sales hit the whole group.",
+     "companies": [
+      "CRWV",
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+       "published": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed expected to raise rates again Wednesday; Trump says he wants cuts",
+     "summary": "Markets widely expect the Federal Reserve to raise its key rate by 0.25 percentage points on Wednesday, Dec. 9. It raised rates the same amount in September. President Trump said Fed chair Kevin Warsh called him and that he expects Warsh to argue for hikes. Trump wants cuts.",
+     "why": "Higher Fed rates push up the cost of borrowing for homes, cars and companies, and can weigh on stock prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+       "published": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Bitcoin falls to about $50,000 after record day of investor losses",
+     "summary": "Bitcoin traded near $51,000 Friday, after dipping to about $50,000. That is its lowest in over two years and more than 60% below its October 2025 peak. Data firm Glassnode called Thursday the biggest day of forced losses ever, with $4 billion in losses locked in.",
+     "why": "Reporters linked the drop to warnings from US agencies that AI could someday weaken the codes that protect crypto, plus higher interest rates.",
+     "companies": [
+      "COIN"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+       "published": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia faces more questions as Senate probe of China chip sales widens",
+     "summary": "Nvidia CEO Jensen Huang testified for hours at a Senate hearing on chips reaching China. He said some Nvidia chips were smuggled there. Nvidia plans a new compliance chief. Senators may subpoena the company's board. Commerce Secretary Howard Lutnick is due to testify Dec. 17.",
+     "why": "Tighter chip export rules could cut sales for Nvidia, one of the biggest US companies, and for other chip makers.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+       "published": "2026-12-03"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+       "published": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Warren Buffett dies at 96; Greg Abel leads Berkshire Hathaway",
+     "summary": "Warren Buffett, the longtime head of Berkshire Hathaway, died Tuesday at age 96. Greg Abel is now Berkshire's chief executive and wrote a tribute letter. Berkshire is worth about $1 trillion. CNBC's report gave no price move for Berkshire shares.",
+     "why": "Berkshire is one of the largest US companies and many investors own it, so how it is run after Buffett matters to them.",
+     "companies": [
+      "BRK.B"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+       "published": "2026-12-01"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-03T17:25:05-05:00",
