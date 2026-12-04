@@ -12,6 +12,47 @@
  ],
  "events": [
   {
+   "id": "2026-12-04-november-jobs-fall-6000",
+   "date": "2026-12-04",
+   "topic": "Economy",
+   "level": "notable",
+   "headline": "Employers cut 6,000 jobs in November, and stocks fall",
+   "summary": "The government said the number of jobs in the country fell by 6,000 in November. The unemployment rate was 4.0%. Hiring in September and October was also revised lower by a combined 78,000 jobs. The S&P 500 fell about 1.5% that day.",
+   "why": "Jobs are a main way to see whether the economy is still growing, so a drop in hiring gets close attention.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+     "published": "2026-12-04"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+     "published": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-bitcoin-falls-below-50000",
+   "date": "2026-12-04",
+   "topic": "Crypto",
+   "level": "notable",
+   "headline": "Bitcoin falls below $50,000 for the first time in two years",
+   "summary": "Bitcoin dropped under $50,000 on December 4, a day after a record wave of losses for people who sold. Traders were rattled by a government warning about AI and computer security. Bitcoin is now down more than 60% from its record above $126,000 in October 2025.",
+   "why": "It shows how far the largest crypto coin has fallen from its peak, and how fast fear can spread among its owners.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+     "published": "2026-12-04"
+    }
+   ]
+  },
+  {
    "id": "2026-12-01-warren-buffett-dies-at-96",
    "date": "2026-12-01",
    "topic": "Big companies",
@@ -3813,15 +3854,15 @@
    "written": "2026-12-03"
   },
   "2026-Q4": {
-   "text": "The fourth quarter began with the 10-year Treasury yield at its highest since 2002, yet the S&P 500 closed at a record on October 6. Inflation reached 3.7% and oil neared $118 a barrel. The Fed held rates in October. After Democrats won Congress in the midterm elections, the Dow jumped about 1,570 points, but AI chip stocks crashed the next day. Nvidia's chief executive resigned, Anthropic had one of the largest stock market debuts ever, and by November 20 the S&P 500 and Dow were 10% below their records. Warren Buffett died on December 1.",
-   "written": "2026-12-03",
+   "text": "The fourth quarter began with the 10-year Treasury yield at its highest since 2002, yet the S&P 500 closed at a record on October 6. Inflation reached 3.7% and oil neared $118 a barrel. The Fed held rates in October. After Democrats won Congress in the midterm elections, the Dow jumped about 1,570 points, but AI chip stocks crashed the next day. Nvidia's chief executive resigned, Anthropic had one of the largest stock market debuts ever, and by November 20 the S&P 500 and Dow were 10% below their records. Warren Buffett died on December 1. On December 4 the government reported 6,000 fewer jobs in November, and bitcoin fell below $50,000.",
+   "written": "2026-12-04",
    "so_far": true
   },
   "2026": {
-   "text": "War and interest rates shaped 2026. US and Israeli strikes on Iran in late February halted most shipping through the Strait of Hormuz, and oil later rose above $100 a barrel. Kevin Warsh became Fed chair in May. Fuel costs pushed inflation above 4% in May, and it stayed between 3.4% and 3.7% after that, and in September the Fed raised its key rate for the first time since 2023, to 3.75% to 4%. The 10-year Treasury yield rose to its highest since 2002. Stocks still set records on AI profits into early October, then fell 10% in November as AI chip stocks slid, even as Democrats won control of Congress. Warren Buffett died on December 1.",
-   "written": "2026-12-03",
+   "text": "War and interest rates shaped 2026. US and Israeli strikes on Iran in late February halted most shipping through the Strait of Hormuz, and oil later rose above $100 a barrel. Kevin Warsh became Fed chair in May. Fuel costs pushed inflation above 4% in May, and it stayed between 3.4% and 3.7% after that, and in September the Fed raised its key rate for the first time since 2023, to 3.75% to 4%. The 10-year Treasury yield rose to its highest since 2002. Stocks still set records on AI profits into early October, then fell 10% in November as AI chip stocks slid, even as Democrats won control of Congress. Warren Buffett died on December 1. In early December, jobs fell by 6,000 and bitcoin dropped below $50,000.",
+   "written": "2026-12-04",
    "so_far": true
   }
  },
- "updated": "2026-12-03T18:52:02-05:00"
+ "updated": "2026-12-04T23:35:08+00:00"
 }
