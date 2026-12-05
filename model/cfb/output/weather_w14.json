@@ -3,14 +3,14 @@
   "indoor": true
  },
  "MIA": {
-  "temp": 73,
-  "wind": "6 mph",
+  "temp": 72,
+  "wind": "5 mph",
   "dir": "W",
-  "rain": 0,
-  "short": "Mostly Sunny",
-  "temp_end": 76,
+  "rain": 1,
+  "short": "Partly Sunny",
+  "temp_end": 75,
   "wind_end": "3 mph",
-  "rain_end": 3
+  "rain_end": 2
  },
  "UGA": {
   "indoor": true

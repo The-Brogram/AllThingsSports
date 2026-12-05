@@ -1,17 +1,42 @@
-football run Fri Dec 04 2026 05:37 PM ET: nfl-next (schedule 20 15 * * 5)
-== nfl-next
-[nflverse refresh] ok in 1s
-[run] ok in 316s
+football run Sat Dec 05 2026 10:06 AM ET: cfb-run
+== cfb-run
+[nflverse refresh] ok in 2s
+[fetch_cfb.py] ok in 17s
+    1835 games on file; 10 fetched
+[parse_cfb.py] ok in 29s
+    1830 games {2025: 934, 2026: 896} 0.5404371584699453 238547 plays 100424 targets 115579 passes 119017 rushes
+    target parse rate 0.9362861978363114 rec tie 0.681132000318649
+[weather_cfb.py] ok in 0s
+    Week 14: 1 forecasts, 3 indoor, 0 unavailable
+[run_cfb.py] ok in 19s
+    kept pre-kick forecast: TTU @ UTAH Final
+    WAKE @ MIA MIA -3 58.5 | ours 32.4 27.5 | sim 27.6 30.8 | QB ['Gio Lopez'] ['Darian Mensah'] {}
+        Carlos Hernandez WR 7.0t 74y 0.1c 0r 31% | Jack Foley WR 3.9t 46y 0.1c 0r 19% | Deuce Lawrence RB 1.3t 10y 6.8c 33r 38% | Ty Clark III RB 0.7t 4y 7.9c 35r 44% | Antonio Meeks WR 2.8t 25y 0.1c 0r 11% | Drayden Dickmann WR 2.4t 23y 0.4c 2r 10%
+        Cooper Barkate WR 6.5t 65y 0.1c 0r 32% | Mark Fletcher Jr. RB 1.9t 12y 10.5c 43r 48% | Daylyn Upshaw WR 4.4t 44y 0.1c 0r 19% | Vandrevius Jacobs WR 4.5t 42y 0.2c 1r 20% | Javian Mallory RB 1.3t 10y 6.8c 33r 37% | Elija Lofton WR 4.2t 37y 0.1c 0r 21%
+    TEX @ UGA UGA -8.5 43.5 | ours 19.4 27.3 | sim 17.0 26.4 | QB ['Arch Manning'] ['Gunner Stockton'] {}
+        Raleek Brown RB 2.4t 12y 8.3c 38r 27% | Ryan Wingo WR 6.0t 38y 0.5c 2r 19% | Emmett Mosley V WR 4.4t 36y 0.1c 0r 11% | Cam Coleman WR 4.1t 30y 0.1c 0r 16% | Michael Terry III RB 0.6t 3y 4.9c 24r 14% | Jermaine Bishop Jr. WR 2.8t 18y 0.1c 0r 10%
+        Nate Frazier RB 0.7t 4y 7.6c 33r 38% | Dwight Phillips Jr. RB 1.0t 6y 5.1c 29r 12% | Talyn Taylor WR 2.4t 27y 0.1c 1r 12% | Craig Dandridge WR 2.3t 22y 0.5c 2r 15% | Isiah Canion WR 2.2t 20y 0.6c 3r 11% | Jae Lamar RB 0.3t 2y 4.4c 21r 23%
+    UCLA @ IU IU -14 38.5 | ours 17.8 25.4 | sim 12.4 27.7 | QB ['Ty Dieffenbach'] ['Josh Hoover'] {}
+        Wayne Knight RB 2.3t 11y 11.0c 53r 25% | Aidan Mizell WR 3.6t 35y 0.1c 1r 9% | Anthony Woods RB 1.1t 4y 6.2c 30r 12% | Semaj Morgan WR 5.0t 33y 0.1c 1r 14% | Jaivian Thomas RB 0.7t 3y 4.6c 20r 12% | Brian Rowe Jr. WR 3.0t 20y 0.4c 2r 5%
+        Charlie Becker WR 5.8t 65y 0.2c 1r 33% | Lee Beebe Jr. RB 0.7t 3y 11.1c 50r 45% | Nick Marsh WR 5.4t 51y 0.1c 0r 34% | Turbo Richard RB 1.0t 4y 9.1c 46r 29% | Khobie Martin RB 0.6t 3y 7.3c 30r 25% | Shazz Preston WR 2.5t 20y 0.1c 0r 16%
+    Week 14: 4 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w14.pkl
+[report_cfb.py] ok in 10s
+    rendered ttu-utah
+    rendered wake-mia
+    rendered tex-uga
+    rendered ucla-iu
+    output/cfb_w14_report.html 0.38 MB
+[season.py] ok in 93s
+    NFL reviews: 180 of 180 finished games (0 fetched) -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/nflrev.json
+    Fantasy: 2026 week 13, 2 slate(s), 254 players, 0.99 MB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/fantasy.json
+    CFB leaders: 132 players, 138 FBS defenses, through week 14 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 135 KB
     CFB: week 14 current, 491 in-scope games across 14 weeks, 125 with our pick, 187 teams, 261 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
-    NHL previous weeks: 459 finished games
+    NHL previous weeks: 463 finished games
     UCL: 144 fixtures (90 final, 90 box scores), 36 in the table, 3 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
     Team logos: nba 30, nhl 32, cfb 188, ucl 36
     Hub: Week 13 is current. 180 final, 12 with a Game Book, 16 with lines, 64 early. 22 reports. 950 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 13; player stats through week 13; weekly rosters through week 13
-    Data freshness CFB: OK - games final through week 13; player stats through week 13
-    Data freshness NBA: OK - games final through 2026-12-03; 325/325 with box scores; 325/325 with shot charts
-       done in 73s
-    Report: output/nfl_20261206_report.html
-    Hub: output/hub/index.html
+    Data freshness CFB: OK - games final through week 14; player stats through week 14
+    Data freshness NBA: OK - games final through 2026-12-04; 327/327 with box scores; 327/327 with shot charts
 hub copied to the site
