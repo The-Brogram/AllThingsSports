@@ -1,134 +1,132 @@
 {
- "11": {
-  "checked": "Sat Nov 14, 2026",
-  "pick": {
-   "WAKE": "Gio Lopez",
-   "FLA": "Aaron Philo",
-   "ORST": "Maalik Murphy"
+  "11": {
+    "checked": "Sat Nov 14, 2026",
+    "pick": {
+      "WAKE": "Gio Lopez",
+      "FLA": "Aaron Philo",
+      "ORST": "Maalik Murphy"
+    },
+    "note": {
+      "WAKE": "Gio Lopez was held out of the Merrimack game as a precaution and was reported available to start at SMU. Rotowire listed him probable on Nov 13, so he stays the modeled starter over Steele Pizzella.",
+      "WIS": "Luke Fickell confirmed true freshman Ryan Hopkins starts again at Maryland after his 241-yard debut against Rutgers (ESPN, Nov 9). Colton Joseph remains in the plan as a backup. Hopkins has a small sample, so passing numbers are low confidence.",
+      "MSST": "The Clarion Ledger's Nov 14 game-day story says AJ Swann is expected to start against Auburn, and Kamario Taylor is listed out. Swann threw for 254 yards against Vanderbilt last week, but his sample is small.",
+      "NU": "Aidan Chiles was ruled out for Ohio State (reported Nov 11-12). Nicco Marchiol is expected to make his second start, though Northwestern has not announced it. Passing numbers are low confidence.",
+      "OSU": "Julian Sayin is listed out on this week's report and Luke Fahey makes his third start (reports Nov 12-13). The modeled starter is confirmed.",
+      "KSU": "Still unconfirmed. Avery Johnson and Jacob Knuth are out, and Collin Klein has not named a starter between Blake Barnett and Dillon Duff and said he sees both playing. Passing numbers are low confidence.",
+      "ASU": "Jake Fette has started since Mikey Keene's knee injury, and Kenny Dillingham said he stays the starter. He is a freshman with a small sample.",
+      "TTU": "Thomas Castellanos made his first Texas Tech start Nov 1 after his eligibility case. His Texas Tech sample is small.",
+      "BOIS": "Unconfirmed. Maddux Madsen was listed questionable on the Nov 11 Pac-12 report, practiced this week, and Spencer Danielson said he starts if healthy, otherwise Max Cutforth. No final report was found, so Cutforth stays modeled and Madsen starting is a real possibility.",
+      "PITT": "ESPN reported Mason Heintschel tore his ACL and is out for the season. Holden Geriner is Pitt's full-time starter, so the modeled starter is confirmed with high confidence.",
+      "UCLA": "Nico Iamaleava is expected to miss the rest of the season after knee surgery (Daily Bruin, Oct 12). Ty Dieffenbach has taken over, so the modeled starter is confirmed with high confidence.",
+      "UCF": "Alonza Barnett III is back from a hamstring injury and led the winning drive at Kansas. No new report on him was found this week, so his start is likely but unconfirmed.",
+      "CLEM": "Tait Reynolds has started since Christopher Vizzina's elbow injury in September, and Vizzina is listed out. No report names a different starter for Georgia Tech, so medium-high confidence.",
+      "KU": "The AP preview lists Isaiah Marshall as the Kansas passing leader, and he won the job in camp. The questionable QB on the injury list is a backup, so high confidence.",
+      "MSU": "Alessio Milivojevic returned last week and played the win at Michigan with a hand injury. He is not on this week's out list and Cam Fancher, listed questionable, is the backup, so his start is likely.",
+      "MD": "Malik Washington is Maryland's returning starter. The questionable QB on the injury list is a backup. No report this week changes that, so he is unconfirmed but likely.",
+      "SYR": "A Nov 5 Field Level Media story covers Steve Angeli as Syracuse's quarterback. The questionable QB on the injury list is a backup, so high confidence.",
+      "ND": "CJ Carr is Notre Dame's starter. The QB listed out is a backup, so the injury does not affect the model.",
+      "USC": "Jayden Maiava is USC's starter. The QB listed questionable is a backup, so the injury does not affect the model.",
+      "SC": "LaNorris Sellers is South Carolina's starter. The QB listed questionable is a backup, so the injury does not affect the model.",
+      "ALA": "ESPN reported Nov 13 that Alabama is expected to start Austin Mack at Vanderbilt while Keelon Russell rests an ankle injury, with Russell available off the bench. The model cannot use Mack because he has not played in Alabama's last four games, so Alabama is still simulated with Russell. Alabama passing numbers are low confidence.",
+      "FLA": "CBS Sports' Matt Zenitz and two Florida beat writers reported Nov 12 that Florida is expected to start Aaron Philo at Kentucky in place of Tramell Jones Jr. Jon Sumrall has not confirmed it publicly.",
+      "ORST": "ESPN reported Braden Atkinson will not play at Boise State because of a hand injury (Nov 11-12). Maalik Murphy replaced him last week and is the reported likely starter, though Oregon State has not announced one.",
+      "WASH": "Demond Williams Jr. (rib) was upgraded from questionable to probable on Nov 12 and Jedd Fisch said he is scheduled to start, so the modeled starter stands.",
+      "IU": "Josh Hoover (right shoulder) is not on the Big Ten availability report, but Curt Cignetti declined to say whether Hoover or Grant Wilson starts against USC. Hoover's start is likely but unconfirmed.",
+      "MICH": "ESPN reported Nov 10 that Tommy Carr is expected to start at Oregon and that Bryce Underwood will also play, so Carr's passing volume may be shared."
+    }
   },
-  "note": {
-   "WAKE": "Gio Lopez was held out of the Merrimack game as a precaution and was reported available to start at SMU. Rotowire listed him probable on Nov 13, so he stays the modeled starter over Steele Pizzella.",
-   "WIS": "Luke Fickell confirmed true freshman Ryan Hopkins starts again at Maryland after his 241-yard debut against Rutgers (ESPN, Nov 9). Colton Joseph remains in the plan as a backup. Hopkins has a small sample, so passing numbers are low confidence.",
-   "MSST": "The Clarion Ledger's Nov 14 game-day story says AJ Swann is expected to start against Auburn, and Kamario Taylor is listed out. Swann threw for 254 yards against Vanderbilt last week, but his sample is small.",
-   "NU": "Aidan Chiles was ruled out for Ohio State (reported Nov 11-12). Nicco Marchiol is expected to make his second start, though Northwestern has not announced it. Passing numbers are low confidence.",
-   "OSU": "Julian Sayin is listed out on this week's report and Luke Fahey makes his third start (reports Nov 12-13). The modeled starter is confirmed.",
-   "KSU": "Still unconfirmed. Avery Johnson and Jacob Knuth are out, and Collin Klein has not named a starter between Blake Barnett and Dillon Duff and said he sees both playing. Passing numbers are low confidence.",
-   "ASU": "Jake Fette has started since Mikey Keene's knee injury, and Kenny Dillingham said he stays the starter. He is a freshman with a small sample.",
-   "TTU": "Thomas Castellanos made his first Texas Tech start Nov 1 after his eligibility case. His Texas Tech sample is small.",
-   "BOIS": "Unconfirmed. Maddux Madsen was listed questionable on the Nov 11 Pac-12 report, practiced this week, and Spencer Danielson said he starts if healthy, otherwise Max Cutforth. No final report was found, so Cutforth stays modeled and Madsen starting is a real possibility.",
-   "PITT": "ESPN reported Mason Heintschel tore his ACL and is out for the season. Holden Geriner is Pitt's full-time starter, so the modeled starter is confirmed with high confidence.",
-   "UCLA": "Nico Iamaleava is expected to miss the rest of the season after knee surgery (Daily Bruin, Oct 12). Ty Dieffenbach has taken over, so the modeled starter is confirmed with high confidence.",
-   "UCF": "Alonza Barnett III is back from a hamstring injury and led the winning drive at Kansas. No new report on him was found this week, so his start is likely but unconfirmed.",
-   "CLEM": "Tait Reynolds has started since Christopher Vizzina's elbow injury in September, and Vizzina is listed out. No report names a different starter for Georgia Tech, so medium-high confidence.",
-   "KU": "The AP preview lists Isaiah Marshall as the Kansas passing leader, and he won the job in camp. The questionable QB on the injury list is a backup, so high confidence.",
-   "MSU": "Alessio Milivojevic returned last week and played the win at Michigan with a hand injury. He is not on this week's out list and Cam Fancher, listed questionable, is the backup, so his start is likely.",
-   "MD": "Malik Washington is Maryland's returning starter. The questionable QB on the injury list is a backup. No report this week changes that, so he is unconfirmed but likely.",
-   "SYR": "A Nov 5 Field Level Media story covers Steve Angeli as Syracuse's quarterback. The questionable QB on the injury list is a backup, so high confidence.",
-   "ND": "CJ Carr is Notre Dame's starter. The QB listed out is a backup, so the injury does not affect the model.",
-   "USC": "Jayden Maiava is USC's starter. The QB listed questionable is a backup, so the injury does not affect the model.",
-   "SC": "LaNorris Sellers is South Carolina's starter. The QB listed questionable is a backup, so the injury does not affect the model.",
-   "ALA": "ESPN reported Nov 13 that Alabama is expected to start Austin Mack at Vanderbilt while Keelon Russell rests an ankle injury, with Russell available off the bench. The model cannot use Mack because he has not played in Alabama's last four games, so Alabama is still simulated with Russell. Alabama passing numbers are low confidence.",
-   "FLA": "CBS Sports' Matt Zenitz and two Florida beat writers reported Nov 12 that Florida is expected to start Aaron Philo at Kentucky in place of Tramell Jones Jr. Jon Sumrall has not confirmed it publicly.",
-   "ORST": "ESPN reported Braden Atkinson will not play at Boise State because of a hand injury (Nov 11-12). Maalik Murphy replaced him last week and is the reported likely starter, though Oregon State has not announced one.",
-   "WASH": "Demond Williams Jr. (rib) was upgraded from questionable to probable on Nov 12 and Jedd Fisch said he is scheduled to start, so the modeled starter stands.",
-   "IU": "Josh Hoover (right shoulder) is not on the Big Ten availability report, but Curt Cignetti declined to say whether Hoover or Grant Wilson starts against USC. Hoover's start is likely but unconfirmed.",
-   "MICH": "ESPN reported Nov 10 that Tommy Carr is expected to start at Oregon and that Bryce Underwood will also play, so Carr's passing volume may be shared."
-  }
- },
- "12": {
-  "checked": "Sat Nov 21, 2026",
-  "pick": {
-   "CLEM": "Trent Pearman",
-   "WIS": "Colton Joseph",
-   "MD": "Malik Washington",
-   "SC": "LaNorris Sellers",
-   "MICH": "Bryce Underwood",
-   "TA&M": "Brady Hart",
-   "TCU": "Adam Schobel"
+  "12": {
+    "checked": "Sat Nov 21, 2026",
+    "pick": {
+      "CLEM": "Trent Pearman",
+      "WIS": "Colton Joseph",
+      "MD": "Malik Washington",
+      "SC": "LaNorris Sellers",
+      "MICH": "Bryce Underwood",
+      "TA&M": "Brady Hart",
+      "TCU": "Adam Schobel"
+    },
+    "note": {
+      "CLEM": "Game already played Friday Nov 20 (Clemson 20-10). Trent Pearman started and threw 27 passes, as modeled.",
+      "WIS": "Hopkins was upgraded from questionable to probable on the Nov 20 Big Ten report, but On3's Pete Nakos reported Wisconsin is expected to start Colton Joseph at Purdue (Milwaukee Journal Sentinel via Yahoo, Nov 21). Medium-high confidence; Fickell has not announced it and Hopkins is available.",
+      "MD": "Unchanged since Thursday: Malik Washington (knee) is questionable, and reports (Zenitz, Nov 18; previews Nov 19-20) say he is practicing and expected to start at USC. No final report found. Medium confidence; Cardell Williams starts if he is not cleared.",
+      "SC": "LaNorris Sellers was not on any of this week's SEC availability reports for Georgia (The State via Yahoo, Nov 19; On3). Medium-high confidence; Beamer has not confirmed, and Sellers was also cleared late before Arkansas and did not play.",
+      "MSST": "AJ Swann is out, and Parker (Billy) Puckett is projected to start against Tennessee Tech, with freshman Brodie McWhorter also set to play (AP/kmjnow, Nov 20; Lebby on the Wednesday SEC teleconference). Medium confidence for the start; snaps may be split.",
+      "PITT": "Unconfirmed. Holden Geriner is still questionable on the Nov 19 ACC report, and Narduzzi said he starts at Louisville if healthy. No Friday or Saturday update was found. Corey Dailey stays modeled; Geriner starting is a real possibility.",
+      "NU": "Aidan Chiles is out for Minnesota (ClutchPoints citing ESPN's Pete Thamel, Nov 18). Nicco Marchiol is the expected starter but has not been formally named. Medium-high confidence; small sample.",
+      "OSU": "Julian Sayin is out (elbow, season) and Luke Fahey stays the starter at Nebraska. No change since Thursday. High confidence.",
+      "MSU": "Game already played Friday Nov 20 (Oregon 45-7). The game data shows Kayd Coffman threw most of Michigan State's passes, not Cam Fancher. No pick needed.",
+      "KSU": "Rotowire, citing Kellis Robinett of The Wichita Eagle (Nov 16), says Dillon Duff remains the starter at Arizona. No later change found. Medium-high confidence.",
+      "IU": "Unconfirmed. The AP preview (Nov 19) says Cignetti has not named a starter for Washington. Grant Wilson (305 yards vs USC) stays modeled; Josh Hoover starting is a real possibility.",
+      "UCLA": "Ty Dieffenbach is listed probable and Nico Iamaleava is out (Yahoo preview, Nov 18). High confidence that Dieffenbach starts at Michigan.",
+      "TTU": "Thomas Castellanos took a hit to the ribs against Oklahoma State, but McGuire said X-rays were clear and he could have returned (about Nov 15). The Nov 18 Field Level Media preview has him starting at Baylor. Some injury feeds list him questionable. Medium-high confidence.",
+      "SYR": "Steve Angeli is healthy and is the starter at Boston College per this week's previews. The questionable QB on the injury list is a backup. High confidence.",
+      "USC": "Jayden Maiava is the starter and is not on the Nov 19 USC injury report for Maryland. The questionable QB on the feed is a backup. High confidence.",
+      "ND": "CJ Carr is Notre Dame's starter and previews for SMU name him with no injury. The QB listed out is a backup. High confidence.",
+      "KU": "Isaiah Marshall is the starter in this week's BYU previews. The questionable QB on the injury list is a backup. High confidence.",
+      "SDSU": "Stone Saunders has started the last three games and Sean Lewis said he remains the starter (Rotowire, Nov 9). Jayden Denegal's status for Boise State is not reported this week. Medium-high confidence.",
+      "ASU": "Jake Fette has started the last three games while Mikey Keene recovers from a knee injury. No report this week names a different starter for Oklahoma State, so his start is likely but unconfirmed.",
+      "BOIS": "Maddux Madsen returned from injury and threw for 371 yards and four touchdowns against Oregon State last week (Yahoo game-day guide). He is the modeled starter for San Diego State, with high confidence.",
+      "MICH": "ESPN, CBS Sports (Zenitz) and On3 (Nakos) reported Nov 20-21 that Bryce Underwood is expected to start against UCLA over Tommy Carr, who started the last four games. Not officially announced, and Carr may still play, so medium-high confidence.",
+      "TA&M": "ESPN sources and On3's Pete Nakos reported Nov 20 that Texas A&M is expected to bench Marcel Reed and start Brady Hart at Oklahoma. It would be Hart's first career start (small sample), so passing numbers are low confidence.",
+      "TCU": "ESPN's Pete Thamel reported Nov 20 that Adam Schobel is expected to make his first career start against Utah; Jaden Craig (ankle) is doubtful on the Big 12 report. Schobel has one career pass attempt, so TCU passing numbers are very low confidence."
+    }
   },
-  "note": {
-   "CLEM": "Game already played Friday Nov 20 (Clemson 20-10). Trent Pearman started and threw 27 passes, as modeled.",
-   "WIS": "Hopkins was upgraded from questionable to probable on the Nov 20 Big Ten report, but On3's Pete Nakos reported Wisconsin is expected to start Colton Joseph at Purdue (Milwaukee Journal Sentinel via Yahoo, Nov 21). Medium-high confidence; Fickell has not announced it and Hopkins is available.",
-   "MD": "Unchanged since Thursday: Malik Washington (knee) is questionable, and reports (Zenitz, Nov 18; previews Nov 19-20) say he is practicing and expected to start at USC. No final report found. Medium confidence; Cardell Williams starts if he is not cleared.",
-   "SC": "LaNorris Sellers was not on any of this week's SEC availability reports for Georgia (The State via Yahoo, Nov 19; On3). Medium-high confidence; Beamer has not confirmed, and Sellers was also cleared late before Arkansas and did not play.",
-   "MSST": "AJ Swann is out, and Parker (Billy) Puckett is projected to start against Tennessee Tech, with freshman Brodie McWhorter also set to play (AP/kmjnow, Nov 20; Lebby on the Wednesday SEC teleconference). Medium confidence for the start; snaps may be split.",
-   "PITT": "Unconfirmed. Holden Geriner is still questionable on the Nov 19 ACC report, and Narduzzi said he starts at Louisville if healthy. No Friday or Saturday update was found. Corey Dailey stays modeled; Geriner starting is a real possibility.",
-   "NU": "Aidan Chiles is out for Minnesota (ClutchPoints citing ESPN's Pete Thamel, Nov 18). Nicco Marchiol is the expected starter but has not been formally named. Medium-high confidence; small sample.",
-   "OSU": "Julian Sayin is out (elbow, season) and Luke Fahey stays the starter at Nebraska. No change since Thursday. High confidence.",
-   "MSU": "Game already played Friday Nov 20 (Oregon 45-7). The game data shows Kayd Coffman threw most of Michigan State's passes, not Cam Fancher. No pick needed.",
-   "KSU": "Rotowire, citing Kellis Robinett of The Wichita Eagle (Nov 16), says Dillon Duff remains the starter at Arizona. No later change found. Medium-high confidence.",
-   "IU": "Unconfirmed. The AP preview (Nov 19) says Cignetti has not named a starter for Washington. Grant Wilson (305 yards vs USC) stays modeled; Josh Hoover starting is a real possibility.",
-   "UCLA": "Ty Dieffenbach is listed probable and Nico Iamaleava is out (Yahoo preview, Nov 18). High confidence that Dieffenbach starts at Michigan.",
-   "TTU": "Thomas Castellanos took a hit to the ribs against Oklahoma State, but McGuire said X-rays were clear and he could have returned (about Nov 15). The Nov 18 Field Level Media preview has him starting at Baylor. Some injury feeds list him questionable. Medium-high confidence.",
-   "SYR": "Steve Angeli is healthy and is the starter at Boston College per this week's previews. The questionable QB on the injury list is a backup. High confidence.",
-   "USC": "Jayden Maiava is the starter and is not on the Nov 19 USC injury report for Maryland. The questionable QB on the feed is a backup. High confidence.",
-   "ND": "CJ Carr is Notre Dame's starter and previews for SMU name him with no injury. The QB listed out is a backup. High confidence.",
-   "KU": "Isaiah Marshall is the starter in this week's BYU previews. The questionable QB on the injury list is a backup. High confidence.",
-   "SDSU": "Stone Saunders has started the last three games and Sean Lewis said he remains the starter (Rotowire, Nov 9). Jayden Denegal's status for Boise State is not reported this week. Medium-high confidence.",
-   "ASU": "Jake Fette has started the last three games while Mikey Keene recovers from a knee injury. No report this week names a different starter for Oklahoma State, so his start is likely but unconfirmed.",
-   "BOIS": "Maddux Madsen returned from injury and threw for 371 yards and four touchdowns against Oregon State last week (Yahoo game-day guide). He is the modeled starter for San Diego State, with high confidence.",
-   "MICH": "ESPN, CBS Sports (Zenitz) and On3 (Nakos) reported Nov 20-21 that Bryce Underwood is expected to start against UCLA over Tommy Carr, who started the last four games. Not officially announced, and Carr may still play, so medium-high confidence.",
-   "TA&M": "ESPN sources and On3's Pete Nakos reported Nov 20 that Texas A&M is expected to bench Marcel Reed and start Brady Hart at Oklahoma. It would be Hart's first career start (small sample), so passing numbers are low confidence.",
-   "TCU": "ESPN's Pete Thamel reported Nov 20 that Adam Schobel is expected to make his first career start against Utah; Jaden Craig (ankle) is doubtful on the Big 12 report. Schobel has one career pass attempt, so TCU passing numbers are very low confidence."
-  }
- },
- "13": {
-  "checked": "Thu Nov 26, 2026",
-  "pick": {
-   "ALA": "Keelon Russell",
-   "TCU": "Adam Schobel",
-   "TTU": "Thomas Castellanos",
-   "SYR": "Malachi Nelson",
-   "OSU": "Luke Fahey",
-   "CLEM": "Trent Pearman",
-   "WIS": "Colton Joseph",
-   "SC": "LaNorris Sellers",
-   "ASU": "Jake Fette",
-   "MSU": "Kayd Coffman"
+  "13": {
+    "checked": "Thu Nov 26, 2026",
+    "pick": {
+      "ALA": "Keelon Russell",
+      "TCU": "Adam Schobel",
+      "TTU": "Thomas Castellanos",
+      "SYR": "Malachi Nelson",
+      "OSU": "Luke Fahey",
+      "CLEM": "Trent Pearman",
+      "WIS": "Colton Joseph",
+      "SC": "LaNorris Sellers",
+      "ASU": "Jake Fette",
+      "MSU": "Kayd Coffman"
+    },
+    "note": {
+      "ALA": "Keelon Russell rested his ankle against Chattanooga, was left off the first SEC availability report for Auburn, and DeBoer said Nov 23 he expects him 'full-go' all week (Yahoo Sports, Nov 23). Picked over Austin Mack, who only started the Chattanooga game; high confidence, though DeBoer has not formally named him.",
+      "AUB": "Unconfirmed. Byrum Brown, who has started every game, is listed questionable on the first SEC availability report (247Sports; TD Alabama Mag, Nov 25), and Tristan Ti'a would likely start if he cannot go. Ti'a stays modeled, but Brown starting is roughly a coin flip and would be a stronger passer profile.",
+      "TCU": "Jaden Craig (ankle) is out on Wednesday's Big 12 report and Adam Schobel makes his second straight start at Texas Tech under interim coach Andy Avalos (Heartland College Sports, Nov 26). High confidence; Schobel's sample is one game.",
+      "TTU": "Thomas Castellanos is named Texas Tech's starter in game-day previews and is not on Wednesday's Big 12 out list (Heartland College Sports, Nov 26). High confidence.",
+      "SYR": "Fran Brown said Monday that Steve Angeli (shoulder AC joint) will not play and Malachi Nelson makes his third start of the season (Yahoo/Nunes Magician, Nov 23). High confidence.",
+      "ND": "CJ Carr is Notre Dame's starter in this week's previews for Syracuse (UHND, Nov 25) with no injury reported. The QB listed out is a backup. High confidence.",
+      "OSU": "Julian Sayin (elbow) remains out and Luke Fahey starts against Michigan per this week's previews (Yahoo preview, week of Nov 23). High confidence.",
+      "CLEM": "Tait Reynolds is out for the season and Christopher Vizzina is in concussion protocol, so Trent Pearman starts against South Carolina (Greenville News via Yahoo, Nov 26). High confidence.",
+      "SC": "Beamer said LaNorris Sellers is still managing an ankle injury but feels good after returning against Georgia, and previews have him playing at Clemson (On3/247Sports, week of Nov 23). Medium-high confidence; no official report seen.",
+      "WIS": "Fickell said Nov 23 that Colton Joseph 'has earned the right' but made no declaration; On3's Badger Blitz reports Joseph is expected to start against Minnesota (date not verified, this week). Medium-high confidence; Ryan Hopkins is back at practice after concussion protocol.",
+      "TA&M": "Unconfirmed. Mike Elko said this week he is 'not sure yet' between Brady Hart and Marcel Reed for Texas (Houston Chronicle; KBTX, Nov 24). Hart stays modeled; Reed starting is a real possibility.",
+      "MSST": "AJ Swann is doubtful on the first SEC availability report and Parker (Billy) Puckett is the expected starter at Ole Miss, with Brodie McWhorter possibly playing (SI/Yahoo, this week). Lebby has not named a starter, so medium confidence.",
+      "UNC": "Unconfirmed. Belichick has not named a starter for NC State; Billy Edwards Jr. is off the injury report and warmed up last week, while Travis Burgess started at Virginia (Chatham Journal, Nov 25; Tar Heel Tribune, Nov 23). Burgess stays modeled; Edwards starting is a real possibility.",
+      "NU": "Aidan Chiles is still out (week to week) and Nicco Marchiol has started the last three games (Covers; Yahoo Week 13 preview). No formal announcement for Illinois, so medium-high confidence.",
+      "KSU": "Unconfirmed. Dillon Duff is questionable (day to day) on the Big 12 report after a hit at Arizona; Klein said 'We'll see' and that Blake Barnett 'will be ready' if Duff cannot go (KMAN, Nov 24; Rotowire; Yahoo). Duff stays modeled; Barnett starting is a real possibility.",
+      "UCLA": "Unconfirmed. Ty Dieffenbach (hip/leg) is questionable on the Nov 25 Big Ten report and attended practice, but one report calls him unlikely to play; Madden Iamaleava took first-team reps and would likely start (UCLA Wire via Yahoo, Nov 26). Dieffenbach stays modeled; low confidence.",
+      "MSU": "Alessio Milivojevic (left arm) is out and Cam Fancher (knee) is questionable on the Big Ten report, so Kayd Coffman is likely to start again at Rutgers (Yahoo preview; Rotowire, this week). Medium-high confidence.",
+      "KU": "Isaiah Marshall is the starter in this week's Oklahoma State previews and has been managing a lower-leg injury (BVM Sports, Nov 25). The questionable QB on the feed is a backup. Medium-high confidence.",
+      "IU": "Unconfirmed. Cignetti said Nov 23-24 he will not name a starter for Purdue and both Josh Hoover and Grant Wilson are working with the first team. Wilson stays modeled; Hoover starting is a real possibility.",
+      "PITT": "Unconfirmed. Holden Geriner was benched for Corey Dailey in the 42-10 loss at Louisville and no starter has been named for Cal (SI, Nov 22). Geriner stays modeled; Dailey starting is a real possibility.",
+      "ASU": "Dillingham said 'right now you gotta say it's Jake Fette' while Mikey Keene (knee) works his way back (Arizona Desert Swarm/Yahoo, this week). Medium-high confidence.",
+      "HOU": "Unconfirmed. Conner Weigman (right shoulder) is questionable on the Big 12 report and practiced this week; Fritz said the call should come Thursday or Friday (Houston Chronicle; Rotowire, Nov 25). Keisean Henderson stays modeled; Weigman starting is a real possibility."
+    }
   },
-  "note": {
-   "ALA": "Keelon Russell rested his ankle against Chattanooga, was left off the first SEC availability report for Auburn, and DeBoer said Nov 23 he expects him 'full-go' all week (Yahoo Sports, Nov 23). Picked over Austin Mack, who only started the Chattanooga game; high confidence, though DeBoer has not formally named him.",
-   "AUB": "Unconfirmed. Byrum Brown, who has started every game, is listed questionable on the first SEC availability report (247Sports; TD Alabama Mag, Nov 25), and Tristan Ti'a would likely start if he cannot go. Ti'a stays modeled, but Brown starting is roughly a coin flip and would be a stronger passer profile.",
-   "TCU": "Jaden Craig (ankle) is out on Wednesday's Big 12 report and Adam Schobel makes his second straight start at Texas Tech under interim coach Andy Avalos (Heartland College Sports, Nov 26). High confidence; Schobel's sample is one game.",
-   "TTU": "Thomas Castellanos is named Texas Tech's starter in game-day previews and is not on Wednesday's Big 12 out list (Heartland College Sports, Nov 26). High confidence.",
-   "SYR": "Fran Brown said Monday that Steve Angeli (shoulder AC joint) will not play and Malachi Nelson makes his third start of the season (Yahoo/Nunes Magician, Nov 23). High confidence.",
-   "ND": "CJ Carr is Notre Dame's starter in this week's previews for Syracuse (UHND, Nov 25) with no injury reported. The QB listed out is a backup. High confidence.",
-   "OSU": "Julian Sayin (elbow) remains out and Luke Fahey starts against Michigan per this week's previews (Yahoo preview, week of Nov 23). High confidence.",
-   "CLEM": "Tait Reynolds is out for the season and Christopher Vizzina is in concussion protocol, so Trent Pearman starts against South Carolina (Greenville News via Yahoo, Nov 26). High confidence.",
-   "SC": "Beamer said LaNorris Sellers is still managing an ankle injury but feels good after returning against Georgia, and previews have him playing at Clemson (On3/247Sports, week of Nov 23). Medium-high confidence; no official report seen.",
-   "WIS": "Fickell said Nov 23 that Colton Joseph 'has earned the right' but made no declaration; On3's Badger Blitz reports Joseph is expected to start against Minnesota (date not verified, this week). Medium-high confidence; Ryan Hopkins is back at practice after concussion protocol.",
-   "TA&M": "Unconfirmed. Mike Elko said this week he is 'not sure yet' between Brady Hart and Marcel Reed for Texas (Houston Chronicle; KBTX, Nov 24). Hart stays modeled; Reed starting is a real possibility.",
-   "MSST": "AJ Swann is doubtful on the first SEC availability report and Parker (Billy) Puckett is the expected starter at Ole Miss, with Brodie McWhorter possibly playing (SI/Yahoo, this week). Lebby has not named a starter, so medium confidence.",
-   "UNC": "Unconfirmed. Belichick has not named a starter for NC State; Billy Edwards Jr. is off the injury report and warmed up last week, while Travis Burgess started at Virginia (Chatham Journal, Nov 25; Tar Heel Tribune, Nov 23). Burgess stays modeled; Edwards starting is a real possibility.",
-   "NU": "Aidan Chiles is still out (week to week) and Nicco Marchiol has started the last three games (Covers; Yahoo Week 13 preview). No formal announcement for Illinois, so medium-high confidence.",
-   "KSU": "Unconfirmed. Dillon Duff is questionable (day to day) on the Big 12 report after a hit at Arizona; Klein said 'We'll see' and that Blake Barnett 'will be ready' if Duff cannot go (KMAN, Nov 24; Rotowire; Yahoo). Duff stays modeled; Barnett starting is a real possibility.",
-   "UCLA": "Unconfirmed. Ty Dieffenbach (hip/leg) is questionable on the Nov 25 Big Ten report and attended practice, but one report calls him unlikely to play; Madden Iamaleava took first-team reps and would likely start (UCLA Wire via Yahoo, Nov 26). Dieffenbach stays modeled; low confidence.",
-   "MSU": "Alessio Milivojevic (left arm) is out and Cam Fancher (knee) is questionable on the Big Ten report, so Kayd Coffman is likely to start again at Rutgers (Yahoo preview; Rotowire, this week). Medium-high confidence.",
-   "KU": "Isaiah Marshall is the starter in this week's Oklahoma State previews and has been managing a lower-leg injury (BVM Sports, Nov 25). The questionable QB on the feed is a backup. Medium-high confidence.",
-   "IU": "Unconfirmed. Cignetti said Nov 23-24 he will not name a starter for Purdue and both Josh Hoover and Grant Wilson are working with the first team. Wilson stays modeled; Hoover starting is a real possibility.",
-   "PITT": "Unconfirmed. Holden Geriner was benched for Corey Dailey in the 42-10 loss at Louisville and no starter has been named for Cal (SI, Nov 22). Geriner stays modeled; Dailey starting is a real possibility.",
-   "ASU": "Dillingham said 'right now you gotta say it's Jake Fette' while Mikey Keene (knee) works his way back (Arizona Desert Swarm/Yahoo, this week). Medium-high confidence.",
-   "HOU": "Unconfirmed. Conner Weigman (right shoulder) is questionable on the Big 12 report and practiced this week; Fritz said the call should come Thursday or Friday (Houston Chronicle; Rotowire, Nov 25). Keisean Henderson stays modeled; Weigman starting is a real possibility."
+  "14": {
+    "checked": "Sat Dec 5, 2026",
+    "pick": {
+      "TTU": "Thomas Castellanos",
+      "UCLA": "Ty Dieffenbach",
+      "IU": "Josh Hoover"
+    },
+    "note": {
+      "TTU": "Thomas Castellanos has started Texas Tech's last five games since replacing Will Hammond, threw for 374 yards against TCU on Thanksgiving, and previews for the Big 12 title game list no injury for him (Deseret News, Nov 30). The low share of attempts reflects Hammond's early-season starts; high confidence. AP noted Hammond replaced him early in the fourth quarter of the 48-27 TCU win, with no reason given.",
+      "UTAH": "Devon Dampier is Utah's starter and no report this week lists him injured (Deseret News, Nov 30; Salt Lake Tribune, Dec 1). RB Wayshawn Parker (shin) is expected to be 'full go' per Morgan Scalley; DT Karson Kaufusi (ankle) is uncertain. High confidence on the QB.",
+      "WAKE": "Gio Lopez is still Wake Forest's starter. Dickert's title-week media session (SI, Nov 30) reported no Wake injury, and the Sat Dec 5 re-check found no newer report. Ty Clark III is out for the season and Deuce Lawrence takes his carries. High confidence on the QB. Wake's official ACC availability report was not found.",
+      "MIA": "Darian Mensah is Miami's starter with no injury reported. Cristobal said WR Malachi Toney (ankle, missed four games) 'is a go' and was cleared (AP via TSN, Nov 29). The Sat Dec 5 re-check found no newer report and no official ACC availability report. High confidence on the QB; Toney's snap share after four missed games is uncertain.",
+      "TEX": "Arch Manning is Texas' starter with no QB injury reported. Correction to Thursday: Texas' SEC availability report lists RB Hollywood Smothers and TE Nick Townsend OUT, along with OL Trevor Goosby, DL Hero Kanu and DB Kobe Black (247Sports, title week, exact date not shown). High confidence on the QB.",
+      "UGA": "Gunner Stockton is Georgia's starter with no injury reported. RB Nate Frazier (ankle) was still QUESTIONABLE on the Wed, Thu and Fri availability reports (Dawn of the Dawg, Dec 5; 247Sports). C Drew Bobo and WR Landon Roldan are also questionable, and Dwight Phillips Jr. leads the backfield if Frazier sits. Frazier's status is unconfirmed until kickoff.",
+      "UCLA": "Ty Dieffenbach will start despite a sore hip and an injured left leg (AP, Dec 1). The Sat Dec 5 re-check found no newer report and no official Big Ten availability report. Nico Iamaleava (torn ACL) is out. The modeled starter is confirmed, but his health is a risk, so passing numbers are medium-low confidence.",
+      "IU": "Josh Hoover will start; Cignetti called him 'close to 100 percent' after the shoulder injury (AP, Dec 1; ClutchPoints via ESPN's Rittenberg, Nov 29). The Sat Dec 5 re-check found no newer report and no official Big Ten availability report. He is picked over Grant Wilson; medium-high confidence."
+    }
   }
- },
- "14": {
-  "checked": "Sat Dec 5, 2026",
-  "pick": {
-   "TTU": "Thomas Castellanos",
-   "UCLA": "Ty Dieffenbach",
-   "IU": "Josh Hoover"
-  },
-  "note": {
-   "TTU": "Thomas Castellanos has started Texas Tech's last five games since replacing Will Hammond, threw for 374 yards against TCU on Thanksgiving, and previews for the Big 12 title game list no injury for him (Deseret News, Nov 30). The low share of attempts reflects Hammond's early-season starts; high confidence. AP noted Hammond replaced him early in the fourth quarter of the 48-27 TCU win, with no reason given.",
-   "UTAH": "Devon Dampier is Utah's starter and no report this week lists him injured (Deseret News, Nov 30; Salt Lake Tribune, Dec 1). RB Wayshawn Parker (shin) is expected to be 'full go' per Morgan Scalley; DT Karson Kaufusi (ankle) is uncertain. High confidence on the QB.",
-   "WAKE": "Gio Lopez is named as Wake Forest's quarterback in title-game previews with no injury reported (Bleacher Report, Nov 29). Leading rusher Ty Clark III is out for the season (announced Nov 23) and freshman Deuce Lawrence is expected to replace him. High confidence on the QB.",
-   "MIA": "Darian Mensah is Miami's starter with no injury reported (Bleacher Report, Nov 29). Cristobal said WR Malachi Toney (ankle, missed the last four games) 'is a go' for the title game (AP via TSN, Nov 29). High confidence on the QB.",
-   "TEX": "Arch Manning is Texas' starter in this week's SEC title previews; no report found lists a Texas injury at QB, RB, WR or TE (AJC, Nov 30). The official SEC availability report was not seen, so high confidence on the QB, unconfirmed on the rest.",
-   "UGA": "Gunner Stockton is Georgia's starter with no injury reported. RB Nate Frazier (ankle) left the Georgia Tech game, and Smart said 'hopefully he's gonna be able to go'; Dwight Phillips Jr. would lead the backfield if he cannot (AJC, Nov 30). Frazier is unconfirmed.",
-   "UCLA": "AP (Dec 1) says Ty Dieffenbach will start the Big Ten title game despite a sore hip and an injured left leg; Bob Chesney said 'I don't know that he was ever 1,000% out there' against USC. Nico Iamaleava (torn ACL) is out. Modeled starter confirmed; his health is a risk, so passing numbers are medium-low confidence.",
-   "IU": "AP (Dec 1) says Josh Hoover will start the Big Ten title game; Cignetti said Hoover was close to 100% last weekend, when he went 17 of 21 for 284 yards and three TDs in the 41-14 win over Purdue. Picked over Grant Wilson; no official availability report seen, so medium-high confidence. Dec 5 re-check: no newer report found; ClutchPoints (Nov 29) and TSN/AP (Dec 1) still list Hoover as the starter with a throwing-shoulder injury, still unconfirmed by an official availability report.",
-   "UTSA": "Unconfirmed. No 2026 report on the UNT or UTSA starting quarterbacks was found, so the modeled starters stay.",
-   "TOL": "Unconfirmed. No report this week on the Toledo or Buffalo starting quarterbacks was found, so the modeled starters stay."
-  }
- }
 }
