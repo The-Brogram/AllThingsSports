@@ -112,7 +112,7 @@
   }
  },
  "14": {
-  "checked": "Thu Dec 3, 2026",
+  "checked": "Sat Dec 5, 2026",
   "pick": {
    "TTU": "Thomas Castellanos",
    "UCLA": "Ty Dieffenbach",
@@ -126,7 +126,9 @@
    "TEX": "Arch Manning is Texas' starter in this week's SEC title previews; no report found lists a Texas injury at QB, RB, WR or TE (AJC, Nov 30). The official SEC availability report was not seen, so high confidence on the QB, unconfirmed on the rest.",
    "UGA": "Gunner Stockton is Georgia's starter with no injury reported. RB Nate Frazier (ankle) left the Georgia Tech game, and Smart said 'hopefully he's gonna be able to go'; Dwight Phillips Jr. would lead the backfield if he cannot (AJC, Nov 30). Frazier is unconfirmed.",
    "UCLA": "AP (Dec 1) says Ty Dieffenbach will start the Big Ten title game despite a sore hip and an injured left leg; Bob Chesney said 'I don't know that he was ever 1,000% out there' against USC. Nico Iamaleava (torn ACL) is out. Modeled starter confirmed; his health is a risk, so passing numbers are medium-low confidence.",
-   "IU": "AP (Dec 1) says Josh Hoover will start the Big Ten title game; Cignetti said Hoover was close to 100% last weekend, when he went 17 of 21 for 284 yards and three TDs in the 41-14 win over Purdue. Picked over Grant Wilson; no official availability report seen, so medium-high confidence."
+   "IU": "AP (Dec 1) says Josh Hoover will start the Big Ten title game; Cignetti said Hoover was close to 100% last weekend, when he went 17 of 21 for 284 yards and three TDs in the 41-14 win over Purdue. Picked over Grant Wilson; no official availability report seen, so medium-high confidence. Dec 5 re-check: no newer report found; ClutchPoints (Nov 29) and TSN/AP (Dec 1) still list Hoover as the starter with a throwing-shoulder injury, still unconfirmed by an official availability report.",
+   "UTSA": "Unconfirmed. No 2026 report on the UNT or UTSA starting quarterbacks was found, so the modeled starters stay.",
+   "TOL": "Unconfirmed. No report this week on the Toledo or Buffalo starting quarterbacks was found, so the modeled starters stay."
   }
  }
 }
