@@ -1,7 +1,7 @@
-football run Sun Dec 06 2026 08:07 AM ET: nfl-today
+football run Sun Dec 06 2026 11:42 AM ET: nfl-today
 == nfl-today
 [nflverse refresh] ok in 1s
-[run today] ok in 281s
+[run today] ok in 329s
     CFB: week 14 current, 491 in-scope games across 14 weeks, 125 with our pick, 187 teams, 261 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
     NHL previous weeks: 475 finished games
     UCL: 144 fixtures (90 final, 90 box scores), 36 in the table, 3 analysed matchdays
@@ -11,7 +11,7 @@ football run Sun Dec 06 2026 08:07 AM ET: nfl-today
     Data freshness NFL: OK - games final through week 13; player stats through week 13; weekly rosters through week 13
     Data freshness CFB: OK - games final through week 14; player stats through week 14
     Data freshness NBA: OK - games final through 2026-12-05; 329/329 with box scores; 329/329 with shot charts
-       done in 69s
+       done in 74s
     Report: output/nfl_20261206_report.html
     Hub: output/hub/index.html
 hub copied to the site
