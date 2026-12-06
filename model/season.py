@@ -327,6 +327,11 @@ def main():
         files["nflst.json"] = hub_standings.build(os.path.join(HUB, "nflst.json"))
     except Exception as e:  # noqa: BLE001  standings must not stop the hub from building
         print("NFL standings skipped:", repr(e))
+    try:  # Teams -> Team lookup: standing, injuries, every game with box scores (reads nflst.json, so it runs after it)
+        import hub_nflteam
+        files["nflteam.json"] = hub_nflteam.build(os.path.join(HUB, "nflteam.json"))
+    except Exception as e:  # noqa: BLE001  an extra: never block the hub
+        print("NFL team lookup skipped:", repr(e))
     try:  # post-game review for every finished game (ESPN, fetched once per game)
         import nfl_reviews
         files["nflrev.json"] = nfl_reviews.build(os.path.join(HUB, "nflrev.json"))
