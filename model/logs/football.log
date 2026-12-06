@@ -1,38 +1,17 @@
-football run Sat Dec 05 2026 04:52 PM ET: cfb-run (schedule 10 14 * * 6)
-== cfb-run
-[nflverse refresh] ok in 2s
-[fetch_cfb.py] ok in 15s
-    1835 games on file; 5 fetched
-[parse_cfb.py] ok in 28s
-    1832 games {2025: 934, 2026: 898} 0.540938864628821 238800 plays 100531 targets 115700 passes 119142 rushes
-    target parse rate 0.9363148947299594 rec tie 0.681182918701694
-[weather_cfb.py] ok in 0s
-    Week 14: 0 forecasts, 3 indoor, 1 unavailable
-[run_cfb.py] ok in 14s
-    kept pre-kick forecast: TTU @ UTAH Final
-    kept pre-kick forecast: WAKE @ MIA Final
-    kept pre-kick forecast: TEX @ UGA In Progress
-    UCLA @ IU IU -14 40.5 | ours 17.8 25.4 | sim 13.1 28.6 | QB ['Ty Dieffenbach'] ['Josh Hoover'] {}
-        Wayne Knight RB 2.4t 11y 11.0c 53r 26% | Aidan Mizell WR 3.6t 35y 0.1c 1r 9% | Semaj Morgan WR 5.1t 34y 0.1c 1r 14% | Anthony Woods RB 1.1t 4y 6.2c 30r 13% | Jaivian Thomas RB 0.7t 3y 4.6c 20r 13% | Brian Rowe Jr. WR 2.9t 20y 0.4c 2r 6%
-        Charlie Becker WR 5.8t 66y 0.2c 1r 34% | Lee Beebe Jr. RB 0.7t 3y 11.3c 51r 46% | Nick Marsh WR 5.4t 53y 0.1c 0r 36% | Turbo Richard RB 0.9t 4y 9.2c 47r 29% | Khobie Martin RB 0.6t 3y 7.3c 30r 26% | Shazz Preston WR 2.5t 20y 0.1c 0r 17%
-    Week 14: 4 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w14.pkl
-[report_cfb.py] ok in 9s
-    rendered ttu-utah
-    rendered wake-mia
-    rendered tex-uga
-    rendered ucla-iu
-    output/cfb_w14_report.html 0.38 MB
-[season.py] ok in 90s
-    NFL reviews: 180 of 180 finished games (0 fetched) -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/nflrev.json
-    Fantasy: 2026 week 13, 2 slate(s), 254 players, 0.99 MB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/fantasy.json
-    CFB leaders: 129 players, 138 FBS defenses, through week 14 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 134 KB
+football run Sun Dec 06 2026 08:07 AM ET: nfl-today
+== nfl-today
+[nflverse refresh] ok in 1s
+[run today] ok in 281s
     CFB: week 14 current, 491 in-scope games across 14 weeks, 125 with our pick, 187 teams, 261 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
-    NHL previous weeks: 466 finished games
+    NHL previous weeks: 475 finished games
     UCL: 144 fixtures (90 final, 90 box scores), 36 in the table, 3 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
     Team logos: nba 30, nhl 32, cfb 188, ucl 36
     Hub: Week 13 is current. 180 final, 12 with a Game Book, 16 with lines, 64 early. 22 reports. 950 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 13; player stats through week 13; weekly rosters through week 13
     Data freshness CFB: OK - games final through week 14; player stats through week 14
-    Data freshness NBA: OK - games final through 2026-12-04; 327/327 with box scores; 327/327 with shot charts
+    Data freshness NBA: OK - games final through 2026-12-05; 329/329 with box scores; 329/329 with shot charts
+       done in 69s
+    Report: output/nfl_20261206_report.html
+    Hub: output/hub/index.html
 hub copied to the site
