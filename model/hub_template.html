@@ -553,6 +553,12 @@ body.noscroll{overflow:hidden}
 .tlbxs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.tlbxs>div{min-width:0}.tlbx{margin-bottom:10px}.tlbx th:first-child{text-align:left}.tlbx td.tln{text-align:left;display:flex;align-items:center;gap:8px;font-family:var(--body);font-weight:600}.tlbx td.tln small{color:var(--mut);font-weight:500}.tlbx .tlfc{width:26px;height:26px}.tlbx .tlfc b{font-size:9px}
 @media(max-width:959px){.tldivs{grid-template-columns:repeat(2,minmax(0,1fr))}.tlgrid,.tlbxs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.tldivs{grid-template-columns:minmax(0,1fr)}.tlkp{grid-template-columns:repeat(2,minmax(0,1fr))}.tlrow{grid-template-columns:62px minmax(0,1fr) auto;gap:8px}.tlsides{grid-template-columns:minmax(0,1fr);padding-left:4px}.tlside.opp{border-left:0;padding-left:0;border-top:1px dashed var(--line);padding-top:10px}.tlhl{width:48px;height:48px}.tlsel select{min-width:0;width:100%}.tlsel{display:flex}}
+.slpk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0}.slpk a{display:flex;flex-direction:column;gap:3px;padding:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--pan);color:var(--fg);text-decoration:none}.slpk a:hover{border-color:var(--red)}.slpk b{font:800 20px var(--mono)}.slpk span{color:var(--mut);font-size:13px}
+.slsel{display:flex;flex-wrap:wrap;gap:4px 16px}.slflt{margin:4px 0 12px}.slflt input{font:500 14px var(--body);border:1px solid var(--line2);border-radius:8px;padding:7px 10px;background:var(--bg);color:var(--fg);width:170px;max-width:100%}
+.slbar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:0 0 8px}.slbar .note{margin:0}.slq{display:flex;align-items:center;gap:6px;font-size:13.5px;cursor:pointer}.slq small{color:var(--mut)}.slwarn{font:600 12px var(--mono);color:#e0a043;border:1px solid rgba(224,160,67,.45);border-radius:999px;padding:3px 10px}
+.slt{width:100%;border-collapse:collapse;font-size:13.5px}.slt th,.slt td{padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}.slt th{font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--mut);text-align:left}.slt .n{text-align:right;font-family:var(--mono)}.slt th button{background:none;border:0;padding:0;font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit;cursor:pointer}.slt th.on,.slt th.on button{color:var(--red)}.slt td.on{color:var(--fg);font-weight:800;background:rgba(242,92,95,.07)}.slt td.rk{color:var(--mut)}
+.slt td.pl a,.slt td.pl div{display:flex;align-items:center;gap:9px;color:var(--fg);text-decoration:none;min-width:150px}.slt td.pl em{display:block;font-style:normal;font-weight:700}.slt td.pl small{display:flex;align-items:center;gap:4px;font:11.5px var(--mono);color:var(--mut)}.slt .tlfc{width:30px;height:30px}.slt .tlfc b{font-size:10px}.slt tbody tr:hover td{background:rgba(255,255,255,.03)}.slmore{margin:10px 0}
+@media(max-width:640px){.slpk{grid-template-columns:repeat(2,minmax(0,1fr))}.slsel .tlsel,.slsel{display:grid;width:100%}}
 .lbx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}.lbx>div{position:relative;min-width:0}
 .lbb{width:100%;min-height:78px;display:flex;flex-direction:column;justify-content:center;gap:5px;text-align:left;background:var(--pan);border:1px solid var(--line2);border-radius:var(--r);padding:14px 38px 14px 16px;color:var(--fg);cursor:pointer;position:relative}
 .lbb::after{content:"";position:absolute;right:16px;top:50%;width:7px;height:7px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:translateY(-70%) rotate(45deg);transition:transform .15s}
@@ -1579,6 +1585,7 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 <section id="v-nfl-leaders" class="nfst" hidden></section>
 <section id="v-record" hidden></section>
 <section id="v-players" hidden></section>
+<section id="v-nfl-sl" hidden></section>
 <section id="v-wrcb" hidden></section>
 <section id="v-teampos" hidden></section>
 <section id="v-fantasy" hidden></section>
@@ -1654,13 +1661,13 @@ $('#live').lastChild.textContent=`${wname(D.week)} · now`;
 $('#upd').textContent=`Updated ${D.built} ET`;
 
 /* ---- views ---- */
-const VIEWS=['home','weeks','cash','tracker','compare','nfl-team','nfl-standings','nfl-race','nfl-leaders','record','players','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing','inv-news','inv-big','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn','inv-about'];let cur=D.week;
-const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-big':'Big Picture','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','inv-about':'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
+const VIEWS=['home','weeks','cash','tracker','compare','nfl-team','nfl-standings','nfl-race','nfl-leaders','record','players','nfl-sl','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing','inv-news','inv-big','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn','inv-about'];let cur=D.week;
+const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-big':'Big Picture','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','inv-about':'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup','nfl-sl':'Stat leaders',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
 function menu(o){document.body.classList.toggle('menu',o);$('#menu').setAttribute('aria-expanded',String(o))}
 /* ---- Top navigation: sports across the top; inside every sport the same tabs in the same order (Games · Picks · Teams · Players · Track record), shown when that sport has them ---- */
 const NAV=[
  {k:'home',n:'Home',v:['home']},
- {k:'nfl',n:'NFL',tabs:[{n:'Games',v:['weeks']},{n:'Picks',v:['cash-nfl']},{n:'Teams',v:['nfl-team','compare','teampos'],subs:[['Team lookup','nfl-team'],['Compare teams','compare'],['Team vs position','teampos']]},{n:'Standings',v:['nfl-standings','nfl-race','nfl-leaders'],subs:[['Divisions','nfl-standings'],['Playoff race','nfl-race'],['Leaders','nfl-leaders']]},{n:'Players',v:['players','wrcb'],subs:[['Player lookup','players'],['WR / CB matchups','wrcb']]},{n:'Track record',v:['record']}]},
+ {k:'nfl',n:'NFL',tabs:[{n:'Games',v:['weeks']},{n:'Picks',v:['cash-nfl']},{n:'Teams',v:['nfl-team','compare','teampos'],subs:[['Team lookup','nfl-team'],['Compare teams','compare'],['Team vs position','teampos']]},{n:'Standings',v:['nfl-standings','nfl-race','nfl-leaders'],subs:[['Divisions','nfl-standings'],['Playoff race','nfl-race'],['Leaders','nfl-leaders']]},{n:'Players',v:['players','nfl-sl','wrcb'],subs:[['Player lookup','players'],['Stat leaders','nfl-sl'],['WR / CB matchups','wrcb']]},{n:'Track record',v:['record']}]},
  {k:'cfb',n:'College',tabs:[{n:'Games',v:['cfb-weeks']},{n:'Picks',v:['cash-cfb']},{n:'Players',v:['cfb-leaders','cfb-teampos'],subs:[['Season leaders','cfb-leaders'],['Team vs position','cfb-teampos']]},{n:'Track record',v:['cfb-record']}]},
  {k:'nba',n:'NBA',tabs:[{n:'Games',v:['nba','nba-weeks'],subs:[['Tonight','nba'],['Previous weeks','nba-weeks']]},{n:'Picks',v:['cash-nba']},{n:'Players',v:['nba-leaders']},{n:'Track record',v:['nba-record']}]},
  {k:'nhl',n:'NHL',tabs:[{n:'Games',v:['nhl','nhl-weeks'],subs:[['Tonight','nhl'],['Previous weeks','nhl-weeks']]},{n:'Teams',v:['nhl-standings','nhl-teams'],subs:[['Standings','nhl-standings'],['Teams','nhl-teams']]},{n:'Players',v:['nhl-leaders']},{n:'Track record',v:['nhl-record']}]},
@@ -3208,6 +3215,7 @@ function route(){const h=location.hash.slice(1)||(window.HUBSTART||''),m=h.match
   else if(/^tracker(-bets|-build)?$/.test(h)){show('tracker');tracker(h.slice(7))}
   else if(m&&weeks.includes(+m[1])){cur=+m[1];show('weeks');week(cur)}else if(h==='compare'){show('compare')}else if(/^nfl-team(-[A-Z]{2,3})?$/.test(h)){show('nfl-team');nflteam(h.slice(9)||null)}else if(/^nfl-(standings|race|leaders)(-[a-z]+)?$/.test(h)){const v=h.split('-').slice(0,2).join('-');show(v);nflst(v,h.split('-')[2]||null)}else if(h==='record'){show('record')}
   else if(h==='players'||p){show('players');players(p?p[1]:null)}
+  else if(/^nfl-sl(-[A-Z]{1,2})?$/.test(h)){show('nfl-sl');nflsl(h.slice(7)||null)}
   else if(/^wrcb(-[\w-]+)?$/.test(h)){show('wrcb');wrcb(h.slice(5)||null)}
   else if(h==='teampos'){show('teampos');teampos()}
   else if(/^fantasy(-sit|-acc|-sos|-cmp)?$/.test(h)){show('fantasy');fantasy(h.slice(8)||'rank')}
@@ -3559,6 +3567,98 @@ function tlwire(){const box=$('#v-nfl-team');const s=$('#tlsel');if(s)s.onchange
   box.querySelectorAll('[data-tf]').forEach(b=>b.onclick=()=>{TL.f=b.dataset.tf;tldraw()});
   box.querySelectorAll('[data-td]').forEach(b=>b.onclick=()=>{TL.d=b.dataset.td;tldraw()});
   box.querySelectorAll('.tlrow[data-g]').forEach(b=>b.onclick=()=>{const id=b.dataset.g;TL.open=TL.open===id?null:id;tldraw();const n=box.querySelector(`.tlrow[data-g="${id}"]`);if(n){n.focus({preventScroll:true});if(TL.open)n.scrollIntoView({block:'nearest'})}})}
+
+/* ---- NFL stat leaders: loads nflleaders.json the first time it opens ---- */
+let SLD=null,SLP=null;const NSL={pos:null,st:{},s:null,span:'all',tm:'',ven:'',opp:'all',per:'tot',q:true,find:'',n:25,sort:null};
+async function slload(){if(SLD)return SLD;SLP=SLP||fetch('nflleaders.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});SLD=await SLP;return SLD}
+const SLPOS=[['QB','Quarterbacks'],['RB','Running backs'],['WR','Wide receivers'],['TE','Tight ends'],['DL','Defensive line'],['LB','Linebackers'],['DB','Defensive backs'],['K','Kickers']];
+const SLK={QB:'off',RB:'off',WR:'off',TE:'off',DL:'def',LB:'def',DB:'def',K:'k'};
+const slr=(a,b)=>b?a/b:null,slpct=(a,b)=>b?100*a/b:null;
+/* [key, label, short, value(agg), type c=count r=rate, qualifier [field, per team game, label] , opponent category] */
+const SLS=(()=>{const rate=x=>{if(!x.att)return null;const c=v=>Math.max(0,Math.min(2.375,v));const a=c((x.cmp/x.att-.3)*5),b=c((x.py/x.att-3)*.25),d=c(x.ptd/x.att*20),e=c(2.375-x.int/x.att*25);return(a+b+d+e)/6*100};
+ const QA=['att',14,'attempts'],RC=['car',6.25,'carries'],TG=['tgt',3,'targets'],RE=['rec',1.875,'catches'];
+ const rec=[['ryd','Receiving yards','Yds',x=>x.ryd,'c',null,'pass'],['rec','Receptions','Rec',x=>x.rec,'c',null,'pass'],['tgt','Targets','Tgt',x=>x.tgt,'c',null,'pass'],['rctd','Receiving TDs','TD',x=>x.rctd,'c',null,'pass'],
+  ['ypr','Yards per catch','Y/R',x=>slr(x.ryd,x.rec),'r',RE,'pass'],['ypt','Yards per target','Y/T',x=>slr(x.ryd,x.tgt),'r',TG,'pass'],['cth','Catch rate','Ctch%',x=>slpct(x.rec,x.tgt),'r',TG,'pass'],
+  ['yac','Yards after catch','YAC',x=>x.yac,'c',null,'pass'],['air','Air yards','Air',x=>x.air,'c',null,'pass'],['rfd','Receiving first downs','1D',x=>x.rfd,'c',null,'pass'],['ts','Target share','Tgt sh',x=>x.gp?100*x.ts/x.gp:null,'r',null,'pass'],['fp','Fantasy points (PPR)','FP',x=>x.fp,'c',null,'pass']];
+ const def=[['tkl','Tackles','Tkl',x=>x.tkl,'c'],['solo','Solo tackles','Solo',x=>x.solo,'c'],['tfl','Tackles for loss','TFL',x=>x.tfl,'c'],['sk','Sacks','Sk',x=>x.sk,'c'],['qbh','QB hits','QBH',x=>x.qbh,'c'],
+  ['dint','Interceptions','INT',x=>x.dint,'c'],['pd','Passes defended','PD',x=>x.pd,'c'],['ff','Forced fumbles','FF',x=>x.ff,'c'],['dtd','Defensive TDs','TD',x=>x.dtd,'c']];
+ return{QB:{g:[['Passing',[['py','Passing yards','Yds',x=>x.py,'c',null,'pass'],['ptd','Passing TDs','TD',x=>x.ptd,'c',null,'pass'],['int','Interceptions thrown','INT',x=>x.int,'c',null,'pass'],['cmp','Completions','Cmp',x=>x.cmp,'c',null,'pass'],['att','Attempts','Att',x=>x.att,'c',null,'pass'],
+   ['cmpp','Completion %','Cmp%',x=>slpct(x.cmp,x.att),'r',QA,'pass'],['ypa','Yards per attempt','Y/A',x=>slr(x.py,x.att),'r',QA,'pass'],['rate','Passer rating','Rate',rate,'r',QA,'pass'],['pepa','Passing EPA','EPA',x=>x.pepa,'c',null,'pass'],['epad','EPA per dropback','EPA/db',x=>slr(x.pepa,x.att+x.sk),'r',QA,'pass'],['sk','Sacks taken','Sk',x=>x.sk,'c',null,'pass']]],
+   ['Rushing and fantasy',[['ry','Rushing yards','Rush yds',x=>x.ry,'c',null,'rush'],['rtd','Rushing TDs','Rush TD',x=>x.rtd,'c',null,'rush'],['fl','Fumbles lost','FL',x=>x.fl,'c'],['fp','Fantasy points (PPR)','FP',x=>x.fp,'c']]]],cols:['att','cmpp','py','ptd','int','ypa','rate','epad','sk','ry','fp'],def:'py'},
+  RB:{g:[['Rushing',[['ry','Rushing yards','Yds',x=>x.ry,'c',null,'rush'],['car','Carries','Car',x=>x.car,'c',null,'rush'],['ypc','Yards per carry','Y/C',x=>slr(x.ry,x.car),'r',RC,'rush'],['rtd','Rushing TDs','TD',x=>x.rtd,'c',null,'rush'],['repa','Rushing EPA','EPA',x=>x.repa,'c',null,'rush'],['fl','Fumbles lost','FL',x=>x.fl,'c']]],
+   ['Receiving',[['rec','Receptions','Rec',x=>x.rec,'c',null,'pass'],['tgt','Targets','Tgt',x=>x.tgt,'c',null,'pass'],['ryd','Receiving yards','Rec yds',x=>x.ryd,'c',null,'pass'],['rctd','Receiving TDs','Rec TD',x=>x.rctd,'c',null,'pass']]],
+   ['Totals',[['scrim','Scrimmage yards','Scrim',x=>x.ry+x.ryd,'c'],['ttd','Total TDs','Tot TD',x=>x.rtd+x.rctd,'c'],['fp','Fantasy points (PPR)','FP',x=>x.fp,'c']]]],cols:['car','ry','ypc','rtd','tgt','rec','ryd','scrim','ttd','fp'],def:'ry'},
+  WR:{g:[['Receiving',rec.slice(0,8)],['More',rec.slice(8)]],cols:['tgt','rec','ryd','rctd','ypr','ypt','cth','yac','ts','fp'],def:'ryd'},
+  DL:{g:[['Defense',def]],cols:def.map(d=>d[0]),def:'sk'},LB:{g:[['Defense',def]],cols:def.map(d=>d[0]),def:'tkl'},DB:{g:[['Defense',def]],cols:def.map(d=>d[0]),def:'dint'},
+  K:{g:[['Kicking',[['fgm','Field goals made','FGM',x=>x.fgm,'c'],['fga','Field goal attempts','FGA',x=>x.fga,'c'],['fgp','Field goal %','FG%',x=>slpct(x.fgm,x.fga),'r',['fga',.75,'attempts']],['fg50','50+ yard FGs made','50+',x=>x.fg50,'c'],['lng','Longest FG','Long',x=>x.lng||null,'m'],['xpm','Extra points made','XPM',x=>x.xpm,'c'],['xpp','Extra point %','XP%',x=>slpct(x.xpm,x.xpa),'r',['xpa',1,'extra-point tries']]]]],cols:['fgm','fga','fgp','fg50','lng','xpm','xpp'],def:'fgm'}}})();
+SLS.TE=SLS.WR;
+const sldefs=p=>SLS[p].g.flatMap(g=>g[1]),sldef=(p,k)=>sldefs(p).find(d=>d[0]===k);
+const slpl=id=>SLD.players[id]||{n:id,pos:''};
+function slface(id){const p=slpl(id),ini=p.n.split(' ').map(x=>x[0]).slice(0,2).join('');return`<span class="tlfc">${p.hs?`<img src="${esc(p.hs)}" alt="" loading="lazy" onerror="this.remove()">`:''}<b>${esc(ini)}</b></span>`}
+function slfmt(d,v){if(v==null||Number.isNaN(v))return'–';const k=d[0];if(/pp$|^cth$|^ts$|^fgp$|^xpp$/.test(k))return v.toFixed(1)+'%';if(/epa/.test(k)||k==='epad')return(v>0?'+':'')+v.toFixed(k==='epad'?2:1);if(d[4]==='r'||NSL.per==='pg'&&d[4]==='c')return v.toFixed(1);return Math.round(v*10)/10}
+/* defense ranks for the season: yards allowed per game, #1 = fewest */
+function slrank(s,cat){SLD._rk=SLD._rk||{};const key=s+cat;if(SLD._rk[key])return SLD._rk[key];const ci=SLD.cols.off.indexOf(cat==='pass'?'py':'ry'),A={};
+  SLD.rows[s].forEach(r=>{if(SLK[r[5]]!=='off')return;const k=r[3]+'|'+r[1];A[k]=(A[k]||0)+r[6+ci]});
+  const T2={};Object.entries(A).forEach(([k,v])=>{const t=k.split('|')[0];(T2[t]=T2[t]||[]).push(v)});
+  const L=Object.entries(T2).map(([t,v])=>[t,v.reduce((a,b)=>a+b,0)/v.length]).sort((a,b)=>a[1]-b[1]),R={};L.forEach(([t,v],i)=>R[t]={r:i+1,v,n:L.length});return SLD._rk[key]=R}
+function slagg(){const p=NSL.pos,s=NSL.s,kind=SLK[p],C=SLD.cols[kind],d=sldef(p,NSL.st[p]),cat=d&&d[6],thru=SLD.through[s];
+  const RK=cat&&NSL.opp!=='all'?slrank(s,cat):null,lo=NSL.span==='all'?0:thru-(NSL.span==='l4'?4:8);
+  const P={},TG={};
+  SLD.rows[s].forEach(r=>{if(r[5]!==p)return;if(r[1]<=lo||(NSL.tm&&r[2]!==NSL.tm)||(NSL.ven&&(r[4]===1)!==(NSL.ven==='h')))return;
+    if(RK){const k=RK[r[3]];if(!k||tltier(k.r,k.n)!==NSL.opp)return}
+    const x=P[r[0]]||(P[r[0]]={id:r[0],gp:0,tm:r[2],wk:0});x.gp++;if(r[1]>=x.wk){x.wk=r[1];x.tm=r[2]}
+    C.forEach((c,i)=>{const v=r[6+i];x[c]=c==='lng'?Math.max(x[c]||0,v):(x[c]||0)+v});});
+  /* team games in the same filter, for the rate-stat minimum */
+  SLD.rows[s].forEach(r=>{if(r[1]<=lo||(NSL.ven&&(r[4]===1)!==(NSL.ven==='h')))return;if(RK){const k=RK[r[3]];if(!k||tltier(k.r,k.n)!==NSL.opp)return}(TG[r[2]]=TG[r[2]]||new Set).add(r[1])});
+  return{P:Object.values(P),TG,RK}}
+function sldraw(){const box=$('#v-nfl-sl'),p=NSL.pos;
+  const head=`<div class="pl-head"><h2>Stat leaders</h2><span class="note">Regular season · ${SLD.seasons.map(s=>`${s} through Week ${SLD.through[s]}`).join(' · ')}</span></div>`;
+  const psel=`<label class="tlsel">Position<select id="slpos"><option value="">Choose a position</option>${SLPOS.map(([k,l])=>`<option value="${k}"${k===p?' selected':''}>${l}</option>`).join('')}</select></label>`;
+  if(!p){box.innerHTML=head+psel+`<p class="note">Pick a position to rank every player at it, with filters for season, recent weeks, team, home or away, and the strength of the defenses faced.</p><div class="slpk">${SLPOS.map(([k,l])=>`<a href="#nfl-sl-${k}"><b>${k}</b><span>${l}</span></a>`).join('')}</div>`;slwire();return}
+  const cfg=SLS[p];if(!NSL.st[p]||!sldef(p,NSL.st[p]))NSL.st[p]=cfg.def;let d=sldef(p,NSL.st[p]);
+  const kind=SLK[p],tms=[...new Set(SLD.rows[NSL.s].map(r=>r[2]))].sort();
+  const ssel=`<label class="tlsel">Stat<select id="slst">${cfg.g.map(([g,L])=>`<optgroup label="${esc(g)}">${L.map(x=>`<option value="${x[0]}"${x[0]===d[0]?' selected':''}>${esc(x[1])}</option>`).join('')}</optgroup>`).join('')}</select></label>`;
+  const flt=`<div class="flt slflt">
+   <label>Season<select id="sls">${SLD.seasons.map(s=>`<option value="${s}"${s===NSL.s?' selected':''}>${s}</option>`).join('')}</select></label>
+   <label>Weeks<select id="slspan">${[['all','Full season'],['l4','Last 4 weeks'],['l8','Last 8 weeks']].map(([k,l])=>`<option value="${k}"${k===NSL.span?' selected':''}>${l}</option>`).join('')}</select></label>
+   <label>Team<select id="sltm"><option value="">All teams</option>${tms.map(t=>`<option value="${t}"${t===NSL.tm?' selected':''}>${esc(tlname(t))}</option>`).join('')}</select></label>
+   <label>Venue<select id="slven">${[['','Home and away'],['h','Home'],['a','Away']].map(([k,l])=>`<option value="${k}"${k===NSL.ven?' selected':''}>${l}</option>`).join('')}</select></label>
+   ${d[6]?`<label>Opponent<select id="slopp">${[['all','All defenses'],['top','Top 10'],['mid','Middle 12'],['bot','Bottom 10']].map(([k,l])=>`<option value="${k}"${k===NSL.opp?' selected':''}>${k==='all'?l:`${l} ${d[6]==='rush'?'run':'pass'} defenses`}</option>`).join('')}</select></label>`:''}
+   <label>Show<select id="slper"><option value="tot"${NSL.per==='tot'?' selected':''}>Season totals</option><option value="pg"${NSL.per==='pg'?' selected':''}>Per game</option></select></label>
+   <label>Find<input id="slfind" type="search" placeholder="Player name" value="${esc(NSL.find)}"></label>
+  </div>`;
+  const {P,TG}=slagg();
+  let cols=cfg.cols.slice();if(!cols.includes(d[0]))cols.unshift(d[0]);
+  const sk=NSL.sort&&cols.includes(NSL.sort)?NSL.sort:d[0],sd=sldef(p,sk);
+  const val=(x,dd)=>{const v=dd[3](x);return v!=null&&NSL.per==='pg'&&dd[4]==='c'?v/x.gp:v};
+  const qual=(x,dd)=>{if(!dd[5]||!NSL.q)return true;const[f,per]=dd[5],have=x[f]||0;return have>=per*(TG[x.tm]?TG[x.tm].size:0)};
+  const q=NSL.find.trim().toLowerCase();
+  let L=P.filter(x=>val(x,sd)!=null&&qual(x,sd)&&(!q||slpl(x.id).n.toLowerCase().includes(q)));
+  L.sort((a,b)=>val(b,sd)-val(a,sd)||b.gp-a.gp);
+  const shown=L.slice(0,NSL.n),off=kind==='off';
+  const rk=L.map(x=>val(x,sd));
+  const tbl=`<div class="tw"><table class="slt"><thead><tr><th class="n">#</th><th class="pl">Player</th><th class="n">GP</th>${cols.map(k=>{const c=sldef(p,k);return`<th class="n${k===sk?' on':''}"><button type="button" data-sk="${k}" title="${esc(c[1])}${k===sk?' (sorted)':''}">${esc(c[2])}</button></th>`}).join('')}</tr></thead>
+   <tbody>${shown.map((x,i)=>{const pl=slpl(x.id),nm=`${slface(x.id)}<span><em>${esc(pl.n)}</em><small>${tlg(x.tm)}${esc(x.tm)} · ${esc(pl.pos)}</small></span>`,r=i&&rk[i]===rk[i-1]?'=':i+1;
+     return`<tr><td class="n rk">${r}</td><td class="pl">${off?`<a href="#player-${x.id}">${nm}</a>`:`<div>${nm}</div>`}</td><td class="n">${x.gp}</td>${cols.map(k=>`<td class="n${k===sk?' on':''}">${slfmt(sldef(p,k),val(x,sldef(p,k)))}</td>`).join('')}</tr>`}).join('')||`<tr><td colspan="${cols.length+3}" class="note">No players match these filters.</td></tr>`}</tbody></table></div>`;
+  const more=L.length>NSL.n?`<button class="lk slmore" type="button" id="slmore">Show 25 more (${L.length-NSL.n} left)</button>`:'';
+  const qn=sd[5]?`<label class="slq"><input type="checkbox" id="slq"${NSL.q?' checked':''}> Qualified players only <small>(${sd[5][1]}+ ${esc(sd[5][2])} per team game)</small></label>`:'';
+  const notes=[`Ranked by <b>${esc(sd[1].toLowerCase())}</b>${NSL.per==='pg'&&sd[4]==='c'?' per game':''}. Tap a column heading to rank by it.`,
+    d[6]?`Opponent strength ranks each defense by ${d[6]==='rush'?'rushing':'passing'} yards allowed per game over the whole ${NSL.s} season (#1 = fewest).`:'',
+    off?'Passing yards are gross (sack yards are not taken out). Fantasy points are PPR.':kind==='def'?'Tackles are solo plus assisted.':'',
+    'Stats: nflverse weekly player stats.'].filter(Boolean).join(' ');
+  box.innerHTML=head+`<div class="slsel">${psel}${ssel}</div>`+flt+`<div class="slbar">${qn}<span class="note">${L.length} player${L.length===1?'':'s'}</span></div>`+tbl+more+`<p class="note">${notes}</p>`;slwire()}
+function nflsl(p){const box=$('#v-nfl-sl');if(!box.dataset.ready){box.dataset.ready=1;box.innerHTML='<p class="note">Loading stat leaders…</p>'}
+  if(p!==NSL.pos){NSL.pos=p;NSL.sort=null;NSL.n=25}
+  slload().then(()=>{if(!NSL.s)NSL.s=SLD.seasons[0];if(NSL.pos&&!SLS[NSL.pos])NSL.pos=null;sldraw()}).catch(e=>{box.innerHTML=`<p class="empty">Stat leaders did not load (${esc(e.message)}). Reload the page to try again.</p>`})}
+function slwire(){const box=$('#v-nfl-sl'),on=(id,f)=>{const e=$('#'+id);if(e)e.onchange=f};
+  on('slpos',e=>{location.hash=e.target.value?'nfl-sl-'+e.target.value:'nfl-sl'});
+  on('slst',e=>{NSL.st[NSL.pos]=e.target.value;NSL.sort=null;NSL.n=25;sldraw();$('#slst')?.focus()});
+  on('sls',e=>{NSL.s=+e.target.value;NSL.tm='';NSL.n=25;sldraw();$('#sls')?.focus()});
+  [['slspan','span'],['sltm','tm'],['slven','ven'],['slopp','opp'],['slper','per']].forEach(([id,k])=>on(id,e=>{NSL[k]=e.target.value;NSL.n=25;sldraw();$('#'+id)?.focus()}));
+  on('slq',e=>{NSL.q=e.target.checked;sldraw();$('#slq')?.focus()});
+  const f=$('#slfind');if(f)f.oninput=e=>{NSL.find=e.target.value;NSL.n=25;clearTimeout(NSL._t);NSL._t=setTimeout(()=>{sldraw();const g=$('#slfind');if(g){g.focus();g.setSelectionRange(g.value.length,g.value.length)}},250)};
+  box.querySelectorAll('[data-sk]').forEach(b=>b.onclick=()=>{NSL.sort=b.dataset.sk;NSL.n=25;sldraw();box.querySelector(`[data-sk="${b.dataset.sk}"]`)?.focus()});
+  const m=$('#slmore');if(m)m.onclick=()=>{NSL.n+=25;sldraw()}}
 
 /* ---- compare any two teams ---- */
 (function(){const ts=Object.keys(T).sort(),g0=G.find(g=>g.week===D.week&&g.status!=='final')||G.find(g=>g.week===D.week);

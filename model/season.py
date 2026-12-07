@@ -332,6 +332,11 @@ def main():
         files["nflteam.json"] = hub_nflteam.build(os.path.join(HUB, "nflteam.json"))
     except Exception as e:  # noqa: BLE001  an extra: never block the hub
         print("NFL team lookup skipped:", repr(e))
+    try:  # Players -> Stat leaders: every player game this season and last, man / zone splits where charted
+        import hub_nflleaders
+        files["nflleaders.json"] = hub_nflleaders.build(os.path.join(HUB, "nflleaders.json"))
+    except Exception as e:  # noqa: BLE001  an extra: never block the hub
+        print("NFL stat leaders skipped:", repr(e))
     try:  # post-game review for every finished game (ESPN, fetched once per game)
         import nfl_reviews
         files["nflrev.json"] = nfl_reviews.build(os.path.join(HUB, "nflrev.json"))
