@@ -10,8 +10,116 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-07T08:09:53-05:00",
+ "updated": "2026-12-07T17:15:00-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-07T17:15:00-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks fall again as Nvidia and Tesla slide and chip stocks sell off",
+     "summary": "All three main U.S. stock indexes fell Monday. The Nasdaq lost 1.49% and the S&P 500 lost 1.02%. The Dow dropped 340 points, or 0.67%. Nvidia fell about 5% and Tesla about 10%. Chip stocks kept falling after Friday's drop in AI-linked shares.",
+     "why": "A sell-off in big tech and chip companies can pull down retirement and index funds, because those firms make up a large share of the S&P 500.",
+     "companies": [
+      "NVDA",
+      "TSLA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed meets this week and is widely expected to raise rates by 0.25 points",
+     "summary": "The Federal Reserve meets Tuesday and Wednesday. Traders see more than a 94% chance of a 0.25 percentage point rate hike. The 10-year Treasury yield, which guides mortgage and car loan rates, held near 5.00%. October inflation was almost twice the Fed's 2% goal.",
+     "why": "A Fed rate hike can make borrowing for homes, cars and credit cards cost more, and it can weigh on stock prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "U.S. employers cut 6,000 jobs in November, when 86,000 were expected",
+     "summary": "The Labor Department said payrolls fell by 6,000 in November. Analysts had expected a gain of 86,000. The jobless rate dipped to 4.0% from 4.1%. Job gains for September and October were revised down by a combined 78,000. The dollar pulled back from a 21-month high after the report.",
+     "why": "Weak hiring makes it harder for the Fed to keep raising rates, which affects loan costs and stock prices.",
+     "companies": [],
+     "official": true,
+     "sources": [
+      {
+       "outlet": "Bureau of Labor Statistics",
+       "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+       "published": "2026-12-04"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia misses a filing deadline and admits weak financial controls",
+     "summary": "Nvidia said Friday it would be late with its quarterly report to the SEC, its first late one since 2006. It found weaknesses in how it checks its financial reporting. A board probe of CEO Jensen Huang is ongoing. The stock fell almost 8% Friday and dropped again Monday.",
+     "why": "Nvidia is one of the largest U.S. companies, so trouble there can move the whole market and many index funds.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+       "published": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Tesla and SpaceX end merger talks; Tesla stock falls about 10%",
+     "summary": "Tesla and SpaceX said they ended talks about joining the two Elon Musk companies. A Tesla filing said the groups could not agree on terms, including what each company was worth. Tesla shares fell 10.36% Monday and SpaceX shares fell 2.89%.",
+     "why": "The deal's end removed a bet that had held Tesla's price up, and it shows how fast a big stock can move on deal news.",
+     "companies": [
+      "TSLA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Bitcoin hits a near three-year low near $40,900, then bounces to about $48,000",
+     "summary": "Bitcoin fell to about $40,900 on Saturday, its lowest in nearly three years. It dropped below $50,000 Friday after the NSA urged faster move to quantum-proof security. Over $4.5 billion in bets were forced closed. It rose about 7% Sunday and neared $48,000 Monday.",
+     "why": "Big swings in bitcoin can hit people and companies that hold it, and they often show up in tech stocks too.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+       "published": "2026-12-07"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-07T08:09:53-05:00",
