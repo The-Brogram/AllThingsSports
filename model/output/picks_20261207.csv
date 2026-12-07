@@ -1,0 +1,14 @@
+date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
+20261207,401873108,DAL@SEA,prop,Emanuel Wilson,4887558.0,Total Rushing Yards (incl. overtime),over,18.5,,0.7323536488294533,0.20854412501992947,True
+20261207,401873108,DAL@SEA,prop,Zach Charbonnet,4426385.0,Total Rushing Yards (incl. overtime),under,78.5,,0.6763437617803149,0.15253423797079102,True
+20261207,401873108,DAL@SEA,prop,Javonte Williams,4361579.0,Total Rushing Yards (incl. overtime),over,59.5,,0.587381037017761,0.06357151320823717,False
+20261207,401873108,DAL@SEA,prop,Sam Darnold,3912547.0,Total Passing Yards (incl. overtime),over,245.5,,0.563012500505813,0.03920297669628914,False
+20261207,401873108,DAL@SEA,prop,Jaxon Smith-Njigba,4430878.0,Total Receiving Yards (incl. overtime),over,112.5,,0.5426128059920171,0.018803282182493275,False
+20261207,401873108,DAL@SEA,prop,Dak Prescott,2577417.0,Total Passing Yards (incl. overtime),under,256.5,,0.5396312855848668,0.015821761775343002,False
+20261207,401873108,DAL@SEA,prop,AJ Barner,4576297.0,Total Receiving Yards (incl. overtime),over,24.5,,0.5323272790347956,0.008517755225271761,False
+20261207,401873108,DAL@SEA,prop,CeeDee Lamb,4241389.0,Total Receiving Yards (incl. overtime),under,84.5,,0.524427421201802,0.0006178973922781328,False
+20261207,401873108,DAL@SEA,prop,George Pickens,4426354.0,Total Receiving Yards (incl. overtime),over,63.5,,0.5184820716982043,-0.005327452111319575,False
+20261207,401873108,DAL@SEA,prop,Cooper Kupp,2977187.0,Total Receiving Yards (incl. overtime),over,25.5,,0.5133594869127922,-0.01045003689673163,False
+20261207,401873108,DAL@SEA,prop,Rashid Shaheed,4032473.0,Total Receiving Yards (incl. overtime),under,22.5,,0.513207011843062,-0.01060251196646178,False
+20261207,401873108,DAL@SEA,prop,Ryan Flournoy,5083754.0,Total Receiving Yards (incl. overtime),under,25.5,,0.5089848795181546,-0.014824644291369204,False
+20261207,401873108,DAL@SEA,game,,,DAL moneyline,,,240.0,,0.013710000000000111,True

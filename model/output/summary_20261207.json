@@ -1,0 +1,99 @@
+{
+ "date": "20261207",
+ "week": 13,
+ "built": "2026-12-07 08:34",
+ "games": [
+  {
+   "id": "dal-sea",
+   "a": "DAL",
+   "h": "SEA",
+   "win": "SEA",
+   "pw": 0.70185,
+   "pa": 22.898215315521302,
+   "ph": 29.158880720783504,
+   "ma": 25.061628097769916,
+   "mh": 26.91153215039185,
+   "line": "SEA -6.5",
+   "total": 51.5,
+   "likely": [
+    {
+     "player": "Cooper Kupp",
+     "team": "SEA",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7911593308149949
+    },
+    {
+     "player": "Javonte Williams",
+     "team": "DAL",
+     "outcome": "50+ rushing yds",
+     "prob": 0.7695715943163723
+    },
+    {
+     "player": "George Pickens",
+     "team": "DAL",
+     "outcome": "40+ receiving yds",
+     "prob": 0.7692805837869116
+    },
+    {
+     "player": "CeeDee Lamb",
+     "team": "DAL",
+     "outcome": "50+ receiving yds",
+     "prob": 0.767739347205468
+    },
+    {
+     "player": "Ryan Flournoy",
+     "team": "DAL",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7621568030975509
+    },
+    {
+     "player": "Dak Prescott",
+     "team": "DAL",
+     "outcome": "200+ passing yds",
+     "prob": 0.7367608370358584
+    },
+    {
+     "player": "Sam Darnold",
+     "team": "SEA",
+     "outcome": "220+ passing yds",
+     "prob": 0.7357918985750664
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "outcome": "90+ receiving yds",
+     "prob": 0.7200955977331196
+    },
+    {
+     "player": "AJ Barner",
+     "team": "SEA",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7132099043580348
+    },
+    {
+     "player": "Rashid Shaheed",
+     "team": "SEA",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7128690992395316
+    }
+   ],
+   "td": [
+    {
+     "player": "Javonte Williams",
+     "team": "DAL",
+     "prob": 0.5686104702161462
+    },
+    {
+     "player": "Emanuel Wilson",
+     "team": "SEA",
+     "prob": 0.44876844878349437
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "prob": 0.4288106283286877
+    }
+   ]
+  }
+ ]
+}
