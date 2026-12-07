@@ -1,23 +1,7 @@
-football run Sun Dec 06 2026 05:21 PM ET: cfb-review (schedule 10 15 * * 0)
-== cfb-review
-[nflverse refresh] ok in 3s
-[fetch_cfb.py] ok in 15s
-    1835 games on file; 3 fetched
-[parse_cfb.py] ok in 26s
-    1835 games {2025: 934, 2026: 901} 0.5416893732970027 239184 plays 100694 targets 115888 passes 119332 rushes
-    target parse rate 0.9363406604679791 rec tie 0.681123006336028
-[review_cfb.py] ok in 1s
-[season.py] ok in 86s
-    NFL reviews: 187 of 187 finished games (1 fetched) -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/nflrev.json
-    Fantasy: 2026 week 13, 2 slate(s), 254 players, 0.99 MB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/fantasy.json
-    CFB leaders: 130 players, 138 FBS defenses, through week 14 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 135 KB
-    CFB: week 14 current, 491 in-scope games across 14 weeks, 125 with our pick, 186 teams, 262 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
-    NHL previous weeks: 475 finished games
-    UCL: 144 fixtures (90 final, 90 box scores), 36 in the table, 3 analysed matchdays
-    Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
-    Team logos: nba 30, nhl 32, cfb 189, ucl 36
-    Hub: Week 13 is current. 187 final, 5 with a Game Book, 1 with lines, 79 early. 22 reports. 965 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
-    Data freshness NFL: OK - games final through week 13; player stats through week 13; weekly rosters through week 13
-    Data freshness CFB: OK - games final through week 14; player stats through week 14
-    Data freshness NBA: OK - games final through 2026-12-05; 329/329 with box scores; 329/329 with shot charts
-hub copied to the site
+football run Sun Dec 06 2026 09:04 PM ET: nfl-odds (schedule 45 20 * * 0)
+== nfl-odds
+[odds] ok in 7s
+    sync: no site repository | settings in sync
+    -> odds.py [20261206]
+    odds snapshot 2026-12-07T02:04Z: 18609 lines logged to /home/runner/work/AllThingsSports/AllThingsSports/model/output/odds_log.csv
+       done in 7s
