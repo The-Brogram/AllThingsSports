@@ -540,7 +540,7 @@ body.noscroll{overflow:hidden}
 .tldt td:first-child,.tldt th:first-child{text-align:left}.tldt td a{color:var(--fg);text-decoration:none}.tldt tr.on td{background:rgba(255,255,255,.05);font-weight:700}
 .tlsub{margin:10px 0 6px;font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}.tlinj{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}.tlinj li{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.tlinj small{color:var(--mut);font-size:12.5px}
 .tlst{font:700 10.5px var(--mono);text-transform:uppercase;letter-spacing:.04em;padding:2px 7px;border-radius:999px;border:1px solid var(--line2);color:var(--mut);flex:none}.tlst.o{color:var(--red);border-color:rgba(242,92,95,.45)}.tlst.d{color:#e0a043;border-color:rgba(224,160,67,.45)}.tlst.q{color:var(--fg)}
-.tlsch{margin-top:12px}.tlsh{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}.tlsh h4{margin:0}.tlsh .chips{margin:0}
+.tlsch{margin-top:12px}.tlsh2{justify-content:flex-start;margin-top:10px}.tlsh2 .tlsub{margin:0}.tlsh2 .chip{font-size:12.5px;padding:5px 12px}.tlavg{margin:10px 0 0;font-size:13.5px;color:var(--mut)}.tlavg b{color:var(--fg);font-family:var(--mono)}.tldr{flex:none;font:700 10.5px var(--mono);font-style:normal;padding:2px 7px;border-radius:999px;border:1px solid var(--line2);color:var(--mut);margin-left:4px}.tldr.top{color:var(--red);border-color:rgba(242,92,95,.45)}.tldr.bot{color:var(--grn);border-color:var(--grn-d)}.tlsh{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}.tlsh h4{margin:0}.tlsh .chips{margin:0}
 .tlgm{border-top:1px solid var(--line)}.tlrow{width:100%;display:grid;grid-template-columns:86px minmax(0,1fr) auto;gap:12px;align-items:center;background:none;border:0;color:var(--fg);text-align:left;padding:11px 4px;cursor:pointer;font:inherit}.tlrow:disabled{cursor:default}.tlrow:not(:disabled):hover{background:rgba(255,255,255,.035)}
 .tlwk{font:700 13px var(--mono)}.tlwk small{display:block;font-weight:500;color:var(--mut);font-size:11.5px}.tlop{display:flex;align-items:center;gap:6px;min-width:0}.tlop i{font:600 12px var(--mono);color:var(--mut);font-style:normal;width:20px}.tlop span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
 .tlres{display:flex;align-items:center;gap:8px}.tlr{font:800 12px var(--mono);width:22px;height:22px;border-radius:6px;display:grid;place-items:center}.tlr.W{background:var(--grn-d);color:var(--grn)}.tlr.L{background:var(--red-d);color:var(--red)}.tlr.T{background:var(--pan2);color:var(--mut)}.tlsc{font:700 15px var(--mono)}.tlup{font:12.5px var(--mono);color:var(--mut)}
@@ -3493,7 +3493,7 @@ function matchup(a,h,g){
   ${g&&g.report?`<p><a class="btn fill" href="${esc(g.report)}">Open the full Game Book</a></p>`:''}`}
 
 /* ---- NFL Teams -> Team lookup: nflteam.json (hub_nflteam.py) · record, division, injuries, every game with box scores ---- */
-let TLD=null,TLP=null;const TL={t:null,f:'res',open:null};
+let TLD=null,TLP=null;const TL={t:null,f:'res',d:'all',open:null};
 async function tlload(){if(TLD)return TLD;TLP=TLP||fetch('nflteam.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});TLD=await TLP;return TLD}
 const tlname=t=>(typeof T!=='undefined'&&T[t]&&T[t].name)||t;
 const tlrec=s=>`${s.w}-${s.l}${s.t?'-'+s.t:''}`;
@@ -3524,15 +3524,27 @@ function tldraw(){const box=$('#v-nfl-team'),S=TLD.standings,t=TL.t;
 const TLF=[['res','Results'],['pass','Passing yards'],['rush','Rushing yards'],['rec','Receiving yards']];
 function tlline(k,x){return k==='pass'?`${x[1]}/${x[2]}, <b>${x[3]}</b> yds${x[4]?`, ${x[4]} TD`:''}${x[5]?`, ${x[5]} INT`:''}`:k==='rush'?`${x[1]} car, <b>${x[2]}</b> yds${x[3]?`, ${x[3]} TD`:''}`:`${x[1]} rec, <b>${x[3]}</b> yds${x[4]?`, ${x[4]} TD`:''}`}
 function tlcard(k,x){const p=tlpl(x[0]),sk=['QB','RB','WR','TE','FB'].includes(p.pos);return`<${sk?`a href="#player-${x[0]}"`:'div'} class="tlcd">${tlface(x[0])}<span><em>${esc(p.n)}</em><small>${esc(p.pos)} · ${tlline(k,x)}</small></span></${sk?'a':'div'}>`}
-function tlsched(){const t=TL.t,f=TL.f,L=TLD.sched[t].map(id=>[id,TLD.games[id]]);
+const TLDF=[['all','All opponents'],['top','vs top 10'],['mid','vs middle 12'],['bot','vs bottom 10']],TLDN={pass:'pass',rush:'run',rec:'pass'};
+function tlyds(g,tm,f){if(f==='rec'){const b=(g.box||{})[tm];return b?b.rec.reduce((a,x)=>a+x[3],0):null}const s=(g.st||{})[tm];return s?(f==='pass'?s.py:s.ry):null}
+function tlrank(f){TLD._rk=TLD._rk||{};if(TLD._rk[f])return TLD._rk[f];const A={};
+  Object.values(TLD.games).forEach(g=>{if(!g.fin||g.type!=='REG')return;[[g.a,g.h],[g.h,g.a]].forEach(([o,d])=>{const y=tlyds(g,o,f);if(y==null)return;const r=A[d]||(A[d]={y:0,n:0});r.y+=y;r.n++})});
+  const L=Object.entries(A).map(([t,r])=>[t,r.y/r.n]).sort((a,b)=>a[1]-b[1]),R={};L.forEach(([t,v],i)=>R[t]={r:i+1,v,n:L.length});return TLD._rk[f]=R}
+function tltier(r,n){return r<=10?'top':r>n-10?'bot':'mid'}
+function tlsched(){const t=TL.t,f=TL.f,dd=f==='res'?'all':TL.d,RK=f==='res'?null:tlrank(f),dn=f==='res'?'':TLDN[f],
+  L=TLD.sched[t].map(id=>[id,TLD.games[id]]).filter(([id,g])=>{if(dd==='all')return true;const op=g.h===t?g.a:g.h,k=RK[op];return k&&tltier(k.r,k.n)===dd});
   const rows=L.map(([id,g])=>{const hm=g.h===t,op=hm?g.a:g.h,ms=hm?g.hs:g.as_,os=hm?g.as_:g.hs,r=!g.fin?'':ms>os?'W':ms<os?'L':'T',open=TL.open===id&&g.fin;
     const res=g.fin?`<span class="tlr ${r}">${r}</span><b class="tlsc">${ms}-${os}${g.ot?' OT':''}</b>`:`<span class="tlup">${tlday(g.date)} · ${esc(g.time)} ET</span>`;
     let extra='';if(g.fin&&f!=='res'){const side=(tm,lab)=>{const b=(g.box||{})[tm],L2=b?b[f].filter(x=>f==='pass'||x[f==='rush'?2:3]!==0).slice(0,f==='pass'?2:3):[],tot=g.st&&g.st[tm]?(f==='pass'?g.st[tm].py:f==='rush'?g.st[tm].ry:null):null,sum=f==='rec'&&b?b.rec.reduce((a,x)=>a+x[3],0):tot;
       return`<div class="tlside${lab?' opp':''}"><h6>${tlg(tm)}${esc(tlname(tm))}${sum!=null?` <span>${sum} ${f==='pass'?'net passing':f==='rush'?'rushing':'receiving'} yds</span>`:''}</h6><div class="tlcds">${L2.length?L2.map(x=>tlcard(f,x)).join(''):'<span class="note">No stats recorded.</span>'}</div></div>`};
       extra=`<div class="tlsides">${side(t,0)}${side(op,1)}</div>`}
-    return`<div class="tlgm${open?' open':''}${g.fin?'':' up'}"><button class="tlrow" data-g="${id}"${g.fin?` aria-expanded="${open}"`:' disabled'}><span class="tlwk">${g.type==='REG'?'Wk '+g.wk:esc(g.type)}<small>${tlday(g.date)}</small></span><span class="tlop"><i>${hm?'vs':'@'}</i>${tlg(op)}<span>${esc(tlname(op))}</span></span><span class="tlres">${res}</span></button>${extra}${open?tldetail(id,g):''}</div>`}).join('');
-  return`<section class="mblock tlsch"><div class="tlsh"><h4>Schedule and results</h4><div class="chips" role="group" aria-label="Show">${TLF.map(([k,l])=>`<button class="chip" data-tf="${k}" aria-pressed="${f===k}">${l}</button>`).join('')}</div></div>
-   <p class="note">${f==='res'?'Tap a finished game for both teams’ stats and box scores.':`Each game shows the top ${f==='pass'?'passers':f==='rush'?'rushers':'receivers'} for ${t} and for the opponent. Tap a player for their full profile, or a game for its box score.`}</p>${rows}</section>`}
+    return`<div class="tlgm${open?' open':''}${g.fin?'':' up'}"><button class="tlrow" data-g="${id}"${g.fin?` aria-expanded="${open}"`:' disabled'}><span class="tlwk">${g.type==='REG'?'Wk '+g.wk:esc(g.type)}<small>${tlday(g.date)}</small></span><span class="tlop"><i>${hm?'vs':'@'}</i>${tlg(op)}<span>${esc(tlname(op))}</span>${RK&&RK[op]?`<em class="tldr ${tltier(RK[op].r,RK[op].n)}" title="${Math.round(RK[op].v)} ${f==='rec'?'receiving':f==='pass'?'net passing':'rushing'} yards allowed per game">#${RK[op].r} ${dn} D</em>`:''}</span><span class="tlres">${res}</span></button>${extra}${open?tldetail(id,g):''}</div>`}).join('');
+  let dsel='',sum='';if(f!=='res'){const fl=f==='pass'?'net passing':f==='rush'?'rushing':'receiving',dl=f==='rush'?'run defenses':'pass defenses',
+    avg=G=>{const v=G.filter(([id,g])=>g.fin).map(([id,g])=>tlyds(g,t,f)).filter(x=>x!=null);return v.length?[Math.round(v.reduce((a,b)=>a+b,0)/v.length),v.length]:null},
+    all=avg(TLD.sched[t].map(id=>[id,TLD.games[id]])),cur=avg(L);
+    dsel=`<div class="tlsh tlsh2"><span class="tlsub">Opponent</span><div class="chips" role="group" aria-label="Opponent ${dl}">${TLDF.map(([k,l])=>`<button class="chip" data-td="${k}" aria-pressed="${dd===k}">${k==='all'?l:`${l} ${dl}`}</button>`).join('')}</div></div>`;
+    sum=`<p class="tlavg">${dd==='all'?(all?`${t} averages <b>${all[0]}</b> ${fl} yards a game (${all[1]} games).`:''):cur?`${t}: <b>${cur[0]}</b> ${fl} yards a game in ${cur[1]} game${cur[1]>1?'s':''} ${TLDF.find(x=>x[0]===dd)[1]} ${dl}${all?`, against <b>${all[0]}</b> across all games`:''}.`:`${t} has not played a team ${TLDF.find(x=>x[0]===dd)[1].replace('vs ','in the ')} ${dl} yet.`}</p>`}
+  return`<section class="mblock tlsch"><div class="tlsh"><h4>Schedule and results</h4><div class="chips" role="group" aria-label="Show">${TLF.map(([k,l])=>`<button class="chip" data-tf="${k}" aria-pressed="${f===k}">${l}</button>`).join('')}</div></div>${dsel}${sum}
+   <p class="note">${f==='res'?'Tap a finished game for both teams’ stats and box scores.':`Each game shows the top ${f==='pass'?'passers':f==='rush'?'rushers':'receivers'} for ${t} and for the opponent. Tap a player for their full profile, or a game for its box score. Defense ranks: ${f==='rec'?'receiving':f==='pass'?'net passing':'rushing'} yards allowed per game this season, #1 = fewest.`}</p>${rows||'<p class="note">No games match.</p>'}</section>`}
 function tldetail(id,g){const t=TL.t,op=g.h===t?g.a:g.h,A=(g.st||{})[t]||{},B=(g.st||{})[op]||{};
   const R=[['Total yards',x=>x.yds],['Plays',x=>x.plays],['Yards per play',x=>x.plays?(x.yds/x.plays).toFixed(1):'–'],['Passing yards (net)',x=>x.py],['Rushing yards',x=>`${x.ry??'–'} <small>(${x.car??0} car)</small>`],['First downs',x=>x.fd],['Third down',x=>`${x['3c']??0}/${x['3a']??0}`],['Fourth down',x=>`${x['4c']??0}/${x['4a']??0}`],['Turnovers',x=>(x.int||0)+(x.fl||0)],['Sacks allowed',x=>x.sk??0],['Penalties',x=>`${x.pen??0}-${x.peny??0}`],['Time of possession',x=>x.top?tltop(x.top):'–']];
   const tst=`<div class="tw"><table class="tlts"><thead><tr><th>${tlg(t)}${t}</th><th></th><th>${tlg(op)}${op}</th></tr></thead><tbody>${R.map(([l,f])=>`<tr><td>${f(A)??'–'}</td><th>${l}</th><td>${f(B)??'–'}</td></tr>`).join('')}</tbody></table></div>`;
@@ -3545,6 +3557,7 @@ function tldetail(id,g){const t=TL.t,op=g.h===t?g.a:g.h,A=(g.st||{})[t]||{},B=(g
    <p class="note">Net passing yards subtract sack yardage. Stats: nflverse play-by-play and player stats.</p></div>`}
 function tlwire(){const box=$('#v-nfl-team');const s=$('#tlsel');if(s)s.onchange=e=>{location.hash=e.target.value?'nfl-team-'+e.target.value:'nfl-team'};
   box.querySelectorAll('[data-tf]').forEach(b=>b.onclick=()=>{TL.f=b.dataset.tf;tldraw()});
+  box.querySelectorAll('[data-td]').forEach(b=>b.onclick=()=>{TL.d=b.dataset.td;tldraw()});
   box.querySelectorAll('.tlrow[data-g]').forEach(b=>b.onclick=()=>{const id=b.dataset.g;TL.open=TL.open===id?null:id;tldraw();const n=box.querySelector(`.tlrow[data-g="${id}"]`);if(n){n.focus({preventScroll:true});if(TL.open)n.scrollIntoView({block:'nearest'})}})}
 
 /* ---- compare any two teams ---- */
