@@ -1,6 +1,7 @@
 """Live scores and finals for the hub, light enough to run every few minutes on GitHub's servers (no installs, no project data).
 
 Run: python3 cloud_scores.py [output folder, default docs]   -> <folder>/scores.json
+Also writes reviews.json: a post-game review of every final (NFL, college, NBA for three weeks; Champions League all season).
 Reads ESPN's public scoreboards for the NFL, college football (FBS), the NBA and the Champions League (yesterday and today).
 The hub page loads scores.json when it opens and overlays live scores and finals on games its own data does not have yet.
 When a Champions League match has gone final since ucl.json was built, it also rebuilds ucl.json (score, table, box score,
@@ -41,7 +42,7 @@ def games(d, fix=None):
     return out
 
 
-PATH = {"nfl": "football/nfl", "cfb": "football/college-football", "nba": "basketball/nba"}
+PATH = {"nfl": "football/nfl", "cfb": "football/college-football", "nba": "basketball/nba", "ucl": "soccer/uefa.champions"}
 
 
 def review(sport, g, fix=None):
@@ -63,6 +64,19 @@ def review(sport, g, fix=None):
     if ou is not None:
         t = g["hs"] + g["as_"]
         r["ou"] = "push" if t == ou else ("over" if t > ou else "under")
+    if sport == "ucl":  # soccer: three-way price, the draw, goals and red cards in order
+        r["ml_d"] = ((p.get("drawOdds") or {}).get("moneyLine"))
+        r["o_odds"], r["u_odds"] = p.get("overOdds"), p.get("underOdds")
+        r["btts"] = bool(g["hs"] and g["as_"])
+        r.pop("spread_home", None), r.pop("cover", None), r.pop("fav", None)
+        ev = []
+        for e in d.get("keyEvents") or []:
+            k = ((e.get("type") or {}).get("text") or "")
+            if k.startswith(("Goal", "Penalty - Scored", "Own Goal")) or k == "Red Card":
+                who = [x.get("athlete", {}).get("displayName") for x in e.get("participants") or [] if x.get("athlete")]
+                ev.append(dict(m=(e.get("clock") or {}).get("displayValue"), k=k, who=who[0] if who else None,
+                               ast=who[1] if len(who) > 1 and k.startswith("Goal") else None, team=(e.get("team") or {}).get("displayName")))
+        r["events"] = ev
     lead = []
     for t in d.get("leaders") or []:
         rows = []
@@ -84,8 +98,17 @@ def reviews(out, res):
     except (OSError, ValueError):
         R = {}
     n, cut = 0, (datetime.now(timezone.utc) - timedelta(days=21)).isoformat()
-    for sport, fix in (("nfl", NFL_FIX), ("cfb", None), ("nba", None)):
-        for g in res[sport]:
+    now = datetime.now(timezone.utc)
+    season = f"{now.year if now.month >= 7 else now.year - 1}-07-01"  # Champions League reviews stay for the whole season
+    try:  # every Champions League final this season, so a missed run or an older match still gets its review
+        fx = json.load(open(os.path.join(out, "ucl.json")))["fx"]
+        extra = [dict(id=x["id"], date=x["date"], home=x["h"].get("ab") or x["h"]["name"], away=x["a"].get("ab") or x["a"]["name"], hs=x.get("hs"),
+                      as_=x.get("as"), final=bool(x.get("fin")), detail=x.get("detail")) for x in fx if x.get("fin")]
+    except (OSError, ValueError, KeyError):
+        extra = []
+    live = {g["id"] for g in res.get("ucl", [])}
+    for sport, fix in (("nfl", NFL_FIX), ("cfb", None), ("nba", None), ("ucl", None)):
+        for g in res.get(sport, []) + ([x for x in extra if x["id"] not in live] if sport == "ucl" else []):
             k = f"{sport}:{g['id']}"
             if not g["final"] or k in R or n >= 25:
                 continue
@@ -95,7 +118,7 @@ def reviews(out, res):
                 if sport == "nfl":
                     R[f"nfl:{g['away']}@{g['home']}"] = k   # the hub finds NFL games by teams
                 n += 1
-    keep = {k: v for k, v in R.items() if isinstance(v, str) or v.get("date", "9") >= cut}
+    keep = {k: v for k, v in R.items() if isinstance(v, str) or v.get("date", "9") >= (season if v.get("sport") == "ucl" else cut)}
     keep = {k: v for k, v in keep.items() if not isinstance(v, str) or v in keep}
     if n or len(keep) != len(R):
         json.dump(keep, open(f, "w"), separators=(",", ":"))

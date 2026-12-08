@@ -59,7 +59,7 @@ on:
     - cron: "*/15 0-6 * * *"      # every night 7 PM to 2 AM ET: NBA, weeknight football
     - cron: "*/15 17-23 * * 6,0"  # Saturday and Sunday noon to 7 PM ET: college and NFL afternoons
     - cron: "5 15,20 * * 1-5"     # weekday catch-up at 10 AM and 3 PM ET (holiday or early games)
-    - cron: "*/10 16-22 * * 2,3"  # Tuesday and Wednesday 11 AM to 6 PM ET: Champions League matches, every 10 minutes
+    - cron: "*/10 16-22 * * 2,3,4"  # Tuesday to Thursday 11 AM to 6 PM ET: Champions League matches, every 10 minutes
   workflow_dispatch:
 permissions:
   contents: write
@@ -79,6 +79,35 @@ jobs:
             git config user.email "scores-bot@users.noreply.github.com"
             git add scores.json reviews.json ucl.json uclh.json model/ucl
             git commit -m "scores"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          fi
+"""
+LINEUPS_FLOW = """name: lineups
+on:
+  schedule:
+    # Champions League starting lineups (cloud_lineups.py). Kickoffs are 16:45, 17:45, 19:00 or 20:00 UTC on Tuesday, Wednesday or
+    # Thursday (the final is a Saturday). Every 5 minutes in those hours, a match is checked once it is within 55 minutes of kickoff
+    # and again until ESPN posts both XIs; runs with nothing due stop in seconds.
+    - cron: "*/5 15-21 * * 2,3,4,6"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: lineups
+  cancel-in-progress: false
+jobs:
+  lineups:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 cloud_lineups.py .
+      - run: |
+          if [ -n "$(git status --porcelain ucll)" ]; then
+            git config user.name "lineups-bot"
+            git config user.email "lineups-bot@users.noreply.github.com"
+            git add ucll
+            git commit -m "lineups"
             for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
           fi
 """
@@ -318,7 +347,7 @@ def copy_hub(hub, site, skip=()):
     """Put a built hub folder at the site root: the page (wrapped as a full HTML document), its data files and the Game Books."""
     for name in os.listdir(hub):
         src = os.path.join(hub, name)
-        if name in ("files.json", "scores.json", "reviews.json", NEWS, BIG) or name.startswith("_") or name in skip:
+        if name in ("files.json", "scores.json", "reviews.json", "ucll", NEWS, BIG) or name.startswith("_") or name in skip:
             continue
         if os.path.isdir(src):
             shutil.copytree(src, os.path.join(site, name), dirs_exist_ok=True)
@@ -347,9 +376,9 @@ def main():
     big_local = os.path.join(ROOT, "investing", "data", "big.json")
     if not os.path.exists(os.path.join(SITE, BIG)) and os.path.exists(big_local):  # first fill only; after that the routine owns it
         shutil.copy2(big_local, os.path.join(SITE, BIG))
-    for f in ("cloud_scores.py", "cloud_nba.py", "cloud_nhl.py") + (("cloud_model.py",) if FOOTBALL_PUBLIC else ()):
+    for f in ("cloud_scores.py", "cloud_lineups.py", "cloud_nba.py", "cloud_nhl.py") + (("cloud_model.py",) if FOOTBALL_PUBLIC else ()):
         shutil.copy2(os.path.join(ROOT, f), os.path.join(SITE, f))
-    for name, text in (("scores.yml", SCORES_FLOW), ("nba.yml", NBA_FLOW), ("nhl.yml", NHL_FLOW)) + ((("football.yml", MODEL_FLOW),) if FOOTBALL_PUBLIC else ()):
+    for name, text in (("scores.yml", SCORES_FLOW), ("lineups.yml", LINEUPS_FLOW), ("nba.yml", NBA_FLOW), ("nhl.yml", NHL_FLOW)) + ((("football.yml", MODEL_FLOW),) if FOOTBALL_PUBLIC else ()):
         open(os.path.join(SITE, ".github", "workflows", name), "w").write(text)
     open(os.path.join(SITE, ".nojekyll"), "w").write("")
     open(os.path.join(SITE, ".gitignore"), "w").write(IGNORE)
