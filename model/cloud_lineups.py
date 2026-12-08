@@ -164,6 +164,15 @@ def previous(side, ko):
     return None
 
 
+def bench_roles(sides):
+    """Goalkeeper / Defender / Midfielder / Forward for every bench player: ESPN lists them only as "SUB" in the match feed."""
+    for s in sides.values():
+        sq = (get(f"{SITE}/uefa.champions/teams/{s['tid']}/roster") or {}).get("athletes") or []
+        role = {a.get("id"): (a.get("position") or {}).get("displayName") for a in sq}
+        for p in s["bench"]:
+            p["role"] = role.get(p["id"]) or ((get(f"{WEB}/{p['id']}") or {}).get("athlete") or {}).get("position", {}).get("displayName")
+
+
 def build(eid, ko, prev_file=None):
     j = summary(eid)
     R = (j or {}).get("rosters") or []
@@ -180,6 +189,7 @@ def build(eid, ko, prev_file=None):
                                                                 "form": ro.get("formation"), "xi": st, "bench": bn}
     if set(sides) != {"H", "A"}:
         return None
+    bench_roles(sides)
     state = ((j.get("header") or {}).get("competitions") or [{}])[0].get("status", {}).get("type", {}).get("state", "pre")
     k = when(ko)
     season_label = f"{k.year if k.month >= 7 else k.year - 1}-{str((k.year if k.month >= 7 else k.year - 1) + 1)[2:]}"
