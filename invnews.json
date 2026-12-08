@@ -10,8 +10,142 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-08T08:30:00-05:00",
+ "updated": "2026-12-08T17:20:00-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-08T17:20:00-05:00",
+   "items": [
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed meets Wednesday; a quarter-point rate hike is widely expected",
+     "summary": "The Federal Reserve ends a two-day meeting Wednesday. Markets widely expect it to raise its key rate by 0.25 percentage points, to a range of 4% to 4.25%. The Fed's preferred inflation gauge was 3.8% in October. Some economists say a hike would be a mistake with jobs weakening.",
+     "why": "The Fed's rate sets the tone for what banks charge on loans and credit cards, and traders are watching for hints about more hikes in 2027.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks bounce back as software shares rise ahead of the Fed",
+     "summary": "The S&P 500 rose 0.48% to 7,257. The Dow gained 0.63% and the Nasdaq 0.84%. Software stocks led, with Microsoft up about 4%. Chip stocks tried to recover but faded, and Nvidia ended just below flat. Traders waited for Wednesday's Fed decision.",
+     "why": "The rebound followed Monday's drop of more than 1% in the S&P 500, showing investors are cautious before the Fed acts.",
+     "companies": [
+      "MSFT",
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+       "published": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia misses a filing deadline and admits weak financial controls",
+     "summary": "Nvidia said it will be late with its quarterly report to regulators. It cited weaknesses in how it checks its own numbers. Its board is also looking into CEO Jensen Huang's relationships. The company said past results are not being redone. Shares fell almost 8% Friday and about 5.7% Monday.",
+     "why": "Nvidia is one of the biggest US companies and a key AI chip maker, so doubts about its management weigh on tech stocks and the wider market.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+       "published": "2026-12-04"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+       "published": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Tesla and SpaceX end merger talks; Tesla stock drops 10%",
+     "summary": "Tesla and SpaceX said they could not agree on terms, mainly the price. Tesla fell 10.36% Monday and closed below $370. SpaceX dipped 2.89%. Both companies said the talks are over. Some analysts say a deal could still come back later.",
+     "why": "Tesla had its biggest one-day loss in company value, which pulled down the Nasdaq on Monday.",
+     "companies": [
+      "TSLA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "US lost 6,000 jobs in November; analysts had expected a gain",
+     "summary": "Employers cut 6,000 jobs in November. Economists had expected about 86,000 new jobs. The unemployment rate fell to 4%, but only because fewer people were looking for work. September and October were revised lower. Stocks fell and Treasury yields dropped after the report.",
+     "why": "Weak hiring fuels debate over whether the Fed should raise rates this week, which affects borrowing costs for households and companies.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+       "published": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Bitcoin slides to about $46,600 as crypto selling continues",
+     "summary": "Bitcoin fell 2.1% Tuesday to about $46,600. It is down more than 40% in three months. Over the weekend it hit a low near $41,000. Reporters cited fears about crypto security, expected tighter Fed policy and record outflows from bitcoin funds.",
+     "why": "The drop hit crypto-linked stocks too: Strategy fell 4.7% and Riot 2.7% on Tuesday.",
+     "companies": [
+      "MSTR",
+      "RIOT",
+      "HOOD"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+       "published": "2026-12-08"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Lululemon cuts its yearly sales forecast and will stop selling shoes",
+     "summary": "Lululemon's sales fell 9% from a year earlier to $2.34 billion, a bit above what analysts expected. But it lowered its full-year sales forecast to $10.26 billion to $10.36 billion. It will stop selling footwear in early 2027. Shares fell about 6% after the close.",
+     "why": "A lower forecast from a well-known retailer signals that shoppers may be spending less on clothing.",
+     "companies": [
+      "LULU"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+       "published": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-08T08:30:00-05:00",
@@ -589,125 +723,6 @@
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
        "published": "2026-12-01"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-03T17:25:05-05:00",
-   "items": [
-    {
-     "topic": "Fed & rates",
-     "headline": "Treasury yields stay above 5% as traders expect a Fed rate hike next week",
-     "summary": "The 10-year Treasury yield was about 5.09% on Thursday, little changed. Traders see about a 91.5% chance the Fed raises rates by 0.25 percentage points on December 9. The rate is now 3.75% to 4%. Friday's jobs report is the next big test.",
-     "why": "Higher Treasury yields and Fed rate hikes tend to make mortgages and other loans cost more, and they can weigh on stock prices.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
-       "published": "2026-12-03"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "Weekly jobless claims fall to lowest level since 1969",
-     "summary": "New requests for unemployment benefits fell to 181,000 last week, the lowest since 1969. Economists expected about 195,000. Reuters said the Thanksgiving holiday may have pushed the number down. Layoffs announced in November still rose, and hiring plans were weak.",
-     "why": "Strong job data can make the Fed more willing to raise rates, which matters for borrowing costs and stock prices.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Reuters (via Yahoo Finance)",
-       "url": "https://finance.yahoo.com/news/us-weekly-jobless-claims-decline-134401441.html",
-       "published": "2026-12-03"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks end mixed; Dow's seven-day winning streak stops",
-     "summary": "The Dow fell about 0.2% to 51,156.87. The S&P 500 was nearly flat at 7,405.97. The Nasdaq rose 0.3%. Reporters pointed to worries about AI and computer security, plus the Nvidia hearing in Washington. Bitcoin also fell sharply.",
-     "why": "The day shows that big tech stocks can swing the whole market, which matters for anyone who owns index funds.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-       "published": "2026-12-03"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nvidia CEO admits chips were smuggled to China in Senate hearing",
-     "summary": "Nvidia chief Jensen Huang faced about three hours of tough questions from the Senate Banking Committee. He said computers with Nvidia chips are being smuggled into China. Nvidia plans a new compliance chief. Its shares fell as much as about 4% early, then ended down less than 1%, CNBC said.",
-     "why": "Nvidia is one of the biggest US companies, so rules on chip sales to China could affect its profits and the wider market.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-       "published": "2026-12-03"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Salesforce falls after a weaker forecast for the next quarter",
-     "summary": "Salesforce beat expectations for its latest quarter, with sales up 13% to $11.6 billion. But it forecast next-quarter sales of $12.14 billion to $12.29 billion. Analysts expected $12.34 billion. The shares fell about 10% after hours Wednesday and nearly 5% on Thursday.",
-     "why": "A weak company forecast can pull down the stock, and Salesforce is a large software firm that investors watch for signs of business spending.",
-     "companies": [
-      "CRM"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-futures-decline-ahead-102222838.html",
-       "published": "2026-12-03"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Cybersecurity stocks jump on warning that AI could weaken encryption",
-     "summary": "Early Thursday, CrowdStrike, Palo Alto Networks and Cloudflare rose roughly 7% to 12% or more. Reporters tied it to a US National Security Agency warning about AI and security systems. Bitcoin fell about 11% to near $52,000, a two-year low.",
-     "why": "Worries about security gaps sent money toward security software companies and away from crypto-linked stocks.",
-     "companies": [
-      "PANW",
-      "CRWD",
-      "NET"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
-       "published": "2026-12-03"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil stays near $95 as Iran threatens regional energy sites",
-     "summary": "Brent crude, the world oil price, was about $95 a barrel Thursday morning. US crude was about $87. Iran's armed forces chief said regional energy sites would be destroyed if Iran's are attacked. Fighting near the Strait of Hormuz is at its worst since summer, the New York Times reported.",
-     "why": "The Strait of Hormuz carries much of the world's oil, so fighting there can push up fuel prices and costs for many companies.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
-       "published": "2026-12-03"
       }
      ]
     }
