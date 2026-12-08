@@ -674,7 +674,14 @@ body.noscroll{overflow:hidden}
 .uldisc{display:grid;place-items:center;flex:none;width:64px;height:64px;border-radius:50%;background:var(--uh);color:#fff;font:700 24px var(--mono)}.uldisc.a{background:var(--ua)}.ulflag{vertical-align:-3px;border-radius:2px}
 .ulld{display:grid;grid-template-columns:1fr auto auto;gap:8px;font-size:13px;padding:5px 0;border-top:1px solid var(--line)}.ulld span{color:var(--mut)}.ulld em{font:700 13px var(--mono);font-style:normal}.ulsh{--uh:#e8743a;--ua:#5b8cff}.ulsh .ulsum{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}.ult td,.ult th{white-space:nowrap}.ult td:not(.n),.ult th:not(.n){text-align:left}.ulr{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:4px;font:700 10.5px var(--mono);color:#fff}.ulr.W{background:#16a34a}.ulr.D{background:#8b949a}.ulr.L{background:#dc2626}
 @media(max-width:720px){.ulduo{grid-template-columns:1fr}.ulp{transform:translate(-50%,-16px)}.ulp .d{width:32px;height:32px;font-size:12.5px}.ulp .nm{font-size:11px}}
-.ucv .uteams{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.ucv .uteams h3{font-size:clamp(24px,3.6vw,44px);overflow-wrap:anywhere}
+.ucv .uteams{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+.ucv .ucm .ut .h,.ucv .ucm .ut .a,.ucv .uteams .h h3,.ucv .uteams .a h3,.ucv .upan.h h4,.ucv .upan.a h4,.ucv .ulside.h h4,.ucv .ulside.a h4{color:var(--fg)}
+.ucv .ustrip .w,.ucv .umini .bar .w{background:var(--grn);color:#06240f}.ucv .ustrip .l,.ucv .umini .bar .l{background:var(--red)}
+.ucv .us .f,.ucv .us.h .f,.ucv .us.a .f{background:color-mix(in srgb,var(--mut) 55%,transparent)}.ucv .us.w .f{background:var(--grn)}.ucv .us.l .f{background:var(--red)}
+.ucv .ulban,.ucv .ulside.a .ulban{border-left-color:var(--line)}
+.ucv .uteams h3,.ucv.ucv .uteams h3{font:600 30px/1.1 var(--disp);letter-spacing:-.3px;color:var(--fg)}
+.ucv .ulp .d,.ucv .ulp.a .d,.ulsh .uldisc,.ulsh .uldisc.a{background:var(--fg);color:var(--bg)}
+.ucv .uteams h3{font-size:clamp(24px,3.6vw,44px);overflow-wrap:anywhere}
 @media(max-width:720px){.ucv .uteams{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .ucv .utb th,.ucv .utb td{text-align:left;font-family:var(--body)}.ucv .utb th{font-family:var(--mono)}.ucv .utb .n{text-align:right;font-family:var(--mono)}
 .ucv .ush{scroll-margin-top:calc(env(safe-area-inset-top,0px) + 64px)}
@@ -1798,7 +1805,7 @@ const uimp=a=>{a=+String(a).replace('+','');return isNaN(a)||!a?null:a>0?100/(a+
 function uprob(f){const M=UCL.mod[f.id];if(M)return{...M.m.p,src:'model'};const o=f.odds;if(!o||!o.ml)return null;const q=o.ml.map(uimp);if(q.some(x=>x==null))return null;const s=q[0]+q[1]+q[2];return{H:q[0]/s,D:q[1]/s,A:q[2]/s,src:'market'}}
 function uform(s){const m=/(\d+)-(\d+)-(\d+)/.exec(s||'');return m?{w:+m[1],d:+m[2],l:+m[3],pts:3*m[1]+ +m[2],n:+m[1]+ +m[2]+ +m[3]}:null}
 const ubadge=(r,t)=>`<span class="ures ${r}"${t?` title="${esc(t)}"`:''}>${r}</span>`;
-function ustrip(p,H,A,big){return`<div class="ustrip" role="img" aria-label="${esc(H)} ${pc(p.H)}, draw ${pc(p.D)}, ${esc(A)} ${pc(p.A)}"><div class="h" style="width:${p.H*100}%">${big&&p.H>=.3?esc(H)+' ':''}${pc(p.H)}</div><div class="d" style="width:${p.D*100}%">${big&&p.D>=.25?'Draw ':''}${pc(p.D)}</div><div class="a" style="width:${p.A*100}%">${pc(p.A)}${big&&p.A>=.3?' '+esc(A):''}</div></div>`}
+function ustrip(p,H,A,big){return`<div class="ustrip" role="img" aria-label="${esc(H)} ${pc(p.H)}, draw ${pc(p.D)}, ${esc(A)} ${pc(p.A)}"><div class="h ${p.H>=p.A?'w':'l'}" style="width:${p.H*100}%">${big&&p.H>=.3?esc(H)+' ':''}${pc(p.H)}</div><div class="d" style="width:${p.D*100}%">${big&&p.D>=.25?'Draw ':''}${pc(p.D)}</div><div class="a ${p.A>p.H?'w':'l'}" style="width:${p.A*100}%">${pc(p.A)}${big&&p.A>=.3?' '+esc(A):''}</div></div>`}
 function uclhead(eb,title,sub){return`<div class="cfhead"><div><div class="eyebrow"><span>Champions League · ${esc(UCL.season)}${eb?' · '+eb:''}</span><span class="upd">Updated ${esc(UCL.built)} ET</span></div>${title?`<h2>${title}</h2>`:''}${sub?`<p class="note">${sub}</p>`:''}</div></div>`}
 /* a team's UCL results this season, oldest first */
 const useason=id=>UCL.fx.filter(f=>f.fin&&(f.h.id===id||f.a.id===id)).map(f=>{const h=f.h.id===id,gf=h?f.hs:f.as,ga=h?f.as:f.hs;return{f,h,gf,ga,r:gf>ga?'W':gf<ga?'L':'D',opp:h?f.a.name:f.h.name}});
@@ -1807,7 +1814,8 @@ function usplit(G){const o={gp:G.length};if(!G.length)return o;const c=f=>G.filt
   o.ppg=(3*o.w+o.d)/o.gp;o.gf=G.reduce((s,g)=>s+g.gf,0)/o.gp;o.ga=G.reduce((s,g)=>s+g.ga,0)/o.gp;o.cs=c(g=>!g.ga)/o.gp;o.fts=c(g=>!g.gf)/o.gp;o.o25=c(g=>g.gf+g.ga>2.5)/o.gp;o.btts=c(g=>g.gf&&g.ga)/o.gp;return o}
 /* one mirrored comparison row; better: 'hi' | 'lo' | null */
 function urow(label,sub,hv,av,better,fmt=v=>ufx(v),scale){const ok=hv!=null&&av!=null&&!isNaN(hv)&&!isNaN(av),mx=scale??(Math.max(Math.abs(hv||0),Math.abs(av||0))*1.1||1);let hw='',aw='';
-  if(ok&&better&&hv!==av){const hb=better==='hi'?hv>av:hv<av;hw=hb?'w':'';aw=hb?'':'w'}
+  const bt=better||(/fouls|cards/i.test(label)?'lo':'hi');/* every row green and red: fouls and cards, fewer is green; otherwise more is green */
+  if(ok&&hv!==av){const hb=bt==='hi'?hv>av:hv<av;hw=hb?'w':'l';aw=hb?'l':'w'}
   const bar=v=>v==null||isNaN(v)?'':`<span class="f" style="width:${Math.max(2,Math.min(100,100*Math.abs(v)/mx))}%"></span>`;
   return`<div class="urow"><div class="us h ${hw}"><span class="v">${hv==null||isNaN(hv)?'n/a':fmt(hv)}</span><span class="k">${bar(hv)}</span></div><div class="l">${label}${sub?`<em>${sub}</em>`:''}</div><div class="us a ${aw}"><span class="v">${av==null||isNaN(av)?'n/a':fmt(av)}</span><span class="k">${bar(av)}</span></div></div>`}
 const utrow=(l,h,a)=>`<div class="urow"><div class="us h"><span class="x">${h}</span></div><div class="l">${l}</div><div class="us a"><span class="x">${a}</span></div></div>`,ug=t=>`<div class="g">${t}</div>`;
@@ -1890,7 +1898,7 @@ function utOver(f,M){const p=uprob(f),o=f.odds,H=UCL.teams[f.h.id],A=UCL.teams[f
     h+=uevents(f);
     const x=f.bx;if(x)h+=`<h3 class="ush">Match stats</h3><div class="utape">${urow('Possession','',x.h.poss,x.a.poss,null,v=>ufx(v,0)+'%',100)}${urow('Shots','',x.h.sh,x.a.sh,'hi',v=>v)}${urow('Shots on target','',x.h.sot,x.a.sot,'hi',v=>v)}${urow('Corners','',x.h.cor,x.a.cor,'hi',v=>v)}${urow('Saves','',x.h.sv,x.a.sv,null,v=>v)}${urow('Pass accuracy','',x.h.pass,x.a.pass,'hi',v=>pc(v))}${urow('Tackles won','',x.h.tkl,x.a.tkl,'hi',v=>v)}${urow('Fouls','',x.h.fouls,x.a.fouls,null,v=>v)}${urow('Yellow cards','',x.h.yc,x.a.yc,null,v=>v)}${urow('Red cards','',x.h.rc,x.a.rc,null,v=>v)}</div>`}
   if(p){h+=`<h3 class="ush">${p.src==='model'?'Chances':'Market chances'} <small>${p.src==='model'?'my model blended 40/60 with no-vig DraftKings and Bet365 · 100,000 simulations':'DraftKings prices with the bookmaker margin removed. My model has not analysed this match yet.'}</small></h3>${ustrip(p,f.h.name,f.a.name,1)}`;
-    if(M){const q=M.m.p,m=M.m;h+=`<div class="umini">${[['My model',q.mH,q.mD,q.mA],['Market (no-vig)',q.kH,q.kD,q.kA]].map(([l,hh,dd,aa])=>`<span>${l}</span><div><div class="bar"><i class="h" style="width:${hh*100}%"></i><i class="d" style="width:${dd*100}%"></i><i class="a" style="width:${aa*100}%"></i></div><div class="lab"><span>${pc(hh)}</span><span>${pc(dd)}</span><span>${pc(aa)}</span></div></div>`).join('')}</div>
+    if(M){const q=M.m.p,m=M.m;h+=`<div class="umini">${[['My model',q.mH,q.mD,q.mA],['Market (no-vig)',q.kH,q.kD,q.kA]].map(([l,hh,dd,aa])=>`<span>${l}</span><div><div class="bar"><i class="h ${hh>=aa?'w':'l'}" style="width:${hh*100}%"></i><i class="d" style="width:${dd*100}%"></i><i class="a ${aa>hh?'w':'l'}" style="width:${aa*100}%"></i></div><div class="lab"><span>${pc(hh)}</span><span>${pc(dd)}</span><span>${pc(aa)}</span></div></div>`).join('')}</div>
       <div class="lch"><span class="chip">Over 1.5 <b>${pc(q.o15)}</b></span><span class="chip">Over 2.5 <b>${pc(q.o25)}</b></span><span class="chip">Over 3.5 <b>${pc(q.o35)}</b></span><span class="chip">Both score <b>${pc(q.btts)}</b></span><span class="chip">Corners over 9.5 <b>${pc(q.cor95)}</b></span><span class="chip">Yellows over 3.5 <b>${pc(q.yc35)}</b></span></div>
       ${m.dog?(()=>{const g=m.dog,Tm=g.side==='H'?m.home:m.away,ip=M.d.pick&&M.d.pick.eid===f.id;return`<div class="udog"><div><div class="t">Underdog</div><div class="v">${esc(ush(Tm.name))}${ip?' <span class="utag q">top pick</span>':''}</div><div class="s">DraftKings ${esc(g.price)}</div></div><div><div class="t">Win</div><div class="v">${pc(g.win)}</div><div class="s">model ${pc(g.model)} · market ${pc(g.mkt)}</div></div><div><div class="t">Win or draw</div><div class="v">${pc(g.dc)}</div><div class="s">the +0.5 line</div></div><div><div class="t">Draw no bet</div><div class="v">${pc(g.dnb)}</div><div class="s">stake back on a draw</div></div><div><div class="t">Edge vs market</div><div class="v">${g.win-g.mkt>=0?'+':''}${Math.round((g.win-g.mkt)*100)} pts</div><div class="s">a lead, not a proven edge</div></div></div>`})():''}
       <h3 class="ush">Most likely scores</h3><div class="ucs">${m.cs.map(([s,v])=>`<div><b>${esc(s)}</b><span>${pc(v)}</span></div>`).join('')}</div>`}}
@@ -1940,7 +1948,7 @@ function ulpop(id,k,i){ulget(id).then(L=>{if(!L)return;const f=UCL.byId[id],S=L.
   const club=(p.season||[]).filter(s=>!s.nat),F=p.form||[],V=p.vs||[];
   const lg=(L.leagues||[]).map(x=>ULLG[x]||'their league').join(' and ');
   const stat=(l,v)=>`<div><small>${l}</small><b>${v}</b></div>`;
-  sh.innerHTML=`<div class="nbsh ulsh" tabindex="-1" role="dialog" aria-label="${esc(p.n)} profile" style="--tc:var(${k==='H'?'--uh':'--ua'})">
+  sh.innerHTML=`<div class="nbsh ulsh" tabindex="-1" role="dialog" aria-label="${esc(p.n)} profile" style="--tc:var(--mut)">
   <button class="x" aria-label="Close" onclick="nbclose()">✕</button>
   <header class="ph"><span class="uldisc ${k==='H'?'h':'a'}">${esc(p.no||'')}</span><div><h3>${esc(p.n)} <small>${esc(p.pos||'')}</small></h3>
    <p>${esc(S.team)} ${k==='H'?'vs':'at'} ${esc(opp)} · ${esc(uday(f.day))}</p>
@@ -1969,7 +1977,7 @@ function utRev(f,M){const r=revget('ucl:'+f.id);if(!r)return`<p class="empty" st
   return h+`<p class="note" style="margin-top:12px">Score, DraftKings closing prices, goals and leaders from ESPN, written automatically a few minutes after the final whistle. Match stats and the timeline are on Overview.</p>`}
 function utSide(f,M){const H=UCL.teams[f.h.id],A=UCL.teams[f.a.id],h=(H.ucl||{}).all||{},a=(A.ucl||{}).all||{},rH=UCL.rank[f.h.id]||{},rA=UCL.rank[f.a.id]||{};
   const sH=usplit(H.games||[]),sA=usplit(A.games||[]),pg=(s,k)=>s.gp?s[k]/s.gp:null;
-  let t=`<h3 class="ush">Side by side <small>darker bar marks the better side on each line</small></h3><div class="utape">
+  let t=`<h3 class="ush">Side by side <small>green marks the better side on each line (for fouls and cards, the lower number)</small></h3><div class="utape">
    ${ug('Champions League table')}${urow('Table position','',rH.rank,rA.rank,'lo',v=>uord(v),36)}${urow('Points',`${rH.p||0} and ${rA.p||0} games`,rH.pts,rA.pts,'hi',v=>v,24)}${urow('Goal difference','',rH.gf-rH.ga,rA.gf-rA.ga,'hi',v=>(v>0?'+':'')+v)}
    ${ug('Champions League, per match')}${urow('Goals scored','',pg(h,'gf'),pg(a,'gf'),'hi')}${urow('Goals conceded','',pg(h,'ga'),pg(a,'ga'),'lo')}${urow('Shots','',h.sh,a.sh,'hi',v=>ufx(v,1))}${urow('Shots on target','',h.sot,a.sot,'hi',v=>ufx(v,1))}${urow('Shots conceded','',h.sha,a.sha,'lo',v=>ufx(v,1))}${urow('On target conceded','',h.sota,a.sota,'lo',v=>ufx(v,1))}
    ${urow('Possession','',h.poss,a.poss,'hi',v=>ufx(v,1)+'%',100)}${urow('Pass accuracy','',h.pass,a.pass,'hi',v=>pc(v),1)}${urow('Corners','',h.cor,a.cor,'hi',v=>ufx(v,1))}${urow('Tackles won','',h.tkl,a.tkl,'hi',v=>ufx(v,1))}${urow('Interceptions','',h.int,a.int,'hi',v=>ufx(v,1))}${urow('Fouls','',h.fouls,a.fouls,null,v=>ufx(v,1))}${urow('Yellow cards','',h.yc,a.yc,null,v=>ufx(v,1))}${urow('Clean sheets','',h.cs,a.cs,'hi',v=>v,8)}
