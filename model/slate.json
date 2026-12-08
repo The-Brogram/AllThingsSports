@@ -558,10 +558,17 @@
    }
   },
   "20261207": {
-   "title": "Cowboys at Seahawks",
    "notes": {
-    "DAL_": "Inactives posted Dec 7, 2026 (NBC Sports/PFT): WR KaVontae Turpin, WR Jonathan Mingo and TE Jake Ferguson are out. Dak Prescott is the expected starter; no official Monday injury report found.",
-    "SEA_": "Inactives posted Dec 7, 2026 (seahawks.com): RB Jadarian Price is out; Sam Darnold is the starter. Emanuel Wilson is the active RB per ESPN's feed."
+    "SEA": "RB Jadarian Price (knee) is out for the season and inactive; Mike Macdonald said Zach Charbonnet leads and Emanuel Wilson gets a bigger role, with Velus Jones Jr. an option (Seahawks.com, Dec 5). Wilson has no Seattle carries in the data, so Seahawks rushing numbers are held. Sam Darnold starts (no designation; Macdonald named him the Week 13 starter Nov 30). Inactive: QB Nick Mullens, T Abraham Lucas, T Chase Lundt, RB Jadarian Price, DT Jarran Reed; G Anthony Bradford is out for the season (ESPN, Seahawks.com, Dec 5-7). WR Cooper Kupp (hip) was limited Saturday but has no designation and is active.",
+    "DAL_": "Dak Prescott starts. TE Jake Ferguson, WR KaVontae Turpin and WR Jonathan Mingo are out and inactive, with G Elijah Klein and CB Devin Moore (ESPN inactives, Dec 7). G Tyler Booker (ankle) and LB Malachi Lawrence (ankle) were questionable and are not on the inactive list. G T.J. Bass and DT L.T. Overton were ruled out Saturday (Seahawks.com combined report, Dec 5)."
+   },
+   "hold_rushing": [
+    "SEA"
+   ],
+   "out": {
+    "DAL": [
+     "00-0040875"
+    ]
    }
   }
  }
