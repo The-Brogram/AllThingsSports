@@ -1,17 +1,17 @@
-football run Mon Dec 07 2026 08:34 AM ET: nfl-today
+football run Mon Dec 07 2026 07:05 PM ET: nfl-today
 == nfl-today
 [nflverse refresh] ok in 1s
-[run today] ok in 125s
+[run today] ok in 160s
     CFB: week 14 current, 491 in-scope games across 14 weeks, 125 with our pick, 186 teams, 262 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
-    NHL previous weeks: 481 finished games
+    NHL previous weeks: 482 finished games
     UCL: 144 fixtures (90 final, 90 box scores), 36 in the table, 3 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
     Team logos: nba 30, nhl 32, cfb 189, ucl 36
-    Hub: Week 13 is current. 192 final, 1 with a Game Book, 15 with lines, 64 early. 23 reports. 965 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
-    Data freshness NFL: STALE - games final through week 13; player stats through week 13; weekly rosters through week 13; forecasts never graded: 20261203
+    Hub: Week 13 is current. 192 final, 1 with a Game Book, 15 with lines, 64 early. 23 reports. 984 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Data freshness NFL: OK - games final through week 13; player stats through week 13; weekly rosters through week 13
     Data freshness CFB: OK - games final through week 14; player stats through week 14
     Data freshness NBA: OK - games final through 2026-12-06; 336/336 with box scores; 336/336 with shot charts
-       done in 80s
+       done in 98s
     Report: output/nfl_20261207_report.html
     Hub: output/hub/index.html
 hub copied to the site

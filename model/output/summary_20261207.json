@@ -1,97 +1,97 @@
 {
  "date": "20261207",
  "week": 13,
- "built": "2026-12-07 08:34",
+ "built": "2026-12-07 19:06",
  "games": [
   {
    "id": "dal-sea",
    "a": "DAL",
    "h": "SEA",
    "win": "SEA",
-   "pw": 0.70185,
-   "pa": 22.898215315521302,
-   "ph": 29.158880720783504,
+   "pw": 0.6846,
+   "pa": 23.12239406552131,
+   "ph": 28.9330594707835,
    "ma": 25.061628097769916,
    "mh": 26.91153215039185,
-   "line": "SEA -6.5",
+   "line": "SEA -6",
    "total": 51.5,
    "likely": [
     {
      "player": "Cooper Kupp",
      "team": "SEA",
      "outcome": "10+ receiving yds",
-     "prob": 0.7911593308149949
-    },
-    {
-     "player": "Javonte Williams",
-     "team": "DAL",
-     "outcome": "50+ rushing yds",
-     "prob": 0.7695715943163723
-    },
-    {
-     "player": "George Pickens",
-     "team": "DAL",
-     "outcome": "40+ receiving yds",
-     "prob": 0.7692805837869116
-    },
-    {
-     "player": "CeeDee Lamb",
-     "team": "DAL",
-     "outcome": "50+ receiving yds",
-     "prob": 0.767739347205468
+     "prob": 0.7894519119437496
     },
     {
      "player": "Ryan Flournoy",
      "team": "DAL",
      "outcome": "10+ receiving yds",
-     "prob": 0.7621568030975509
+     "prob": 0.778246030550183
     },
     {
      "player": "Dak Prescott",
      "team": "DAL",
      "outcome": "200+ passing yds",
-     "prob": 0.7367608370358584
+     "prob": 0.7397116779127374
     },
     {
      "player": "Sam Darnold",
      "team": "SEA",
      "outcome": "220+ passing yds",
-     "prob": 0.7357918985750664
-    },
-    {
-     "player": "Jaxon Smith-Njigba",
-     "team": "SEA",
-     "outcome": "90+ receiving yds",
-     "prob": 0.7200955977331196
+     "prob": 0.7353556432699907
     },
     {
      "player": "AJ Barner",
      "team": "SEA",
      "outcome": "15+ receiving yds",
-     "prob": 0.7132099043580348
+     "prob": 0.7172942401326043
     },
     {
      "player": "Rashid Shaheed",
      "team": "SEA",
      "outcome": "10+ receiving yds",
-     "prob": 0.7128690992395316
+     "prob": 0.7168450861518898
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "outcome": "90+ receiving yds",
+     "prob": 0.7139137368578433
+    },
+    {
+     "player": "CeeDee Lamb",
+     "team": "DAL",
+     "outcome": "60+ receiving yds",
+     "prob": 0.7064552574953443
+    },
+    {
+     "player": "George Pickens",
+     "team": "DAL",
+     "outcome": "50+ receiving yds",
+     "prob": 0.7037055356503086
+    },
+    {
+     "player": "Javonte Williams",
+     "team": "DAL",
+     "outcome": "60+ rushing yds",
+     "prob": 0.7011081618489955
     }
    ],
    "td": [
     {
      "player": "Javonte Williams",
      "team": "DAL",
-     "prob": 0.5686104702161462
+     "prob": 0.573709101620729
     },
     {
      "player": "Emanuel Wilson",
      "team": "SEA",
-     "prob": 0.44876844878349437
+     "prob": 0.4452308897484802
     },
     {
      "player": "Jaxon Smith-Njigba",
      "team": "SEA",
-     "prob": 0.4288106283286877
+     "prob": 0.42870256245384347
     }
    ]
   }
