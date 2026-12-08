@@ -673,14 +673,14 @@ body.noscroll{overflow:hidden}
 .ulwait{margin-top:14px;padding:16px;border:1px dashed var(--line);border-radius:12px}.ulwait p{margin:6px 0 0;color:var(--mut);font-size:13.5px}.ulsrc{margin-top:12px}
 .uldisc{display:grid;place-items:center;flex:none;width:64px;height:64px;border-radius:50%;background:var(--uh);color:#fff;font:700 24px var(--mono)}.uldisc.a{background:var(--ua)}.ulflag{vertical-align:-3px;border-radius:2px}
 .ulld{display:grid;grid-template-columns:1fr auto auto;gap:8px;font-size:13px;padding:5px 0;border-top:1px solid var(--line)}.ulld span{color:var(--mut)}.ulld em{font:700 13px var(--mono);font-style:normal}.ulsh{--uh:#e8743a;--ua:#5b8cff}.ulsh .ulsum{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}.ult td,.ult th{white-space:nowrap}.ult td:not(.n),.ult th:not(.n){text-align:left}.ulr{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:4px;font:700 10.5px var(--mono);color:#fff}.ulr.W{background:#16a34a}.ulr.D{background:#8b949a}.ulr.L{background:#dc2626}
-@media(max-width:720px){.ulduo{grid-template-columns:1fr}.ulp{transform:translate(-50%,-16px)}.ulp .d{width:32px;height:32px;font-size:12.5px}.ulp .nm{font-size:11px}}
+@media(max-width:720px){.ulduo{grid-template-columns:1fr}.ulp{transform:translate(-50%,-16px)}.ucv .ulp .d{width:36px;height:36px}.ulp .nm{font-size:11px}}
 .ucv .uteams{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
 .ucv .ucm .ut .h,.ucv .ucm .ut .a,.ucv .uteams .h h3,.ucv .uteams .a h3,.ucv .upan.h h4,.ucv .upan.a h4,.ucv .ulside.h h4,.ucv .ulside.a h4{color:var(--fg)}
 .ucv .ustrip .w,.ucv .umini .bar .w{background:var(--grn);color:#06240f}.ucv .ustrip .l,.ucv .umini .bar .l{background:var(--red)}
 .ucv .us .f,.ucv .us.h .f,.ucv .us.a .f{background:color-mix(in srgb,var(--mut) 55%,transparent)}.ucv .us.w .f{background:var(--grn)}.ucv .us.l .f{background:var(--red)}
 .ucv .ulban,.ucv .ulside.a .ulban{border-left-color:var(--line)}
 .ucv .uteams h3,.ucv.ucv .uteams h3{font:600 30px/1.1 var(--disp);letter-spacing:-.3px;color:var(--fg)}
-.ucv .ulp .d,.ucv .ulp.a .d,.ulsh .uldisc,.ulsh .uldisc.a{background:var(--fg);color:var(--bg)}
+.ucv .ulp .d,.ucv .ulp.a .d,.ulsh .uldisc,.ulsh .uldisc.a{background:none;box-shadow:none;border-radius:0;width:clamp(36px,5vw,48px);height:clamp(36px,5vw,48px)}.ulp .d svg,.uldisc svg{width:100%;height:100%;display:block;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}.ulsh .uldisc{width:72px;height:72px}
 .ucv .uteams h3{font-size:clamp(24px,3.6vw,44px);overflow-wrap:anywhere}
 @media(max-width:720px){.ucv .uteams{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .ucv .utb th,.ucv .utb td{text-align:left;font-family:var(--body)}.ucv .utb th{font-family:var(--mono)}.ucv .utb .n{text-align:right;font-family:var(--mono)}
@@ -1909,6 +1909,10 @@ const UCLL={};let ULID=null;
 function ulget(id){if(!UCLL[id])UCLL[id]=fetch('ucll/'+id+'.json?t='+Math.floor(Date.now()/120000)).then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{if(!j)delete UCLL[id];return j});return UCLL[id]}
 function uldep(p){const s=p.pos||'';if(s==='G')return 0;if(/WB/.test(s))return 1.5;if(/^(CD|SW|LB|RB|D)/.test(s))return 1;if(/^DM/.test(s))return 2;if(/^(CM|LM|RM|M$)/.test(s))return 2.5;if(/^AM/.test(s))return 3.5;if(/^(LW|RW)$/.test(s))return 3.8;if(/^(F|CF|ST)$/.test(s))return 5;return 4.5}
 function ullat(p){const s=p.pos||'';return/-L$/.test(s)?-1:/-R$/.test(s)?1:/^L/.test(s)?-2:/^R/.test(s)?2:0}
+/* a shirt in the kit the side wears in this match (ESPN's uniform colours), number in black or white for contrast */
+function uljer(K,no){const c='#'+((K&&K.c)||'888888'),t=K&&K.c2&&K.c2!==K.c?'#'+K.c2:null,h=c.slice(1),lum=(0.299*parseInt(h.slice(0,2),16)+0.587*parseInt(h.slice(2,4),16)+0.114*parseInt(h.slice(4,6),16))/255,ink=lum>.6?'#111':'#fff';
+  return`<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14 3.5 8 5.5 1.5 11.5 6 18.5 10 16v20.5h20V16l4 2.5 4.5-7L32 5.5 26 3.5Q20 8.5 14 3.5Z" fill="${c}" stroke="${lum>.85?'rgba(0,0,0,.35)':'rgba(255,255,255,.25)'}" stroke-width=".8" stroke-linejoin="round"/>${t?`<path d="M14 3.5Q20 8.5 26 3.5" fill="none" stroke="${t}" stroke-width="1.8"/><path d="M2.6 13.2 6.4 17.4M37.4 13.2 33.6 17.4" stroke="${t}" stroke-width="1.8"/>`:''}<text x="20" y="27" text-anchor="middle" font-family="Geist Mono,ui-monospace,monospace" font-weight="700" font-size="${String(no||'').length>1?11.5:13}" fill="${ink}">${esc(no||'')}</text></svg>`}
+const ULKIT={home:'Home kit',away:'Away kit',third:'Third kit'};
 function ulrows(S){const g=S.xi.filter(p=>p.pos==='G'),o=S.xi.filter(p=>p.pos!=='G').sort((a,b)=>uldep(a)-uldep(b)||(+a.fp||0)-(+b.fp||0));
   let n=String(S.form||'').split('-').map(Number).filter(x=>x>0);
   if(n.reduce((a,b)=>a+b,0)!==o.length){n=[];let last=null;o.forEach(p=>{const d=uldep(p);if(d!==last){n.push(0);last=d}n[n.length-1]++})}
@@ -1919,7 +1923,7 @@ function ulsur(S){const L=S.xi.map(p=>p.n.split(' ').pop());return S.xi.map((p,i
 function ulpitch(L,k){const S=L.sides[k],rows=ulrows(S),nm=ulsur(S),prev=S.prev?new Set(S.prev.xi.map(x=>x.id)):null,live=L.state!=='pre',R=rows.length;
   const tok=(p,x,y)=>{const i=S.xi.indexOf(p),nw=prev&&!prev.has(p.id);
     return`<button type="button" class="ulp ${k==='H'?'h':'a'}" style="left:${x}%;top:${100-y}%" data-ulp="${k}${i}" aria-label="${esc(p.n)}, number ${esc(p.no||'')}, ${esc(p.pos||'')}${nw?', new to the XI':''}: open profile">
-      <span class="d">${esc(p.no||'')}${nw?'<i class="nw" title="Not in the starting XI last match"></i>':''}</span><span class="nm">${esc(nm[i])}</span>
+      <span class="d">${uljer(S.kit,p.no)}${nw?'<i class="nw" title="Not in the starting XI last match"></i>':''}</span><span class="nm">${esc(nm[i])}</span>
       ${live&&(p.g||p.a||p.yc||p.rc||p.off)?`<span class="ev">${'<b class="gl" title="Goal">●</b>'.repeat(p.g||0)}${p.a?`<b class="as" title="Assist">A${p.a>1?p.a:''}</b>`:''}${p.yc?'<b class="yc" title="Yellow card"></b>':''}${p.rc?'<b class="rc" title="Red card"></b>':''}${p.off?'<b class="so" title="Subbed off">↓</b>':''}</span>`:''}</button>`};
   let h='';rows.forEach((r,ri)=>{const y=R>1?9+ri*(81/(R-1)):9;r.forEach((p,j)=>{h+=tok(p,(j+1)/(r.length+1)*100,y)})});
   return`<div class="ulpitch"><svg viewBox="0 0 68 84" preserveAspectRatio="none" aria-hidden="true"><rect x="0.4" y="0.4" width="67.2" height="83.2"/><path d="M24.85 0.4 A9.15 9.15 0 0 0 43.15 0.4"/><rect x="13.84" y="67.1" width="40.32" height="16.5"/><rect x="24.84" y="78.1" width="18.32" height="5.5"/><path d="M26.7 67.1 A9.15 9.15 0 0 1 41.3 67.1"/><circle cx="34" cy="72.6" r=".45"/></svg>${h}</div>`}
@@ -1933,7 +1937,7 @@ function utLine(f,M,pane){
   ulget(f.id).then(L=>{if(UTAB!=='line'||!pane.isConnected)return;
     if(!L){pane.innerHTML=`<div class="ulwait"><b>Lineups are not out yet.</b><p>Clubs name their starting XIs about an hour before kickoff. This page checks ESPN automatically from 55 minutes before kickoff (${tm(chk)} ${TZL}) and every 5 minutes after that until both are posted.</p>${f.fin?'<p class="note">No lineup was saved for this match (lineups are kept from Dec 8, 2026 on).</p>':''}</div>`;return}
     const side=k=>{const S=L.sides[k],t=k==='H'?f.h:f.a;
-      return`<div class="ulside ${k==='H'?'h':'a'}"><div class="ulban">${slg('ucl',t.id,'lgl')}<div><h4>${esc(S.team||t.name)}</h4><small>${esc(S.form||'Formation not given')}${k==='H'?' · home':' · away'}</small></div></div>
+      return`<div class="ulside ${k==='H'?'h':'a'}"><div class="ulban">${slg('ucl',t.id,'lgl')}<div><h4>${esc(S.team||t.name)}</h4><small>${esc(S.form||'Formation not given')}${k==='H'?' · home':' · away'}${S.kit&&ULKIT[S.kit.type]?' · '+ULKIT[S.kit.type].toLowerCase():''}</small></div></div>
        ${ulpitch(L,k)}${ulchg(S)}
        ${S.bench.length?`<div class="ulbench"><b>Bench <small>${S.bench.length}</small></b><ol>${S.bench.map(p=>`<li><span class="no">${esc(p.no||'')}</span><span>${esc(p.n)}${p.role?`<small class="ps">${esc(p.role)}</small>`:''}</span>${p.on?'<i>↑ came on</i>':''}</li>`).join('')}</ol></div>`:''}</div>`};
     const got=new Date(L.got.replace('Z',':00Z'));
@@ -1950,7 +1954,7 @@ function ulpop(id,k,i){ulget(id).then(L=>{if(!L)return;const f=UCL.byId[id],S=L.
   const stat=(l,v)=>`<div><small>${l}</small><b>${v}</b></div>`;
   sh.innerHTML=`<div class="nbsh ulsh" tabindex="-1" role="dialog" aria-label="${esc(p.n)} profile" style="--tc:var(--mut)">
   <button class="x" aria-label="Close" onclick="nbclose()">✕</button>
-  <header class="ph"><span class="uldisc ${k==='H'?'h':'a'}">${esc(p.no||'')}</span><div><h3>${esc(p.n)} <small>${esc(p.pos||'')}</small></h3>
+  <header class="ph"><span class="uldisc">${uljer(S.kit,p.no)}</span><div><h3>${esc(p.n)} <small>${esc(p.pos||'')}</small></h3>
    <p>${esc(S.team)} ${k==='H'?'vs':'at'} ${esc(opp)} · ${esc(uday(f.day))}</p>
    <p>${[p.role,p.age!=null?'Age '+p.age:'',p.ht,p.nat].filter(Boolean).map(esc).join(' · ')}${p.flag?` <img class="ulflag" src="${esc(p.flag)}" alt="" width="18" height="18" onerror="this.remove()">`:''}</p></div></header>
   <div class="ours ulsum">${gk?stat('Last 5: saves',sum(F,'sv'))+stat('Last 5: conceded',sum(F,'ga'))+stat('Last 5: clean sheets',sum(F,'cs')):stat('Last 5: goals',sum(F,'g'))+stat('Last 5: assists',sum(F,'a'))}

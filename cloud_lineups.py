@@ -173,6 +173,14 @@ def bench_roles(sides):
             p["role"] = role.get(p["id"]) or ((get(f"{WEB}/{p['id']}") or {}).get("athlete") or {}).get("position", {}).get("displayName")
 
 
+def kit(ro):
+    """The kit a side wears in this match (ESPN's uniform: home, away or third), falling back to the club colours."""
+    u, t = ro.get("uniform") or {}, ro.get("team") or {}
+    home = ro.get("homeAway") == "home"
+    c = u.get("color") or (t.get("color") if home else t.get("alternateColor")) or ("ffffff" if not home else "333333")
+    return {"type": u.get("type") or ("home" if home else "away"), "c": c.lower(), "c2": (u.get("alternateColor") or "").lower() or None}
+
+
 def build(eid, ko, prev_file=None):
     j = summary(eid)
     R = (j or {}).get("rosters") or []
@@ -186,7 +194,7 @@ def build(eid, ko, prev_file=None):
         t = ro.get("team", {})
         sides["H" if ro.get("homeAway") == "home" else "A"] = {"tid": t.get("id"), "team": t.get("displayName"), "ab": t.get("abbreviation"),
                                                                 "col": t.get("color"), "alt": t.get("alternateColor"),
-                                                                "form": ro.get("formation"), "xi": st, "bench": bn}
+                                                                "form": ro.get("formation"), "xi": st, "bench": bn, "kit": kit(ro)}
     if set(sides) != {"H", "A"}:
         return None
     bench_roles(sides)
