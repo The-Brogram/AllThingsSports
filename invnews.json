@@ -10,8 +10,159 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-07T17:15:00-05:00",
+ "updated": "2026-12-08T08:30:00-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-08T08:30:00-05:00",
+   "items": [
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed meets this week and is widely expected to raise rates again",
+     "summary": "The Federal Reserve began a two-day meeting Tuesday. Traders see about a 95% chance it raises its main rate by 0.25 percentage points to 4% to 4.25%. It raised rates in September for the first time since 2023. The 10-year Treasury yield was about 5.01% early Tuesday.",
+     "why": "A higher Fed rate tends to make loans, credit cards and mortgages cost more, and it can weigh on stock prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+       "published": "2026-12-08"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+       "published": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "US lost 6,000 jobs in November, far worse than expected",
+     "summary": "The government said employers cut 6,000 jobs in November. Economists had expected a gain of about 86,000. The unemployment rate edged down to 4.0% from 4.1%. Average hourly pay rose 0.2% to $38.10, and is up 3.0% from a year earlier.",
+     "why": "A weak jobs report can change how the Fed and investors think about rates, and it shook up bets on the US dollar.",
+     "companies": [],
+     "official": true,
+     "sources": [
+      {
+       "outlet": "Bureau of Labor Statistics",
+       "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+       "published": "2026-12-04"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks fall for a third day as chip stocks slide",
+     "summary": "The S&P 500 fell more than 1% Monday. The Nasdaq dropped about 1.5% and the Dow lost about 0.7%. Chip makers led the drop. Of 62 chip stocks tracked by Yahoo Finance, 60 fell. Futures, which show early trading hints, pointed to a small rebound Tuesday.",
+     "why": "Chip companies are a big part of the stock market, so big drops in them pull down the major indexes that many retirement funds follow.",
+     "companies": [
+      "NVDA",
+      "AMD",
+      "INTC",
+      "AVGO",
+      "MU"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Tesla falls 10% after SpaceX merger talks end",
+     "summary": "Tesla and SpaceX said Monday they ended talks to combine. Their special committees could not agree on terms, including price. Tesla shares fell 10.36% to below $370. SpaceX shares slipped 2.89%. SpaceX says it will keep focusing on running on its own.",
+     "why": "Tesla's drop was among its biggest one-day losses in value, and Tesla is one of the largest companies in major stock indexes.",
+     "companies": [
+      "TSLA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia drops again as worries about China and export rules grow",
+     "summary": "Nvidia fell more than 5% Monday after its CEO's testimony to Congress about chip sales to China. It was up about 1% in early trading Tuesday. Separately, CNBC reported that chip sellers are favoring US customers because tighter export rules add paperwork for overseas shipments.",
+     "why": "Nvidia is one of the largest US companies, so its slide hurts major stock indexes and funds that hold it.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+       "published": "2026-12-08"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Bitcoin hits a near three-year low, then bounces back",
+     "summary": "Bitcoin sank to about $40,900 on Saturday, its lowest in nearly three years. Reporters linked the drop to worries that AI and quantum computers could break crypto security. It bounced back above $47,000 Monday after AI labs said there was no immediate threat.",
+     "why": "The swings show how fast crypto prices can move on fear, and over $4.5 billion in bets on rising or falling prices were wiped out.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil falls again even as Middle East tanker attacks continue",
+     "summary": "Brent crude, the world oil price, fell 1.9% Monday to $89.89 a barrel. US oil fell 1.88% to $81.59. Tankers were attacked near the Strait of Hormuz, but US oil stocks rose and OPEC+ kept its output limits into 2027.",
+     "why": "Oil prices affect gasoline costs and company expenses, and they feed into inflation, which the Fed is watching closely.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/amp/2026/12/07/wti-brent-oil-prices.html",
+       "published": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Government shutdown looms Friday as Trump links it to Ukraine aid",
+     "summary": "Congress has until Friday to pass a funding deal or parts of the government could shut down. President Trump said a shutdown would force troop moves and end foreign aid, including to Ukraine. Republicans need some Democratic votes to pass a deal.",
+     "why": "A shutdown can delay government services and data, and it adds uncertainty for defense and other government-linked businesses.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+       "published": "2026-12-08"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-07T17:15:00-05:00",
