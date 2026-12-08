@@ -1,15 +1,15 @@
 date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
-20261207,401873108,DAL@SEA,prop,Emanuel Wilson,4887558.0,Total Rushing Yards (incl. overtime),over,21.5,,0.6995599327916986,0.17575040898217476,True
-20261207,401873108,DAL@SEA,prop,Zach Charbonnet,4426385.0,Total Rushing Yards (incl. overtime),under,78.5,,0.6763437617803149,0.15253423797079102,True
-20261207,401873108,DAL@SEA,prop,Javonte Williams,4361579.0,Total Rushing Yards (incl. overtime),over,57.5,,0.6202385221472947,0.09642899833777085,False
-20261207,401873108,DAL@SEA,prop,Brevyn Spann-Ford,4360967.0,Total Receiving Yards (incl. overtime),under,15.5,,0.5892541535721043,0.06544462976258048,True
-20261207,401873108,DAL@SEA,prop,Sam Darnold,3912547.0,Total Passing Yards (incl. overtime),over,247.5,,0.5591104410979625,0.03530091728843865,False
-20261207,401873108,DAL@SEA,prop,Jaxon Smith-Njigba,4430878.0,Total Receiving Yards (incl. overtime),over,112.5,,0.5417524418959337,0.01794291808640991,False
-20261207,401873108,DAL@SEA,prop,George Pickens,4426354.0,Total Receiving Yards (incl. overtime),over,63.5,,0.5379249236647085,0.014115399855184618,False
-20261207,401873108,DAL@SEA,prop,Dak Prescott,2577417.0,Total Passing Yards (incl. overtime),under,255.5,,0.5365021188017751,0.012692594992251283,False
-20261207,401873108,DAL@SEA,prop,AJ Barner,4576297.0,Total Receiving Yards (incl. overtime),over,24.5,,0.5348495352779024,0.011040011468378519,False
-20261207,401873108,DAL@SEA,prop,Rashid Shaheed,4032473.0,Total Receiving Yards (incl. overtime),over,17.5,,0.5272872282812017,0.003477704471677834,False
-20261207,401873108,DAL@SEA,prop,Cooper Kupp,2977187.0,Total Receiving Yards (incl. overtime),over,26.5,,0.5050783039936946,-0.01873121981582926,False
-20261207,401873108,DAL@SEA,prop,Ryan Flournoy,5083754.0,Total Receiving Yards (incl. overtime),over,25.5,,0.5020940947107577,-0.021715429098766115,False
-20261207,401873108,DAL@SEA,prop,CeeDee Lamb,4241389.0,Total Receiving Yards (incl. overtime),over,82.5,,0.5001863419095354,-0.023623181899988466,False
-20261207,401873108,DAL@SEA,game,,,DAL moneyline,,,216.0,,-0.0033359999999998946,True
+20261207,401873108,DAL@SEA,prop,Emanuel Wilson,4887558.0,Total Rushing Yards (incl. overtime),over,21.5,,0.7041101885132085,0.18030066470368467,True
+20261207,401873108,DAL@SEA,prop,Zach Charbonnet,4426385.0,Total Rushing Yards (incl. overtime),under,75.5,,0.6624718386087305,0.13866231479920665,True
+20261207,401873108,DAL@SEA,prop,Javonte Williams,4361579.0,Total Rushing Yards (incl. overtime),over,56.5,,0.6177085445544105,0.09389902074488665,False
+20261207,401873108,DAL@SEA,prop,Brevyn Spann-Ford,4360967.0,Total Receiving Yards (incl. overtime),under,15.5,,0.6155378733546906,0.09172834954516673,True
+20261207,401873108,DAL@SEA,prop,Sam Darnold,3912547.0,Total Passing Yards (incl. overtime),over,245.5,,0.5551870926802044,0.03137756887068055,False
+20261207,401873108,DAL@SEA,prop,Jaxon Smith-Njigba,4430878.0,Total Receiving Yards (incl. overtime),over,112.5,,0.5376456610859879,0.013836137276464044,False
+20261207,401873108,DAL@SEA,prop,CeeDee Lamb,4241389.0,Total Receiving Yards (incl. overtime),under,81.5,,0.5361892444471558,0.01237972063763193,False
+20261207,401873108,DAL@SEA,prop,Dak Prescott,2577417.0,Total Passing Yards (incl. overtime),under,251.5,,0.5327879120735679,0.008978388264044068,False
+20261207,401873108,DAL@SEA,prop,AJ Barner,4576297.0,Total Receiving Yards (incl. overtime),over,24.5,,0.5303870562732107,0.006577532463686864,False
+20261207,401873108,DAL@SEA,prop,Rashid Shaheed,4032473.0,Total Receiving Yards (incl. overtime),over,17.5,,0.5276995003848666,0.003889976575342735,False
+20261207,401873108,DAL@SEA,prop,Ryan Flournoy,5083754.0,Total Receiving Yards (incl. overtime),under,25.5,,0.5257399179632535,0.001930394153729642,False
+20261207,401873108,DAL@SEA,prop,Cooper Kupp,2977187.0,Total Receiving Yards (incl. overtime),over,24.5,,0.522235920772944,-0.0015736030365798293,False
+20261207,401873108,DAL@SEA,prop,George Pickens,4426354.0,Total Receiving Yards (incl. overtime),over,62.5,,0.5032612631535907,-0.02054826065593318,False
+20261207,401873108,DAL@SEA,game,,,DAL +6.5,,,-110.0,,-0.01099545454545453,True

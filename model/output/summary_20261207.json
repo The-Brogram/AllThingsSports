@@ -1,97 +1,55 @@
 {
  "date": "20261207",
  "week": 13,
- "built": "2026-12-07 19:06",
+ "built": "2026-12-07 22:14",
  "games": [
   {
    "id": "dal-sea",
    "a": "DAL",
    "h": "SEA",
    "win": "SEA",
-   "pw": 0.6846,
-   "pa": 23.12239406552131,
-   "ph": 28.9330594707835,
-   "ma": 25.061628097769916,
+   "pw": 0.70185,
+   "pa": 22.44992390901762,
+   "ph": 28.71058931427981,
+   "ma": 25.061628097769912,
    "mh": 26.91153215039185,
-   "line": "SEA -6",
-   "total": 51.5,
+   "line": "SEA -6.5",
+   "total": 50.5,
    "likely": [
-    {
-     "player": "Cooper Kupp",
-     "team": "SEA",
-     "outcome": "10+ receiving yds",
-     "prob": 0.7894519119437496
-    },
     {
      "player": "Ryan Flournoy",
      "team": "DAL",
      "outcome": "10+ receiving yds",
-     "prob": 0.778246030550183
-    },
-    {
-     "player": "Dak Prescott",
-     "team": "DAL",
-     "outcome": "200+ passing yds",
-     "prob": 0.7397116779127374
-    },
-    {
-     "player": "Sam Darnold",
-     "team": "SEA",
-     "outcome": "220+ passing yds",
-     "prob": 0.7353556432699907
+     "prob": 0.7321059856519035
     },
     {
      "player": "AJ Barner",
      "team": "SEA",
      "outcome": "15+ receiving yds",
-     "prob": 0.7172942401326043
-    },
-    {
-     "player": "Rashid Shaheed",
-     "team": "SEA",
-     "outcome": "10+ receiving yds",
-     "prob": 0.7168450861518898
-    },
-    {
-     "player": "Jaxon Smith-Njigba",
-     "team": "SEA",
-     "outcome": "90+ receiving yds",
-     "prob": 0.7139137368578433
-    },
-    {
-     "player": "CeeDee Lamb",
-     "team": "DAL",
-     "outcome": "60+ receiving yds",
-     "prob": 0.7064552574953443
-    },
-    {
-     "player": "George Pickens",
-     "team": "DAL",
-     "outcome": "50+ receiving yds",
-     "prob": 0.7037055356503086
+     "prob": 0.7115363811628969
     },
     {
      "player": "Javonte Williams",
      "team": "DAL",
-     "outcome": "60+ rushing yds",
-     "prob": 0.7011081618489955
+     "outcome": "58+ rushing yds",
+     "prob": 0.706815317997718
     }
    ],
    "td": [
     {
      "player": "Javonte Williams",
      "team": "DAL",
-     "prob": 0.573709101620729
+     "prob": 0.5560338167783396
     },
     {
      "player": "Emanuel Wilson",
      "team": "SEA",
-     "prob": 0.4452308897484802
+     "prob": 0.4489826665379498
     },
     {
      "player": "Jaxon Smith-Njigba",
      "team": "SEA",
-     "prob": 0.42870256245384347
+     "prob": 0.42718910529236326
     }
    ]
   }
