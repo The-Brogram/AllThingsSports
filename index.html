@@ -2192,6 +2192,7 @@ function ntOver(g,D){const A=g.a,H=g.h,o=g.odds,fin=g.st==='post',M=hasM(g)?g.m:
     h+=`<h3 class="ush">Form <small>last five, newest first; hover or tap a box for the score</small></h3><div class="utape">${utrow('Last five',`<span class="nhform">${f(A.ab)}</span>`,`<span class="nhform">${f(H.ab)}</span>`)}${ST[A.ab]&&ST[H.ab]?utrow('Streak',esc(ST[A.ab].strk),esc(ST[H.ab].strk))+utrow('Last 10',esc(ST[A.ab].l10),esc(ST[H.ab].l10)):''}</div>`}
   if(D.inj){const li=ab=>(D.inj[ab]||[]).map(x=>`${esc(x.n)} <i>${esc(x.pos||'')} · ${esc(x.st)}</i>`).join('<br>')||'<i>None listed</i>';
     h+=`<h3 class="ush">Injuries <small>ESPN injury report</small></h3><div class="uduo"><div class="upan h"><h4>${esc(T(A.ab).nick)}</h4><div class="utb" style="font-size:13.5px;white-space:normal">${li(A.ab)}</div></div><div class="upan a"><h4>${esc(T(H.ab).nick)}</h4><div class="utb" style="font-size:13.5px;white-space:normal">${li(H.ab)}</div></div></div>`}
+  if(g.trv)h+=nbtravel({trv:g.trv,away:A.ab,home:H.ab},t=>T(t).name||t);
   return h}
 
 function boxLine(g,D){const A=g.a,H=g.h;if(!A.ls||!A.ls.length)return'';const n=Math.max(A.ls.length,3),lab=['1st','2nd','3rd','OT','SO'],x=ot(g),l=wside(g)==='a'?H:A;
@@ -4298,12 +4299,12 @@ function nbyest(today){NBWP=NBWP||fetch('nbw.json').then(r=>{if(!r.ok)throw new 
      <div class="pwl">${L.map(g=>{const hw=g.hs>g.as_;return`<details class="pwg"><summary><span class="pt ${hw?'':'w'}"><b>${esc(g.away)}</b> ${g.as_}</span><span class="at">at</span><span class="pt ${hw?'w':''}"><b>${esc(g.home)}</b> ${g.hs}</span><small>${esc(tn(g.away))} at ${esc(tn(g.home))}${g.cover?` · ${esc(g.cover)} covered`:''}${g.ou&&g.ou!=='push'?` · ${g.ou}`:''}</small></summary><div data-pw="${g.id}"></div></details>`}).join('')}</div>
      <p class="note">Earlier days are under <a href="#nba-weeks">Previous weeks</a>.</p>`;
     host.querySelectorAll('details.pwg').forEach(dt=>dt.addEventListener('toggle',()=>{const x=dt.querySelector('[data-pw]');if(dt.open&&!x.innerHTML)x.innerHTML=revhtml(L.find(g=>g.id===x.dataset.pw))}))}).catch(e=>{const host=$('#nby');if(host)host.innerHTML=`<p class="empty">Yesterday’s results did not load (${esc(e.message)}).</p>`})}
-function nbtravel(g){const V=g.trv;if(!V||(!V[g.away]&&!V[g.home]))return'';
+function nbtravel(g,nm){nm=nm||(t=>nbt(t).name||t);const V=g.trv;if(!V||(!V[g.away]&&!V[g.home]))return'';
   const dt=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}),mi=m=>m==null?'–':m===0?'none':m.toLocaleString()+' mi',ha={H:'Home',A:'Away',N:'Neutral'};
-  const col=t=>{const v=V[t];if(!v)return`<div><h5 class="rh5">${esc(nbt(t).name||t)}</h5><p class="note">No schedule on file.</p></div>`;
+  const col=t=>{const v=V[t];if(!v)return`<div><h5 class="rh5">${esc(nm(t))}</h5><p class="note">No schedule on file.</p></div>`;
     const first=v.frm==null,stay=v.mi===0,head=first?'First game in our schedule window':stay?`No travel: stays in ${esc(v.to)}`:`${esc(v.frm)} → ${esc(v.to)}`;
     const rest=first?'':v.gap===1?'No day off (back-to-back)':`${v.gap-1} day${v.gap===2?'':'s'} off`;
-    return`<div><h5 class="rh5">${esc(nbt(t).name||t)} · ${ha[v.ha]}</h5>
+    return`<div><h5 class="rh5">${esc(nm(t))} · ${ha[v.ha]}</h5>
      <p class="trvh"><b>${head}</b>${first||stay?'':` <span>${mi(v.mi)}</span>`}</p>
      <p class="note" style="margin:2px 0 8px">${first?'':`Last game ${dt(v.last)} ${v.last_ha==='H'?'vs':'at'} ${esc(v.last_opp)} · ${rest}`}</p>
      <div class="trvs"><span><b>${v.g7}</b> games in 7 nights</span><span><b>${v.mi7.toLocaleString()}</b> miles in 7 nights</span><span>${v.run===1?`First game ${v.ha==='H'?'back home':v.ha==='A'?'of a road trip':'at a neutral site'}`:`<b>${v.run}</b> straight ${v.ha==='H'?'at home':v.ha==='A'?'on the road':'neutral'}`}</span></div>
@@ -4312,7 +4313,7 @@ function nbtravel(g){const V=g.trv;if(!V||(!V[g.away]&&!V[g.home]))return'';
       ${v.trail.map((r,i)=>`<tr${i===v.trail.length-1?' style="font-weight:700"':''}><td style="text-align:left">${dt(r[0])}</td><td style="text-align:left">${esc(r[1])}</td><td style="text-align:left">${r[2]==='H'?'vs':'at'} ${esc(r[3])}</td><td>${r[5]==null?'–':r[5]}</td><td>${mi(r[4])}</td></tr>`).join('')}
       ${v.next?`<tr style="color:var(--mut)"><td style="text-align:left">${dt(v.next[0])} (next)</td><td style="text-align:left">${esc(v.next[1])}</td><td style="text-align:left">${v.next[2]==='H'?'vs':'at'} ${esc(v.next[3])}</td><td>${v.next[5]}</td><td>${mi(v.next[4])}</td></tr>`:''}</tbody></table></div></details></div>`};
   return`<section class="mblock"><h4>Travel and rest</h4><div class="pcols2">${col(g.away)}${col(g.home)}</div>
-   <p class="note">Each trip is the straight-line distance between arenas, from the city of the team's last game to this one. It assumes the team went straight there; with several days off a team may have gone home in between. Neutral-site games have no known city, so trips in and out of them show no distance.</p></section>`}
+   <p class="note">Each trip is the straight-line distance between arenas, from the city of the team's last game to this one. It assumes the team went straight there; with several days off a team may have gone home in between. Neutral-site games have no known arena, so trips in and out of them show no distance.</p></section>`}
 function nbdraw(gid){const T=NB.tonight;if(!T){$('#v-nba').innerHTML='<p class="empty">No NBA forecasts yet.</p>';return}
   const g0=gid&&T.games.find(g=>g.id===gid);
   $('#v-nba').innerHTML=`<div class="cfhead"><div><div class="eyebrow"><span>NBA · ${NB.season}</span><span class="upd">Updated ${esc(T.built)} ET</span></div><h2>${g0?esc(nbt(g0.away).short)+' at '+esc(nbt(g0.home).short):NS.day==='y'?'Yesterday':'Today'}</h2>${!g0&&NS.day==='y'?'':`<p class="note">${nbday(T.date)} · ${T.games.length} games · ${T.n.toLocaleString()} sims per game</p>`}</div></div>

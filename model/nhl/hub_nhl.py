@@ -375,6 +375,11 @@ def build(hub):
         out["ctx"] = context(days, SEASON_GAMES)
     except Exception as ex:  # noqa: BLE001
         print("NHL game context skipped:", repr(ex))
+    try:  # travel and rest for each game, like the NBA game pages (facts for reading; the model does not use them)
+        import travel_nhl
+        travel_nhl.add(days)
+    except Exception as ex:  # noqa: BLE001
+        print("NHL travel skipped:", repr(ex))
     json.dump(out, open(os.path.join(hub, "nhl.json"), "w"), separators=(",", ":"))
     files["nhl.json"] = os.path.abspath(os.path.join(hub, "nhl.json"))
     return files
