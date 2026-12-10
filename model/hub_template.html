@@ -1211,7 +1211,7 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 .iv .bggrid{margin-top:14px}.iv .bggrid .nwmain>h3.ltg:first-child,.iv .bggrid .nwmain>.empty:first-child{margin-top:0}.iv .bghint{font-size:12px;color:var(--ivdim);margin:-4px 10px 8px}@media (max-width:759px){.iv .bghint{display:none}}
 .iv .bgul{margin:0;padding-left:20px;display:grid;gap:5px;max-width:76ch}.iv .bgul li{font-size:15px;line-height:1.55;color:var(--fg);padding-left:2px}.iv .bgul li::marker{color:var(--iv)}.iv .bgrecap .bgul li{font-size:15.5px}
 @media (max-width:519px){.iv .bgul{padding-left:18px}.iv .bgul li{font-size:14.5px}.iv .bgnow{grid-template-columns:1fr 1fr;gap:8px}.iv .bgnow .ivt{padding:12px}.iv .bgnow .ivt .v{font-size:24px}}
-.iv .nw.bge .nwk .bgd{font:600 11.5px var(--mono);color:var(--fg)}
+.iv .nw.bge .ivnk .bgd{font:600 11.5px var(--mono);color:var(--fg)}
 .iv .nw.bgmaj{border-left:3px solid var(--iv)}
 .iv .bglv{font:600 10px var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--iv-a)}
 .iv .bgmore{margin-top:12px}
@@ -1232,9 +1232,9 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 @media (max-width:759px){.iv .nwgrid{grid-template-columns:minmax(0,1fr);gap:12px}.iv .nwside{position:static;flex-direction:row;overflow-x:auto;scrollbar-width:none;border-right:0;padding:0 0 2px;gap:6px}.iv .nwside::-webkit-scrollbar{display:none}.iv .nwside h3{display:none}.iv .nwside button{flex:0 0 auto;width:auto;border:1px solid var(--line);border-radius:999px;padding:6px 12px;min-height:36px;font-size:13.5px}.iv .nwside button[aria-pressed=true]{box-shadow:none;border-color:var(--iv)}}
 .iv .nw{border:1px solid var(--line);border-radius:var(--r);background:var(--pan);padding:16px 18px;min-width:0}
 .iv .nw.nwlead{border-color:var(--iv-l)}
-.iv .nw .nwk{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:500 11.5px var(--mono);color:var(--ivdim);margin-bottom:6px}
+.iv .nw .ivnk{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font:500 11.5px var(--mono);color:var(--ivdim);margin-bottom:6px}
 .iv .nwchips{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.iv .nwchips::-webkit-scrollbar{display:none}.iv .nwchips .chip{flex:0 0 auto}
-.iv .nw .nwk>*{flex:0 0 auto;width:auto}
+.iv .nw .ivnk>*{flex:0 0 auto;width:auto}
 .iv .nw .ivtopic{white-space:nowrap;font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--iv);background:var(--iv-d);border-radius:4px;padding:2px 7px}
 .iv .nw .nwo{font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--iv-a)}
 .iv .nw h3{font:600 clamp(16.5px,1.9vw,19px)/1.3 var(--disp);letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
@@ -2981,7 +2981,7 @@ const nload=()=>NXP||(NXP=fetch('invnews.json',{cache:'no-cache'}).then(r=>r.ok?
 const ago=s=>{const t=Date.parse(s);if(!t)return'';const m=Math.round((Date.now()-t)/6e4);return m<60?Math.max(m,1)+' min ago':m<1440?Math.round(m/60)+' h ago':dt(s)};
 const edname=e=>(e.edition==='evening'?'After the close':'Before the open')+', '+new Date(e.written).toLocaleDateString('en-US',{timeZone:'America/New_York',weekday:'long',month:'short',day:'numeric'});
 function nwcard(it,i,top){const cos=(it.companies||[]).filter(t=>X&&X.companies&&X.companies.some(c=>c.t===t));
- return`<article class="nw${top&&i===0?' nwlead':''}" data-topic="${E(it.topic)}"><div class="nwk"><span class="ivtopic">${E(it.topic)}</span>${it.official?'<span class="nwo">Official release</span>':''}${cos.map(t=>`<a class="tk" href="#inv-stock-${E(t)}" title="See ${E(t)} in the Grader">${E(t)}</a>`).join('')}</div>
+ return`<article class="nw${top&&i===0?' nwlead':''}" data-topic="${E(it.topic)}"><div class="ivnk"><span class="ivtopic">${E(it.topic)}</span>${it.official?'<span class="nwo">Official release</span>':''}${cos.map(t=>`<a class="tk" href="#inv-stock-${E(t)}" title="See ${E(t)} in the Grader">${E(t)}</a>`).join('')}</div>
  <h3>${E(it.headline)}</h3><p>${E(it.summary)}</p>${it.why?`<p class="why"><b>Why it matters:</b> ${E(it.why)}</p>`:''}
  <div class="src">${(it.sources||[]).map(s=>`<a href="${E(s.url)}" target="_blank" rel="noopener nofollow">Read at ${E(s.outlet)} ↗</a><span>${E(dt(s.published))}</span>`).join('')}</div></article>`}
 function news(){const Bx=box('news');title('News');
@@ -3021,7 +3021,7 @@ function bgrange(p){const td=today(),[y,m]=td.split('-').map(Number);
  if(p==='6m'){const d=new Date(y,m-6,1);return{from:iso(d),to:td,all:true}}
  return{from:y+'-01-01',to:td,recap:String(y),all:false}}
 function bgcard(it){const cos=(it.companies||[]).filter(t=>X&&X.companies&&X.companies.some(c=>c.t===t)),maj=it.level==='major';
- return`<article class="nw bge${maj?' bgmaj':''}"><div class="nwk"><span class="bgd">${E(dt(it.date))}</span><span class="ivtopic">${E(it.topic)}</span>${maj?'<span class="bglv">Major</span>':''}${it.official?'<span class="nwo">Official</span>':''}${cos.map(t=>`<a class="tk" href="#inv-stock-${E(t)}">${E(t)}</a>`).join('')}</div>
+ return`<article class="nw bge${maj?' bgmaj':''}"><div class="ivnk"><span class="bgd">${E(dt(it.date))}</span><span class="ivtopic">${E(it.topic)}</span>${maj?'<span class="bglv">Major</span>':''}${it.official?'<span class="nwo">Official</span>':''}${cos.map(t=>`<a class="tk" href="#inv-stock-${E(t)}">${E(t)}</a>`).join('')}</div>
  <h3>${E(it.headline)}</h3>${bul(it.summary)}${it.why?`<p class="why"><b>Why it mattered:</b> ${E(it.why)}</p>`:''}
  <div class="src">${(it.sources||[]).map(s=>`<a href="${E(s.url)}" target="_blank" rel="noopener nofollow">${E(s.outlet)} ↗</a><span>${E(dt(s.published))}</span>`).join('')}</div></article>`}
 function big(per){const Bx=box('big');title('Big Picture');
@@ -3059,7 +3059,7 @@ function big(per){const Bx=box('big');title('Big Picture');
   else h+=body;
   const S=BG.standing||[];
   if(S.length){const st={'in effect':['st-in','In effect'],changed:['st-ch','Changed'],ended:['st-end','Ended']};
-   h+=`<h2 class="sec">Still in place</h2><p class="note">Rules, laws and conditions from recent years that still shape the market, with what is true now. Each was last checked on the date shown.</p><div class="bgst">${S.map(s=>{const c=st[s.status]||st['in effect'];return`<article class="nw bgs"><div class="nwk"><span class="bgstat ${c[0]}">${c[1]}</span><span>Since ${E(dt(s.since))}</span><span>Checked ${E(dt(s.checked))}</span></div><h3>${E(s.title)}</h3><p class="bgnote"><b>Now:</b> ${E(s.status_note)}</p><div style="margin-top:8px">${bul(s.summary)}</div>${s.why?`<p class="why"><b>Why it matters:</b> ${E(s.why)}</p>`:''}<div class="src">${(s.sources||[]).map(x=>`<a href="${E(x.url)}" target="_blank" rel="noopener nofollow">${E(x.outlet)} ↗</a><span>${E(dt(x.published))}</span>`).join('')}</div></article>`}).join('')}</div>`}
+   h+=`<h2 class="sec">Still in place</h2><p class="note">Rules, laws and conditions from recent years that still shape the market, with what is true now. Each was last checked on the date shown.</p><div class="bgst">${S.map(s=>{const c=st[s.status]||st['in effect'];return`<article class="nw bgs"><div class="ivnk"><span class="bgstat ${c[0]}">${c[1]}</span><span>Since ${E(dt(s.since))}</span><span>Checked ${E(dt(s.checked))}</span></div><h3>${E(s.title)}</h3><p class="bgnote"><b>Now:</b> ${E(s.status_note)}</p><div style="margin-top:8px">${bul(s.summary)}</div>${s.why?`<p class="why"><b>Why it matters:</b> ${E(s.why)}</p>`:''}<div class="src">${(s.sources||[]).map(x=>`<a href="${E(x.url)}" target="_blank" rel="noopener nofollow">${E(x.outlet)} ↗</a><span>${E(dt(x.published))}</span>`).join('')}</div></article>`}).join('')}</div>`}
   h+=`<p class="note" style="margin-top:18px">How this is made: an AI (Claude) reads reporting from established news outlets and official releases, records only events that clearly mattered for markets, and writes each entry in its own words, with links to its sources. A script checks every entry (sources from a list of trusted outlets, dates, plain words, no forecasts) before it is published. ${BG.updated?'Last updated '+E(dt(BG.updated))+'. ':''}Entries can contain mistakes; <a href="${ISSUE}" target="_blank" rel="noopener">report one</a>. This is a record of events, not advice to buy or sell anything.</p>`;
   Bx.innerHTML=h;
   q('#bgsel').onchange=ev=>{per=ev.target.value;BGM.clear();history.replaceState(null,'',location.pathname+location.search+'#inv-big-'+per);draw()}};
