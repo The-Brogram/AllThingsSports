@@ -1,0 +1,99 @@
+{
+ "date": "20261210",
+ "week": 14,
+ "built": "2026-12-10 17:18",
+ "games": [
+  {
+   "id": "min-ne",
+   "a": "MIN",
+   "h": "NE",
+   "win": "MIN",
+   "pw": 0.6395,
+   "pa": 22.1951416444675,
+   "ph": 18.21105675585215,
+   "ma": 21.65661328396016,
+   "mh": 22.31226439780658,
+   "line": "MIN -4.5",
+   "total": 39.5,
+   "likely": [
+    {
+     "player": "Hunter Henry",
+     "team": "NE",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7826066193053466
+    },
+    {
+     "player": "DeMario Douglas",
+     "team": "NE",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7432602105854721
+    },
+    {
+     "player": "Mack Hollins",
+     "team": "NE",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7386779801263739
+    },
+    {
+     "player": "T.J. Hockenson",
+     "team": "MIN",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7366586317271804
+    },
+    {
+     "player": "Kirk Cousins",
+     "team": "MIN",
+     "outcome": "180+ passing yds",
+     "prob": 0.7212217720641444
+    },
+    {
+     "player": "Justin Jefferson",
+     "team": "MIN",
+     "outcome": "50+ receiving yds",
+     "prob": 0.7161978874994694
+    },
+    {
+     "player": "Jordan Mason",
+     "team": "MIN",
+     "outcome": "30+ rushing yds",
+     "prob": 0.7159825438082105
+    },
+    {
+     "player": "Eli Raridon",
+     "team": "NE",
+     "outcome": "10+ receiving yds",
+     "prob": 0.714067448023513
+    },
+    {
+     "player": "Tommy DeVito",
+     "team": "NE",
+     "outcome": "180+ passing yds",
+     "prob": 0.712572283761805
+    },
+    {
+     "player": "Aaron Jones",
+     "team": "MIN",
+     "outcome": "25+ rushing yds",
+     "prob": 0.7102126317291051
+    }
+   ],
+   "td": [
+    {
+     "player": "Aaron Jones",
+     "team": "MIN",
+     "prob": 0.4297289824991941
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "team": "NE",
+     "prob": 0.4250794126535981
+    },
+    {
+     "player": "Jordan Mason",
+     "team": "MIN",
+     "prob": 0.377186726279826
+    }
+   ]
+  }
+ ]
+}

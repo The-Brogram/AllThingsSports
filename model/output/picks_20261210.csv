@@ -1,0 +1,18 @@
+date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
+20261210,401873109,MIN@NE,prop,Tommy DeVito,4240391.0,Total Passing Yards (incl. overtime),over,169.5,,0.645226224703205,0.12141670089368117,False
+20261210,401873109,MIN@NE,prop,Corey Kiner,4431431.0,Total Rushing Yards (incl. overtime),over,18.5,,0.5793989106152614,0.05558938680573755,True
+20261210,401873109,MIN@NE,prop,Jordan Addison,4429205.0,Total Receiving Yards (incl. overtime),under,41.5,,0.5716710955908952,0.047861571781371404,True
+20261210,401873109,MIN@NE,prop,Justin Jefferson,4262921.0,Total Receiving Yards (incl. overtime),under,87.5,,0.5664834166096225,0.0426738928000987,False
+20261210,401873109,MIN@NE,prop,DeMario Douglas,4427095.0,Total Receiving Yards (incl. overtime),over,24.5,,0.5655631482997474,0.04175362449022357,False
+20261210,401873109,MIN@NE,prop,T.J. Hockenson,4036133.0,Total Receiving Yards (incl. overtime),under,40.5,,0.5596294494603086,0.035819925650784734,False
+20261210,401873109,MIN@NE,prop,Rhamondre Stevenson,4569173.0,Total Receiving Yards (incl. overtime),under,19.5,,0.5558642617238824,0.03205473791435853,True
+20261210,401873109,MIN@NE,prop,Kirk Cousins,14880.0,Total Passing Yards (incl. overtime),under,236.5,,0.5506864192817977,0.0268768954722739,False
+20261210,401873109,MIN@NE,prop,Romeo Doubs,4361432.0,Total Receiving Yards (incl. overtime),under,22.5,,0.5352399550190841,0.011430431209560221,True
+20261210,401873109,MIN@NE,prop,Jordan Mason,4360569.0,Total Rushing Yards (incl. overtime),under,49.5,,0.5304505995352415,0.0066410757257177044,False
+20261210,401873109,MIN@NE,prop,Rhamondre Stevenson,4569173.0,Total Rushing Yards (incl. overtime),under,53.5,,0.5217129155562699,-0.002096608253253973,True
+20261210,401873109,MIN@NE,prop,Tommy DeVito,4240391.0,Total Rushing Yards (incl. overtime),under,16.5,,0.5189308541392172,-0.00487866967030659,False
+20261210,401873109,MIN@NE,prop,Aaron Jones,3042519.0,Total Rushing Yards (incl. overtime),over,36.5,,0.5141318024507908,-0.009677721358733016,False
+20261210,401873109,MIN@NE,prop,Mack Hollins,2991662.0,Total Receiving Yards (incl. overtime),over,30.5,,0.5112779773944376,-0.012531546415086248,False
+20261210,401873109,MIN@NE,prop,Eli Raridon,4831959.0,Total Receiving Yards (incl. overtime),under,18.5,,0.5077522167084678,-0.016057307101056018,False
+20261210,401873109,MIN@NE,prop,Hunter Henry,3046439.0,Total Receiving Yards (incl. overtime),over,21.5,,0.5,-0.023809523809523836,False
+20261210,401873109,MIN@NE,game,,,NE moneyline,,,201.0,,0.08510499999999999,False
