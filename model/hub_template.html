@@ -310,7 +310,7 @@ main{padding-block:18px 72px}
 .fres{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12.5px;color:var(--mut)}
 .ln{display:grid;grid-template-columns:1fr 1fr;margin:0;border-top:1px solid var(--line);padding-top:12px;gap:10px}
 .ln div{min-width:0}.ln dt{font:600 10px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--dim)}.ln dd{margin:3px 0 0;font:600 13px var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.nl{color:var(--dim);font-weight:500}.ln div+div{border-left:1px solid var(--line);padding-left:12px}
+.nhc .ln div:nth-child(odd){border-left:0;padding-left:0}.nhc .ln div.nhfull+div{border-left:0}.nhc .ln dd{white-space:normal;overflow:visible}.nhc .ln .nhfull{grid-column:1/-1;border-left:0;padding-left:0}.nhc .tr{grid-template-columns:92px minmax(0,1fr) auto!important}.nhc .tr b{display:flex;align-items:center;gap:6px;font-size:21px!important}.nhc .tr b .tlg{display:inline-block;width:20px;height:20px;margin:0;flex:none}.nhc .ln .nhgs{font-size:9.5px;padding:0 4px;vertical-align:1px}.nl{color:var(--dim);font-weight:500}.ln div+div{border-left:1px solid var(--line);padding-left:12px}
 .lkl{list-style:none;margin:0;padding:10px 12px;display:grid;gap:7px;background:var(--bg);border:1px solid var(--line);border-radius:12px;font-size:13px}
 .lkl .h{font:600 10px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--dim)}
 .lkl li:not(.h){display:flex;justify-content:space-between;gap:10px;align-items:baseline}.lkl span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lkl em{font-style:normal;color:var(--mut)}
@@ -2104,6 +2104,21 @@ function row(g){const A=g.a||{},H=g.h||{},m=g.mk,fin=g.st==='post',live=g.st==='
   else if(!fin)ux.push(pend('Model — pending'));
   return`<a class="nhr" href="#nhl-game-${esc(g.id)}">${tm(A,'a')}<div class="uc"><div class="ucs1">${center}</div>${bar}<div class="ux">${ux.join('')}</div></div>${tm(H,'h')}</a>`}
 
+/* ---------- one game card, the same box as the NBA's (away on top, home below); the bar is the market's two-way chance ---------- */
+function nhcard(g){const A=g.a||{},H=g.h||{},m=g.mk,fin=g.st==='post',live=g.st==='in',w=fin?wside(g):null,x=ot(g),ok=m&&m.a!=null&&m.h!=null,fav=ok?(m.a>m.h?'a':'h'):null,o=g.odds;
+  const rec=ab=>{const s=ST[ab];return s?`${s.w}-${s.l}-${s.otl}`:''};
+  const tr=(t,sd)=>`<div class="tr ${!fin&&fav===sd?'fav':''} ${fin&&w===sd?'won':''} ${fin&&w&&w!==sd?'lost':''}"><b>${slg('nhl',t.ab)}${esc(t.ab)}</b><span class="nm">${esc(T(t.ab).nick)}<small>${rec(t.ab)}${fin&&otlSide(g,sd)?' · OTL':''}</small></span><span class="pt">${fin||live?esc(t.score??''):''}</span></div>`;
+  const gs=t=>t&&t.g&&t.g.n?`${esc(t.g.n)} <i class="nhgs ${gstat(t.g.st)}">${esc((t.g.st||'Unconfirmed')[0])}</i>`:'<i class="nhgs u">TBD</i>';
+  const pl=ok&&o&&o.pl&&o.pl[fav==='a'?0:1],mkt=ok?[pl?`${esc((fav==='a'?A:H).ab)} ${esc(String(pl[0]).replace('-','−'))}`:'',o&&o.tot&&o.tot[0]!=null?`O/U ${esc(o.tot[0])}`:''].filter(Boolean).join(' · ')||'–':'Not posted yet';
+  const M=hasM(g)?g.m:null,ms=M?(M.pa>M.ph?'a':'h'):null;
+  const mid=fin?(ok&&w?`<span class="tag ${w===fav?'good':'bad'}">Favorite ${w===fav?'won':'lost'}${x?' ('+x+')':''}</span>`:'–'):M?`${esc(g[ms].ab)} ${pc(ms==='a'?M.pa:M.ph)}`:'Pending';
+  const b2=['a','h'].filter(sd=>!fin&&b2b(g,sd)).map(sd=>g[sd].ab);
+  return`<article class="gc s-book nhc"><div class="gm"><span>${g.t?et(g.t)+' '+TZL:'TBD'}${g.tv?.length?' · '+esc(g.tv.join(', ')):''}</span><span class="sd ${live?'early':fin?'final':'book'}">${live?'Live':fin?'Final'+(x?' · '+x:''):M?'Forecast':'Market'}</span></div>
+  <div class="teams">${tr(A,'a')}${tr(H,'h')}</div>
+  ${ok?`<div class="wb"><span class="${fav==='a'?'on':''}">${esc(A.ab)} ${pc(m.a)}</span><span class="wtrack"><i class="${fav==='a'?'f':''}" style="flex:${(+m.a).toFixed(3)}"></i><i class="${fav==='h'?'f':''}" style="flex:${(+m.h).toFixed(3)}"></i></span><span class="${fav==='h'?'on':''}">${pc(m.h)} ${esc(H.ab)}</span></div>`:'<div class="wb"><span class="note" style="font-size:12px">DraftKings posts lines about a day before puck drop</span></div>'}
+  <dl class="ln"><div><dt>Market</dt><dd>${mkt}</dd></div><div><dt>${fin?'Result':'My model'}</dt><dd>${mid}</dd></div><div class="nhfull"><dt>Goalies</dt><dd>${gs(A)} · ${gs(H)}</dd></div>${b2.length?`<div class="nhfull"><dt>Back-to-back</dt><dd>${b2.join(', ')} (2nd night)</dd></div>`:''}</dl>
+  <div class="ft"><span class="cfconf">${ok?`${esc(g[fav].ab)} wins ${pc(Math.max(m.a,m.h))}${fin||live?' (pre-game)':''}`:''}</span><a class="lk go" href="#nhl-game-${esc(g.id)}">Game</a></div></article>`}
+
 /* ---------- Games view: date rail + rows ---------- */
 let NSORT='time';
 function nhday(day){const box=$('#v-nhl'),D=DAYS(),days=Object.keys(D).sort(),TD=today();
@@ -2123,8 +2138,8 @@ function nhday(day){const box=$('#v-nhl'),D=DAYS(),days=Object.keys(D).sort(),TD
    `<div class="nhrnav">${i>0?`<a class="lk" href="#nhl-day-${days[i-1]}">← ${esc(dlong(days[i-1]))}</a>`:'<span></span>'}
     ${L.length>1&&L.some(g=>g.mk)?`<div class="nhsort">Order<div class="chips" role="group" aria-label="Order games"><button class="chip" data-sort="time" aria-pressed="${NSORT==='time'}">Start time</button><button class="chip" data-sort="fav" aria-pressed="${NSORT==='fav'}">Biggest favorite</button></div></div>`:''}
     ${i<days.length-1?`<a class="lk" href="#nhl-day-${days[i+1]}">${esc(dlong(days[i+1]))} →</a>`:'<span></span>'}</div>`+
-   (L.length?`<div class="ucl-rows">${L.map(row).join('')}</div>`:`<p class="empty" style="margin-top:14px">No NHL games on ${esc(dlong(day))}.${nextWith?` <a href="#nhl-day-${nextWith}">See the next slate →</a>`:''}</p>`)+
-   `<p class="note" style="margin-top:16px">The bar is the market's view: DraftKings moneylines with the bookmaker margin removed. My model's chance sits below it once the model has run. Hockey moneylines include overtime and the shootout, so the two sides add to 100%.${bt} Goalie tags: <i class="nhgs c">Confirmed</i> named by the team or seen in warmups, <i class="nhgs e">Expected</i> the probable starter, <i class="nhgs u">Unconfirmed</i> not reported yet. OTL = lost in overtime or a shootout, which still earns one standings point.${N.credit?' '+esc(N.credit):''}</p>`;
+   (L.length?`<div class="grid nhgrid">${L.map(nhcard).join('')}</div>`:`<p class="empty" style="margin-top:14px">No NHL games on ${esc(dlong(day))}.${nextWith?` <a href="#nhl-day-${nextWith}">See the next slate →</a>`:''}</p>`)+
+   `<p class="note" style="margin-top:16px">The bar is the market's view: DraftKings moneylines with the bookmaker margin removed. My model's chance sits below it once the model has run. Hockey moneylines include overtime and the shootout, so the two sides add to 100%.${bt} Goalie tags: <i class="nhgs c">C</i> / <i class="nhgs c">Confirmed</i> named by the team or seen in warmups, <i class="nhgs e">Expected</i> the probable starter, <i class="nhgs u">Unconfirmed</i> not reported yet. OTL = lost in overtime or a shootout, which still earns one standings point.${N.credit?' '+esc(N.credit):''}</p>`;
   box.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{location.hash='#nhl-day-'+b.dataset.day});
   box.querySelectorAll('[data-sort]').forEach(b=>b.onclick=()=>{NSORT=b.dataset.sort;nhday(day)});
   const on=box.querySelector('.nhrail [aria-pressed=true]');if(on){const r=on.parentElement;r.scrollLeft=on.offsetLeft-r.clientWidth/2+on.clientWidth/2}}
