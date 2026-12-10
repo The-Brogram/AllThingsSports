@@ -1,36 +1,22 @@
-football run Tue Dec 08 2026 07:40 PM ET: nfl-review (schedule 15 14 * * 1,2)
-== nfl-review
-[review] FAILED in 2s
+football run Thu Dec 10 2026 12:45 AM ET: nfl-hub (schedule 15 15 * * 3)
+== nfl-hub
+[review] FAILED in 1s
     sync: no site repository | settings in sync
     -> fetch_data.py results
        done in 1s
     
     No finished slate with saved forecasts to review.
-nothing to review (or stats not posted): refreshing the hub instead
-[hub refresh] ok in 76s
+[hub refresh] ok in 79s
     Fantasy: 2026 week 13, 3 slate(s), 271 players, 1.06 MB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/fantasy.json
     CFB leaders: 130 players, 138 FBS defenses, through week 14 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 135 KB
     CFB: week 14 current, 491 in-scope games across 14 weeks, 125 with our pick, 186 teams, 262 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
-    NHL previous weeks: 485 finished games
-    UCL: 144 fixtures (99 final, 99 box scores), 36 in the table, 4 analysed matchdays
+    NHL previous weeks: 498 finished games
+    UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
     Team logos: nba 30, nhl 32, cfb 189, ucl 36
     Hub: Week 14 is current. 193 final, 0 with a Game Book, 31 with lines, 48 early. 23 reports. 1006 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
-    Data freshness NFL: OK - games final through week 13; player stats through week 13; weekly rosters through week 13
+    Data freshness NFL: OK - games final through week 13; player stats through week 13; weekly rosters through week 14
     Data freshness CFB: OK - games final through week 14; player stats through week 14
-    Data freshness NBA: OK - games final through 2026-12-07; 340/340 with box scores; 340/340 with shot charts
-       done in 74s
-[checkpoint] ok in 8s
-    Most likely tier (highest 70%+ line per player): 638 calls, predicted 75.7%, hit 76.8% (±2.7%, 90%).
-    
-    Closing line value, first-run picks (positive = market moved toward us):
-                    n   mean  share_positive
-    kind flagged                            
-    game False     35 -0.012           0.343
-         True      36 -0.070           0.222
-    prop False    505  0.117           0.315
-         True     392  0.079           0.288
-    
-    Value-tier props: mean CLV +0.12 on 505 picks, 31% moved our way. That does not yet support trusting the Value tier.
-       done in 8s
+    Data freshness NBA: OK - games final through 2026-12-08; 342/342 with box scores; 342/342 with shot charts
+       done in 77s
 hub copied to the site
