@@ -10,8 +10,152 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-09T17:09:50-05:00",
+ "updated": "2026-12-10T08:09:49-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-10T08:09:49-05:00",
+   "items": [
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed raises rates by 0.25 points and signals more hikes in 2027",
+     "summary": "The Federal Reserve raised its main interest rate by 0.25 percentage points, to a range of 4% to 4.25%. It was the second hike this year. The vote was unanimous. Fed officials now expect at least two more hikes in 2027. The Fed said inflation remains elevated.",
+     "why": "Higher Fed rates push up what banks charge on many loans, and signs of more hikes can shake stock prices.",
+     "companies": [],
+     "official": true,
+     "sources": [
+      {
+       "outlet": "Federal Reserve",
+       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+       "published": "2026-12-09"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+       "published": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks dip after the Fed, then recover to finish about flat",
+     "summary": "Stocks dropped after the Fed raised rates and hinted at more hikes. The Dow fell as much as 587 points, about 1.2%. Then Fed Chair Kevin Warsh said inflation is not getting worse and financial conditions are tighter. Stocks climbed back and ended the day roughly flat. Yields fell.",
+     "why": "A late recovery shows investors were relieved by the Fed chair's comments, though the earlier drop shows how nervous markets are about more rate hikes.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+       "published": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "November inflation report due this morning, expected near 3.7%",
+     "summary": "The government releases November consumer prices at 8:30 a.m. Eastern today. Economists expect prices to be up about 3.7% from a year earlier, and 2.9% without food and energy. They expect a 0.1% drop from October, mostly because energy got cheaper. The Fed's goal is 2%.",
+     "why": "A cooler number could ease worries about more Fed hikes, while a hotter one could push borrowing costs and stock prices around.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+       "published": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Adobe sinks on a weak yearly forecast; Broadcom rises on strong results",
+     "summary": "Adobe fell 5.7% Wednesday after it said it expects $27.9 to $28.1 billion in sales next year. Analysts expected about $29 billion. Its latest quarter beat expectations. Broadcom rose 4% after better-than-expected results and a forecast above estimates.",
+     "why": "Both are large tech names, so their reports show whether software and AI chip demand is holding up as interest rates climb.",
+     "companies": [
+      "ADBE",
+      "AVGO"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
+       "published": "2026-12-10"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+       "published": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia files its late report and reveals government investigations",
+     "summary": "Nvidia filed its delayed quarterly report with the SEC. The filing says the SEC and several state agencies are investigating the company, including matters tied to Megaspeed. CEO Jensen Huang's salary was cut to $1. His stock is down about 44% from its October record.",
+     "why": "Nvidia is one of the biggest US companies and a major driver of the AI trade, so legal trouble can move the whole market.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
+       "published": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Senate stalls on funding bill as Friday shutdown deadline nears",
+     "summary": "The Senate failed to pass a key vote on a bill to keep the government funded through March 19. The House passed its own, simpler version 344 to 74. The two chambers disagree on extras. Funding runs out at midnight Friday. Reports say a short shutdown is now more likely.",
+     "why": "A shutdown can delay government data and services, and political fights over money can make investors cautious.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+       "published": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil slips as US fuel stockpiles grow more than expected",
+     "summary": "Brent crude settled at $89.70 a barrel, down 1.2%, its lowest close in over two weeks. US crude settled at $82.01. US crude stocks rose 2.4 million barrels, versus 1.3 million expected. A stronger dollar also weighed. Attacks on ships near Hormuz limited the drop.",
+     "why": "Lower oil can ease gasoline costs and inflation worries, but shipping attacks near the Strait of Hormuz keep supply risks in view.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html",
+       "published": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Bitcoin jumps 6.5% above $50,000, then gives back gains",
+     "summary": "Bitcoin rose 6.5% Wednesday to top $50,000 for the first time since Dec. 4. A Google-linked study eased fears that quantum computers could soon break bitcoin's security. Crypto stocks jumped, with Coinbase up 9%. Bitcoin fell back toward $48,000 on Thursday.",
+     "why": "Crypto prices swing fast on news, and shares of crypto firms like Coinbase tend to move with bitcoin.",
+     "companies": [
+      "COIN",
+      "MSTR"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+       "published": "2026-12-09"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-09T17:09:50-05:00",
@@ -599,133 +743,6 @@
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
        "published": "2026-12-07"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-07T08:09:53-05:00",
-   "items": [
-    {
-     "topic": "Fed & rates",
-     "headline": "Fed meets Wednesday; traders expect a quarter-point rate hike",
-     "summary": "The Federal Reserve ends its 2026 meetings on Wednesday, December 9. Traders see a 0.25 percentage point increase as very likely, which would lift its target range to 4.00% to 4.25%. A November inflation report comes out Thursday. The 10-year Treasury yield sat near 5.04% early Monday.",
-     "why": "The Fed's rate sets the cost of many loans, and Treasury yields guide mortgage and credit card rates, so this meeting matters to borrowers and stock investors alike.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
-       "published": "2026-12-07"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html",
-       "published": "2026-12-04"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "U.S. employers cut 6,000 jobs in November, a surprise",
-     "summary": "The government said payrolls fell by 6,000 in November. Analysts had expected a gain of about 86,000. The unemployment rate was 4.0 percent. Pay for private workers rose 3.0 percent from a year earlier. Treasury yields dropped after the report.",
-     "why": "A sudden job loss could change how the Fed thinks about raising rates, and it added to worries that helped push stocks lower on Friday.",
-     "companies": [],
-     "official": true,
-     "sources": [
-      {
-       "outlet": "Bureau of Labor Statistics",
-       "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-       "published": "2026-12-04"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-       "published": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks fall on Friday, with the Nasdaq down 2.4%",
-     "summary": "The S&P 500 dropped 1.47% to 7,297 on Friday. The Nasdaq fell 2.37% and the Dow lost 0.77%. Reports pointed to a drop in AI chip stocks, led by Nvidia, and the weak jobs report. Early Monday, Nasdaq futures were down about 1%.",
-     "why": "Big AI-linked companies make up a large share of the major indexes, so their drops pull down many investors' funds and retirement accounts.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-       "published": "2026-12-06"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nvidia misses a filing deadline and admits weak financial controls",
-     "summary": "Nvidia said it would be late with its quarterly report to regulators. It found weaknesses in how it checks its own financial reporting. The board is also investigating CEO Jensen Huang's relationships. Shares fell almost 8% Friday after dropping 25% in November.",
-     "why": "Nvidia is one of the world's most valuable companies, so doubts about its reporting and leadership can move the whole market.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-       "published": "2026-12-04"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Tesla and SpaceX end merger talks; Tesla shares sink",
-     "summary": "Tesla and SpaceX said they stopped talks about combining. They could not agree on terms, including price. SpaceX said it will stick to its own plans. Tesla shares fell 8.7% in after-hours trading. CNBC reported earlier that the talks had been heated.",
-     "why": "A Tesla-SpaceX deal would have been one of the biggest tech mergers, and its end hit Tesla's share price right away.",
-     "companies": [
-      "TSLA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-       "published": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Gulf shipping attacks and a U.S. tanker strike keep oil markets on edge",
-     "summary": "The U.S. military said it disabled a tanker in the Gulf of Oman that tried to run its blockade of Iranian ports. Iran's Revolutionary Guard said five oil tankers caught fire near the Strait of Hormuz. Peace talks are stalled, though Iran says it could reopen the waterway if its demands are met.",
-     "why": "Much of the world's oil moves through the Strait of Hormuz, so trouble there can lift fuel costs for drivers and businesses.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-       "published": "2026-12-06"
-      }
-     ]
-    },
-    {
-     "topic": "Crypto",
-     "headline": "Bitcoin hits a near three-year low, then bounces back above $48,000",
-     "summary": "Bitcoin fell to about $40,900 on Saturday, its lowest in nearly three years, after a warning on code-breaking risks from the U.S. National Security Agency. More than $4.5 billion in borrowed bets were wiped out. It jumped about 7% Sunday and traded near $48,000 Monday.",
-     "why": "Big swings like this show how fast crypto prices can move, and forced selling of borrowed bets can make drops steeper.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/amp/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-       "published": "2026-12-06"
       }
      ]
     }
