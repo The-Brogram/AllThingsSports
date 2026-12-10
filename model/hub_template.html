@@ -310,7 +310,7 @@ main{padding-block:18px 72px}
 .fres{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12.5px;color:var(--mut)}
 .ln{display:grid;grid-template-columns:1fr 1fr;margin:0;border-top:1px solid var(--line);padding-top:12px;gap:10px}
 .ln div{min-width:0}.ln dt{font:600 10px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--dim)}.ln dd{margin:3px 0 0;font:600 13px var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.nhc .ln div:nth-child(odd){border-left:0;padding-left:0}.nhc .ln div.nhfull+div{border-left:0}.nhc .ln dd{white-space:normal;overflow:visible}.nhc .ln .nhfull{grid-column:1/-1;border-left:0;padding-left:0}.nhc .tr{grid-template-columns:92px minmax(0,1fr) auto!important}.nhc .tr b{display:flex;align-items:center;gap:6px;font-size:21px!important}.nhc .tr b .tlg{display:inline-block;width:20px;height:20px;margin:0;flex:none}.nhc .ln .nhgs{font-size:9.5px;padding:0 4px;vertical-align:1px}.nl{color:var(--dim);font-weight:500}.ln div+div{border-left:1px solid var(--line);padding-left:12px}
+.nhc .ln div:nth-child(odd){border-left:0;padding-left:0}.nhc .ln div.nhfull+div{border-left:0}.nhc .ln dd{white-space:normal;overflow:visible}.nhc .ln .nhfull{grid-column:1/-1;border-left:0;padding-left:0}.nhc .tr{grid-template-columns:92px minmax(0,1fr) auto!important}.nhc .tr b{display:flex;align-items:center;gap:6px;font-size:21px!important}.nhc .tr b .tlg{display:inline-block;width:20px;height:20px;margin:0;flex:none}.nhc .ln .nhgs{font-size:9.5px;padding:0 4px;vertical-align:1px}.nhlf{display:flex;flex-wrap:wrap;gap:10px 14px;margin:10px 0}.nhlf label{display:grid;gap:4px;font:600 10px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}.nhlf select{min-width:0;max-width:100%}.nhts>div b small{font:500 11px var(--mono);color:var(--dim);margin-left:4px}.nhgl{display:grid;gap:6px}.nhgd2{border:1px solid var(--line);border-radius:12px;background:var(--pan)}.nhgd2>summary{display:grid;grid-template-columns:110px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:10px 14px;cursor:pointer;list-style:none;font-size:13.5px}.nhgd2>summary::-webkit-details-marker{display:none}.nhgd2 .d{font:500 12px var(--mono);color:var(--mut)}.nhgd2 .o{display:flex;align-items:center;gap:6px;min-width:0}.nhgd2 .o .tlg{width:18px;height:18px}.nhgd2 .sog{font:500 12px var(--mono);color:var(--dim)}.nhgd2 .r{font:700 13px var(--mono)}.nhgd2 .r.w{color:var(--grn)}.nhgd2 .r.l{color:var(--red)}.nhgd2 .bx{padding:0 14px 14px;display:grid;gap:10px}.nhgd2 tr.gk td{color:var(--mut)}@media (max-width:560px){.nhgd2>summary{grid-template-columns:64px minmax(0,1fr) auto}.nhgd2 .sog{display:none}}.nhcmp td.c{text-align:center;color:var(--mut);font-size:13px;white-space:normal}.nhcmp td.n{width:32%;font:600 14px var(--mono)}.nhcmp td.n small{font-weight:500;color:var(--dim);margin-left:4px}.nhcmp td.n:first-child{text-align:left}.nhcmp td.cg{color:var(--grn)}.nhcmp td.cr{color:var(--red)}.nhtpb{display:inline-block;min-width:64px;padding:2px 6px;border-radius:6px;background:linear-gradient(90deg,rgba(214,69,69,.35) var(--w),transparent var(--w))}.nhsm{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:18px;align-items:start;margin-top:10px}@media (max-width:760px){.nhsm{grid-template-columns:minmax(0,1fr)}}.nhrink{width:100%;max-width:420px;height:auto;display:block;margin:0 auto}.pos.nhC,.pos.nhLW,.pos.nhRW,.pos.nhF{color:#5aa9ef;border-color:rgba(26,115,201,.4)}.pos.nhD{color:var(--grn);border-color:rgba(47,210,122,.4)}.pos.nhG{color:#e3b341;border-color:rgba(168,111,10,.4)}#v-nhl-players .pcard,#v-nhl-goalies .pcard{text-decoration:none;color:inherit}.nl{color:var(--dim);font-weight:500}.ln div+div{border-left:1px solid var(--line);padding-left:12px}
 .lkl{list-style:none;margin:0;padding:10px 12px;display:grid;gap:7px;background:var(--bg);border:1px solid var(--line);border-radius:12px;font-size:13px}
 .lkl .h{font:600 10px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--dim)}
 .lkl li:not(.h){display:flex;justify-content:space-between;gap:10px;align-items:baseline}.lkl span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lkl em{font-style:normal;color:var(--mut)}
@@ -1576,6 +1576,11 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
     <button data-v="nhl-weeks"><span class="ic">▥</span>Previous weeks</button>
     <button data-v="nhl-standings"><span class="ic">▤</span>Standings</button>
     <button data-v="nhl-teams"><span class="ic">◉</span>Teams</button>
+    <button data-v="nhl-compare"><span class="ic">⇄</span>Compare teams</button>
+    <button data-v="nhl-teampos"><span class="ic">▣</span>Team vs position</button>
+    <button data-v="nhl-shots"><span class="ic">◍</span>Shot map</button>
+    <button data-v="nhl-players"><span class="ic">☺</span>Player lookup</button>
+    <button data-v="nhl-goalies"><span class="ic">◐</span>Goalie lookup</button>
     <button data-v="nhl-leaders"><span class="ic">◎</span>Stat leaders</button>
     <button data-v="nhl-record"><span class="ic">✓</span>Track record</button></div>
   </details>
@@ -1626,6 +1631,11 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 <section id="v-nhl" class="nhv" hidden></section>
 <section id="v-nhl-standings" class="nhv" hidden></section>
 <section id="v-nhl-teams" class="nhv" hidden></section>
+<section id="v-nhl-compare" class="nhv" hidden></section>
+<section id="v-nhl-teampos" class="nhv" hidden></section>
+<section id="v-nhl-shots" class="nhv" hidden></section>
+<section id="v-nhl-players" class="nhv" hidden></section>
+<section id="v-nhl-goalies" class="nhv" hidden></section>
 <section id="v-nhl-leaders" class="nhv" hidden></section>
 <section id="v-nhl-record" class="nhv" hidden></section>
 <section id="v-ucl" hidden></section>
@@ -1685,8 +1695,8 @@ $('#live').lastChild.textContent=`${wname(D.week)} · now`;
 $('#upd').textContent=`Updated ${D.built} ET`;
 
 /* ---- views ---- */
-const VIEWS=['home','weeks','cash','tracker','compare','nfl-team','nfl-standings','nfl-race','nfl-leaders','record','players','nfl-sl','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing','inv-news','inv-big','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn','inv-about'];let cur=D.week;
-const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-big':'Big Picture','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','inv-about':'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup','nfl-sl':'Stat leaders',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
+const VIEWS=['home','weeks','cash','tracker','compare','nfl-team','nfl-standings','nfl-race','nfl-leaders','record','players','nfl-sl','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-compare','nhl-teampos','nhl-shots','nhl-players','nhl-goalies','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing','inv-news','inv-big','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn','inv-about'];let cur=D.week;
+const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-big':'Big Picture','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','inv-about':'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup','nfl-sl':'Stat leaders',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-compare':'Compare teams','nhl-teampos':'Team vs position','nhl-shots':'Shot map','nhl-players':'Player lookup','nhl-goalies':'Goalie lookup','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
 function menu(o){document.body.classList.toggle('menu',o);$('#menu').setAttribute('aria-expanded',String(o))}
 /* ---- Top navigation: sports across the top; inside every sport the same tabs in the same order (Games · Picks · Teams · Players · Track record), shown when that sport has them ---- */
 const NAV=[
@@ -1694,7 +1704,7 @@ const NAV=[
  {k:'nfl',n:'NFL',tabs:[{n:'Games',v:['weeks']},{n:'Picks',v:['cash-nfl']},{n:'Teams',v:['nfl-team','compare','teampos'],subs:[['Team lookup','nfl-team'],['Compare teams','compare'],['Team vs position','teampos']]},{n:'Standings',v:['nfl-standings','nfl-race','nfl-leaders'],subs:[['Divisions','nfl-standings'],['Playoff race','nfl-race'],['Leaders','nfl-leaders']]},{n:'Players',v:['players','nfl-sl','wrcb'],subs:[['Player lookup','players'],['Stat leaders','nfl-sl'],['WR / CB matchups','wrcb']]},{n:'Track record',v:['record']}]},
  {k:'cfb',n:'College',tabs:[{n:'Games',v:['cfb-weeks']},{n:'Picks',v:['cash-cfb']},{n:'Players',v:['cfb-leaders','cfb-teampos'],subs:[['Season leaders','cfb-leaders'],['Team vs position','cfb-teampos']]},{n:'Track record',v:['cfb-record']}]},
  {k:'nba',n:'NBA',tabs:[{n:'Games',v:['nba','nba-weeks'],subs:[['Tonight','nba'],['Previous weeks','nba-weeks']]},{n:'Picks',v:['cash-nba']},{n:'Players',v:['nba-leaders']},{n:'Track record',v:['nba-record']}]},
- {k:'nhl',n:'NHL',tabs:[{n:'Games',v:['nhl','nhl-weeks'],subs:[['Tonight','nhl'],['Previous weeks','nhl-weeks']]},{n:'Teams',v:['nhl-standings','nhl-teams'],subs:[['Standings','nhl-standings'],['Teams','nhl-teams']]},{n:'Players',v:['nhl-leaders']},{n:'Track record',v:['nhl-record']}]},
+ {k:'nhl',n:'NHL',tabs:[{n:'Games',v:['nhl','nhl-weeks'],subs:[['Tonight','nhl'],['Previous weeks','nhl-weeks']]},{n:'Teams',v:['nhl-standings','nhl-teams','nhl-compare','nhl-teampos','nhl-shots'],subs:[['Standings','nhl-standings'],['Teams','nhl-teams'],['Compare teams','nhl-compare'],['Team vs position','nhl-teampos'],['Shot map','nhl-shots']]},{n:'Players',v:['nhl-players','nhl-goalies','nhl-leaders'],subs:[['Player lookup','nhl-players'],['Goalie lookup','nhl-goalies'],['Stat leaders','nhl-leaders']]},{n:'Track record',v:['nhl-record']}]},
  {k:'ucl',n:'Champions League',tabs:[{n:'Games',v:['ucl-md']},{n:'Teams',v:['ucl']},{n:'Track record',v:['ucl-record']}]},
  {k:'fantasy',n:'Fantasy',tabs:[{n:'NFL',v:['fantasy']}],soon:'More sports are on the way.'},
  {k:'about',n:'About',v:['about'],hide:true},
@@ -2356,7 +2366,7 @@ function nhteam(ab){const box=$('#v-nhl-teams'),x=ST[ab];if(!x){box.innerHTML='<
    (l5?`<p class="note">Last five: <span class="nhform">${l5.map(e=>`<span class="ures ${esc(e.r)}" title="${esc(e.d)} ${e.v==='@'?'at':'vs'} ${esc(e.o)} ${esc(e.s)}">${esc(e.r)}</span>`).join(' ')}</span></p>`:'')+
    (ts&&ts['Power Play Percentage']!=null?`<h3 class="ush">Special teams and shots <small>season, ESPN</small></h3><div class="ustat"><div><b>${f1(ts['Power Play Percentage'])}%</b><span>power play · ${esc(ts['Power Play Goals'])} goals</span></div><div><b>${f1(ts['Penalty Kill Percentage'])}%</b><span>penalty kill</span></div><div><b>${esc(ts['Shots per Game'])}</b><span>shots per game</span></div><div><b>${esc(ts['Shots Against per Game'])}</b><span>shots against per game</span></div></div>`:'')+
    `<h3 class="ush">Goalies</h3>`+(gl.length?`<div class="utb"><table><thead><tr><th>Goalie</th><th class="n">GP</th><th class="n">W-L-OTL</th><th class="n k">SV%</th><th class="n">GAA</th><th class="n">SO</th></tr></thead><tbody>${gl.map(g=>`<tr><td>${esc(g.n)}</td><td class="n">${g.gp}</td><td class="n">${g.w}-${g.l}-${g.otl}</td><td class="n k">${esc(g.sv)}</td><td class="n">${esc(g.gaa)}</td><td class="n">${g.so}</td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">No goalie lines on file.</p>')+
-   `<h3 class="ush">Top skaters</h3>`+(sk.length?`<div class="utb"><table><thead><tr><th>Skater</th><th>Pos</th><th class="n">GP</th><th class="n">G</th><th class="n">A</th><th class="n k">PTS</th><th class="n">PPG</th><th class="n">SOG</th><th class="n">+/-</th></tr></thead><tbody>${sk.map(s=>`<tr><td>${esc(s.n)}</td><td>${esc(s.pos)}</td><td class="n">${s.gp}</td><td class="n">${s.g}</td><td class="n">${s.a}</td><td class="n k">${s.pts}</td><td class="n">${s.ppg}</td><td class="n">${s.sog}</td><td class="n">${esc(s.pm)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">No skater lines on file for this team.</p>')}
+   '<div id="nhtx"><p class="note">Loading every game, the roster and the injury report…</p></div>';NTS.s=null;teamExtra(ab)}
 
 /* ---------- Stat leaders: players (sk), goalies (gl), teams (tl); one stat at a time, leaders first ---------- */
 /* each stat: [key, chip label, column head, format, 'lo' when lowest is best, qualifier test, qualifier note] */
@@ -2369,7 +2379,13 @@ const TMS=[['pts','Points','PTS'],['gf','Goals scored','GF'],['ga','Goals agains
 const SKBASE=['g','a','pts','pm','pim','ppp','sog','toi_s'],GLBASE=['w','sv','gaa','so','svs'],TMBASE=['pts','gf','ga','diff','pim','pp','pk'];
 let NLT='sk',NLSK='pts',NLGS='w',NLTM='pts',NLP='all',NLQ='',NGM=8,NALL=false;
 const SVAL=(o,k)=>{const v=o[k];return typeof v==='string'?parseFloat(v):v};
+let NLM='tot';
+const NLMSEG=()=>`<div class="ctl" style="margin-top:4px"><div class="segs" role="group" aria-label="Leader mode">${[['tot','Season totals'],['games','Filter by game']].map(([k,l])=>`<button data-nlm="${k}" aria-pressed="${k===NLM}">${l}</button>`).join('')}</div></div>`;
 function nhlead(tab){if(tab)NLT=tab;const box=$('#v-nhl-leaders');
+  if(NLM==='games'){if(NLT==='tm')NLT='sk';box.innerHTML=head('Stat leaders','Stat leaders','Leaders built from every game, so you can cut them by season, recent games, team, home or road, and the defenses faced.')+NLMSEG()+
+    `<div class="utabs" role="tablist" aria-label="Leader type">${[['sk','Players'],['g','Goalies']].map(([k,l])=>`<button role="tab" data-lt="${k}" aria-selected="${k===NLT}">${l}</button>`).join('')}</div><div id="nhlgbody"><p class="note">Loading every game…</p></div>`;
+    box.querySelectorAll('[data-nlm]').forEach(b=>b.onclick=()=>{NLM=b.dataset.nlm;nhlead()});box.querySelectorAll('[data-lt]').forEach(b=>b.onclick=()=>{NLT=b.dataset.lt;nhlead()});
+    const gb=$('#nhlgbody');Promise.all([xload(),sload()]).then(()=>nhlgames(NLT==='g'?'g':'sk')).catch(e=>{gb.innerHTML=`<p class="empty">Game data did not load (${esc(e.message)}).</p>`});return}
   const cfg=NLT==='sk'?{list:N.sk||[],defs:SKS,base:SKBASE,cur:NLSK,name:'Skater'}:NLT==='g'?{list:N.gl||[],defs:GLS,base:GLBASE,cur:NLGS,name:'Goalie'}:{list:N.tl||[],defs:TMS,base:TMBASE,cur:NLTM,name:'Team'};
   const D=cfg.defs.find(d=>d[0]===cfg.cur)||cfg.defs[0],[key,,,,dir,qual,qn]=D;
   let L=cfg.list.filter(o=>SVAL(o,key)!=null&&!isNaN(SVAL(o,key)));
@@ -2398,11 +2414,12 @@ function nhlead(tab){if(tab)NLT=tab;const box=$('#v-nhl-leaders');
     ${total>25?`<p class="nhmore"><button class="lk" type="button" data-all>${NALL?'Show top 25':`Show all ${total}`}</button></p>`:''}`
    :`<p class="empty">${NLQ?`No ${NLT==='g'?'goalie':'player'} matches “${esc(NLQ)}”.`:NLT==='g'?'No goalie has played that many games yet. Lower the minimum.':'No lines on file for this stat yet.'}</p>`;
   box.innerHTML=head('Stat leaders','Stat leaders',`Season leaders for players, goalies and teams. Pick a stat; the leaders come first.`)+
-   `<div class="utabs" role="tablist" aria-label="Leader type">${[['sk','Players'],['g','Goalies'],['tm','Teams']].map(([k,l])=>`<button role="tab" data-lt="${k}" aria-selected="${k===NLT}">${l}</button>`).join('')}</div>
+   NLMSEG()+`<div class="utabs" role="tablist" aria-label="Leader type">${[['sk','Players'],['g','Goalies'],['tm','Teams']].map(([k,l])=>`<button role="tab" data-lt="${k}" aria-selected="${k===NLT}">${l}</button>`).join('')}</div>
     <div class="nhctl">${chips}</div>${ctl?`<div class="nhctl">${ctl}</div>`:''}
     <p class="note nhwhat">Sorted by <b>${what}</b> · showing ${Math.min(total,shown.length)} of ${total}</p>${table}
     ${NLT==='g'?'<p class="note">Why the slider: save percentage over a handful of starts is mostly luck, so a goalie with one good start can top an unfiltered list.</p>':''}
     <p class="note">Stats: NHL.com.${NLT==='sk'?' TOI = average ice time per game. Shooting % needs 20+ shots; faceoff % covers centers with 10+ games and 12+ minutes a night (the feed has no faceoff counts).':''}${NLT==='tm'?' Goals against and shots against rank lowest first.':''}</p>`;
+  box.querySelectorAll('[data-nlm]').forEach(b=>b.onclick=()=>{NLM=b.dataset.nlm;nhlead()});
   const setS=k=>{if(NLT==='sk')NLSK=k;else if(NLT==='g')NLGS=k;else NLTM=k;NALL=false;nhlead()};
   box.querySelectorAll('[data-lt]').forEach(b=>b.onclick=()=>{NLT=b.dataset.lt;NALL=false;nhlead()});
   box.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>setS(b.dataset.st));
@@ -2438,6 +2455,11 @@ function route(h){let m;
   else if(m=h.match(/^nhl-team-([A-Z]{2,4})$/)){show('nhl-teams');const b=$('#v-nhl-teams');load(b,()=>{nhteam(m[1]);scrollTo(0,0)})}
   else if(h==='nhl-standings'){show(h);load($('#v-nhl-standings'),nhstand)}
   else if(h==='nhl-teams'){show(h);load($('#v-nhl-teams'),nhteams)}
+  else if(m=h.match(/^nhl-(player|goalie)-(\d+)$/)){const gk=m[1]==='goalie';show(gk?'nhl-goalies':'nhl-players');nhplayers(m[2],gk);scrollTo(0,0)}
+  else if(h==='nhl-players'||h==='nhl-goalies'){show(h);nhplayers(null,h==='nhl-goalies')}
+  else if(m=h.match(/^nhl-compare(?:-([A-Z]{2,4}))?(?:-([A-Z]{2,4}))?$/)){show('nhl-compare');nhcompare(m[1],m[2])}
+  else if(h==='nhl-teampos'){show(h);nhteampos()}
+  else if(m=h.match(/^nhl-shots(?:-([A-Z]{2,4}))?$/)){show('nhl-shots');nhshots(m[1])}
   else if(m=h.match(/^nhl-leaders(?:-(players|goalies|teams))?$/)){show('nhl-leaders');const t={players:'sk',goalies:'g',teams:'tm'}[m[1]];load($('#v-nhl-leaders'),()=>nhlead(t))}
   else if(h==='nhl-record'){show(h);load($('#v-nhl-record'),nhrec)}
   else{m=h.match(/^nhl-day-(\d{4}-\d{2}-\d{2})$/);show('nhl');load($('#v-nhl'),()=>nhday(m?m[1]:null))}}
@@ -2446,6 +2468,312 @@ function rail(id){const day=DAYOF[id];if(!day)return null;const L=[...(DAYS()[da
    return{id:g.id,href:'#nhl-game-'+g.id,a:A.ab,h:H.ab,sa:pre?'':A.score,sh:pre?'':H.score,meta:g.st==='post'?(g.det||'Final'):g.st==='in'?(g.det||'Live'):et(g.t),live:g.st==='in',ph}})}}
 function live(evs){let n=0;(evs||[]).forEach(e=>{const g=G[e.id];if(!g)return;const c=e.competitions[0],t={};c.competitors.forEach(x=>t[x.homeAway]=x);const st=e.status.type.state,det=e.status.type.shortDetail;
   if(st==='pre')return;if(g.st==='post')return;const hs=t.home&&t.home.score,as=t.away&&t.away.score;if(g.st!==st||g.det!==det||g.h.score!==hs||g.a.score!==as){g.st=st;g.det=det;g.h.score=hs;g.a.score=as;n++}});return n}
+/* ---------- NHL depth: Player and Goalie lookup, filtered leaders, team pages, Compare, Team vs position, Shot map ----------
+   nhlx.json (index, this season's and last season's games, team box scores, goalie lines, shot zones, injuries), nhls.json (every
+   skater game, this season and last), nhlp/<id>.json (one player, every game since 2021-22), nhlsh/<TM>.json (shot grid).
+   Facts for reading: none of it feeds the model. */
+let NX=null,NXP=null,NSK=null,NSKP=null;const NPF={},NSH={};
+const xload=()=>NX?Promise.resolve(NX):(NXP=NXP||fetch('nhlx.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(j=>{NX=j;xindex();return j}));
+const sload=()=>NSK?Promise.resolve(NSK):(NSKP=NSKP||fetch('nhls.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(j=>{NSK=j;return j}));
+const pfile=id=>NPF[id]||(NPF[id]=fetch('nhlp/'+id+'.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}));
+const shfile=tm=>NSH[tm]||(NSH[tm]=fetch('nhlsh/'+tm+'.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}));
+const xwrap=(box,need,fn)=>load(box,()=>{if(!box.innerHTML||box.querySelector('.empty'))box.innerHTML='<p class="note">Loading…</p>';
+  Promise.all([xload(),need?sload():null]).then(fn).catch(e=>{box.innerHTML=`<p class="empty">NHL history did not load (${esc(e.message)}). Reload the page to try again.</p>`})});
+const SLAB=s=>`${s-1}-${String(s).slice(2)}`,TN=ab=>ab==='ARI'?'Arizona Coyotes':T(ab).name,TK=ab=>ab==='ARI'?'Coyotes':T(ab).nick;
+const PNM={C:'Center',LW:'Left wing',RW:'Right wing',D:'Defenseman',G:'Goalie',F:'Forward'};
+const pbadge=p=>`<span class="pos nh${esc(p)}">${esc(p)}</span>`;
+const mmss=s=>s==null?'–':`${Math.floor(s/60)}:${String(Math.round(s%60)).padStart(2,'0')}`;
+const sum2=(L,f)=>L.reduce((a,r)=>a+(+f(r)||0),0),per=(a,b,d=1)=>b?(a/b).toFixed(d):'–';
+let PIX=null,GBY=null,TBY=null;
+function xindex(){PIX=new Map(NX.P.map((p,i)=>[p[0],{i,id:p[0],n:p[1],tm:p[2],pos:p[3],s0:p[4],s1:p[5],gp:p[6]}]));GBY=NX.G;
+  TBY={};NX.T.forEach(r=>{(TBY[r[0]]=TBY[r[0]]||{})[r[1]]=r})}
+const PBI=i=>NX.P[i];
+/* per-team season totals from the team box scores (regular season), filtered by a game test */
+function tagg(season,test){const o={},g=NX.G;
+  for(const [gi,byT] of Object.entries(TBY)){const G0=g[gi];if(G0[2]!==season||G0[3])continue;if(test&&!test(G0))continue;const tms=Object.keys(byT);if(tms.length<2)continue;
+    for(const tm of tms){const r=byT[tm],op=byT[tms[0]===tm?tms[1]:tms[0]],home=G0[4]===tm,x=o[tm]=o[tm]||{tm,gp:0,w:0,gf:0,ga:0,sog:0,sa:0,hit:0,blk:0,tk:0,gv:0,fw:0,fl:0,ppg:0,ppo:0,ppga:0,ppoa:0,pim:0,shg:0};
+      const gf=home?G0[6]:G0[7],ga=home?G0[7]:G0[6];x.gp++;x.w+=gf>ga;x.gf+=gf;x.ga+=ga;x.sog+=r[2]||0;x.sa+=op[2]||0;x.hit+=r[3]||0;x.blk+=r[4]||0;x.tk+=r[5]||0;x.gv+=r[6]||0;
+      x.fw+=r[7]||0;x.fl+=op[7]||0;x.ppg+=r[9]||0;x.ppo+=r[10]||0;x.ppga+=op[9]||0;x.ppoa+=op[10]||0;x.pim+=r[13]||0;x.shg+=r[11]||0}}
+  Object.values(o).forEach(x=>{const n=x.gp||1;Object.assign(x,{gfg:x.gf/n,gag:x.ga/n,sfg:x.sog/n,sag:x.sa/n,sh:x.sog?x.gf/x.sog:null,sv:x.sa?1-x.ga/x.sa:null,
+    pp:x.ppo?x.ppg/x.ppo:null,pk:x.ppoa?1-x.ppga/x.ppoa:null,ppog:x.ppo/n,ppoag:x.ppoa/n,fo:x.fw+x.fl?x.fw/(x.fw+x.fl):null,hitg:x.hit/n,blkg:x.blk/n,tkg:x.tk/n,gvg:x.gv/n,pimg:x.pim/n,sshare:x.sog+x.sa?x.sog/(x.sog+x.sa):null})});
+  return o}
+function rankOf(o,k,lo){const L=Object.values(o).filter(x=>x[k]!=null).sort((a,b)=>lo?a[k]-b[k]:b[k]-a[k]);const r={};L.forEach((x,i)=>r[x.tm]=i+1);return r}
+const teamsIn=s=>[...new Set(NX.G.filter(g=>g[2]===s).flatMap(g=>[g[4],g[5]]))].sort((a,b)=>TN(a).localeCompare(TN(b)));
+const zoneN={slot:'Slot (in front of the net)',high:'High slot',circles:'Faceoff circles',boards:'Sharp angles and boards',point:'Point / blue line',behind:'Behind the net',long:'Outside the zone'};
+function zsum(s,tm,side){const v=((NX.Z[s]||{})[tm]||{})[side]||{},gp=((NX.Z[s]||{})[tm]||{}).gp||0,t=Object.values(v).reduce((a,x)=>a+x[0],0);
+  const z=k=>v[k]||[0,0,0];const mid=z('slot')[0]+z('high')[0],sides=z('circles')[0]+z('boards')[0];return{v,gp,t,mid,sides,slot:z('slot')[0]}}
+
+/* ---------- Player and Goalie lookup ---------- */
+let NPS={},NPCH='all';
+function nhplayers(id,gk){const box=$(gk?'#v-nhl-goalies':'#v-nhl-players');
+  xwrap(box,false,()=>{const what=gk?'goalie':'skater';
+    if(!box.querySelector('#nhpsq')){box.innerHTML=head(gk?'Goalie lookup':'Player lookup',gk?'Goalie lookup':'Player lookup',`${gk?'Every NHL goalie':'Every NHL skater'} since ${SLAB(NX.seasons[0])} · regular season and playoffs · games through ${esc(dshort(NX.through))}`)+
+      `<div class="search"><input id="nhpsq" type="search" placeholder="Search a${gk?' goalie':'ny skater'} or team" autocomplete="off" aria-label="Search ${what}s" aria-controls="nhpsr"><ul class="sres" id="nhpsr" hidden role="listbox"></ul></div><div id="nhpbody"></div>`;
+      nhsearch(gk)}
+    const p=id&&PIX.get(id);if(p)pfile(id).then(f=>nhdash(f,gk)).catch(e=>{$('#nhpbody').innerHTML=`<p class="empty">That player's games did not load (${esc(e.message)}).</p>`});else nhland(gk)})}
+function nhsearch(gk){const q=$('#nhpsq'),L=$('#nhpsr');let hits=[],on=0;
+  const draw=()=>{L.hidden=!hits.length;L.innerHTML=hits.map((p,i)=>`<li><button type="button" data-id="${p.id}" class="${i===on?'on':''}">${pbadge(p.pos)}<span>${esc(p.n)}</span><small>${esc(p.tm)} · ${SLAB(p.s0)}${p.s1!==p.s0?' to '+SLAB(p.s1):''}</small></button></li>`).join('');
+    L.querySelectorAll('button').forEach(b=>b.onmousedown=e=>{e.preventDefault();go(b.dataset.id)})};
+  const go=id=>{q.value='';hits=[];draw();q.blur();location.hash=(gk?'nhl-goalie-':'nhl-player-')+id};
+  q.oninput=()=>{const t=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);on=0;
+    hits=!t.length?[]:[...PIX.values()].filter(p=>(gk?p.pos==='G':p.pos!=='G')&&(t.every(x=>p.n.toLowerCase().includes(x))||(t.length===1&&p.tm.toLowerCase()===t[0])))
+      .sort((a,b)=>b.s1-a.s1||b.gp-a.gp).slice(0,10);draw()};
+  q.onkeydown=e=>{if(!hits.length)return;if(e.key==='ArrowDown'){on=(on+1)%hits.length;draw();e.preventDefault()}else if(e.key==='ArrowUp'){on=(on-1+hits.length)%hits.length;draw();e.preventDefault()}
+    else if(e.key==='Enter'){go(hits[on].id)}else if(e.key==='Escape'){hits=[];draw()}};
+  q.onblur=()=>setTimeout(()=>{hits=[];draw()},120)}
+function nhland(gk){const s=NX.cur;let h='';
+  if(gk){const by={};NX.GL.forEach(r=>{if(NX.G[r[0]][2]!==s||NX.G[r[0]][3])return;const x=by[r[1]]=by[r[1]]||{i:r[1],tm:r[2],gp:0,gs:0,sa:0,sv:0,ga:0};x.gp++;x.gs+=r[3]?1:0;x.sa+=r[5]||0;x.sv+=r[6]||0;x.ga+=r[7]||0;x.tm=r[2]});
+    const L=Object.values(by).sort((a,b)=>b.gs-a.gs||b.sv-a.sv).slice(0,30);
+    h=`<section class="mblock"><h4>${SLAB(s)} starters · most starts</h4><p class="note" style="margin:0">Pick a goalie, or search above. Each goalie has every game since ${SLAB(NX.seasons[0])}.</p>
+     <div class="pgrid">${L.map(x=>{const p=PBI(x.i);return`<a class="pcard" href="#nhl-goalie-${p[0]}">${pbadge('G')}<b>${esc(p[1])}</b><small>${esc(x.tm)} · ${x.gs} starts · ${x.sa?(x.sv/x.sa).toFixed(3).replace(/^0/,''):'–'} SV%</small></a>`}).join('')}</div></section>`}
+  else{const sk=(N.sk||[]).filter(x=>NPCH==='all'||(NPCH==='D'?x.pos==='D':x.pos!=='D')).sort((a,b)=>b.pts-a.pts).slice(0,30),byN=new Map([...PIX.values()].filter(p=>p.pos!=='G').map(p=>[p.n.toLowerCase()+'|'+p.tm,p]));
+    const byName=new Map();[...PIX.values()].forEach(p=>{if(p.pos!=='G'&&p.s1===s)byName.set(p.n.toLowerCase(),p)});
+    h=`<div class="chips" role="group" aria-label="Position">${[['all','All skaters'],['F','Forwards'],['D','Defensemen']].map(([k,l])=>`<button class="chip" data-pc="${k}" aria-pressed="${k===NPCH}">${l}</button>`).join('')}</div>
+     <section class="mblock"><h4>${SLAB(s)} points leaders</h4><p class="note" style="margin:0">Pick a player, or search above. Each player has every game since ${SLAB(NX.seasons[0])}.</p>
+     <div class="pgrid">${sk.map(x=>{const p=byN.get(x.n.toLowerCase()+'|'+x.tm)||byName.get(x.n.toLowerCase());return p?`<a class="pcard" href="#nhl-player-${p.id}">${pbadge(p.pos)}<b>${esc(p.n)}</b><small>${esc(x.tm)} · ${x.pts} pts in ${x.gp} games · ${x.g} G</small></a>`:''}).join('')}</div></section>`}
+  $('#nhpbody').innerHTML=h;document.querySelectorAll('#nhpbody [data-pc]').forEach(b=>b.onclick=()=>{NPCH=b.dataset.pc;nhland(false)})}
+/* one player's rows: [date, season, post, tm, opp, home, gf, ga, ext, ...stats] */
+const PK={date:0,s:1,post:2,tm:3,opp:4,home:5,gf:6,ga:7,ext:8};
+const SKI=Object.fromEntries(['g','a','sog','sm','bs','ht','tk','gv','pm','toi','pptoi','shtoi','shft','fw','fl','pim'].map((k,i)=>[k,9+i]));
+const GKI=Object.fromEntries(['start','toi','sa','sv','ga','essv','ppsv','shsv'].map((k,i)=>[k,9+i]));
+const SKV={pts:r=>(r[SKI.g]||0)+(r[SKI.a]||0),g:r=>r[SKI.g]||0,a:r=>r[SKI.a]||0,sog:r=>r[SKI.sog]||0,att:r=>(r[SKI.sog]||0)+(r[SKI.sm]||0),ht:r=>r[SKI.ht]||0,bs:r=>r[SKI.bs]||0,toi:r=>(r[SKI.toi]||0)/60,pptoi:r=>(r[SKI.pptoi]||0)/60,pm:r=>r[SKI.pm]||0};
+const GKV={sv:r=>r[GKI.sv]||0,sa:r=>r[GKI.sa]||0,ga:r=>r[GKI.ga]||0,svp:r=>r[GKI.sa]?r[GKI.sv]/r[GKI.sa]:0};
+const SKL={pts:'Points',g:'Goals',a:'Assists',sog:'Shots on goal',att:'Shot attempts (on goal + missed)',ht:'Hits',bs:'Blocks',toi:'Ice time (min)',pptoi:'PP time (min)',pm:'+/-'};
+const GKL={sv:'Saves',sa:'Shots against',ga:'Goals against',svp:'Save %'};
+const res=r=>{const w=r[PK.gf]>r[PK.ga];return(w?'W':r[PK.ext]?'OTL':'L')+` ${r[PK.gf]}–${r[PK.ga]}${r[PK.ext]?' '+r[PK.ext]:''}`};
+const rcls=r=>r[PK.gf]>r[PK.ga]?'w':'l';
+const vsl=r=>(r[PK.home]?'vs ':'@ ')+r[PK.opp];
+/* days since the player's previous game (his own schedule: a back-to-back is 1) */
+const rest=L=>L.map((r,i)=>i?Math.round((new Date(r[0])-new Date(L[i-1][0]))/864e5):null);
+function nhchart(rs,f,lab,line,dec){if(!rs.length)return'';const W=760,H=200,pl=34,pr=8,pt=14,pb=26,n=rs.length,vals=rs.map(f);
+  const mx=Math.max(dec?0.0001:1,...vals,line||0)*1.08,mn=dec?Math.min(...vals.filter(v=>v>0),line||1)*.97:0,bw=(W-pl-pr)/n,y=v=>pt+(1-(v-mn)/(mx-mn))*(H-pt-pb),av=vals.reduce((a,b)=>a+b,0)/n;
+  const fm=v=>dec?v.toFixed(3).replace(/^0/,''):Math.round(v*10)/10;let g='';
+  [0,.5,1].forEach(fr=>{const v=mn+(mx-mn)*fr/1.08;g+=`<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${pl-5}" y="${y(v)+3}" text-anchor="end">${fm(v)}</text>`});
+  rs.forEach((r,i)=>{const v=vals[i],x=pl+i*bw,ok=line==null||line===''?true:v>=line,yy=Math.min(y(Math.max(v,mn)),H-pb-1);
+    g+=`<rect x="${(x+bw*.15).toFixed(1)}" y="${yy.toFixed(1)}" width="${Math.max(bw*.7,1).toFixed(1)}" height="${Math.max(H-pb-yy,1).toFixed(1)}" rx="${Math.min(2,bw*.2).toFixed(1)}" fill="${ok?'var(--grn)':'var(--red)'}" fill-opacity="${ok?.9:.6}"><title>${esc(dshort(r[0]))} ${vsl(r)}: ${fm(v)} ${esc(lab)}</title></rect>`;
+    if(i===0||rs[i-1][1]!==r[1])g+=`<text x="${(x+2).toFixed(1)}" y="${H-8}">${SLAB(r[1])}</text><line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${pt}" y2="${H-pb+4}" stroke="var(--line2)" stroke-dasharray="2 3"/>`});
+  g+=`<line x1="${pl}" x2="${W-pr}" y1="${y(av)}" y2="${y(av)}" stroke="var(--fg)" stroke-dasharray="5 4" opacity=".7"/><text class="av" x="${W-pr}" y="${y(av)-4}" text-anchor="end">avg ${fm(av)}</text>`;
+  if(line!=null&&line!=='')g+=`<line x1="${pl}" x2="${W-pr}" y1="${y(line)}" y2="${y(line)}" stroke="var(--red)" stroke-width="1.5"/>`;
+  return`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(lab)} by game">${g}</svg>`}
+function nhdash(p,gk){const box=$('#nhpbody'),seasons=[...new Set(p.g.map(r=>r[1]))];gk=p.pos==='G';
+  if(NPS.id!==p.id)NPS={id:p.id,season:String(NX.cur),type:'reg',stat:gk?'sv':'pts',line:'',opp:'all',venue:'all'};
+  if(NPS.season!=='all'&&!seasons.includes(+NPS.season))NPS.season=String(seasons[seasons.length-1]);
+  const inT=r=>NPS.type==='all'||(NPS.type==='reg'?!r[2]:r[2]),all=p.g.filter(inT),rs=all.filter(r=>NPS.season==='all'||r[1]===+NPS.season);
+  const tms=[...new Set(p.g.map(r=>r[3]))];
+  const hero=`<div class="phero"><div>${pbadge(p.pos)}<h2 style="margin-top:8px">${esc(p.n)}</h2><div class="sub"><span>${PNM[p.pos]||esc(p.pos)}</span><span>·</span><span><a href="#nhl-team-${esc(p.tm)}">${esc(p.tm)}</a>${tms.length>1?` (also ${tms.filter(t=>t!==p.tm).join(', ')})`:''}</span><span>·</span><span>${SLAB(seasons[0])}${seasons.length>1?' to '+SLAB(seasons[seasons.length-1]):''} · ${p.g.length} games</span></div></div>
+    <div class="ctl"><label>Season<select id="nfs"><option value="all">All seasons</option>${seasons.slice().reverse().map(y=>`<option value="${y}"${NPS.season==y?' selected':''}>${SLAB(y)}</option>`).join('')}</select></label>
+    <label>Games<select id="nft"><option value="reg">Regular season</option><option value="post">Playoffs</option><option value="all">All games</option></select></label></div></div>`;
+  const n=rs.length,t=(lab,v,sub,k)=>`<div class="tile${k?' k':''}"><small>${lab}</small><b>${v}</b><span>${sub||''}</span></div>`;let tl='';
+  if(!n)tl='<p class="empty">No games match these filters.</p>';
+  else if(gk){const sa=sum2(rs,r=>r[GKI.sa]),sv=sum2(rs,r=>r[GKI.sv]),ga=sum2(rs,r=>r[GKI.ga]),toi=sum2(rs,r=>r[GKI.toi]),gs=rs.filter(r=>r[GKI.start]),so=gs.filter(r=>!r[GKI.ga]&&r[GKI.toi]>=3480).length;
+    const tw=gs.filter(r=>r[6]>r[7]).length,tot=gs.filter(r=>r[6]<r[7]&&r[8]).length;
+    tl=`<div class="tiles">${t('Games',n,`${gs.length} starts`)}${t('Save %',sa?(sv/sa).toFixed(3).replace(/^0/,''):'–',`${sv.toLocaleString()} saves on ${sa.toLocaleString()} shots`,1)}${t('Goals against avg',toi?(ga*3600/toi).toFixed(2):'–',`${ga} goals in ${Math.round(toi/60).toLocaleString()} minutes`)}
+      ${t('Saves / game',per(sv,n),`${per(sa,n)} shots against`)}${t('Shutouts',so,'starts with no goals against')}${t('Team record in his starts',`${tw}-${gs.length-tw-tot}-${tot}`,'W-L-OTL; not his official decisions')}</div>`}
+  else{const g=sum2(rs,SKV.g),a=sum2(rs,SKV.a),sog=sum2(rs,SKV.sog),toi=sum2(rs,r=>r[SKI.toi]),fw=sum2(rs,r=>r[SKI.fw]),fl=sum2(rs,r=>r[SKI.fl]);
+    tl=`<div class="tiles">${t('Games',n,'in this view')}${t('Points / game',per(g+a,n,2),`${g} G · ${a} A · ${g+a} PTS`,1)}${t('Goals / game',per(g,n,2),`${g} total`)}${t('Shots / game',per(sog,n,2),`${sog?(g/sog*100).toFixed(1)+'% shooting':''}`)}
+      ${t('Ice time / game',mmss(toi/n),`PP ${mmss(sum2(rs,r=>r[SKI.pptoi])/n)} · PK ${mmss(sum2(rs,r=>r[SKI.shtoi])/n)}`)}${t('Hits / game',per(sum2(rs,SKV.ht),n),`${per(sum2(rs,SKV.bs),n)} blocks`)}
+      ${t('+/-',(v=>(v>0?'+':'')+v)(sum2(rs,SKV.pm)),'total')}${fw+fl>=50?t('Faceoffs',(fw/(fw+fl)*100).toFixed(1)+'%',`${fw} won of ${fw+fl}`):''}</div>`}
+  // game by game with a line to test
+  const V=gk?GKV:SKV,LB=gk?GKL:SKL,f=V[NPS.stat]||V[gk?'sv':'pts'],ln=NPS.line===''?null:+NPS.line,vals=rs.map(f),hit=ln==null?null:vals.filter(v=>v>=ln).length,l10=rs.slice(-10),h10=ln==null?0:l10.filter(r=>f(r)>=ln).length;
+  const ch=`<section class="mblock"><h4>Game by game</h4><div class="ctl"><div class="segs" role="group" aria-label="Stat">${Object.keys(V).map(k=>`<button data-nst="${k}" aria-pressed="${k===NPS.stat}">${esc(LB[k].replace(/ \(.*\)/,''))}</button>`).join('')}</div>
+    <label>Line to test<input id="nfl" type="number" inputmode="decimal" step="0.5" min="0" placeholder="e.g. ${gk?'25.5':'2.5'}" value="${esc(NPS.line)}"></label></div>${nhchart(rs,f,LB[NPS.stat],ln,NPS.stat==='svp')}
+    ${ln!=null&&rs.length?`<p class="hit">Reached ${ln}+ ${esc(LB[NPS.stat].toLowerCase())} in <b>${hit} of ${rs.length}</b> games (${pc(hit/rs.length)}) · last ${l10.length}: <b>${h10} of ${l10.length}</b></p>`:`<p class="note">Type a line to see how often ${gk?'he reached it':'he reached it'} in the games shown. Past hit rates are context, not a forecast: they ignore line changes, injuries and the opponent.</p>`}</section>`;
+  // splits
+  const rd=rest(all),RD=new Map(all.map((r,i)=>[r,rd[i]]));
+  const SP=[['All games in view',rs],['Home',rs.filter(r=>r[5])],['Road',rs.filter(r=>!r[5])],['Last 5',rs.slice(-5)],['Last 10',rs.slice(-10)],['Last 20',rs.slice(-20)],
+    ['Played the night before',rs.filter(r=>RD.get(r)===1)],['1 day off',rs.filter(r=>RD.get(r)===2)],['2+ days off',rs.filter(r=>RD.get(r)>=3)],['Team won',rs.filter(r=>r[6]>r[7])],['Team lost',rs.filter(r=>r[6]<r[7])]].filter(x=>x[1].length);
+  const spc=gk?[['GP',L=>L.length],['GS',L=>L.filter(r=>r[GKI.start]).length],['SV%',L=>{const a=sum2(L,r=>r[GKI.sa]);return a?(sum2(L,r=>r[GKI.sv])/a).toFixed(3).replace(/^0/,''):'–'}],['GAA',L=>{const t=sum2(L,r=>r[GKI.toi]);return t?(sum2(L,r=>r[GKI.ga])*3600/t).toFixed(2):'–'}],['Saves / g',L=>per(sum2(L,r=>r[GKI.sv]),L.length)],['SA / g',L=>per(sum2(L,r=>r[GKI.sa]),L.length)],['ES SV',L=>sum2(L,r=>r[GKI.essv])],['PP SV',L=>sum2(L,r=>r[GKI.ppsv])]]
+    :[['GP',L=>L.length],['G / g',L=>per(sum2(L,SKV.g),L.length,2)],['A / g',L=>per(sum2(L,SKV.a),L.length,2)],['PTS / g',L=>per(sum2(L,SKV.pts),L.length,2)],['SOG / g',L=>per(sum2(L,SKV.sog),L.length,2)],['TOI',L=>mmss(sum2(L,r=>r[SKI.toi])/L.length)],['PP TOI',L=>mmss(sum2(L,r=>r[SKI.pptoi])/L.length)],['Hits / g',L=>per(sum2(L,SKV.ht),L.length)],['Blk / g',L=>per(sum2(L,SKV.bs),L.length)],['Point in',L=>pc(L.filter(r=>SKV.pts(r)>0).length/L.length)]];
+  const sp=`<section class="mblock"><h4>Splits</h4><div class="tw"><table><thead><tr><th>Split</th>${spc.map(c=>`<th>${c[0]}</th>`).join('')}</tr></thead><tbody>${SP.map(([l,L])=>`<tr><td>${l}</td>${spc.map(c=>`<td>${c[1](L)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+    <p class="note">Rest is counted from his own previous game, so "played the night before" is his back-to-back. ${gk?'Shutouts and team record count only his starts.':'"Point in" is the share of games with at least one point.'}</p></section>`;
+  // season by season
+  const byS=seasons.map(y=>p.g.filter(r=>r[1]===y&&inT(r))).filter(x=>x.length);
+  const ss=`<section class="mblock"><h4>Season by season</h4><div class="tw"><table><thead><tr><th>Season</th><th>Team</th>${spc.map(c=>`<th>${c[0]}</th>`).join('')}</tr></thead><tbody>${byS.map(L=>`<tr><td>${SLAB(L[0][1])}</td><td>${[...new Set(L.map(r=>r[3]))].join('/')}</td>${spc.map(c=>`<td>${c[1](L)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
+  // against every opponent
+  const key=gk?'sv':'pts',opps=[...new Set(rs.map(r=>r[4]))].map(o=>{const x=rs.filter(r=>r[4]===o),best=x.reduce((a,r)=>V[key](r)>V[key](a)?r:a,x[0]);return{o,x,best,w:x.filter(r=>r[6]>r[7]).length}}).sort((a,b)=>b.x.length-a.x.length||a.o.localeCompare(b.o));
+  const vs=`<section class="mblock"><h4>Against every opponent</h4><div class="tw"><table><thead><tr><th>Opponent</th><th>GP</th><th>Team W-L</th>${spc.slice(1).map(c=>`<th>${c[0]}</th>`).join('')}<th>Best game</th></tr></thead><tbody>
+    ${opps.map(({o,x,best,w})=>`<tr class="click" data-no="${o}" title="Show these games in the game log"><td><b>${o}</b> <small>${esc(TK(o))}</small></td><td>${x.length}</td><td>${w}-${x.length-w}</td>${spc.slice(1).map(c=>`<td>${c[1](x)}</td>`).join('')}<td>${Math.round(V[key](best)*10)/10} ${gk?'saves':'pts'} · ${esc(dshort(best[0]))} ${SLAB(best[1])}</td></tr>`).join('')}</tbody></table></div>
+    <p class="note">Every opponent in the seasons and games picked above. Tap a row to filter the game log to that team. Two or three games say little about a matchup.</p></section>`;
+  // game log
+  const oppAll=[...new Set(rs.map(r=>r[4]))].sort();if(NPS.opp!=='all'&&!oppAll.includes(NPS.opp))NPS.opp='all';
+  const lg=rs.filter(r=>(NPS.opp==='all'||r[4]===NPS.opp)&&(NPS.venue==='all'||(NPS.venue==='home')===!!r[5])).slice().reverse();
+  const lc=gk?[['Start',r=>r[GKI.start]?'✓':''],['TOI',r=>mmss(r[GKI.toi])],['SA',r=>r[GKI.sa]],['SV',r=>r[GKI.sv]],['GA',r=>r[GKI.ga]],['SV%',r=>r[GKI.sa]?(r[GKI.sv]/r[GKI.sa]).toFixed(3).replace(/^0/,''):'–'],['ES SV',r=>r[GKI.essv]],['PP SV',r=>r[GKI.ppsv]],['SH SV',r=>r[GKI.shsv]]]
+    :[['G',r=>r[SKI.g]],['A',r=>r[SKI.a]],['PTS',r=>SKV.pts(r)],['SOG',r=>r[SKI.sog]],['Miss',r=>r[SKI.sm]],['+/-',r=>r[SKI.pm]],['TOI',r=>mmss(r[SKI.toi])],['PP',r=>mmss(r[SKI.pptoi])],['PK',r=>mmss(r[SKI.shtoi])],['HIT',r=>r[SKI.ht]],['BLK',r=>r[SKI.bs]],['TK',r=>r[SKI.tk]],['GV',r=>r[SKI.gv]],['FO',r=>r[SKI.fw]+r[SKI.fl]?`${r[SKI.fw]}-${r[SKI.fl]}`:''],['PIM',r=>r[SKI.pim]]];
+  const log=`<section class="mblock" id="nhglog"><h4>Game log</h4><div class="ctl"><label>Opponent<select id="nfo"><option value="all">All opponents</option>${oppAll.map(o=>`<option value="${o}"${o===NPS.opp?' selected':''}>${o}</option>`).join('')}</select></label>
+    <label>Venue<select id="nfv"><option value="all">Home and road</option><option value="home">Home</option><option value="away">Road</option></select></label><span class="note">${lg.length} game${lg.length===1?'':'s'}</span></div>
+    <div class="tw"><table><thead><tr><th>Date</th><th>Opp</th><th>Result</th><th>Tm</th>${lc.map(c=>`<th>${c[0]}</th>`).join('')}</tr></thead><tbody>
+    ${lg.map(r=>`<tr><td>${esc(dshort(r[0]))} <small>${String(r[0]).slice(0,4)}${r[2]?' · playoffs':''}</small></td><td>${vsl(r)}</td><td class="${rcls(r)}">${res(r)}</td><td>${r[3]}</td>${lc.map(c=>`<td>${c[1](r)??''}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
+  box.innerHTML=hero+tl+ch+sp+ss+vs+log+`<p class="note">ESPN box scores. Ice time is minutes:seconds. ${gk?'ES SV = even-strength saves; PP SV = saves while his team was on the power play; SH SV = saves while his team was shorthanded (ESPN counts).':''}</p><p><a class="btn" href="#${gk?'nhl-goalies':'nhl-players'}">← All ${gk?'goalies':'players'}</a></p>`;
+  $('#nft').value=NPS.type;$('#nfv').value=NPS.venue;const re=()=>nhdash(p,gk);
+  $('#nfs').onchange=e=>{NPS.season=e.target.value;re()};$('#nft').onchange=e=>{NPS.type=e.target.value;re()};
+  $('#nfo').onchange=e=>{NPS.opp=e.target.value;re();$('#nhglog').scrollIntoView({block:'start'})};$('#nfv').onchange=e=>{NPS.venue=e.target.value;re();$('#nhglog').scrollIntoView({block:'start'})};
+  box.querySelectorAll('[data-nst]').forEach(b=>b.onclick=()=>{NPS.stat=b.dataset.nst;NPS.line='';re()});
+  const fl=$('#nfl');fl.onchange=()=>{NPS.line=fl.value;re();$('#nfl').focus()};
+  box.querySelectorAll('tr[data-no]').forEach(t=>t.onclick=()=>{NPS.opp=t.dataset.no;NPS.venue='all';re();$('#nhglog').scrollIntoView({block:'start'})})}
+
+/* ---------- Stat leaders built from every game: filters for season, last N games, team, home/road, opponent defense ---------- */
+let NLF={s:null,last:0,tm:'all',v:'all',opp:'all',pos:'all',stat:'pts',gstat:'sv',min:0};
+const LSK=[['pts','Points',x=>x.g+x.a],['g','Goals',x=>x.g],['a','Assists',x=>x.a],['ptsg','Points / game',x=>(x.g+x.a)/x.gp,2],['sog','Shots on goal',x=>x.sog],['sogg','Shots / game',x=>x.sog/x.gp,2],
+  ['att','Shot attempts',x=>x.sog+x.sm],['shp','Shooting %',x=>x.sog>=20?x.g/x.sog:null,'%'],['toi','Ice time / game',x=>x.toi/x.gp,'t'],['pptoi','PP time / game',x=>x.pptoi/x.gp,'t'],['shtoi','PK time / game',x=>x.shtoi/x.gp,'t'],
+  ['ht','Hits',x=>x.ht],['bs','Blocks',x=>x.bs],['tk','Takeaways',x=>x.tk],['gv','Giveaways',x=>x.gv],['pm','+/-',x=>x.pm],['pim','Penalty minutes',x=>x.pim],['fo','Faceoff %',x=>x.fw+x.fl>=100?x.fw/(x.fw+x.fl):null,'%']];
+const LGK=[['sv','Save %',x=>x.sa>=200?x.sv/x.sa:null,'sv'],['gaa','Goals against avg',x=>x.toi>=6000?x.ga*3600/x.toi:null,'gaa','lo'],['saves','Saves',x=>x.sv],['svg','Saves / game',x=>x.sv/x.gp,2],['sa','Shots against',x=>x.sa],['gs','Starts',x=>x.gs],['so','Shutouts',x=>x.so],['essv','Even-strength SV%',x=>x.esa>=150?x.essv/x.esa:null,'sv']];
+function oppTier(s){const o=tagg(s),r=rankOf(o,'gag',true);return r}
+function nhlgames(tab){Promise.all([xload(),sload()]).then(()=>{if(NLF.s==null)NLF.s=NX.cur;const s=+NLF.s,gk=tab==='g';
+  const gok=g=>g[2]===s&&!g[3],tier=oppTier(s),tierOk=o=>NLF.opp==='all'||(NLF.opp==='top'?tier[o]<=10:NLF.opp==='bot'?tier[o]>=23:tier[o]>10&&tier[o]<23);
+  const rows=(gk?NX.GL:NSK.S).filter(r=>gok(NX.G[r[0]]));
+  // last N games per team (by the team's own schedule)
+  let lastSet=null;if(NLF.last){const by={};NX.G.forEach((g,i)=>{if(!gok(g))return;[g[4],g[5]].forEach(t=>(by[t]=by[t]||[]).push(i))});lastSet={};Object.entries(by).forEach(([t,L])=>lastSet[t]=new Set(L.slice(-NLF.last)))}
+  const agg={};
+  for(const r of rows){const g=NX.G[r[0]],tm=r[2],home=g[4]===tm,opp=home?g[5]:g[4];
+    if(NLF.tm!=='all'&&tm!==NLF.tm)continue;if(NLF.v!=='all'&&(NLF.v==='home')!==home)continue;if(!tierOk(opp))continue;if(lastSet&&!lastSet[tm]?.has(r[0]))continue;
+    if(gk){const x=agg[r[1]]=agg[r[1]]||{i:r[1],tm,gp:0,gs:0,toi:0,sa:0,sv:0,ga:0,so:0,essv:0,esa:0};x.tm=tm;x.gp++;x.gs+=r[3]?1:0;x.toi+=r[4]||0;x.sa+=r[5]||0;x.sv+=r[6]||0;x.ga+=r[7]||0;x.so+=(r[3]&&!r[7]&&r[4]>=3480)?1:0}
+    else{if(NLF.pos!=='all'&&(NLF.pos==='D'?r[3]!=='D':r[3]==='D'))continue;const x=agg[r[1]]=agg[r[1]]||{i:r[1],tm,pos:r[3],gp:0,g:0,a:0,sog:0,sm:0,bs:0,ht:0,tk:0,gv:0,pm:0,toi:0,pptoi:0,shtoi:0,fw:0,fl:0,pim:0};
+      x.tm=tm;x.gp++;['g','a','sog','sm','bs','ht','tk','gv','pm','toi','pptoi','shtoi','shft','fw','fl','pim'].forEach((k,j)=>{if(k!=='shft')x[k]+=r[4+j]||0})}}
+  const defs=gk?LGK:LSK,cur=gk?NLF.gstat:NLF.stat,D=defs.find(d=>d[0]===cur)||defs[0];
+  const minGp=Math.max(NLF.min,0);let L=Object.values(agg).filter(x=>x.gp>=minGp).map(x=>({x,v:D[2](x)})).filter(o=>o.v!=null&&!isNaN(o.v));
+  L.sort((a,b)=>D[4]==='lo'?a.v-b.v:b.v-a.v);const top=L.slice(0,100);
+  const fv=v=>D[3]==='%'?(v*100).toFixed(1)+'%':D[3]==='sv'?v.toFixed(3).replace(/^0/,''):D[3]==='gaa'?v.toFixed(2):D[3]==='t'?mmss(v):D[3]===2?v.toFixed(2):(D[0]==='pm'&&v>0?'+':'')+v;
+  const teams=teamsIn(s),seasons=NX.seasons.filter(y=>y>=NX.cur-1);
+  const cols=gk?[['GP',x=>x.gp],['GS',x=>x.gs],['SV%',x=>x.sa?(x.sv/x.sa).toFixed(3).replace(/^0/,''):'–'],['GAA',x=>x.toi?(x.ga*3600/x.toi).toFixed(2):'–'],['SV',x=>x.sv],['SA',x=>x.sa],['SO',x=>x.so]]
+    :[['GP',x=>x.gp],['G',x=>x.g],['A',x=>x.a],['PTS',x=>x.g+x.a],['SOG',x=>x.sog],['TOI',x=>mmss(x.toi/x.gp)],['HIT',x=>x.ht],['BLK',x=>x.bs],['+/-',x=>(x.pm>0?'+':'')+x.pm]];
+  const opt=(id,lab,v,L)=>`<label>${lab}<select id="${id}">${L.map(([k,l])=>`<option value="${k}"${String(v)===String(k)?' selected':''}>${esc(l)}</option>`).join('')}</select></label>`;
+  $('#nhlgbody').innerHTML=`<div class="ctl nhlf">${opt('lfs','Season',s,seasons.slice().reverse().map(y=>[y,SLAB(y)]))}${opt('lfl','Games',NLF.last,[[0,'Whole season'],[5,'Each team\'s last 5'],[10,'Last 10'],[20,'Last 20']])}
+    ${opt('lft','Team',NLF.tm,[['all','All teams'],...teams.map(t=>[t,TN(t)])])}${opt('lfv','Venue',NLF.v,[['all','Home and road'],['home','Home'],['away','Road']])}
+    ${opt('lfo','Opponent defense',NLF.opp,[['all','Any opponent'],['top','Top 10 (fewest goals allowed)'],['mid','Middle 12'],['bot','Bottom 10 (most allowed)']])}
+    ${gk?'':opt('lfp','Position',NLF.pos,[['all','All skaters'],['F','Forwards'],['D','Defensemen']])}${opt('lfm','Min. games',NLF.min,[[0,'Any'],[5,'5+'],[10,'10+'],[20,'20+']])}</div>
+    <div class="chips" role="group" aria-label="Stat">${defs.map(d=>`<button class="chip" data-lst="${d[0]}" aria-pressed="${d[0]===cur}">${esc(d[1])}</button>`).join('')}</div>
+    <div class="utb"><table><thead><tr><th class="n">#</th><th>${gk?'Goalie':'Skater'}</th><th>Team</th>${gk?'':'<th>Pos</th>'}${cols.map(c=>`<th class="n">${c[0]}</th>`).join('')}<th class="n k">${esc(D[1])}</th></tr></thead>
+    <tbody>${top.map((o,k)=>{const p=PBI(o.x.i);return`<tr><td class="n">${k+1}</td><td><a href="#nhl-${gk?'goalie':'player'}-${p[0]}">${esc(p[1])}</a></td><td><a href="#nhl-team-${esc(o.x.tm)}">${esc(o.x.tm)}</a></td>${gk?'':`<td>${esc(p[3])}</td>`}${cols.map(c=>`<td class="n">${c[1](o.x)}</td>`).join('')}<td class="n k">${fv(o.v)}</td></tr>`}).join('')||`<tr><td colspan="12" class="empty">No ${gk?'goalies':'skaters'} match these filters.</td></tr>`}</tbody></table></div>
+    <p class="note">Built from every ESPN box score this season${s<NX.cur?' ('+SLAB(s)+')':''}, regular season only, through ${esc(dshort(NX.through))}. A traded player's team is his latest one in the games shown. Opponent defense tiers rank teams by goals allowed per game over the whole season. ${gk?'Save % needs 200 shots, GAA 100 minutes, even-strength SV% 150 even-strength shots.':'Shooting % needs 20 shots; faceoff % needs 100 draws.'} Top 100 shown.</p>`;
+  const on=(id,k,num)=>{const e=$('#'+id);if(e)e.onchange=()=>{NLF[k]=num?+e.value:e.value;nhlgames(tab)}};
+  on('lfs','s',1);on('lfl','last',1);on('lft','tm');on('lfv','v');on('lfo','opp');on('lfp','pos');on('lfm','min',1);
+  document.querySelectorAll('#nhlgbody [data-lst]').forEach(b=>b.onclick=()=>{NLF[gk?'gstat':'stat']=b.dataset.lst;nhlgames(tab)})})}
+
+/* ---------- team page extras: injuries, every game with its box score, full roster ---------- */
+let NTS={s:null};
+function teamExtra(ab){const box=$('#nhtx');if(!box)return;Promise.all([xload(),sload()]).then(()=>{const s=NTS.s??NX.cur,G0=NX.G.map((g,i)=>[g,i]).filter(([g])=>g[2]===s&&(g[4]===ab||g[5]===ab));
+  const inj=(NX.inj||{})[ab]||[],agg=tagg(s),me=agg[ab],rk=k=>rankOf(agg,k,['gag','sag','gvg','pimg','ppoag'].includes(k))[ab];
+  let h='';
+  h+=`<h3 class="ush">Injury report <small>ESPN, ${esc(dshort(today()))}</small></h3>`+(inj.length?`<div class="utb"><table><thead><tr><th>Player</th><th>Pos</th><th>Status</th><th>Since</th><th>Note</th></tr></thead><tbody>${inj.map(x=>`<tr><td>${esc(x[0])}</td><td>${esc(x[1])}</td><td>${esc(x[2])}</td><td>${x[3]?esc(dshort(x[3])):''}</td><td style="white-space:normal;max-width:420px">${esc(x[4]&&x[4].length>3?x[4]:'')}</td></tr>`).join('')}</tbody></table></div>`:'<p class="note">No one listed.</p>');
+  if(me){const st=[['Goals for / game',f2(me.gfg),'gfg'],['Goals against / game',f2(me.gag),'gag'],['Shots for / game',f1(me.sfg),'sfg'],['Shots against / game',f1(me.sag),'sag'],['Power play',pc(me.pp),'pp'],['Penalty kill',pc(me.pk),'pk'],['Faceoffs',me.fo!=null?(me.fo*100).toFixed(1)+'%':'–','fo'],['Hits / game',f1(me.hitg),'hitg'],['Blocks / game',f1(me.blkg),'blkg'],['Shooting %',me.sh!=null?(me.sh*100).toFixed(1)+'%':'–','sh'],['Save %',me.sv!=null?me.sv.toFixed(3).replace(/^0/,''):'–','sv'],['Shot share',pc(me.sshare),'sshare']];
+    h+=`<h3 class="ush">Team stats <small>${SLAB(s)} regular season · # = league rank, 1 is best</small></h3><div class="ustat nhts">${st.map(([l,v,k])=>`<div><b>${v} <small>#${rk(k)??'–'}</small></b><span>${l}</span></div>`).join('')}</div>
+     <p class="note"><a href="#nhl-compare-${ab}">Compare with another team →</a> · <a href="#nhl-shots-${ab}">Shot map →</a> · <a href="#nhl-teampos">Team vs position →</a></p>`}
+  // every game this season
+  const gl=G0.map(([g,i])=>{const home=g[4]===ab,opp=home?g[5]:g[4],gf=home?g[6]:g[7],ga=home?g[7]:g[6],me=(TBY[i]||{})[ab]||[],op=(TBY[i]||{})[opp]||[];return{g,i,home,opp,gf,ga,me,op}}).reverse();
+  h+=`<h3 class="ush">Every game <small>${SLAB(s)} · tap a game for both box scores</small></h3><div class="ctl">${NX.seasons.filter(y=>y>=NX.cur-1).map(y=>`<button class="chip" data-nts="${y}" aria-pressed="${y===s}">${SLAB(y)}</button>`).join('')}</div>
+   <div class="nhgl">${gl.map(x=>`<details class="fold nhgd2" data-gi="${x.i}"><summary><span class="d">${esc(dshort(x.g[1]))}${x.g[3]?' · playoffs':''}</span><span class="o">${x.home?'vs':'@'} ${slg('nhl',x.opp)}<b>${esc(TK(x.opp))}</b></span><span class="sog">SOG ${x.me[2]??'–'}–${x.op[2]??'–'}</span><span class="r ${x.gf>x.ga?'w':'l'}">${x.gf>x.ga?'W':x.g[8]?'OTL':'L'} ${x.gf}–${x.ga}${x.g[8]?' '+x.g[8]:''}</span></summary><div class="bx"></div></details>`).join('')||'<p class="note">No games yet.</p>'}</div>`;
+  // roster this season
+  const sk={},gs={};NSK.S.forEach(r=>{if(r[2]!==ab||NX.G[r[0]][2]!==s||NX.G[r[0]][3])return;const x=sk[r[1]]=sk[r[1]]||{i:r[1],pos:r[3],gp:0,g:0,a:0,sog:0,pm:0,toi:0,pptoi:0,ht:0,bs:0,fw:0,fl:0};x.gp++;x.g+=r[4];x.a+=r[5];x.sog+=r[6];x.pm+=r[12];x.toi+=r[13];x.pptoi+=r[14];x.ht+=r[9];x.bs+=r[8];x.fw+=r[17];x.fl+=r[18]});
+  NX.GL.forEach(r=>{if(r[2]!==ab||NX.G[r[0]][2]!==s||NX.G[r[0]][3])return;const x=gs[r[1]]=gs[r[1]]||{i:r[1],gp:0,st:0,sa:0,sv:0,ga:0,toi:0};x.gp++;x.st+=r[3];x.sa+=r[5];x.sv+=r[6];x.ga+=r[7];x.toi+=r[4]});
+  const SK=Object.values(sk).sort((a,b)=>(b.g+b.a)-(a.g+a.a)||b.gp-a.gp);
+  h+=`<h3 class="ush">Roster <small>everyone who played for the ${esc(TK(ab))} in ${SLAB(s)}, regular season</small></h3><div class="utb"><table><thead><tr><th>Skater</th><th>Pos</th><th class="n">GP</th><th class="n">G</th><th class="n">A</th><th class="n k">PTS</th><th class="n">+/-</th><th class="n">SOG</th><th class="n">TOI</th><th class="n">PP TOI</th><th class="n">HIT</th><th class="n">BLK</th><th class="n">FO%</th></tr></thead><tbody>
+    ${SK.map(x=>{const p=PBI(x.i);return`<tr><td><a href="#nhl-player-${p[0]}">${esc(p[1])}</a></td><td>${esc(x.pos==='L'?'LW':x.pos==='R'?'RW':x.pos)}</td><td class="n">${x.gp}</td><td class="n">${x.g}</td><td class="n">${x.a}</td><td class="n k">${x.g+x.a}</td><td class="n">${x.pm>0?'+':''}${x.pm}</td><td class="n">${x.sog}</td><td class="n">${mmss(x.toi/x.gp)}</td><td class="n">${mmss(x.pptoi/x.gp)}</td><td class="n">${x.ht}</td><td class="n">${x.bs}</td><td class="n">${x.fw+x.fl>=20?(x.fw/(x.fw+x.fl)*100).toFixed(1):'–'}</td></tr>`}).join('')}</tbody></table></div>
+    <div class="utb" style="margin-top:10px"><table><thead><tr><th>Goalie</th><th class="n">GP</th><th class="n">GS</th><th class="n k">SV%</th><th class="n">GAA</th><th class="n">SV</th><th class="n">SA</th></tr></thead><tbody>${Object.values(gs).sort((a,b)=>b.st-a.st).map(x=>{const p=PBI(x.i);return`<tr><td><a href="#nhl-goalie-${p[0]}">${esc(p[1])}</a></td><td class="n">${x.gp}</td><td class="n">${x.st}</td><td class="n k">${x.sa?(x.sv/x.sa).toFixed(3).replace(/^0/,''):'–'}</td><td class="n">${x.toi?(x.ga*3600/x.toi).toFixed(2):'–'}</td><td class="n">${x.sv}</td><td class="n">${x.sa}</td></tr>`}).join('')}</tbody></table></div>`;
+  box.innerHTML=h;
+  box.querySelectorAll('[data-nts]').forEach(b=>b.onclick=()=>{NTS.s=+b.dataset.nts;teamExtra(ab)});
+  box.querySelectorAll('details.nhgd2').forEach(d=>d.addEventListener('toggle',()=>{if(d.open&&!d.dataset.done){d.dataset.done=1;d.querySelector('.bx').innerHTML=boxScore(+d.dataset.gi)}}))}).catch(e=>{box.innerHTML=`<p class="empty">Team history did not load (${esc(e.message)}).</p>`})}
+function boxScore(gi){const g=NX.G[gi],t=TBY[gi]||{};const side=tm=>{const S=NSK.S.filter(r=>r[0]===gi&&r[2]===tm).sort((a,b)=>(b[4]+b[5])-(a[4]+a[5])||b[13]-a[13]),GL=NX.GL.filter(r=>r[0]===gi&&r[2]===tm);
+    return`<h5 class="rh5">${slg('nhl',tm)}${esc(TN(tm))} <small>${tm===g[4]?g[6]:g[7]}</small></h5><div class="tw"><table><thead><tr><th>Skater</th><th>Pos</th><th>G</th><th>A</th><th>SOG</th><th>+/-</th><th>TOI</th><th>HIT</th><th>BLK</th><th>FO</th></tr></thead><tbody>${S.map(r=>{const p=PBI(r[1]);return`<tr><td><a href="#nhl-player-${p[0]}">${esc(p[1])}</a></td><td>${r[3]==='L'?'LW':r[3]==='R'?'RW':r[3]}</td><td>${r[4]}</td><td>${r[5]}</td><td>${r[6]}</td><td>${r[12]>0?'+':''}${r[12]}</td><td>${mmss(r[13])}</td><td>${r[9]}</td><td>${r[8]}</td><td>${r[17]+r[18]?r[17]+'-'+r[18]:''}</td></tr>`}).join('')}
+    ${GL.map(r=>{const p=PBI(r[1]);return`<tr class="gk"><td><a href="#nhl-goalie-${p[0]}">${esc(p[1])}</a></td><td>G</td><td colspan="8">${r[6]} saves on ${r[5]} shots · ${r[7]} GA · ${mmss(r[4])}</td></tr>`}).join('')}</tbody></table></div>`};
+  const tr=(l,f)=>`<tr><td>${l}</td><td>${f(t[g[5]]||[])}</td><td>${f(t[g[4]]||[])}</td></tr>`;
+  return`<div class="tw"><table><thead><tr><th>Team</th><th>${g[5]}</th><th>${g[4]}</th></tr></thead><tbody>${tr('Shots on goal',r=>r[2]??'–')}${tr('Power play',r=>`${r[9]??'–'} of ${r[10]??'–'}`)}${tr('Faceoff %',r=>r[8]??'–')}${tr('Hits',r=>r[3]??'–')}${tr('Blocks',r=>r[4]??'–')}${tr('Takeaways / giveaways',r=>`${r[5]??'–'} / ${r[6]??'–'}`)}${tr('Penalty minutes',r=>r[13]??'–')}</tbody></table></div>`+side(g[5])+side(g[4])}
+
+/* ---------- Compare teams ---------- */
+let NCMP={a:null,b:null,s:null,last:0};
+function nhcompare(a,b){const box=$('#v-nhl-compare');xwrap(box,false,()=>{const s=NCMP.s??NX.cur,teams=teamsIn(s);
+  NCMP.a=a||NCMP.a||teams[0];NCMP.b=b||NCMP.b||teams[1];if(!teams.includes(NCMP.a))NCMP.a=teams[0];if(!teams.includes(NCMP.b))NCMP.b=teams[1];const A=NCMP.a,B=NCMP.b;
+  const agg=tagg(s,null);
+  if(NCMP.last){const by={};NX.G.forEach(g=>{if(g[2]!==s||g[3])return;[g[4],g[5]].forEach(t=>(by[t]=by[t]||[]).push(g[0]))});
+    Object.keys(agg).forEach(t=>{const keep=new Set((by[t]||[]).slice(-NCMP.last)),o=tagg(s,g=>keep.has(g[0]));if(o[t])agg[t]=o[t]})}
+  const M=[['Win %',x=>x.gp?x.w/x.gp:null,'hi',v=>pc(v)],['Goals for / game',x=>x.gfg,'hi',f2],['Goals against / game',x=>x.gag,'lo',f2],['Goal difference / game',x=>x.gfg-x.gag,'hi',v=>(v>0?'+':'')+v.toFixed(2)],
+    ['Shots for / game',x=>x.sfg,'hi',f1],['Shots against / game',x=>x.sag,'lo',f1],['Shot share',x=>x.sshare,'hi',v=>(v*100).toFixed(1)+'%'],['Shooting %',x=>x.sh,'hi',v=>(v*100).toFixed(1)+'%'],['Save %',x=>x.sv,'hi',v=>v.toFixed(3).replace(/^0/,'')],
+    ['Power play %',x=>x.pp,'hi',v=>(v*100).toFixed(1)+'%'],['Power plays / game',x=>x.ppog,'hi',f2],['Penalty kill %',x=>x.pk,'hi',v=>(v*100).toFixed(1)+'%'],['Times shorthanded / game',x=>x.ppoag,'lo',f2],
+    ['Faceoff %',x=>x.fo,'hi',v=>(v*100).toFixed(1)+'%'],['Hits / game',x=>x.hitg,'hi',f1],['Blocks / game',x=>x.blkg,'hi',f1],['Takeaways / game',x=>x.tkg,'hi',f1],['Giveaways / game',x=>x.gvg,'lo',f1],['Penalty minutes / game',x=>x.pimg,'lo',f1]];
+  const zs=tm=>({f:zsum(s,tm,'f'),a:zsum(s,tm,'a')});
+  const ZM=[['Attempts from the slot / game',tm=>{const z=zs(tm).f;return z.gp?z.slot/z.gp:null},'hi',f1],['Share of attempts from the middle',tm=>{const z=zs(tm).f;return z.t?z.mid/z.t:null},'hi',v=>(v*100).toFixed(1)+'%'],
+    ['Slot attempts allowed / game',tm=>{const z=zs(tm).a;return z.gp?z.slot/z.gp:null},'lo',f1],['Share allowed from the middle',tm=>{const z=zs(tm).a;return z.t?z.mid/z.t:null},'lo',v=>(v*100).toFixed(1)+'%']];
+  const all=Object.keys(agg);const rkv=(vals,dir)=>{const L=Object.entries(vals).filter(([,v])=>v!=null).sort((x,y)=>dir==='lo'?x[1]-y[1]:y[1]-x[1]);const r={};L.forEach(([t],i)=>r[t]=i+1);return r};
+  const line=(lab,va,vb,ra,rb,fmt)=>{const better=ra&&rb?(ra<rb?'a':rb<ra?'b':''):'';return`<tr><td class="n ${better==='a'?'cg':better==='b'?'cr':''}">${va==null?'–':fmt(va)} <small>#${ra??'–'}</small></td><td class="c">${lab}</td><td class="n ${better==='b'?'cg':better==='a'?'cr':''}">${vb==null?'–':fmt(vb)} <small>#${rb??'–'}</small></td></tr>`};
+  const rowsBox=M.map(([l,f,d,fmt])=>{const vals=Object.fromEntries(all.map(t=>[t,agg[t]?f(agg[t]):null])),r=rkv(vals,d);return line(l,vals[A],vals[B],r[A],r[B],fmt)}).join('');
+  const rowsZ=ZM.map(([l,f,d,fmt])=>{const vals=Object.fromEntries(all.map(t=>[t,f(t)])),r=rkv(vals,d);return line(l,vals[A],vals[B],r[A],r[B],fmt)}).join('');
+  const h2h=NX.G.filter(g=>(g[4]===A&&g[5]===B)||(g[4]===B&&g[5]===A)).reverse();
+  const sel=(id,v)=>`<select id="${id}">${teams.map(t=>`<option value="${t}"${t===v?' selected':''}>${esc(TN(t))}</option>`).join('')}</select>`;
+  box.innerHTML=head('Compare teams','Compare teams','Pick any two teams. Every line ranks all 32 teams; green marks the better-ranked side.')+
+   `<div class="ctl nhlf"><label>Left team${sel('nca',A)}</label><label>Right team${sel('ncb',B)}</label><label>Season<select id="ncs">${NX.seasons.filter(y=>y>=NX.cur-1).slice().reverse().map(y=>`<option value="${y}"${y===s?' selected':''}>${SLAB(y)}</option>`).join('')}</select></label>
+    <label>Games<select id="ncl">${[[0,'Whole season'],[10,'Each team\'s last 10'],[20,'Last 20']].map(([k,l])=>`<option value="${k}"${k===NCMP.last?' selected':''}>${l}</option>`).join('')}</select></label></div>
+   <div class="uteams"><div class="h"><small class="nloc">${esc(T(A).loc||'')}</small><h3><a href="#nhl-team-${A}">${esc(TK(A))}</a></h3><small>${ST[A]?esc(tinfo(A)):''}</small></div><div class="uxg"><span style="font-size:.5em">vs</span></div><div class="a"><small class="nloc">${esc(T(B).loc||'')}</small><h3><a href="#nhl-team-${B}">${esc(TK(B))}</a></h3><small>${ST[B]?esc(tinfo(B)):''}</small></div></div>
+   <h3 class="ush">Box-score stats <small>${SLAB(s)} regular season${NCMP.last?' · each team\'s last '+NCMP.last+' games':''} · # = league rank, 1 is best</small></h3><div class="utb nhcmp"><table><tbody>${rowsBox}</tbody></table></div>
+   <h3 class="ush">Where the shots come from <small>${SLAB(s)} whole season · ESPN shot locations</small></h3><div class="utb nhcmp"><table><tbody>${rowsZ}</tbody></table></div>
+   <p class="note">"Middle" is the slot and high slot, straight out from the net. <a href="#nhl-shots-${A}">${esc(TK(A))} shot map</a> · <a href="#nhl-shots-${B}">${esc(TK(B))} shot map</a></p>
+   <h3 class="ush">Head to head <small>${SLAB(NX.cur-1)} and ${SLAB(NX.cur)}</small></h3>${h2h.length?`<div class="utb"><table><thead><tr><th>Date</th><th>Game</th><th class="n">Score</th><th class="n">SOG</th></tr></thead><tbody>${h2h.map(g=>{const i=NX.G.indexOf(g),t=TBY[i]||{};return`<tr><td>${esc(dshort(g[1]))} ${String(g[1]).slice(0,4)}${g[3]?' · playoffs':''}</td><td>${g[5]} @ ${g[4]}</td><td class="n">${g[7]}–${g[6]}${g[8]?' '+g[8]:''}</td><td class="n">${(t[g[5]]||[])[2]??'–'}–${(t[g[4]]||[])[2]??'–'}</td></tr>`}).join('')}</tbody></table></div>`:'<p class="note">They have not played in these two seasons.</p>'}
+   <p class="note">Win % counts overtime and shootout wins as wins. Season facts, not a projection for their next game.</p>`;
+  const go=()=>{location.hash=`nhl-compare-${$('#nca').value}-${$('#ncb').value}`};$('#nca').onchange=go;$('#ncb').onchange=go;
+  $('#ncs').onchange=e=>{NCMP.s=+e.target.value;nhcompare(A,B)};$('#ncl').onchange=e=>{NCMP.last=+e.target.value;nhcompare(A,B)}})}
+
+/* ---------- Team vs position: what each defense allows to centers, wingers, defensemen, and what goalies do against each offense ---------- */
+let NTP={pos:'C',tf:'s',s:null};
+function nhteampos(){const box=$('#v-nhl-teampos');xwrap(box,true,()=>{const s=NTP.s??NX.cur,pos=NTP.pos;
+  const gok=g=>g[2]===s&&!g[3];let lastSet=null;const n=NTP.tf==='s'?0:+NTP.tf;
+  if(n){const by={};NX.G.forEach((g,i)=>{if(!gok(g))return;[g[4],g[5]].forEach(t=>(by[t]=by[t]||[]).push(i))});lastSet={};Object.entries(by).forEach(([t,L])=>lastSet[t]=new Set(L.slice(-n)))}
+  const D={},games={};
+  const useG=(def,gi)=>{if(lastSet&&!lastSet[def]?.has(gi))return false;(games[def]=games[def]||new Set()).add(gi);return true};
+  if(pos==='G'){NX.GL.forEach(r=>{const g=NX.G[r[0]];if(!gok(g))return;const def=g[4]===r[2]?g[5]:g[4];if(!useG(def,r[0]))return;const x=D[def]=D[def]||{sa:0,sv:0,ga:0,st:0};x.sa+=r[5];x.sv+=r[6];x.ga+=r[7];x.st+=r[3]})}
+  else NSK.S.forEach(r=>{const g=NX.G[r[0]];if(!gok(g))return;const p=r[3];if(pos==='W'?!(p==='L'||p==='R'):p!==pos)return;const def=g[4]===r[2]?g[5]:g[4];if(!useG(def,r[0]))return;
+    const x=D[def]=D[def]||{g:0,a:0,sog:0,sm:0,ppt:0,ht:0};x.g+=r[4];x.a+=r[5];x.sog+=r[6];x.sm+=r[7];x.ppt+=r[14];x.ht+=r[9]});
+  const L=Object.entries(D).map(([t,x])=>{const gp=games[t]?.size||1;return pos==='G'?{t,gp,sa:x.sa/gp,sv:x.sv/gp,ga:x.ga/gp,svp:x.sa?x.sv/x.sa:null}:{t,gp,g:x.g/gp,a:x.a/gp,pts:(x.g+x.a)/gp,sog:x.sog/gp,att:(x.sog+x.sm)/gp,ppt:x.ppt/gp}});
+  const key=pos==='G'?'sv':'pts';L.sort((a,b)=>b[key]-a[key]);const N0=L.length;
+  const cols=pos==='G'?[['Games','gp',v=>v],['Shots on goal / g','sa',f1],['Saves / g','sv',f2],['Goals / g','ga',f2],['Save %','svp',v=>v==null?'–':v.toFixed(3).replace(/^0/,'')]]
+    :[['Games','gp',v=>v],['Goals / g','g',f2],['Assists / g','a',f2],['Points / g','pts',f2],['Shots / g','sog',f2],['Attempts / g','att',f2],['PP time / g','ppt',v=>mmss(v)]];
+  const mx=Math.max(...L.map(x=>x[key]||0)),mn=Math.min(...L.map(x=>x[key]||0));
+  const PL={C:'Centers',W:'Wingers',D:'Defensemen',G:'Goalies'};
+  const opt=(id,lab,v,O)=>`<label>${lab}<select id="${id}">${O.map(([k,l])=>`<option value="${k}"${String(v)===String(k)?' selected':''}>${esc(l)}</option>`).join('')}</select></label>`;
+  box.innerHTML=head('Team vs position','Team vs position',pos==='G'?'What goalies have done against each team\'s offense, per game':'Per-game totals each defense has allowed to the position, all players at it combined')+
+   `<div class="ctl nhlf">${opt('tpp','Position',pos,[['C','Centers'],['W','Wingers'],['D','Defensemen'],['G','Goalies (saves against each offense)']])}${opt('tps','Season',s,NX.seasons.filter(y=>y>=NX.cur-1).slice().reverse().map(y=>[y,SLAB(y)]))}${opt('tpt','Timeframe',NTP.tf,[['s','Whole season'],['5','Each team\'s last 5'],['10','Last 10'],['20','Last 20']])}</div>
+   <div class="utb"><table><thead><tr><th class="n">Rank</th><th>Team</th>${cols.map(c=>`<th class="n${c[1]===key?' k':''}">${c[0]}</th>`).join('')}</tr></thead><tbody>
+   ${L.map((x,i)=>`<tr><td class="n">${N0-i}</td><td>${slg('nhl',x.t)}<a href="#nhl-team-${x.t}">${pos==='G'?esc(PL[pos])+' vs ':''}${esc(TK(x.t))}</a></td>${cols.map(c=>`<td class="n${c[1]===key?' k':''}">${c[1]===key?`<span class="nhtpb" style="--w:${mx>mn?((x[key]-mn)/(mx-mn)*100).toFixed(0):50}%">${c[2](x[c[1]])}</span>`:c[2](x[c[1]])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+   <p class="note">${SLAB(s)} regular season${n?`, each team's last ${n} games`:''}, through ${esc(dshort(NX.through))}. ${pos==='G'?`Rank ${N0} at the top: goalies make the most saves against that team, because it puts the most shots on goal. Useful for goalie saves lines.`:`Rank ${N0} at the top allows the most points to ${esc(PL[pos].toLowerCase())}. Wingers combine left and right wings as ESPN lists them.`} Box-score totals from ESPN; small timeframes swing a lot.</p>`;
+  const on=(id,k,num)=>{const e=$('#'+id);e.onchange=()=>{NTP[k]=num?+e.value:e.value;nhteampos()}};on('tpp','pos');on('tps','s',1);on('tpt','tf')})}
+
+/* ---------- Shot map ---------- */
+let NSM={tm:null,s:null,side:'f',st:'all',mode:'vol',goals:true};
+function nhshots(tm){const box=$('#v-nhl-shots');xwrap(box,false,()=>{const teams=teamsIn(NX.cur);NSM.tm=tm||NSM.tm||teams[0];if(!teams.includes(NSM.tm))NSM.tm=teams[0];const s=NSM.s??NX.cur,T0=NSM.tm;
+  Promise.all([shfile(T0),shfile('NHL')]).then(([F,LG])=>{const k=`${s}${NSM.side}${NSM.st}`,cells=F.g[k]||{},lg=LG.g[k]||{},gp=F.gp[s]||1;
+    const nx=F.nx,ny=F.ny,cs=F.cell,x0=F.x0;let vmax=0;const V={};
+    for(let c=0;c<nx*ny;c++){const v=(cells[c]||[0])[0]/gp,l=(lg[c]||[0])[0];V[c]=NSM.mode==='vol'?v:v-l;vmax=Math.max(vmax,Math.abs(V[c]))}
+    // vertical half rink: net at the top. svg x = y + 42.5 (0..85), svg y = 100 - x (0..75)
+    const good=NSM.side==='f';let rects='';
+    for(let c=0;c<nx*ny;c++){const v=V[c];if(!v)continue;const ix=Math.floor(c/ny),iy=c%ny,xa=x0+ix*cs,ya=-44+iy*cs,sx=ya+42.5,sy=100-(xa+cs);
+      const a=Math.min(1,Math.abs(v)/(vmax||1)),col=NSM.mode==='vol'?(good?'var(--grn)':'var(--red)'):((v>0)===good?'var(--grn)':'var(--red)');
+      rects+=`<rect x="${sx.toFixed(1)}" y="${sy.toFixed(1)}" width="${cs}" height="${cs}" fill="${col}" fill-opacity="${(NSM.mode==='vol'?a*.95:a*.9).toFixed(2)}"><title>${((cells[c]||[0])[0]/gp).toFixed(2)} attempts a game here${NSM.mode==='vol'?'':` · league ${(lg[c]||[0])[0].toFixed(2)}`}</title></rect>`}
+    const gl=NSM.goals&&s===NX.cur?(F.goals[NSM.side]||[]).filter(g=>NSM.st==='all'||g[2]===NSM.st).map(g=>`<circle cx="${(g[1]+42.5).toFixed(1)}" cy="${(100-g[0]).toFixed(1)}" r=".55" fill="var(--fg)" fill-opacity=".7"/>`).join(''):'';
+    const rink=`<svg class="nhrink" viewBox="0 0 85 76" role="img" aria-label="Shot map, ${esc(TN(T0))}"><defs><clipPath id="nhclip"><path d="M0 76 V28 A28 28 0 0 1 28 0 H57 A28 28 0 0 1 85 28 V76 Z"/></clipPath></defs>
+      <path d="M0 76 V28 A28 28 0 0 1 28 0 H57 A28 28 0 0 1 85 28 V76 Z" fill="var(--pan2)" stroke="var(--line2)" stroke-width=".5"/>
+      <g clip-path="url(#nhclip)">${rects}</g>
+      <line x1="0" x2="85" y1="11" y2="11" stroke="#d64545" stroke-width=".5" opacity=".8"/><line x1="0" x2="85" y1="75" y2="75" stroke="#3a7bd5" stroke-width="1" opacity=".8"/>
+      <circle cx="20.5" cy="31" r="15" fill="none" stroke="#d64545" stroke-width=".35" opacity=".7"/><circle cx="64.5" cy="31" r="15" fill="none" stroke="#d64545" stroke-width=".35" opacity=".7"/>
+      <circle cx="20.5" cy="31" r=".8" fill="#d64545"/><circle cx="64.5" cy="31" r=".8" fill="#d64545"/>
+      <path d="M38.5 11 A4 4 0 0 0 46.5 11" fill="rgba(58,123,213,.25)" stroke="#d64545" stroke-width=".35"/><rect x="39.5" y="8.5" width="6" height="2.5" fill="none" stroke="var(--fg)" stroke-width=".4"/>
+      <path d="M33.5 11 V46 H51.5 V11" fill="none" stroke="var(--fg)" stroke-dasharray=".8 .8" stroke-width=".25" opacity=".45"/>${gl}</svg>`;
+    // zone table with league ranks
+    const zt=(side)=>{const tms=teamsIn(s),Z=NX.Z[s]||{},rows=NX.zones.map(z=>{const vals=Object.fromEntries(tms.map(t=>{const x=(Z[t]||{})[side]||{},gp0=(Z[t]||{}).gp||1;return[t,((x[z]||[0])[0])/gp0]}));
+        const L=Object.entries(vals).sort((a,b)=>side==='f'?b[1]-a[1]:a[1]-b[1]),r=Object.fromEntries(L.map(([t],i)=>[t,i+1])),me=((Z[T0]||{})[side]||{})[z]||[0,0,0],lgAvg=Object.values(vals).reduce((a,b)=>a+b,0)/(tms.length||1);
+        return`<tr><td>${zoneN[z]}</td><td class="n">${(vals[T0]||0).toFixed(1)}</td><td class="n">${lgAvg.toFixed(1)}</td><td class="n">#${r[T0]}</td><td class="n">${me[1]?(me[2]/me[1]*100).toFixed(1)+'%':'–'}</td><td class="n">${me[2]}</td></tr>`}).join('');
+      return`<div class="utb"><table><thead><tr><th>Zone</th><th class="n">Attempts / g</th><th class="n">League avg</th><th class="n">Rank</th><th class="n">Goals per shot on goal</th><th class="n">Goals</th></tr></thead><tbody>${rows}</tbody></table></div>`};
+    const zf=zsum(s,T0,'f'),za=zsum(s,T0,'a');const lgMid=side=>{const tms=teamsIn(s);let m=0,t=0;tms.forEach(x=>{const z=zsum(s,x,side);m+=z.mid;t+=z.t});return t?m/t:0};
+    const seg=(id,cur,O)=>`<div class="segs" role="group">${O.map(([k,l])=>`<button data-${id}="${k}" aria-pressed="${String(k)===String(cur)}">${l}</button>`).join('')}</div>`;
+    box.innerHTML=head('Shot map','Shot map','Where each team shoots from, and where it lets opponents shoot from, from every ESPN shot location')+
+     `<div class="ctl nhlf"><label>Team<select id="nsmt">${teams.map(t=>`<option value="${t}"${t===T0?' selected':''}>${esc(TN(t))}</option>`).join('')}</select></label><label>Season<select id="nsms">${NX.seasons.filter(y=>y>=NX.cur-1).slice().reverse().map(y=>`<option value="${y}"${y===s?' selected':''}>${SLAB(y)}</option>`).join('')}</select></label></div>
+     <div class="ctl">${seg('sms',NSM.side,[['f','Their shots'],['a','Shots against']])}${seg('smst',NSM.st,[['all','All'],['ev','Even strength'],['pp','Power play'],['sh','Shorthanded']])}${seg('smm',NSM.mode,[['vol','Volume'],['lg','Vs league average']])}</div>
+     <div class="nhsm"><div>${rink}<p class="note" style="text-align:center">${NSM.mode==='vol'?`Brighter = more attempts per game.`:`${good?'Green = more attempts than the league average, red = fewer.':'Red = more attempts allowed than the league average, green = fewer.'}`}${gl?' Dots are goals.':''} Net at the top.</p></div>
+      <div><div class="ustat nhts"><div><b>${pc(zf.t?zf.mid/zf.t:null)}</b><span>of their attempts from the middle · league ${pc(lgMid('f'))}</span></div><div><b>${pc(za.t?za.mid/za.t:null)}</b><span>of attempts against from the middle · league ${pc(lgMid('a'))}</span></div>
+       <div><b>${zf.gp?(zf.slot/zf.gp).toFixed(1):'–'}</b><span>slot attempts a game</span></div><div><b>${za.gp?(za.slot/za.gp).toFixed(1):'–'}</b><span>slot attempts allowed a game</span></div></div></div></div>
+     <h3 class="ush">${NSM.side==='f'?'Their attempts':'Attempts against'} by zone <small>${SLAB(s)} regular season, all strengths · rank 1 = ${NSM.side==='f'?'most attempts':'fewest allowed'}</small></h3>${zt(NSM.side)}
+     <p class="note">Attempts are shots on goal, missed shots and blocked shots. "Middle" is the slot and high slot, straight out from the net between the faceoff dots; "sides" are the circles and the sharp angles near the boards. ESPN's coordinates are recorded by scorers and are not perfectly exact; blocked shots are placed where they were blocked. The map shows the regular season; goals as dots for this season only.</p>
+     <p class="note"><a href="#nhl-team-${T0}">${esc(TN(T0))} team page →</a> · <a href="#nhl-compare-${T0}">Compare with another team →</a></p>`;
+    $('#nsmt').onchange=e=>{location.hash='nhl-shots-'+e.target.value};$('#nsms').onchange=e=>{NSM.s=+e.target.value;nhshots(T0)};
+    box.querySelectorAll('[data-sms]').forEach(b=>b.onclick=()=>{NSM.side=b.dataset.sms;nhshots(T0)});box.querySelectorAll('[data-smst]').forEach(b=>b.onclick=()=>{NSM.st=b.dataset.smst;nhshots(T0)});
+    box.querySelectorAll('[data-smm]').forEach(b=>b.onclick=()=>{NSM.mode=b.dataset.smm;nhshots(T0)})}).catch(e=>{box.innerHTML=`<p class="empty">Shot data did not load (${esc(e.message)}).</p>`})})}
+
 return{route,rail,live};
 })();
 /* ===================== end NHL ===================== */

@@ -122,6 +122,7 @@ The site repository holds the NHL code, data and outputs under `model/nhl`. Its 
 - **Every 30 minutes, 11:15 AM to 10:45 PM ET** (`pregame`): re-simulate any game starting in the next 30-110 minutes with the starters as reported by then (ESPN + DailyFaceoff), and unlock goalie saves props for a Confirmed starter. A run with no game in that window changes nothing.
 - A game that has started is never re-run. Picks are logged at the price on offer in `nhl/output/picks_<date>.json` and graded under DraftKings rules: a shootout adds a goal to the winner and the total; props exclude shootout goals; goalie props are void if the goalie does not start.
 - The same "newest run wins" sync as the NBA applies (`nhl/output/cloud_stamp.json`).
+- The morning run also adds last night's full box scores and shot locations to the Teams and Players history (`fetch_hub.py` -> `nhl/data/hub/<players|teams|shots>_<season>.csv.gz`, 2021-22 on; only the current season's files change). `hub_nhl.py` then builds the depth pages' files with `hub_nhldepth.py`: `nhlx.json`, `nhls.json`, `nhlp/<player id>.json` and `nhlsh/<team>.json` (Player and Goalie lookup, filtered Stat leaders, team pages with every game's box score and the injury report, Compare teams, Team vs position, Shot map). Facts for reading; the model does not use them.
 - No desktop job: GitHub is the only scheduler. Check the workflow's first morning and pregame runs.
 
 ## AllThingsInvesting (since Dec 3, 2026)

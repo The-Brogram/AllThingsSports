@@ -29,6 +29,8 @@ def main():
     if mode == "morning":
         if step("history", ["fetch_history.py"]).returncode:   # last night's box scores and props, for player history
             bad.append("history")
+        if step("hub history", ["fetch_hub.py"]).returncode:   # last night's full box scores and shot locations, for the Teams and Players pages
+            bad.append("hub history")
         if step("grade", ["review_nhl.py"]).returncode:
             bad.append("grade")
     r = step("sim", ["run_nhl.py", "--mode", mode])

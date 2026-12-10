@@ -380,6 +380,11 @@ def build(hub):
         travel_nhl.add(days)
     except Exception as ex:  # noqa: BLE001
         print("NHL travel skipped:", repr(ex))
+    try:  # Teams and Players depth pages (player lookup, leaders, team pages, shot maps) from fetch_hub.py's history
+        import hub_nhldepth
+        files.update(hub_nhldepth.build(hub))
+    except Exception as ex:  # noqa: BLE001
+        print("NHL depth pages skipped:", repr(ex))
     json.dump(out, open(os.path.join(hub, "nhl.json"), "w"), separators=(",", ":"))
     files["nhl.json"] = os.path.abspath(os.path.join(hub, "nhl.json"))
     return files
