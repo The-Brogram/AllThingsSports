@@ -10,8 +10,131 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-10T08:09:49-05:00",
+ "updated": "2026-12-10T17:09:46-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-10T17:09:46-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks sink: Dow falls about 1,600 points, S&P 500 drops 2.9%",
+     "summary": "Wall Street had a rough day. The Dow fell 3.13% to 49,148.59. The S&P 500 lost 2.91% and the Nasdaq lost 3.03%. Fewer than 30 stocks in the S&P 500 rose. Reports blamed worry about AI spending, prices that are still rising fast, and the Fed's rate hike.",
+     "why": "Big drops hit retirement and investment accounts that track the index, and a jump in the VIX, a gauge of market fear, shows how nervous traders were.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+       "published": "2026-12-10"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+       "published": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed raises rates by 0.25 points to 4%-4.25% and signals more hikes in 2027",
+     "summary": "The Federal Reserve raised its main interest rate by 0.25 percentage points to a range of 4% to 4.25%. All voting members agreed. It was the second hike this year. Fed officials' median forecast points to a rate near 4.6% in 2027, which means more hikes.",
+     "why": "The Fed's rate guides what banks charge on loans, credit cards and mortgages, so more hikes could keep borrowing costs high for households and companies.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+       "published": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "November prices fell 0.1% from October, but yearly inflation stays at 3.7%",
+     "summary": "The government said consumer prices fell 0.1% in November, mostly because gasoline dropped 8.6%. Prices were still up 3.7% from a year earlier. Prices without food and energy rose 0.2% for the month and 2.9% for the year. Both matched what economists expected.",
+     "why": "Inflation staying well above the Fed's 2% goal keeps more rate hikes possible, and stocks fell sharply after the report came out.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+       "published": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia's late report reveals US probes; stock down more than 5% Thursday",
+     "summary": "Nvidia filed its delayed quarterly report. It says the SEC, the Justice Department and the Commerce Department are looking into export rules and a customer called Megaspeed. Nvidia can't say how much it could lose. The stock rose after hours Wednesday, then closed down 5.3% Thursday.",
+     "why": "Nvidia is one of the biggest US companies, so investigations and its share drop weigh on the whole stock index and on chip makers.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+       "published": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Broadcom beats forecasts as AI chip sales jump 245%",
+     "summary": "Broadcom reported sales of $35.44 billion, up 97% from a year earlier and above the $34.88 billion analysts expected. Profit per share was $3.91 versus $3.81 expected. AI chip sales hit $22.3 billion. It forecast $38.7 billion for next quarter and approved a $20 billion share buyback. Shares rose about 4% after hours.",
+     "why": "Strong AI chip demand at Broadcom stood out on a day when other AI stocks fell, and it was one of the few big winners.",
+     "companies": [
+      "AVGO"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+       "published": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nscale pauses Anthropic data center; Caterpillar and AI-related stocks slide",
+     "summary": "Nscale said it will slow, then pause, building a West Virginia data center tied to a $45 billion computing deal with Anthropic. It needs to line up funding, which it hopes to close in early 2027. Caterpillar, which was to supply power, fell about 6%. Applied Digital fell 7%.",
+     "why": "The pause fed worries that AI building projects may struggle to raise money, which hit companies that sell equipment or computing power to them.",
+     "companies": [
+      "CAT",
+      "APLD"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html",
+       "published": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Bitcoin falls 6% to about $47,660 as inflation data hits",
+     "summary": "Bitcoin dropped 6.24% to $47,660. The whole crypto market lost about $67 billion in value. Reports tied the fall to the inflation report, the Fed's rate hike, and higher Treasury yields, along with the stock sell-off. The 10-year yield reached about 4.97%.",
+     "why": "Higher interest rates make safer investments more attractive than bitcoin, and crypto has been moving closely with stocks lately.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48-000-174630180.html",
+       "published": "2026-12-10"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-10T08:09:49-05:00",
@@ -635,114 +758,6 @@
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
        "published": "2026-12-08"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-07T17:15:00-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Stocks fall again as Nvidia and Tesla slide and chip stocks sell off",
-     "summary": "All three main U.S. stock indexes fell Monday. The Nasdaq lost 1.49% and the S&P 500 lost 1.02%. The Dow dropped 340 points, or 0.67%. Nvidia fell about 5% and Tesla about 10%. Chip stocks kept falling after Friday's drop in AI-linked shares.",
-     "why": "A sell-off in big tech and chip companies can pull down retirement and index funds, because those firms make up a large share of the S&P 500.",
-     "companies": [
-      "NVDA",
-      "TSLA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-       "published": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "Fed meets this week and is widely expected to raise rates by 0.25 points",
-     "summary": "The Federal Reserve meets Tuesday and Wednesday. Traders see more than a 94% chance of a 0.25 percentage point rate hike. The 10-year Treasury yield, which guides mortgage and car loan rates, held near 5.00%. October inflation was almost twice the Fed's 2% goal.",
-     "why": "A Fed rate hike can make borrowing for homes, cars and credit cards cost more, and it can weigh on stock prices.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
-       "published": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "U.S. employers cut 6,000 jobs in November, when 86,000 were expected",
-     "summary": "The Labor Department said payrolls fell by 6,000 in November. Analysts had expected a gain of 86,000. The jobless rate dipped to 4.0% from 4.1%. Job gains for September and October were revised down by a combined 78,000. The dollar pulled back from a 21-month high after the report.",
-     "why": "Weak hiring makes it harder for the Fed to keep raising rates, which affects loan costs and stock prices.",
-     "companies": [],
-     "official": true,
-     "sources": [
-      {
-       "outlet": "Bureau of Labor Statistics",
-       "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-       "published": "2026-12-04"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-       "published": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nvidia misses a filing deadline and admits weak financial controls",
-     "summary": "Nvidia said Friday it would be late with its quarterly report to the SEC, its first late one since 2006. It found weaknesses in how it checks its financial reporting. A board probe of CEO Jensen Huang is ongoing. The stock fell almost 8% Friday and dropped again Monday.",
-     "why": "Nvidia is one of the largest U.S. companies, so trouble there can move the whole market and many index funds.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-       "published": "2026-12-04"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Tesla and SpaceX end merger talks; Tesla stock falls about 10%",
-     "summary": "Tesla and SpaceX said they ended talks about joining the two Elon Musk companies. A Tesla filing said the groups could not agree on terms, including what each company was worth. Tesla shares fell 10.36% Monday and SpaceX shares fell 2.89%.",
-     "why": "The deal's end removed a bet that had held Tesla's price up, and it shows how fast a big stock can move on deal news.",
-     "companies": [
-      "TSLA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-       "published": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "topic": "Crypto",
-     "headline": "Bitcoin hits a near three-year low near $40,900, then bounces to about $48,000",
-     "summary": "Bitcoin fell to about $40,900 on Saturday, its lowest in nearly three years. It dropped below $50,000 Friday after the NSA urged faster move to quantum-proof security. Over $4.5 billion in bets were forced closed. It rose about 7% Sunday and neared $48,000 Monday.",
-     "why": "Big swings in bitcoin can hit people and companies that hold it, and they often show up in tech stocks too.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-       "published": "2026-12-07"
       }
      ]
     }
