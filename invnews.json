@@ -10,8 +10,127 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-11T08:09:58-05:00",
+ "updated": "2026-12-11T17:15:00-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-11T17:15:00-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks drop about 3% on Thursday, the Dow's worst day since Nov. 5",
+     "summary": "The Dow fell 1,586 points, or 3.13%. The S&P 500 lost 2.9% and the Nasdaq lost 3.0%. A fear gauge called the VIX rose above 26. Reporters pointed to inflation and the Fed, traders unwinding risky bets, and worries about AI spending. The dollar also hit its highest level since March 2025.",
+     "why": "A drop this big wipes out gains in many retirement and investment accounts, and it shows how nervous investors are about interest rates and AI.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+       "published": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed raises its key interest rate by 0.25 percentage points to 4% to 4.25%",
+     "summary": "The Federal Reserve voted 12 to 0 on Wednesday to raise its main rate. It said the economy is growing at a strong pace and inflation is still high. CNBC reported that the Fed's own forecasts point to at least two more rate hikes in 2027, and traders expect the same.",
+     "why": "Higher Fed rates tend to make loans, credit cards and mortgages cost more, and they can pull down stock prices.",
+     "companies": [],
+     "official": true,
+     "sources": [
+      {
+       "outlet": "Federal Reserve",
+       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+       "published": "2026-12-09"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
+       "published": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "November inflation is 3.7% a year, as prices fall 0.1% for the month",
+     "summary": "Consumer prices fell 0.1% in November from October, helped by an 8.6% drop in gasoline. Over the past year, prices rose 3.7%. Prices without food and energy rose 0.2% for the month and 2.9% for the year. Food rose 0.5% and housing costs rose 0.4%.",
+     "why": "Inflation that stays well above the Fed's 2% goal keeps pressure on the Fed to hold rates high, and stocks sold off after the report.",
+     "companies": [],
+     "official": true,
+     "sources": [
+      {
+       "outlet": "Bureau of Labor Statistics",
+       "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+       "published": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "AI data center pause adds to worries about how AI projects get paid for",
+     "summary": "Nscale, a company that rents out computing power for AI, began slowing work on a West Virginia data center. It cited project financing. Shares of CoreWeave and Nebius fell. A Texas builder also paused a project during a state power-grid review. Reporters tied the news to Thursday's market drop.",
+     "why": "If AI building slows, companies that sell chips and data center services could earn less, which has been a big driver of the stock market.",
+     "companies": [
+      "CRWV",
+      "NBIS"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+       "published": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Government funding runs out tonight unless the Senate acts",
+     "summary": "Current government funding ends at 11:59 p.m. Friday. A House-passed bill would fund the government through March 19. The Senate needs every senator to agree to move fast. Sen. Rick Scott is holding back until he gets a vote on making daylight saving time permanent.",
+     "why": "A shutdown can delay government data and pay, and past shutdowns have added to market jitters.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+       "published": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil falls after the House votes to limit Trump's war powers on Iran",
+     "summary": "Crude oil dropped sharply Friday after the House passed a measure to limit the president's ability to wage war against Iran. CNBC did not give a price. It also reported that the U.S. blockade has kept Iran from exporting oil, and analysts expect Iran may escalate in early 2027.",
+     "why": "Oil prices feed into gasoline costs and inflation, so big swings tied to Iran can move the whole market.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+       "published": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks edge up Friday as one trader buys a big bet on a market panic",
+     "summary": "The S&P 500 was up 0.3% in a quiet Friday session, CNBC said, though that figure was reported before the close. One trader bought more than $220,000 of options that pay off only if the VIX, a fear gauge, soars far above its record highs. The same report ranked it among the day's biggest option bets.",
+     "why": "It shows some traders are paying to protect against a sharp drop after Thursday's sell-off, though one bet does not show where the market is going.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
+       "published": "2026-12-11"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-11T08:09:58-05:00",
@@ -610,140 +729,6 @@
       {
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/2026/12/08/oil-wti-brent-hormuz-shipping.html",
-       "published": "2026-12-08"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-08T17:20:00-05:00",
-   "items": [
-    {
-     "topic": "Fed & rates",
-     "headline": "Fed meets Wednesday; a quarter-point rate hike is widely expected",
-     "summary": "The Federal Reserve ends a two-day meeting Wednesday. Markets widely expect it to raise its key rate by 0.25 percentage points, to a range of 4% to 4.25%. The Fed's preferred inflation gauge was 3.8% in October. Some economists say a hike would be a mistake with jobs weakening.",
-     "why": "The Fed's rate sets the tone for what banks charge on loans and credit cards, and traders are watching for hints about more hikes in 2027.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-       "published": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks bounce back as software shares rise ahead of the Fed",
-     "summary": "The S&P 500 rose 0.48% to 7,257. The Dow gained 0.63% and the Nasdaq 0.84%. Software stocks led, with Microsoft up about 4%. Chip stocks tried to recover but faded, and Nvidia ended just below flat. Traders waited for Wednesday's Fed decision.",
-     "why": "The rebound followed Monday's drop of more than 1% in the S&P 500, showing investors are cautious before the Fed acts.",
-     "companies": [
-      "MSFT",
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
-       "published": "2026-12-08"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nvidia misses a filing deadline and admits weak financial controls",
-     "summary": "Nvidia said it will be late with its quarterly report to regulators. It cited weaknesses in how it checks its own numbers. Its board is also looking into CEO Jensen Huang's relationships. The company said past results are not being redone. Shares fell almost 8% Friday and about 5.7% Monday.",
-     "why": "Nvidia is one of the biggest US companies and a key AI chip maker, so doubts about its management weigh on tech stocks and the wider market.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-       "published": "2026-12-04"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-       "published": "2026-12-08"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Tesla and SpaceX end merger talks; Tesla stock drops 10%",
-     "summary": "Tesla and SpaceX said they could not agree on terms, mainly the price. Tesla fell 10.36% Monday and closed below $370. SpaceX dipped 2.89%. Both companies said the talks are over. Some analysts say a deal could still come back later.",
-     "why": "Tesla had its biggest one-day loss in company value, which pulled down the Nasdaq on Monday.",
-     "companies": [
-      "TSLA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-       "published": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "US lost 6,000 jobs in November; analysts had expected a gain",
-     "summary": "Employers cut 6,000 jobs in November. Economists had expected about 86,000 new jobs. The unemployment rate fell to 4%, but only because fewer people were looking for work. September and October were revised lower. Stocks fell and Treasury yields dropped after the report.",
-     "why": "Weak hiring fuels debate over whether the Fed should raise rates this week, which affects borrowing costs for households and companies.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-       "published": "2026-12-04"
-      }
-     ]
-    },
-    {
-     "topic": "Crypto",
-     "headline": "Bitcoin slides to about $46,600 as crypto selling continues",
-     "summary": "Bitcoin fell 2.1% Tuesday to about $46,600. It is down more than 40% in three months. Over the weekend it hit a low near $41,000. Reporters cited fears about crypto security, expected tighter Fed policy and record outflows from bitcoin funds.",
-     "why": "The drop hit crypto-linked stocks too: Strategy fell 4.7% and Riot 2.7% on Tuesday.",
-     "companies": [
-      "MSTR",
-      "RIOT",
-      "HOOD"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
-       "published": "2026-12-08"
-      },
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
-       "published": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Lululemon cuts its yearly sales forecast and will stop selling shoes",
-     "summary": "Lululemon's sales fell 9% from a year earlier to $2.34 billion, a bit above what analysts expected. But it lowered its full-year sales forecast to $10.26 billion to $10.36 billion. It will stop selling footwear in early 2027. Shares fell about 6% after the close.",
-     "why": "A lower forecast from a well-known retailer signals that shoppers may be spending less on clothing.",
-     "companies": [
-      "LULU"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
        "published": "2026-12-08"
       }
      ]
