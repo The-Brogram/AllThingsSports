@@ -12,6 +12,47 @@
  ],
  "events": [
   {
+   "id": "2026-12-10-stocks-fall-about-3-percent-after-inflation-report",
+   "date": "2026-12-10",
+   "topic": "Markets",
+   "level": "notable",
+   "headline": "Stocks fall about 3% in a day as inflation stays at 3.7%",
+   "summary": "The Dow fell 1,586 points, or 3.13%, its worst day since Nov. 5. The S&P 500 fell 2.9% and the Nasdaq fell 3.0%. CNBC tied the drop to a report showing prices up 3.7% over the year, traders selling to cover losses, and worries about AI.",
+   "why": "A drop this big in one day can erase weeks of gains in retirement and savings accounts.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+     "published": "2026-12-10"
+    },
+    {
+     "outlet": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "published": "2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-fed-raises-rate-to-4-to-4-25-percent",
+   "date": "2026-12-09",
+   "topic": "Fed & rates",
+   "level": "notable",
+   "headline": "Fed raises its key rate again, to 4% to 4.25%",
+   "summary": "The Federal Reserve raised its key interest rate by 0.25 percentage points to a range of 4% to 4.25%. All 12 voters agreed. The Fed said the economy is growing strongly and inflation remains high. It said the increase should help bring inflation back to its 2% goal.",
+   "why": "A second rate increase in 2026 keeps borrowing costs rising for loans and credit cards.",
+   "companies": [],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "published": "2026-12-09"
+    }
+   ]
+  },
+  {
    "id": "2026-12-04-november-jobs-fall-6000",
    "date": "2026-12-04",
    "topic": "Economy",
@@ -3665,13 +3706,13 @@
   },
   {
    "id": "fed-key-rate",
-   "title": "The Fed's key interest rate: 3.75% to 4%",
+   "title": "The Fed's key interest rate: 4% to 4.25%",
    "since": "2026-09-16",
    "status": "in effect",
-   "status_note": "On Oct. 28, 2026, the Fed kept the range at 3.75% to 4% in a 10-2 vote. The two members who voted no wanted to raise it again.",
-   "summary": "The federal funds rate is what banks charge each other for overnight loans, and the Fed sets a range for it. On Sept. 16, 2026, the Fed raised the range by 0.25 percentage points, from 3.5% to 3.75%, up to 3.75% to 4%. All 12 voting members agreed. It held the range there at its next meeting on Oct. 28.",
+   "status_note": "On Dec. 9, 2026, the Fed raised the range by 0.25 percentage points to 4% to 4.25%. All 12 voting members agreed.",
+   "summary": "The federal funds rate is what banks charge each other for overnight loans, and the Fed sets a range for it. On Sept. 16, 2026, the Fed raised the range to 3.75% to 4%. It held there on Oct. 28, then raised it again on Dec. 9, to 4% to 4.25%.",
    "why": "This rate feeds into what people pay on credit cards and car loans and what they earn on savings, and changes to it often move stock and bond prices.",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "outlet": "Federal Reserve",
@@ -3682,6 +3723,11 @@
      "outlet": "Federal Reserve",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
      "published": "2026-10-28"
+    },
+    {
+     "outlet": "Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "published": "2026-12-09"
     }
    ]
   },
@@ -3854,15 +3900,15 @@
    "written": "2026-12-03"
   },
   "2026-Q4": {
-   "text": "The fourth quarter began with the 10-year Treasury yield at its highest since 2002, yet the S&P 500 closed at a record on October 6. Inflation reached 3.7% and oil neared $118 a barrel. The Fed held rates in October. After Democrats won Congress in the midterm elections, the Dow jumped about 1,570 points, but AI chip stocks crashed the next day. Nvidia's chief executive resigned, Anthropic had one of the largest stock market debuts ever, and by November 20 the S&P 500 and Dow were 10% below their records. Warren Buffett died on December 1. On December 4 the government reported 6,000 fewer jobs in November, and bitcoin fell below $50,000.",
-   "written": "2026-12-04",
+   "text": "The fourth quarter began with the 10-year Treasury yield at its highest since 2002, yet the S&P 500 closed at a record on October 6. Inflation reached 3.7% and oil neared $118 a barrel. The Fed held rates in October. After Democrats won Congress in the midterm elections, the Dow jumped about 1,570 points, but AI chip stocks crashed the next day. Nvidia's chief executive resigned, Anthropic had one of the largest stock market debuts ever, and by November 20 the S&P 500 and Dow were 10% below their records. Warren Buffett died on December 1. Jobs fell by 6,000 in November and bitcoin fell below $50,000. On December 9 the Fed raised its key rate to 4% to 4.25%, and on December 10 stocks fell about 3%.",
+   "written": "2026-12-11",
    "so_far": true
   },
   "2026": {
-   "text": "War and interest rates shaped 2026. US and Israeli strikes on Iran in late February halted most shipping through the Strait of Hormuz, and oil later rose above $100 a barrel. Kevin Warsh became Fed chair in May. Fuel costs pushed inflation above 4% in May, and it stayed between 3.4% and 3.7% after that, and in September the Fed raised its key rate for the first time since 2023, to 3.75% to 4%. The 10-year Treasury yield rose to its highest since 2002. Stocks still set records on AI profits into early October, then fell 10% in November as AI chip stocks slid, even as Democrats won control of Congress. Warren Buffett died on December 1. In early December, jobs fell by 6,000 and bitcoin dropped below $50,000.",
-   "written": "2026-12-04",
+   "text": "War and interest rates shaped 2026. US and Israeli strikes on Iran in late February halted most shipping through the Strait of Hormuz, and oil later rose above $100 a barrel. Kevin Warsh became Fed chair in May. Fuel costs pushed inflation above 4% in May, and it stayed between 3.4% and 3.7% after that. In September the Fed raised its key rate for the first time since 2023, and raised it again in December, to 4% to 4.25%. The 10-year Treasury yield rose to its highest since 2002. Stocks set records on AI profits into early October, then fell 10% in November as AI chip stocks slid. Warren Buffett died on December 1. In December, jobs fell by 6,000, bitcoin dropped below $50,000 and stocks fell about 3% in one day.",
+   "written": "2026-12-11",
    "so_far": true
   }
  },
- "updated": "2026-12-04T23:35:08+00:00"
+ "updated": "2026-12-11T23:39:25+00:00"
 }
