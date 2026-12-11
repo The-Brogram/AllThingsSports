@@ -1,7 +1,7 @@
 {
  "date": "20261213",
  "week": 14,
- "built": "2026-12-11 10:08",
+ "built": "2026-12-11 12:06",
  "games": [
   {
    "id": "kc-cin",
@@ -229,7 +229,7 @@
     {
      "player": "Tony Pollard",
      "team": "TEN",
-     "prob": 0.5175061098921646
+     "prob": 0.5175061098921645
     },
     {
      "player": "Jahmyr Gibbs",
@@ -251,7 +251,7 @@
    "pw": 0.87645,
    "pa": 28.23667024569455,
    "ph": 13.411158079252969,
-   "ma": 26.656466851061847,
+   "ma": 26.656466851061843,
    "mh": 17.26634518664602,
    "line": "CHI -15.5",
    "total": 40.5,
@@ -260,48 +260,48 @@
      "player": "Luther Burden III",
      "team": "CHI",
      "outcome": "30+ receiving yds",
-     "prob": 0.7798370087550338
+     "prob": 0.7738069324791792
     },
     {
      "player": "Kyle Monangai",
      "team": "CHI",
      "outcome": "20+ rushing yds",
-     "prob": 0.7455004702107445
+     "prob": 0.7550077347637558
     },
     {
      "player": "Rome Odunze",
      "team": "CHI",
      "outcome": "40+ receiving yds",
-     "prob": 0.7447118916365267
+     "prob": 0.7463744757907889
     },
     {
      "player": "Kalif Raymond",
      "team": "CHI",
      "outcome": "10+ receiving yds",
-     "prob": 0.7165579085126947
+     "prob": 0.7146903298428475
     },
     {
      "player": "Caleb Williams",
      "team": "CHI",
      "outcome": "210+ passing yds",
-     "prob": 0.712079230273129
+     "prob": 0.7100559172619757
     }
    ],
    "td": [
     {
      "player": "Kyle Monangai",
      "team": "CHI",
-     "prob": 0.42556643655774123
+     "prob": 0.42567465010026306
     },
     {
      "player": "D'Andre Swift",
      "team": "CHI",
-     "prob": 0.4020188578640319
+     "prob": 0.4007614452958784
     },
     {
      "player": "Rome Odunze",
      "team": "CHI",
-     "prob": 0.36789240673196416
+     "prob": 0.3730417795978456
     }
    ]
   },
@@ -310,9 +310,9 @@
    "a": "DEN",
    "h": "NYJ",
    "win": "DEN",
-   "pw": 0.6192,
-   "pa": 23.240150666931797,
-   "ph": 20.13986382841744,
+   "pw": 0.62215,
+   "pa": 23.29120669987813,
+   "ph": 20.11061986136377,
    "ma": 25.780087199384962,
    "mh": 21.01496881424137,
    "line": "DEN -3",
@@ -322,66 +322,66 @@
      "player": "RJ Harvey",
      "team": "DEN",
      "outcome": "10+ receiving yds",
-     "prob": 0.7654856240934881
-    },
-    {
-     "player": "Omar Cooper Jr.",
-     "team": "NYJ",
-     "outcome": "20+ receiving yds",
-     "prob": 0.7629335274665522
+     "prob": 0.7603328100020755
     },
     {
      "player": "Jaylen Waddle",
      "team": "DEN",
      "outcome": "15+ receiving yds",
-     "prob": 0.745991046919412
+     "prob": 0.7385492059777402
     },
     {
      "player": "Garrett Wilson",
      "team": "NYJ",
      "outcome": "30+ receiving yds",
-     "prob": 0.7262839593458611
+     "prob": 0.7250231725553649
     },
     {
      "player": "Pat Bryant",
      "team": "DEN",
      "outcome": "20+ receiving yds",
-     "prob": 0.7240221325472114
-    },
-    {
-     "player": "Geno Smith",
-     "team": "NYJ",
-     "outcome": "180+ passing yds",
-     "prob": 0.7236691987954678
+     "prob": 0.7248491489346145
     },
     {
      "player": "Adonai Mitchell",
      "team": "NYJ",
      "outcome": "15+ receiving yds",
-     "prob": 0.7214497673443933
+     "prob": 0.7235865924062701
+    },
+    {
+     "player": "Geno Smith",
+     "team": "NYJ",
+     "outcome": "180+ passing yds",
+     "prob": 0.7213197529074122
     },
     {
      "player": "Bo Nix",
      "team": "DEN",
      "outcome": "170+ passing yds",
-     "prob": 0.7050098483976708
+     "prob": 0.7079802722414633
+    },
+    {
+     "player": "Omar Cooper Jr.",
+     "team": "NYJ",
+     "outcome": "25+ receiving yds",
+     "prob": 0.7025058063739341
     }
    ],
    "td": [
     {
      "player": "Jonah Coleman",
      "team": "DEN",
-     "prob": 0.5432735337823381
+     "prob": 0.5482853890534212
     },
     {
      "player": "Breece Hall",
      "team": "NYJ",
-     "prob": 0.3642315590927659
+     "prob": 0.36883448543932484
     },
     {
      "player": "Garrett Wilson",
      "team": "NYJ",
-     "prob": 0.27498191629525676
+     "prob": 0.2803119608592873
     }
    ]
   },
@@ -390,11 +390,11 @@
    "a": "IND",
    "h": "PHI",
    "win": "PHI",
-   "pw": 0.5893,
-   "pa": 20.177304045162707,
-   "ph": 23.044950163146957,
+   "pw": 0.5921,
+   "pa": 20.05120192952693,
+   "ph": 23.051973047511176,
    "ma": 21.263569711757057,
-   "mh": 22.98828089159954,
+   "mh": 22.988280891599544,
    "line": "PHI -3",
    "total": 42.5,
    "likely": [
@@ -402,60 +402,54 @@
      "player": "Jonathan Taylor",
      "team": "IND",
      "outcome": "30+ rushing yds",
-     "prob": 0.8046912959334163
+     "prob": 0.8044740340084712
     },
     {
      "player": "Makai Lemon",
      "team": "PHI",
      "outcome": "10+ receiving yds",
-     "prob": 0.7918668542585157
+     "prob": 0.7902796921850513
     },
     {
      "player": "Anthony Richardson",
      "team": "IND",
      "outcome": "160+ passing yds",
-     "prob": 0.7380193877936982
+     "prob": 0.7429450610643258
     },
     {
      "player": "Joe Milton III",
      "team": "PHI",
      "outcome": "170+ passing yds",
-     "prob": 0.7259169681258473
+     "prob": 0.7276735003604295
     },
     {
      "player": "Jonathan Taylor",
      "team": "IND",
      "outcome": "10+ receiving yds",
-     "prob": 0.7144507809391447
+     "prob": 0.7167493644870139
     },
     {
      "player": "Tyler Warren",
      "team": "IND",
      "outcome": "30+ receiving yds",
-     "prob": 0.7057020232972582
-    },
-    {
-     "player": "Anthony Richardson",
-     "team": "IND",
-     "outcome": "15+ rushing yds",
-     "prob": 0.7006932315612906
+     "prob": 0.7091535581573131
     }
    ],
    "td": [
     {
      "player": "Jonathan Taylor",
      "team": "IND",
-     "prob": 0.5325427272613955
+     "prob": 0.538864949268393
     },
     {
      "player": "Saquon Barkley",
      "team": "PHI",
-     "prob": 0.41624106445418935
+     "prob": 0.42248021263142466
     },
     {
      "player": "Anthony Richardson",
      "team": "IND",
-     "prob": 0.342028037525253
+     "prob": 0.3391142669023789
     }
    ]
   },
@@ -464,9 +458,9 @@
    "a": "HOU",
    "h": "WAS",
    "win": "HOU",
-   "pw": 0.603,
-   "pa": 23.96150095163174,
-   "ph": 21.146665786794284,
+   "pw": 0.60145,
+   "pa": 23.954356640751012,
+   "ph": 21.130821475913557,
    "ma": 23.72176839993328,
    "mh": 21.166916751558745,
    "line": "HOU -3",
@@ -476,66 +470,66 @@
      "player": "Woody Marks",
      "team": "HOU",
      "outcome": "30+ rushing yds",
-     "prob": 0.8311160040466157
-    },
-    {
-     "player": "Chig Okonkwo",
-     "team": "WAS",
-     "outcome": "15+ receiving yds",
-     "prob": 0.7650258983925005
-    },
-    {
-     "player": "Nico Collins",
-     "team": "HOU",
-     "outcome": "30+ receiving yds",
-     "prob": 0.7490543781133625
+     "prob": 0.8246457052086158
     },
     {
      "player": "Marvin Harrison Jr.",
      "team": "HOU",
      "outcome": "10+ receiving yds",
-     "prob": 0.7477761616197411
+     "prob": 0.7502271594202577
     },
     {
-     "player": "Xavier Hutchinson",
+     "player": "Nico Collins",
      "team": "HOU",
-     "outcome": "15+ receiving yds",
-     "prob": 0.7415496643335703
+     "outcome": "30+ receiving yds",
+     "prob": 0.7493941703874881
+    },
+    {
+     "player": "Chig Okonkwo",
+     "team": "WAS",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7490118959612895
     },
     {
      "player": "Jayden Daniels",
      "team": "WAS",
      "outcome": "170+ passing yds",
-     "prob": 0.7363249031538169
+     "prob": 0.7438123513384486
+    },
+    {
+     "player": "Xavier Hutchinson",
+     "team": "HOU",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7385492059777402
     },
     {
      "player": "Stefon Diggs",
      "team": "WAS",
-     "outcome": "20+ receiving yds",
-     "prob": 0.7351091674817706
+     "outcome": "25+ receiving yds",
+     "prob": 0.7357981108399398
     },
     {
      "player": "C.J. Stroud",
      "team": "HOU",
      "outcome": "200+ passing yds",
-     "prob": 0.731276974082579
+     "prob": 0.7285996391588381
     }
    ],
    "td": [
     {
      "player": "Jacory Croskey-Merritt",
      "team": "WAS",
-     "prob": 0.4031117196517813
+     "prob": 0.404968430003244
     },
     {
      "player": "Woody Marks",
      "team": "HOU",
-     "prob": 0.3956155531490849
+     "prob": 0.38655613305256614
     },
     {
      "player": "Nico Collins",
      "team": "HOU",
-     "prob": 0.3390175655153252
+     "prob": 0.33492224594168696
     }
    ]
   },
@@ -544,9 +538,9 @@
    "a": "NO",
    "h": "CAR",
    "win": "CAR",
-   "pw": 0.6688,
-   "pa": 20.47424416136938,
-   "ph": 25.892517952535815,
+   "pw": 0.66775,
+   "pa": 20.398966393067944,
+   "ph": 25.667815184234378,
    "ma": 22.29383118780057,
    "mh": 25.504319099464933,
    "line": "CAR -5.5",
@@ -556,72 +550,72 @@
      "player": "Travis Etienne",
      "team": "NO",
      "outcome": "25+ rushing yds",
-     "prob": 0.7628615241795625
-    },
-    {
-     "player": "Spencer Rattler",
-     "team": "NO",
-     "outcome": "170+ passing yds",
-     "prob": 0.7546515185188655
+     "prob": 0.7685955815002509
     },
     {
      "player": "Tetairoa McMillan",
      "team": "CAR",
      "outcome": "40+ receiving yds",
-     "prob": 0.752828073217901
+     "prob": 0.7536318477117366
     },
     {
      "player": "Devaughn Vele",
      "team": "NO",
      "outcome": "15+ receiving yds",
-     "prob": 0.750837000324887
+     "prob": 0.7531242761183925
+    },
+    {
+     "player": "Spencer Rattler",
+     "team": "NO",
+     "outcome": "170+ passing yds",
+     "prob": 0.7478999573835307
     },
     {
      "player": "Jordyn Tyson",
      "team": "NO",
      "outcome": "15+ receiving yds",
-     "prob": 0.7504976983314015
+     "prob": 0.7466300136264946
     },
     {
      "player": "Chuba Hubbard",
      "team": "CAR",
      "outcome": "60+ rushing yds",
-     "prob": 0.7346300118756679
+     "prob": 0.7349466945581595
     },
     {
      "player": "Bryce Young",
      "team": "CAR",
      "outcome": "210+ passing yds",
-     "prob": 0.7318117986745573
+     "prob": 0.7267955191699554
     },
     {
      "player": "Audric Estime",
      "team": "NO",
      "outcome": "20+ rushing yds",
-     "prob": 0.7279666037233999
+     "prob": 0.718632320403091
     },
     {
      "player": "Chris Olave",
      "team": "NO",
      "outcome": "40+ receiving yds",
-     "prob": 0.7106103781743551
+     "prob": 0.7129018269875915
     }
    ],
    "td": [
     {
      "player": "Chuba Hubbard",
      "team": "CAR",
-     "prob": 0.6518987557552897
+     "prob": 0.6509806956359807
     },
     {
      "player": "Travis Etienne",
      "team": "NO",
-     "prob": 0.3436661149437014
+     "prob": 0.3461829430715624
     },
     {
      "player": "Tetairoa McMillan",
      "team": "CAR",
-     "prob": 0.33957807057278794
+     "prob": 0.33912967613224065
     }
    ]
   },
@@ -630,10 +624,10 @@
    "a": "TB",
    "h": "BAL",
    "win": "BAL",
-   "pw": 0.589,
-   "pa": 20.902567787431746,
-   "ph": 23.260219945004756,
-   "ma": 23.190662379170742,
+   "pw": 0.5804,
+   "pa": 20.985435366670007,
+   "ph": 23.093912524243017,
+   "ma": 23.19066237917074,
    "mh": 21.24893395490082,
    "line": "BAL -2.5",
    "total": 43.5,
@@ -642,66 +636,66 @@
      "player": "Cade Otton",
      "team": "TB",
      "outcome": "15+ receiving yds",
-     "prob": 0.7517694866399631
+     "prob": 0.7470131983046668
     },
     {
      "player": "Ted Hurst III",
      "team": "TB",
      "outcome": "10+ receiving yds",
-     "prob": 0.742439823941325
-    },
-    {
-     "player": "Derrick Henry",
-     "team": "BAL",
-     "outcome": "40+ rushing yds",
-     "prob": 0.7404569515780743
-    },
-    {
-     "player": "Bucky Irving",
-     "team": "TB",
-     "outcome": "60+ rushing yds",
-     "prob": 0.736981162537777
+     "prob": 0.7448499743121993
     },
     {
      "player": "Baker Mayfield",
      "team": "TB",
      "outcome": "170+ passing yds",
-     "prob": 0.7355010777627494
+     "prob": 0.7402430863117021
+    },
+    {
+     "player": "Bucky Irving",
+     "team": "TB",
+     "outcome": "60+ rushing yds",
+     "prob": 0.7386521989917482
     },
     {
      "player": "Jacoby Brissett",
      "team": "BAL",
      "outcome": "180+ passing yds",
-     "prob": 0.7346767367809615
+     "prob": 0.735161705642891
+    },
+    {
+     "player": "Derrick Henry",
+     "team": "BAL",
+     "outcome": "40+ rushing yds",
+     "prob": 0.7335438134497121
     },
     {
      "player": "Emeka Egbuka",
      "team": "TB",
      "outcome": "25+ receiving yds",
-     "prob": 0.7267183532041139
+     "prob": 0.7242833677787589
     },
     {
      "player": "Zay Flowers",
      "team": "BAL",
      "outcome": "40+ receiving yds",
-     "prob": 0.7072079469948741
+     "prob": 0.7053917096197879
     }
    ],
    "td": [
     {
      "player": "Derrick Henry",
      "team": "BAL",
-     "prob": 0.6396831381274931
+     "prob": 0.6360311567231844
     },
     {
      "player": "Bucky Irving",
      "team": "TB",
-     "prob": 0.6214464637261539
+     "prob": 0.6232146611667938
     },
     {
-     "player": "Justice Hill",
+     "player": "Zay Flowers",
      "team": "BAL",
-     "prob": 0.2622200138113396
+     "prob": 0.25651161120765203
     }
    ]
   },
@@ -710,10 +704,10 @@
    "a": "LAC",
    "h": "LV",
    "win": "LV",
-   "pw": 0.6098,
-   "pa": 20.630376236507423,
-   "ph": 23.79507358457641,
-   "ma": 22.200766084838342,
+   "pw": 0.60505,
+   "pa": 20.708879041289947,
+   "ph": 23.670076389358933,
+   "ma": 22.200766084838346,
    "mh": 25.260489565528207,
    "line": "LV -3",
    "total": 43.5,
@@ -722,60 +716,60 @@
      "player": "Mike Washington Jr.",
      "team": "LV",
      "outcome": "15+ rushing yds",
-     "prob": 0.7926127206527431
-    },
-    {
-     "player": "Ashton Jeanty",
-     "team": "LV",
-     "outcome": "15+ receiving yds",
-     "prob": 0.7691973356018426
+     "prob": 0.7956295226055327
     },
     {
      "player": "Fernando Mendoza",
      "team": "LV",
      "outcome": "190+ passing yds",
-     "prob": 0.7484279821415462
+     "prob": 0.7477559123841622
     },
     {
      "player": "Ashton Jeanty",
      "team": "LV",
      "outcome": "20+ rushing yds",
-     "prob": 0.7377491318813351
+     "prob": 0.7318226393815631
     },
     {
      "player": "Ladd McConkey",
      "team": "LAC",
      "outcome": "25+ receiving yds",
-     "prob": 0.7230201133630658
+     "prob": 0.7301002966671836
     },
     {
      "player": "Justin Herbert",
      "team": "LAC",
      "outcome": "170+ passing yds",
-     "prob": 0.7190644316950904
+     "prob": 0.7256728251478609
     },
     {
      "player": "Tre Tucker",
      "team": "LV",
      "outcome": "20+ receiving yds",
-     "prob": 0.7187834105234476
+     "prob": 0.7191334907870186
+    },
+    {
+     "player": "Ashton Jeanty",
+     "team": "LV",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7012601854699824
     }
    ],
    "td": [
     {
      "player": "Omarion Hampton",
      "team": "LAC",
-     "prob": 0.47681400142992425
+     "prob": 0.4787695489346255
     },
     {
      "player": "Ashton Jeanty",
      "team": "LV",
-     "prob": 0.426377914084212
+     "prob": 0.41732733819649637
     },
     {
      "player": "Mike Washington Jr.",
      "team": "LV",
-     "prob": 0.255876694000149
+     "prob": 0.2564538968151954
     }
    ]
   },
@@ -784,9 +778,9 @@
    "a": "LA",
    "h": "SF",
    "win": "SF",
-   "pw": 0.66875,
-   "pa": 21.094097998499656,
-   "ph": 26.19406854770813,
+   "pw": 0.66845,
+   "pa": 21.165214154007742,
+   "ph": 26.35900970321622,
    "ma": 23.74190851813792,
    "mh": 25.71536401022273,
    "line": "SF -5.5",
@@ -796,54 +790,54 @@
      "player": "Christian McCaffrey",
      "team": "SF",
      "outcome": "30+ rushing yds",
-     "prob": 0.7665086206493888
-    },
-    {
-     "player": "George Kittle",
-     "team": "SF",
-     "outcome": "20+ receiving yds",
-     "prob": 0.7401362741041301
-    },
-    {
-     "player": "Matthew Stafford",
-     "team": "LA",
-     "outcome": "180+ passing yds",
-     "prob": 0.7349192434912835
+     "prob": 0.7639742547894368
     },
     {
      "player": "CJ Daniels",
      "team": "LA",
      "outcome": "8+ receiving yds",
-     "prob": 0.7279677035450147
+     "prob": 0.7396481013366905
+    },
+    {
+     "player": "George Kittle",
+     "team": "SF",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7388067378647631
+    },
+    {
+     "player": "Matthew Stafford",
+     "team": "LA",
+     "outcome": "180+ passing yds",
+     "prob": 0.735743432901108
     },
     {
      "player": "Brock Purdy",
      "team": "SF",
      "outcome": "210+ passing yds",
-     "prob": 0.7052576175149772
+     "prob": 0.7137549107416489
     },
     {
      "player": "Christian McCaffrey",
      "team": "SF",
      "outcome": "15+ receiving yds",
-     "prob": 0.7003249949803856
+     "prob": 0.7032613522242852
     }
    ],
    "td": [
     {
      "player": "Christian McCaffrey",
      "team": "SF",
-     "prob": 0.5818086895761752
+     "prob": 0.5920221584079982
     },
     {
      "player": "Blake Corum",
      "team": "LA",
-     "prob": 0.4340996090958969
+     "prob": 0.43867706025571873
     },
     {
      "player": "Kyren Williams",
      "team": "LA",
-     "prob": 0.33884939058691205
+     "prob": 0.33654991800782713
     }
    ]
   },
@@ -852,10 +846,10 @@
    "a": "NYG",
    "h": "SEA",
    "win": "SEA",
-   "pw": 0.75335,
-   "pa": 16.188461035879335,
-   "ph": 24.285537536962245,
-   "ma": 18.831842290383197,
+   "pw": 0.75555,
+   "pa": 16.176622217770568,
+   "ph": 24.33604871885348,
+   "ma": 18.8318422903832,
    "mh": 23.54385730121236,
    "line": "SEA -8.5",
    "total": 39.5,
@@ -864,60 +858,60 @@
      "player": "Malachi Fields",
      "team": "NYG",
      "outcome": "15+ receiving yds",
-     "prob": 0.7590298813190185
+     "prob": 0.7599547170619053
     },
     {
      "player": "J.J. McCarthy",
      "team": "NYG",
      "outcome": "160+ passing yds",
-     "prob": 0.7501065928651736
-    },
-    {
-     "player": "Sam Darnold",
-     "team": "SEA",
-     "outcome": "170+ passing yds",
-     "prob": 0.7496272179777406
+     "prob": 0.7595603927559954
     },
     {
      "player": "Malik Nabers",
      "team": "NYG",
      "outcome": "30+ receiving yds",
-     "prob": 0.7462040810532151
-    },
-    {
-     "player": "AJ Barner",
-     "team": "SEA",
-     "outcome": "10+ receiving yds",
-     "prob": 0.7424480634866372
+     "prob": 0.743046551206148
     },
     {
      "player": "Isaiah Likely",
      "team": "NYG",
      "outcome": "20+ receiving yds",
-     "prob": 0.7406504634375786
+     "prob": 0.7426618499571322
+    },
+    {
+     "player": "AJ Barner",
+     "team": "SEA",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7417208497716125
+    },
+    {
+     "player": "Sam Darnold",
+     "team": "SEA",
+     "outcome": "170+ passing yds",
+     "prob": 0.7379710043723551
     },
     {
      "player": "Zach Charbonnet",
      "team": "SEA",
      "outcome": "50+ rushing yds",
-     "prob": 0.718632320403091
+     "prob": 0.7229640249858791
     }
    ],
    "td": [
     {
      "player": "Zach Charbonnet",
      "team": "SEA",
-     "prob": 0.5720446974433534
+     "prob": 0.5643597424223747
     },
     {
      "player": "AJ Barner",
      "team": "SEA",
-     "prob": 0.3332935682457963
+     "prob": 0.3396341144737701
     },
     {
      "player": "Jaxon Smith-Njigba",
      "team": "SEA",
-     "prob": 0.283745575713716
+     "prob": 0.28683237207224827
     }
    ]
   },
@@ -926,11 +920,11 @@
    "a": "BUF",
    "h": "GB",
    "win": "BUF",
-   "pw": 0.6095999999999999,
-   "pa": 26.406909036642418,
-   "ph": 23.961020720478338,
+   "pw": 0.60585,
+   "pa": 26.463076134761423,
+   "ph": 23.959912818597346,
    "ma": 24.14364600365714,
-   "mh": 21.40226284201637,
+   "mh": 21.402262842016373,
    "line": "BUF -2.5",
    "total": 50.5,
    "likely": [
@@ -938,54 +932,54 @@
      "player": "Dalton Kincaid",
      "team": "BUF",
      "outcome": "15+ receiving yds",
-     "prob": 0.7460336573654219
+     "prob": 0.7465874285091756
     },
     {
      "player": "Jordan Love",
      "team": "GB",
      "outcome": "200+ passing yds",
-     "prob": 0.7360826551308991
+     "prob": 0.7405811420302135
     },
     {
      "player": "Khalil Shakir",
      "team": "BUF",
      "outcome": "25+ receiving yds",
-     "prob": 0.7207510639579682
+     "prob": 0.7212314735893737
     },
     {
      "player": "Josh Allen",
      "team": "BUF",
      "outcome": "190+ passing yds",
-     "prob": 0.7160188387614844
+     "prob": 0.7172968335714164
     },
     {
      "player": "James Cook",
      "team": "BUF",
      "outcome": "60+ rushing yds",
-     "prob": 0.710579525800252
+     "prob": 0.7102126317291051
     },
     {
      "player": "DJ Moore",
      "team": "BUF",
      "outcome": "25+ receiving yds",
-     "prob": 0.7057020232972582
+     "prob": 0.7062780749389946
     }
    ],
    "td": [
     {
      "player": "James Cook",
      "team": "BUF",
-     "prob": 0.6282641284556292
+     "prob": 0.6261578182734142
     },
     {
      "player": "Josh Jacobs",
      "team": "GB",
-     "prob": 0.34271467758165647
+     "prob": 0.33969015717363527
     },
     {
      "player": "Josh Allen",
      "team": "BUF",
-     "prob": 0.3269564991194549
+     "prob": 0.3277704681038358
     }
    ]
   }
