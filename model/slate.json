@@ -580,11 +580,24 @@
   "20261213": {
    "notes": {
     "NO_": "Spencer Rattler starts at QB: coach Kellen Moore said Tyler Shough (right shoulder, AC joint) is out indefinitely (Yahoo Sports/ClutchPoints; ESPN feed lists Shough out, Dec 7). The depth-chart feed still lists Shough first. WR Barion Brown (knee) is out (ESPN, Dec 11).",
-    "DET_": "Jahmyr Gibbs (ankle) did not practice Thursday and is questionable (ESPN injury feed, Dec 10); final status unconfirmed until Sunday inactives."
+    "DET_": "Jahmyr Gibbs (low ankle sprain) did not practice Wednesday or Thursday and is questionable (ESPN feed, Dec 10); Isiah Pacheco (IR, back) practiced fully both days in his return window and Dan Campbell says he is in line to be activated if Gibbs can't play (DraftKings Network, Dec 11; Titans.com report, Dec 10). The model has Pacheco at zero, so Detroit rushing numbers are held out of picks until Sunday inactives.",
+    "WAS_": "WR Antonio Williams (knee, meniscus surgery Dec 1) is out: Dan Quinn said \"he will be out this week\" (Yahoo Sports, Dec 10). The ESPN game feed does not list him, so he is removed by hand.",
+    "MIA": "Starting QB not named: Malik Willis (groin, IR) returned to practice and is splitting first-team reps with Kyle McCord; Jeff Hafley has not chosen a starter (4for4, Dec 9; DraftKings Network, Dec 11). The model uses McCord. Miami props flagged until a starter is named.",
+    "CLE_": "RB Quinshon Judkins (concussion) has not cleared protocol and did not practice Wednesday or Thursday; listed questionable (ESPN feed, Dec 10). Dylan Sampson and Raheim Sanders are next (DraftKings Network, Dec 11). Unconfirmed until Friday's report.",
+    "NYG_": "J.J. McCarthy starts (DraftKings Network, Dec 11). RB Cam Skattebo (calf) missed Wednesday, limited Thursday, questionable; John Harbaugh is \"pretty optimistic.\" Tyrone Tracy Jr. (IR, hamstring) is in his practice window, status \"up in the air.\"",
+    "LAC_": "RB Kimani Vidal (MCL sprain) did not practice Wednesday or Thursday and is listed doubtful; Harbaugh said on about Dec 2 he would miss \"at least two weeks.\" Omarion Hampton leads the backfield (DraftKings Network, Dec 11)."
    },
    "qb": {
     "NO": "00-0039376"
-   }
+   },
+   "out": {
+    "WAS": [
+     "00-0041040"
+    ]
+   },
+   "hold_rushing": [
+    "DET"
+   ]
   }
  }
 }
