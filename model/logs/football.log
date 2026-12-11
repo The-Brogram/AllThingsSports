@@ -1,22 +1,17 @@
-football run Thu Dec 10 2026 12:45 AM ET: nfl-hub (schedule 15 15 * * 3)
-== nfl-hub
-[review] FAILED in 1s
-    sync: no site repository | settings in sync
-    -> fetch_data.py results
-       done in 1s
-    
-    No finished slate with saved forecasts to review.
-[hub refresh] ok in 79s
-    Fantasy: 2026 week 13, 3 slate(s), 271 players, 1.06 MB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/fantasy.json
-    CFB leaders: 130 players, 138 FBS defenses, through week 14 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 135 KB
-    CFB: week 14 current, 491 in-scope games across 14 weeks, 125 with our pick, 186 teams, 262 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
+football run Thu Dec 10 2026 07:05 PM ET: nfl-today
+== nfl-today
+[nflverse refresh] ok in 1s
+[run today] ok in 145s
     NHL previous weeks: 498 finished games
+    NHL depth: 1707 players, 1892 games this season and last, 68108 skater games, 879967 shot attempts
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
     Team logos: nba 30, nhl 32, cfb 189, ucl 36
-    Hub: Week 14 is current. 193 final, 0 with a Game Book, 31 with lines, 48 early. 23 reports. 1006 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Hub: Week 14 is current. 193 final, 1 with a Game Book, 30 with lines, 48 early. 25 reports. 1069 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 13; player stats through week 13; weekly rosters through week 14
     Data freshness CFB: OK - games final through week 14; player stats through week 14
     Data freshness NBA: OK - games final through 2026-12-08; 342/342 with box scores; 342/342 with shot charts
-       done in 77s
+       done in 94s
+    Report: output/nfl_20261210_report.html
+    Hub: output/hub/index.html
 hub copied to the site
