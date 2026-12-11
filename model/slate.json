@@ -576,6 +576,15 @@
     "NE_": "Drake Maye (fractured right fibula) is OUT for the third straight game; Tommy DeVito starts with Behren Morton as backup (Patriots.com, Dec 9; Yahoo inactives, Dec 10). DeVito (chest) and WR DeMario Douglas (ankle, limited early in the week) carry no designation; CB Carlton Davis III and DT Christian Barmore practiced in full and are expected back. RB TreVeyon Henderson (illness) and WR A.J. Brown (hamstring) remain on IR.",
     "MIN_": "Kirk Cousins starts at Gillette Stadium (AP via CBS, Dec 9); QBs Carson Wentz and Max Brosmer are inactive (Yahoo inactives, Dec 10). LB Andrew Van Ginkel (shoulder, season-ending), CB Isaiah Rodgers (thigh) and WR/returner Myles Price (groin) are out; LB Blake Cashman (back) was questionable after a full practice and is not on the posted inactives list. WR Jordan Addison practiced in full and is off the injury report."
    }
+  },
+  "20261213": {
+   "notes": {
+    "NO_": "Spencer Rattler starts at QB: coach Kellen Moore said Tyler Shough (right shoulder, AC joint) is out indefinitely (Yahoo Sports/ClutchPoints; ESPN feed lists Shough out, Dec 7). The depth-chart feed still lists Shough first. WR Barion Brown (knee) is out (ESPN, Dec 11).",
+    "DET_": "Jahmyr Gibbs (ankle) did not practice Thursday and is questionable (ESPN injury feed, Dec 10); final status unconfirmed until Sunday inactives."
+   },
+   "qb": {
+    "NO": "00-0039376"
+   }
   }
  }
 }
