@@ -1,7 +1,7 @@
 {
  "date": "20261210",
  "week": 14,
- "built": "2026-12-10 19:06",
+ "built": "2026-12-10 19:38",
  "games": [
   {
    "id": "min-ne",
@@ -9,89 +9,89 @@
    "h": "NE",
    "win": "MIN",
    "pw": 0.6395,
-   "pa": 22.195141644467505,
+   "pa": 22.1951416444675,
    "ph": 18.21105675585215,
-   "ma": 21.656613283960162,
+   "ma": 21.65661328396016,
    "mh": 22.31226439780658,
    "line": "MIN -4.5",
    "total": 39.5,
    "likely": [
     {
-     "player": "Hunter Henry",
-     "team": "NE",
-     "outcome": "10+ receiving yds",
-     "prob": 0.7826066193053466
-    },
-    {
-     "player": "DeMario Douglas",
-     "team": "NE",
-     "outcome": "20+ receiving yds",
-     "prob": 0.7432602105854721
-    },
-    {
      "player": "Mack Hollins",
      "team": "NE",
      "outcome": "20+ receiving yds",
-     "prob": 0.7386779801263739
-    },
-    {
-     "player": "T.J. Hockenson",
-     "team": "MIN",
-     "outcome": "20+ receiving yds",
-     "prob": 0.7366586317271804
-    },
-    {
-     "player": "Kirk Cousins",
-     "team": "MIN",
-     "outcome": "180+ passing yds",
-     "prob": 0.7212217720641444
-    },
-    {
-     "player": "Justin Jefferson",
-     "team": "MIN",
-     "outcome": "50+ receiving yds",
-     "prob": 0.7161978874994694
-    },
-    {
-     "player": "Jordan Mason",
-     "team": "MIN",
-     "outcome": "30+ rushing yds",
-     "prob": 0.7159825438082105
+     "prob": 0.7631848466123436
     },
     {
      "player": "Eli Raridon",
      "team": "NE",
      "outcome": "10+ receiving yds",
-     "prob": 0.714067448023513
+     "prob": 0.7378954440185309
     },
     {
-     "player": "Tommy DeVito",
-     "team": "NE",
+     "player": "T.J. Hockenson",
+     "team": "MIN",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7340317554649722
+    },
+    {
+     "player": "Kirk Cousins",
+     "team": "MIN",
      "outcome": "180+ passing yds",
-     "prob": 0.712572283761805
+     "prob": 0.7271370240586614
+    },
+    {
+     "player": "Jordan Mason",
+     "team": "MIN",
+     "outcome": "30+ rushing yds",
+     "prob": 0.717079477743932
     },
     {
      "player": "Aaron Jones",
      "team": "MIN",
      "outcome": "25+ rushing yds",
-     "prob": 0.7102126317291051
+     "prob": 0.7170337855455081
+    },
+    {
+     "player": "Justin Jefferson",
+     "team": "MIN",
+     "outcome": "50+ receiving yds",
+     "prob": 0.7164611184412872
+    },
+    {
+     "player": "Tommy DeVito",
+     "team": "NE",
+     "outcome": "180+ passing yds",
+     "prob": 0.7142473793913464
+    },
+    {
+     "player": "Hunter Henry",
+     "team": "NE",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7138278307922125
+    },
+    {
+     "player": "DeMario Douglas",
+     "team": "NE",
+     "outcome": "25+ receiving yds",
+     "prob": 0.7026391777239325
     }
    ],
    "td": [
     {
      "player": "Aaron Jones",
      "team": "MIN",
-     "prob": 0.4297289824991941
+     "prob": 0.42551232787838933
     },
     {
      "player": "Rhamondre Stevenson",
      "team": "NE",
-     "prob": 0.4250794126535981
+     "prob": 0.42134214214143384
     },
     {
      "player": "Jordan Mason",
      "team": "MIN",
-     "prob": 0.377186726279826
+     "prob": 0.3784012575385789
     }
    ]
   }
