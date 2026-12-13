@@ -40,9 +40,9 @@
     "properties": {
         "units": "us",
         "forecastGenerator": "HourlyForecastGenerator",
-        "generatedAt": "2026-12-13T16:17:22+00:00",
-        "updateTime": "2026-12-13T15:56:31+00:00",
-        "validTimes": "2026-12-13T09:00:00+00:00/P7DT16H",
+        "generatedAt": "2026-12-13T16:45:54+00:00",
+        "updateTime": "2026-12-13T16:21:20+00:00",
+        "validTimes": "2026-12-13T10:00:00+00:00/P7DT15H",
         "elevation": {
             "unitCode": "wmoUnit:m",
             "value": 191.1096
@@ -63,14 +63,14 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": -3.888888888888889
+                    "value": -5
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 69
+                    "value": 64
                 },
                 "windSpeed": "14 mph",
-                "windDirection": "WSW",
+                "windDirection": "SW",
                 "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
                 "shortForecast": "Sunny",
                 "detailedForecast": ""
@@ -81,7 +81,7 @@
                 "startTime": "2026-12-13T11:00:00-06:00",
                 "endTime": "2026-12-13T12:00:00-06:00",
                 "isDaytime": true,
-                "temperature": 35,
+                "temperature": 36,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -90,13 +90,13 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": -3.888888888888889
+                    "value": -5
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 66
+                    "value": 59
                 },
-                "windSpeed": "16 mph",
+                "windSpeed": "15 mph",
                 "windDirection": "WSW",
                 "icon": "https://api.weather.gov/icons/land/day/skc?size=small",
                 "shortForecast": "Sunny",
@@ -108,7 +108,7 @@
                 "startTime": "2026-12-13T12:00:00-06:00",
                 "endTime": "2026-12-13T13:00:00-06:00",
                 "isDaytime": true,
-                "temperature": 36,
+                "temperature": 37,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -117,13 +117,13 @@
                 },
                 "dewpoint": {
                     "unitCode": "wmoUnit:degC",
-                    "value": -4.444444444444445
+                    "value": -5.555555555555555
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 61
+                    "value": 54
                 },
-                "windSpeed": "18 mph",
+                "windSpeed": "15 mph",
                 "windDirection": "WSW",
                 "icon": "https://api.weather.gov/icons/land/day/few?size=small",
                 "shortForecast": "Sunny",
@@ -135,7 +135,7 @@
                 "startTime": "2026-12-13T13:00:00-06:00",
                 "endTime": "2026-12-13T14:00:00-06:00",
                 "isDaytime": true,
-                "temperature": 36,
+                "temperature": 38,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -148,9 +148,9 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 56
+                    "value": 52
                 },
-                "windSpeed": "17 mph",
+                "windSpeed": "15 mph",
                 "windDirection": "WSW",
                 "icon": "https://api.weather.gov/icons/land/day/few?size=small",
                 "shortForecast": "Sunny",
@@ -162,7 +162,7 @@
                 "startTime": "2026-12-13T14:00:00-06:00",
                 "endTime": "2026-12-13T15:00:00-06:00",
                 "isDaytime": true,
-                "temperature": 36,
+                "temperature": 38,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
@@ -175,9 +175,9 @@
                 },
                 "relativeHumidity": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 54
+                    "value": 51
                 },
-                "windSpeed": "16 mph",
+                "windSpeed": "15 mph",
                 "windDirection": "WSW",
                 "icon": "https://api.weather.gov/icons/land/day/few?size=small",
                 "shortForecast": "Sunny",
