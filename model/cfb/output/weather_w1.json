@@ -1,0 +1,95 @@
+{
+ "ALA": {
+  "temp": 63,
+  "wind": "8 mph",
+  "dir": "NNE",
+  "rain": 0,
+  "short": "Partly Sunny",
+  "temp_end": 62,
+  "wind_end": "8 mph",
+  "rain_end": 0
+ },
+ "BYU": {
+  "temp": 37,
+  "wind": "1 mph",
+  "dir": "E",
+  "rain": 2,
+  "short": "Partly Cloudy",
+  "temp_end": 33,
+  "wind_end": "1 mph",
+  "rain_end": 2
+ },
+ "TENN": {
+  "temp": 35,
+  "wind": "0 mph",
+  "dir": "",
+  "rain": 4,
+  "short": "Partly Sunny",
+  "temp_end": 35,
+  "wind_end": "0 mph",
+  "rain_end": 4
+ },
+ "TEX": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "MIA": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "WASH": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "ORST": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "NU": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "PITT": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "UNC": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "UCF": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "VT": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "ARIZ": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "SC": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "CLEM": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "ORE": {
+  "indoor": true
+ },
+ "AUB": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "UK": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "NEB": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "UCLA": {
+  "error": "JSONDecodeError('Expecting value: line 1 column 1 (char 0)')"
+ },
+ "MISS": {
+  "indoor": true
+ },
+ "MIZ": {
+  "indoor": true
+ },
+ "WIS": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ },
+ "LSU": {
+  "error": "ValueError('kickoff is past the hourly forecast window')"
+ }
+}
