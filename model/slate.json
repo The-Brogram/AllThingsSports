@@ -579,15 +579,25 @@
   },
   "20261213": {
    "notes": {
-    "NO_": "Spencer Rattler starts at QB: coach Kellen Moore said Tyler Shough (right shoulder, AC joint) is out indefinitely (Yahoo Sports/ClutchPoints; ESPN feed lists Shough out, Dec 7). The depth-chart feed still lists Shough first. WR Barion Brown (knee) is out (ESPN, Dec 11).",
-    "DET_": "Jahmyr Gibbs (ankle) is officially questionable; Isiah Pacheco was activated from IR for Sunday (Schefter via Yahoo/ClutchPoints, Dec 12) and Dan Campbell said the lead role depends on Gibbs, with Vaki likely lead if Gibbs is out (NBC Sports, Dec 11). Gibbs's final status is unconfirmed until inactives, and the model has Pacheco at zero, so Detroit rushing numbers are held out of picks.",
-    "WAS_": "WR Antonio Williams (knee, meniscus surgery Dec 1) is out: Dan Quinn said \"he will be out this week\" (Yahoo Sports, Dec 10). The ESPN game feed does not list him, so he is removed by hand.",
-    "MIA": "Starting QB not named: Malik Willis (groin, IR) returned to practice and is splitting first-team reps with Kyle McCord; Jeff Hafley has not chosen a starter (4for4, Dec 9; DraftKings Network, Dec 11). The model uses McCord. Miami props flagged until a starter is named.",
-    "CLE_": "RB Quinshon Judkins (concussion) was ruled out Friday (NBC Sports, Dec 12; ESPN feed, Dec 11). Dylan Sampson and Raheim Sanders are next. Shedeur Sanders is the expected QB.",
-    "NYG_": "J.J. McCarthy starts (DraftKings Network, Dec 11). RB Cam Skattebo (calf) missed Wednesday, limited Thursday, questionable; John Harbaugh is \"pretty optimistic.\" Tyrone Tracy Jr. (IR, hamstring) is in his practice window, status \"up in the air.\"",
-    "LAC_": "RB Kimani Vidal (MCL sprain) did not practice Wednesday or Thursday and is listed doubtful; Harbaugh said on about Dec 2 he would miss \"at least two weeks.\" Omarion Hampton leads the backfield (DraftKings Network, Dec 11).",
-    "ATL_": "Andy Dalton starts at QB with Michael Penix Jr. on IR (shoulder); Daniel Jones elevated as backup (Falcons.com/Yahoo Sports, Dec 9-10). Matches the depth chart. TE Kyle Pitts is questionable (ESPN feed, Dec 13).",
-    "BAL_": "Lamar Jackson (thumb) is not expected to play and Jacoby Brissett is the depth-chart QB; the starter is unconfirmed by a team source (NBC Sports, Dec 12). WR Rashod Bateman (illness) is doubtful (ESPN feed, Dec 11)."
+    "NO_": "Spencer Rattler starts at QB: coach Kellen Moore said Tyler Shough (right shoulder, AC joint) is out indefinitely (Yahoo Sports/ClutchPoints; ESPN feed lists Shough out, Dec 7). The depth-chart feed still lists Shough first. WR Barion Brown (knee) is out (ESPN, Dec 11). RB CJ Donaldson (knee) is also out (Saints.com Friday report, Dec 11).",
+    "WAS_": "WR Antonio Williams (knee, meniscus surgery Dec 1) is out: Dan Quinn said \"he will be out this week\" (Yahoo Sports, Dec 10). The ESPN game feed does not list him, so he is removed by hand. WR Luke McCaffrey (neck) was placed on IR Saturday. Jayden Daniels practiced fully Thursday and Friday with no game status (Commanders.com, Dec 11).",
+    "CLE_": "RB Quinshon Judkins (concussion) is officially out (Browns.com; CBS final report, Dec 11). Dylan Sampson and Raheim Sanders take the work; RB Hassan Haskins was elevated Saturday. WRs Denzel Boston, KC Concepcion, Jerry Jeudy and TE Harold Fannin Jr. were cleared (RotoWire, Dec 11). Cleveland rushing held while the split is unknown.",
+    "NYG_": "J.J. McCarthy starts. Cam Skattebo (calf) has no game designation and will play; Tyrone Tracy Jr. (hamstring) was activated from IR Saturday and is questionable, John Harbaugh said he would play (Seahawks.com Friday report, Dec 11; NFL transactions, Dec 12). Tracy's role after the layoff is unknown and the model has him at zero, so Giants rushing is held.",
+    "LAC_": "RB Kimani Vidal (MCL) did not practice all week and is listed doubtful; Omarion Hampton leads the backfield. WR Theo Wease Jr. was waived Saturday (NFL.com roundup, Dec 12) and is removed by hand. WR Tre Harris (back) and TE David Njoku (shoulder) are questionable (CBS final report, Dec 11).",
+    "DET": "Jahmyr Gibbs (ankle) is officially questionable, but sources say he is unlikely to play: the ankle was sore Saturday and the Lions are bracing for him to sit (ESPN, Rapoport/Schefter, Dec 13 6 AM). Isiah Pacheco (back) was activated from IR Saturday; Sione Vaki is expected to lead the backfield if Gibbs sits, Pacheco in line for carries (ESPN, Dec 12-13). LT Penei Sewell placed on IR. The model has Pacheco at zero and Gibbs at questionable, so Detroit props are flagged and rushing held until the 11:30 inactives.",
+    "CHI": "RB D'Andre Swift (knee) is questionable after three limited practices and is expected to miss the game; Kyle Monangai is expected to start (ESPN, Rapoport/Schefter, Dec 13 6 AM). Not official until inactives; Chicago rushing held. TE Colston Loveland (knee) is out.",
+    "MIA_": "Kyle McCord starts; Malik Willis was not activated from IR and will not play (CBS Sports citing Ian Rapoport, Dec 12). The model already uses McCord. WR Jared Wayne (quad) is out and RB Ollie Gordon II (ankle) is doubtful (CBS final injury report, Dec 11).",
+    "IND_": "RB Seth McGowan (hamstring, Jonathan Taylor's backup) and TE Will Mallory (hamstring) are out (Colts.com injury report; NFL.com roundup, Dec 12). TE Andrew Ogletree (knee) is questionable after a Friday DNP. Anthony Richardson starts.",
+    "PHI_": "Joe Milton III starts (fifth straight). TE Dallas Goedert (shoulder) is out; RB Tank Bigsby (abdomen) was activated from IR Saturday and is questionable after full practices all week; DeVonta Smith practiced fully Friday with no designation (Colts.com/Eagles report; NFL transactions, Dec 12).",
+    "ATL_": "Andy Dalton starts; Michael Penix Jr. is on IR and Daniel Jones was elevated as backup (Kevin Stefanski via The Fantasy Footballers; NFL transactions, Dec 12). WR Beaux Collins (concussion) is out; TE Kyle Pitts (foot) is questionable; WRs Jahan Dotson and Zachariah Branch were cleared (CBS final report and RotoWire, Dec 11).",
+    "HOU_": "RB David Montgomery (foot) is on season-ending IR, so Woody Marks leads the backfield (TSN/AP, Dec 9). WR Kayshon Boutte (hip) is out; Tank Dell (shoulder) is questionable after a full Friday practice (CBS final report, Dec 11).",
+    "CAR_": "TE Darren Waller (knee) did not practice Friday and is questionable; TE Feleipe Franks (wrist) questionable; Bryce Young (foot) full with no designation (Saints.com joint report, Dec 11). OT Ikem Ekwonu ruled out Saturday (NFL.com roundup, Dec 12).",
+    "GB_": "WR Skyy Moore (ribs) is out; RB Josh Jacobs (finger/ankle) is questionable after limited practice; Christian Watson and Matthew Golden have no designation (Packers.com, Dec 11). WR Coleman Owen elevated Saturday.",
+    "LV": "TE Brock Bowers (ankle) is questionable but Klint Kubiak said \"We expect Brock to go\" (KTNV/TSN, Dec 9-10). He has not played since Week 10, so his workload is uncertain; Raiders props flagged.",
+    "SF_": "WRs Mike Evans (Achilles) and Deebo Samuel Sr. (shoulder) are questionable after limited Friday practices (49ers.com, Dec 11). Samuel missed last week; ESPN's inactives column cites Adam Schefter saying he is likely to play. Decisions about 90 minutes before the 4:25 kickoff.",
+    "LA_": "RB Kyren Williams (toe) and Matthew Stafford (elbow) practiced fully Friday with no game designation (TheRams.com, Dec 11); the ESPN feed from Dec 10 still showed Williams questionable.",
+    "BAL_": "Jacoby Brissett starts while Lamar Jackson recovers from thumb surgery. WR Rashod Bateman (illness) is doubtful (CBS final report, Dec 11).",
+    "TB_": "WR Chris Godwin Jr. (shoulder) is questionable after a full Friday practice (Buccaneers.com, Dec 11)."
    },
    "qb": {
     "NO": "00-0039376"
@@ -595,10 +605,41 @@
    "out": {
     "WAS": [
      "00-0041040"
+    ],
+    "CLE": [
+     "00-0040784"
+    ],
+    "IND": [
+     "00-0041125",
+     "00-0038394"
+    ],
+    "PHI": [
+     "00-0034351"
+    ],
+    "MIA": [
+     "00-0038728"
+    ],
+    "HOU": [
+     "00-0038608"
+    ],
+    "NO": [
+     "00-0041326"
+    ],
+    "ATL": [
+     "00-0040432"
+    ],
+    "GB": [
+     "00-0038090"
+    ],
+    "LAC": [
+     "00-0040311"
     ]
    },
    "hold_rushing": [
-    "DET"
+    "DET",
+    "CHI",
+    "CLE",
+    "NYG"
    ]
   }
  }
