@@ -1,0 +1,15 @@
+date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
+20261214,401873123,PIT@JAX,prop,Rico Dowdle,4038815.0,Total Rushing Yards (incl. overtime),under,31.5,,0.7070042974885081,0.1831947736789843,True
+20261214,401873123,PIT@JAX,prop,Jaylen Warren,4569987.0,Total Receiving Yards (incl. overtime),under,18.5,,0.5766269299121766,0.05281740610265273,True
+20261214,401873123,PIT@JAX,prop,Bhayshul Tuten,4882093.0,Total Rushing Yards (incl. overtime),under,49.5,,0.5764037823128623,0.05259425850333843,True
+20261214,401873123,PIT@JAX,prop,Josh Cameron,4879194.0,Total Receiving Yards (incl. overtime),under,36.5,,0.5763072668670842,0.052497743057560387,True
+20261214,401873123,PIT@JAX,prop,Pat Freiermuth,4361411.0,Total Receiving Yards (incl. overtime),under,20.5,,0.5729500714199587,0.04914054761043485,True
+20261214,401873123,PIT@JAX,prop,DK Metcalf,4047650.0,Total Receiving Yards (incl. overtime),under,41.5,,0.5727152910216045,0.04890576721208062,True
+20261214,401873123,PIT@JAX,prop,Jaylen Warren,4569987.0,Total Rushing Yards (incl. overtime),over,52.5,,0.5437746606014975,0.019965136791973648,True
+20261214,401873123,PIT@JAX,prop,Jakobi Meyers,3916433.0,Total Receiving Yards (incl. overtime),over,52.5,,0.5432703904388401,0.01946086662931623,False
+20261214,401873123,PIT@JAX,prop,Mason Rudolph,3116407.0,Total Passing Yards (incl. overtime),over,182.5,,0.5358641187876872,0.012054594978163413,False
+20261214,401873123,PIT@JAX,prop,Brenton Strange,4430539.0,Total Receiving Yards (incl. overtime),under,32.5,,0.5226836192293147,-0.0011259045802091139,False
+20261214,401873123,PIT@JAX,prop,Brian Thomas Jr.,4432773.0,Total Receiving Yards (incl. overtime),under,15.5,,0.5206695969134344,-0.00313992689608944,False
+20261214,401873123,PIT@JAX,prop,Germie Bernard,4685261.0,Total Receiving Yards (incl. overtime),over,20.5,,0.5159150762007388,-0.007894447608784994,False
+20261214,401873123,PIT@JAX,prop,Trevor Lawrence,4360310.0,Total Passing Yards (incl. overtime),under,225.5,,0.5063010494316178,-0.017508474377906036,False
+20261214,401873123,PIT@JAX,game,,,PIT moneyline,,,224.0,,0.011042000000000218,True
