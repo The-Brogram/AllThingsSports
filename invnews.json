@@ -10,8 +10,112 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-14T08:09:52-05:00",
+ "updated": "2026-12-14T17:09:48-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-14T17:09:48-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks slide after early gains fade, extending a rough December",
+     "summary": "US stocks opened higher, then turned lower on Monday. The S&P 500 fell 1.15% to 6,984.58. The Dow lost 1.01% and the Nasdaq dropped 1.18%. Banks and tech companies led the drop. Both the Dow and S&P 500 were down for a second week in a row.",
+     "why": "Two weak weeks in a row show how nervous investors are about rising interest rates and AI spending, which can weigh on retirement and savings accounts tied to stocks.",
+     "companies": [
+      "JPM",
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
+       "published": "2026-12-14"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+       "published": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed official says rates still too low after last week's hike",
+     "summary": "St. Louis Fed president Alberto Musalem told CNBC on Monday that he sees a few more rate increases. He said core inflation, which leaves out food and energy, is near 3.5%. The Fed raised rates by 0.25 percentage points last week. Its projections point to at least two more increases in 2027.",
+     "why": "More rate hikes would keep loans, such as mortgages and credit cards, costly, and they are a main reason reporters give for the recent stock weakness.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+       "published": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Oracle beats forecasts as its cloud sales jump 80%",
+     "summary": "Oracle reported sales of $22.1 billion, above the $21.32 billion analysts expected. Profit per share, adjusted, was $2.04 versus $1.89 expected. Cloud sales rose 80% from a year earlier. Its orders still waiting to be filled fell to $638 billion from $664 billion. Shares rose about 6% after the close.",
+     "why": "Oracle's results are a test of whether heavy spending on AI data centers is paying off, which has worried investors across the tech sector.",
+     "companies": [
+      "ORCL"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+       "published": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Boeing falls on new delay worry for its 777X jet",
+     "summary": "GE Aerospace said its planned fix for a part in the 777X's engine failed testing, so it is trying a different fix. Boeing shares fell more than 5% early Monday to a 20-month low. Boeing said it is studying the results and has not announced a new delivery date.",
+     "why": "A longer delay could push back sales of Boeing's newest jet, and Boeing is one of the 30 companies in the Dow average.",
+     "companies": [
+      "BA",
+      "GE"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-delay-fears.html",
+       "published": "2026-12-14"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/article/boeing-stock-down-on-777x-engine-setback-as-first-deliveries-may-be-at-risk-171214296.html",
+       "published": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil drops 6% on Iran de-escalation hopes, then edges up Monday",
+     "summary": "Brent crude fell 6% on Friday to $84.77 a barrel, and US crude fell 5.8% to $77.20. Reports credit hopes for easing tension over Iran after political changes in the US and Israel. On Monday, Brent rose about 1% on renewed Middle East attacks.",
+     "why": "Oil prices feed into gasoline and shipping costs, which affect inflation and the interest rate decisions that move stocks.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+       "published": "2026-12-11"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+       "published": "2026-12-14"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-14T08:09:52-05:00",
@@ -662,113 +766,6 @@
       {
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-       "published": "2026-12-09"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-09T17:09:50-05:00",
-   "items": [
-    {
-     "topic": "Fed & rates",
-     "headline": "Fed raises interest rates by 0.25 points and signals more hikes in 2027",
-     "summary": "The Federal Reserve raised its main interest rate by 0.25 percentage points to a range of 4% to 4.25%. It was the second increase this year. Fed officials now expect at least two more increases in 2027. Stocks dropped sharply after the decision, then recovered most of the loss.",
-     "why": "A higher Fed rate tends to make loans, credit cards and mortgages more costly, and it can slow company growth, so investors watch these signals closely.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-       "published": "2026-12-09"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks end flat after a sharp drop that followed the Fed's rate hike",
-     "summary": "The S&P 500 rose 0.01% to 7,258.07, and the Nasdaq gained 0.16%. The Dow slipped 3.63 points. At their lows, the S&P 500 and Nasdaq were down about 1.4% and 1.5%. Bank and retail stocks fell after the Fed's announcement.",
-     "why": "Stocks swung hard on the Fed's plan for more rate increases, which shows how much investors worry that higher rates could slow the economy.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nvidia files its late quarterly report and discloses weak internal controls",
-     "summary": "Nvidia filed its quarterly report to the SEC after missing last week's deadline. It said it found serious weaknesses in how it checks its own financial reporting. The SEC is investigating the company. The stock rose more than 2% in after-hours trading.",
-     "why": "Nvidia is among the largest US companies, so news about its reporting and legal troubles can move major stock indexes and the many funds that own it.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Broadcom beats expectations as sales of AI chips jump 245%",
-     "summary": "Broadcom reported sales of $35.44 billion, above the $34.88 billion analysts expected. Profit per share was $3.91 versus $3.81 expected. Sales of chips for artificial intelligence were $22.3 billion, up 245% from a year earlier. The company's own forecast for next quarter also beat expectations. The stock rose about 1% after hours.",
-     "why": "Broadcom's strong AI results suggest companies are still spending heavily on AI equipment, which matters for the many tech stocks tied to that trend.",
-     "companies": [
-      "AVGO"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Crypto",
-     "headline": "Bitcoin climbs back above $50,000, then dips after the Fed hike",
-     "summary": "Bitcoin rallied toward $50,900 on Wednesday. After the Fed raised rates, it slipped about 2.4% in 12 minutes to near $49,700. Gold fell about 1.6%. Reports tie both drops to higher rates, since neither one pays interest.",
-     "why": "Bitcoin and gold pay no interest, so higher rates can pull money toward cash and Treasury bills, and crypto stocks like Coinbase often move with bitcoin.",
-     "companies": [
-      "COIN"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/economy/policy/articles/fed-raises-rates-4-25-190320533.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "Home sales fall to the lowest pace since 2010",
-     "summary": "Sales of previously owned US homes ran at a yearly pace of 3.49 million in November. That is 14.7% lower than a year earlier and the lowest since July 2010. Analysts had expected 3.65 million. Reports blame high mortgage rates and high home prices.",
-     "why": "Weak home sales show how costly loans are hitting the housing market, which affects home builders, banks and families trying to buy.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
        "published": "2026-12-09"
       }
      ]
