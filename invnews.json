@@ -10,8 +10,140 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-11T17:15:00-05:00",
+ "updated": "2026-12-14T08:09:52-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-14T08:09:52-05:00",
+   "items": [
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed raises interest rates again and signals more increases next year",
+     "summary": "The Federal Reserve raised its main interest rate by 0.25 percentage points on Wednesday, to a range of 4% to 4.25%. It was the second increase in three months, and the vote was unanimous. Reports say more increases are expected in 2027, and traders see about an 80% chance of one in January.",
+     "why": "Higher Fed rates tend to make loans like mortgages and credit cards cost more, and they can weigh on stocks that are expensive compared with their profits.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/economy/policy/articles/inflation-holds-steady-3-7-141233216.html",
+       "published": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "Prices fell 0.1% in November, but yearly inflation is still 3.7%",
+     "summary": "The government said consumer prices dropped 0.1% in November from October, helped by gasoline falling 8.6%. Compared with a year earlier, prices were up 3.7%. Prices without food and energy rose 0.2% for the month and 2.9% for the year. Reports said both readings matched what analysts expected.",
+     "why": "Inflation that is still well above the Fed's 2% goal helps explain why the Fed keeps raising rates, which affects borrowing costs and stock prices.",
+     "companies": [],
+     "official": true,
+     "sources": [
+      {
+       "outlet": "Bureau of Labor Statistics",
+       "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+       "published": "2026-12-10"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+       "published": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks sink Thursday on rate worries, then bounce a bit Friday",
+     "summary": "The Dow fell almost 1,600 points on Thursday as investors worried about more Fed rate hikes and about AI company financing. On Friday the Nasdaq rose 1.1% and the S&P 500 rose 0.3%, while the Dow slipped 0.3%. For the week, the S&P 500 lost 3.2%.",
+     "why": "Higher borrowing costs can hit heavily indebted tech and AI companies hardest, and these big index moves show how nervous investors were heading into this week.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-sell-off-extends-112226151.html",
+       "published": "2026-12-11"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia's late report reveals government probes and money worries",
+     "summary": "Nvidia filed its overdue quarterly report on Wednesday. It said it found a serious weakness in how it checks its own financial reporting. It also said it faces investor lawsuits and a board review of CEO Jensen Huang's relationships. It added new warnings about relying on its top leaders.",
+     "why": "Nvidia is one of the biggest US companies and a key AI chip maker, so bad news there can pull down many other tech stocks and funds that own it.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html",
+       "published": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil drops about 6% to its lowest price since August",
+     "summary": "US crude oil fell about 6% on Friday to around $77 a barrel. Reports tied the drop to hopes of calmer fighting in the Middle East, after the US House voted to curb the Iran war and Israel's prime minister was ousted. Airline stocks jumped while oil companies fell.",
+     "why": "Cheaper oil can lower gas prices and airline costs, but it cuts into the profits of oil companies such as Chevron.",
+     "companies": [
+      "UAL",
+      "DAL",
+      "LUV",
+      "CVX"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html",
+       "published": "2026-12-11"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
+       "published": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Bitcoin slips under $47,000 as fund buying fades",
+     "summary": "Bitcoin traded near $46,900 Monday, down 1.8% in a day and about 63% below its record. It fell as low as $42,000 in early December. US bitcoin funds took in $571 million last week after six weeks of outflows, but Thursday and Friday saw money leave.",
+     "why": "Falling bitcoin prices and money leaving bitcoin funds show weak appetite for risky assets, which can matter to people who own crypto funds.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-back-under-47k-etfs-112837027.html",
+       "published": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Oracle reports tonight as investors look for signs the AI boom holds",
+     "summary": "Oracle reports its results after the market closes today. Reports say investors want to see if demand for AI computing is holding up and how Oracle will pay for new data centers. Producer prices come out Tuesday, and retail sales come out Wednesday.",
+     "why": "Oracle's results and this week's price and sales reports could move stocks, since investors are already worried about AI spending and more Fed rate hikes.",
+     "companies": [
+      "ORCL"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+       "published": "2026-12-13"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-11T17:15:00-05:00",
@@ -638,98 +770,6 @@
        "outlet": "Yahoo Finance",
        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
        "published": "2026-12-09"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-09T08:20:00-05:00",
-   "items": [
-    {
-     "topic": "Fed & rates",
-     "headline": "Fed expected to raise interest rates today for a second time this year",
-     "summary": "The Federal Reserve ends a two-day meeting today at 2 p.m. Eastern. Traders see about a 95% chance it raises its key rate by 0.25 percentage points, to a range of 4% to 4.25%. Inflation by the Fed's favorite measure was 3.8% in October. The Fed's goal is 2%.",
-     "why": "The Fed's rate sets the tone for borrowing costs on loans and credit cards, and the Fed's hints about more increases could swing stocks and bonds.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-       "published": "2026-12-07"
-      },
-      {
-       "outlet": "Fox Business",
-       "url": "https://www.foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key",
-       "published": "2026-12-08"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Tesla and SpaceX end merger talks; Tesla stock has its biggest one-day drop",
-     "summary": "Tesla and SpaceX said they stopped talks about combining. Their special committees could not agree on terms, including the price. Tesla shares fell 10.36% on Monday and closed below $370. SpaceX shares dipped 2.89%.",
-     "why": "Tesla is one of the largest US companies, so a drop this big hits many index funds and retirement accounts that own it.",
-     "companies": [
-      "TSLA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-       "published": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nvidia shares slip again on report its quarterly filing may be late again",
-     "summary": "Semafor reported that Nvidia may delay its required quarterly report to the SEC again. The company already missed its first deadline. Shares fell 0.8% before the market opened today. They fell 0.8% Tuesday and have dropped five sessions in a row.",
-     "why": "Nvidia is one of the biggest stocks in the market, and a late financial report raises questions for the many investors who own it through funds.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Lululemon shares sink after it gives weak sales outlook for the holidays",
-     "summary": "Lululemon gave a sales forecast for its current quarter that was far below what analysts expected. CNBC reported its shares fell sharply after the report. Lululemon makes yoga and athletic clothing.",
-     "why": "A weak holiday forecast from a well-known retailer can hint at how cautious shoppers are, which matters for other retail stocks.",
-     "companies": [
-      "LULU"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/video/2026/12/08/lululemon-shares-fall-sharply-on-lower-than-expected-q4-guidance.html",
-       "published": "2026-12-08"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil prices swing as Middle East shipping risks meet worries about demand",
-     "summary": "Brent crude rose 44 cents to $90.33 a barrel Tuesday, and US crude rose 34 cents to $81.93. A drone hit a Saudi gas site. Weak US hiring and German factory data raised worries about demand.",
-     "why": "Oil prices feed into gasoline costs and into the profits of energy and airline companies.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/08/oil-wti-brent-hormuz-shipping.html",
-       "published": "2026-12-08"
       }
      ]
     }
