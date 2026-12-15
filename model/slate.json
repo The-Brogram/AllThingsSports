@@ -658,6 +658,40 @@
     "CLE",
     "NYG"
    ]
+  },
+  "20261214": {
+   "notes": {
+    "JAX": "RB Bhayshul Tuten (ankle/foot, questionable, missed the last two games) is active, as is newly signed RB J.K. Dobbins in his Jaguars debut; RB Chris Rodriguez Jr. is inactive (coach's decision). Backfield split is unknown, so Jacksonville rushing is held (Jaguars.com and PFT inactives, Dec 14). WR Parker Washington (shoulder) is out.",
+    "JAX_": "Trevor Lawrence starts (depth chart QB1, no injury designation). Inactives: WR Parker Washington, WR CJ Williams, S Jalen Huskey, RB Chris Rodriguez Jr., S Kaevon Merriweather, DE Bryan Thomas Jr., DT Albert Regis (Jaguars.com, Dec 14).",
+    "PIT_": "Mason Rudolph starts (has started since the Steelers moved on from Aaron Rodgers; Field Level Media, Dec 10); Drew Allar is inactive as the emergency third QB. RB Rico Dowdle (concussion/illness, questionable, DNP Saturday) is active. Inactives: OLB Jack Sawyer, CB Brandin Echols, WR/KR Kaden Wetjen, RB Eli Heidenreich, DT Gabe Rubio, QB Drew Allar (PFT, Dec 14)."
+   },
+   "hold_rushing": [
+    "JAX"
+   ],
+   "out": {
+    "JAX": [
+     "00-0038611",
+     "00-0038823",
+     "00-0041106",
+     "00-0041055",
+     "00-0041218",
+     "00-0041045"
+    ],
+    "PIT": [
+     "00-0041397",
+     "00-0041490",
+     "00-0041400",
+     "00-0041565"
+    ]
+   },
+   "play": {
+    "JAX": {
+     "00-0040719": 0.95
+    },
+    "PIT": {
+     "00-0036139": 0.95
+    }
+   }
   }
  }
 }

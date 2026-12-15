@@ -1,7 +1,7 @@
 {
  "date": "20261214",
  "week": 14,
- "built": "2026-12-14 19:06",
+ "built": "2026-12-14 19:34",
  "games": [
   {
    "id": "pit-jax",
@@ -11,63 +11,45 @@
    "pw": 0.6745,
    "pa": 16.579355975918066,
    "ph": 22.03282724072996,
-   "ma": 19.641795704190713,
-   "mh": 22.745508352309724,
+   "ma": 19.64179570419071,
+   "mh": 22.74550835230972,
    "line": "JAX -5.5",
    "total": 37.5,
    "likely": [
     {
-     "player": "DK Metcalf",
-     "team": "PIT",
-     "outcome": "15+ receiving yds",
-     "prob": 0.7818935213357668
-    },
-    {
      "player": "Germie Bernard",
      "team": "PIT",
      "outcome": "10+ receiving yds",
-     "prob": 0.7662374394480295
-    },
-    {
-     "player": "Brenton Strange",
-     "team": "JAX",
-     "outcome": "15+ receiving yds",
-     "prob": 0.7515927814635579
-    },
-    {
-     "player": "Trevor Lawrence",
-     "team": "JAX",
-     "outcome": "180+ passing yds",
-     "prob": 0.7425594108425062
-    },
-    {
-     "player": "Jakobi Meyers",
-     "team": "JAX",
-     "outcome": "40+ receiving yds",
-     "prob": 0.7267617824362911
+     "prob": 0.7666131316750656
     },
     {
      "player": "Mason Rudolph",
      "team": "PIT",
      "outcome": "160+ passing yds",
-     "prob": 0.7157729365223284
+     "prob": 0.7116353353196345
+    },
+    {
+     "player": "DK Metcalf",
+     "team": "PIT",
+     "outcome": "20+ receiving yds",
+     "prob": 0.700191328076409
     }
    ],
    "td": [
     {
      "player": "Bhayshul Tuten",
      "team": "JAX",
-     "prob": 0.5050734091176522
+     "prob": 0.48362428808510843
     },
     {
      "player": "Jakobi Meyers",
      "team": "JAX",
-     "prob": 0.3456238591857213
+     "prob": 0.34500872742842803
     },
     {
      "player": "Jaylen Warren",
      "team": "PIT",
-     "prob": 0.2576079809907832
+     "prob": 0.25962659441680114
     }
    ]
   }
