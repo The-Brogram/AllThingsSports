@@ -1,29 +1,4 @@
-football run Tue Dec 15 2026 06:24 AM ET: nfl-review (schedule 15 14 * * 1,2)
-== nfl-review
-[review] ok in 117s
-    CFB leaders: 130 players, 138 FBS defenses, through week 15 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 135 KB
-    CFB: week 1 current, 458 in-scope games across 14 weeks, 125 with our pick, 156 teams, 245 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
-    NHL previous weeks: 535 finished games
-    NHL depth: 1711 players, 1924 games this season and last, 69260 skater games, 883547 shot attempts
-    UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
-    Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
-    Team logos: nba 30, nhl 32, cfb 191, ucl 36
-    Hub: Week 15 is current. 208 final, 0 with a Game Book, 16 with lines, 48 early. 27 reports. 1079 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
-    Data freshness NFL: OK - games final through week 14; player stats through week 14; weekly rosters through week 14
-    Data freshness CFB: OK - games final through week 15; player stats through week 15
-    Data freshness NBA: STALE - games final through 2026-12-13; 370/370 with box scores; 370/370 with shot charts; 11 game(s) tipped 8+ hours ago with no final score on file (oldest 2026-12-14)
-       done in 113s
-[checkpoint] ok in 16s
-    Most likely tier (highest 70%+ line per player): 751 calls, predicted 75.6%, hit 77.6% (±2.5%, 90%).
-    
-    Closing line value, first-run picks (positive = market moved toward us):
-                    n   mean  share_positive
-    kind flagged                            
-    game False     41 -0.010           0.366
-         True      45 -0.055           0.267
-    prop False    619  0.139           0.339
-         True     478 -0.002           0.299
-    
-    Value-tier props: mean CLV +0.14 on 619 picks, 34% moved our way. That does not yet support trusting the Value tier.
-       done in 16s
-hub copied to the site
+football run Tue Dec 15 2026 02:43 PM ET: nfl-today (schedule 30 0 * * 5,2)
+== nfl-today
+[nflverse refresh] ok in 1s
+no NFL game today: nothing to run
