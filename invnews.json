@@ -10,8 +10,99 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-15T08:09:57-05:00",
+ "updated": "2026-12-15T17:09:39-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-15T17:09:39-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks fall as hot inflation data and tech worries hit Wall Street",
+     "summary": "The Dow fell 786 points, or 1.6%, to 47,713. The S&P 500 lost 1.3% and the Nasdaq lost 0.9%. The Dow is now down for 2026. Reports blamed a hotter-than-expected wholesale inflation reading, doubts about AI spending, and a weak Nvidia. A fear gauge called the VIX rose to about 25.",
+     "why": "A drop like this can shrink retirement and brokerage balances, and it shows investors are nervous about higher interest rates and the cost of building AI.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+       "published": "2026-12-15"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html",
+       "published": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "Wholesale core prices rise 0.4% in November, more than expected",
+     "summary": "Prices that businesses pay at the wholesale level fell 0.1% in November overall. But the core number, which leaves out food and energy, rose 0.4%. Analysts had expected 0.2%. The government also said October's core reading was up 0.4%.",
+     "why": "Wholesale costs often reach store shelves later, and hot readings raise the chance the Fed keeps raising rates, which makes loans and mortgages cost more.",
+     "companies": [],
+     "official": true,
+     "sources": [
+      {
+       "outlet": "Bureau of Labor Statistics",
+       "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+       "published": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "New York Fed's Williams says more rate hikes likely next year",
+     "summary": "John Williams, who leads the New York Fed, said some further tightening of policy will likely be right next year. He gave no number of hikes. He still expects inflation to return to the Fed's 2% goal by 2029. The Fed just raised rates by 0.25 percentage points to a range of 4% to 4.25%.",
+     "why": "If rates keep rising, borrowing costs for homes, cars and businesses stay high, and that has been weighing on stock prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/economy/policy/articles/another-fed-member-sees-more-202256051.html",
+       "published": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Oracle beats forecasts as its cloud business grows 80%",
+     "summary": "Oracle earned $2.04 per share, adjusted, versus $1.89 analysts expected. Sales were $22.1 billion, up 38% from a year earlier. Its cloud sales grew 80%. It said it burned $24.4 billion more cash than it took in during the quarter. Shares rose, almost 10% on Tuesday by CNBC's count.",
+     "why": "Oracle's strong results eased some doubts about demand for AI computing, but its huge spending kept worries about how AI projects get paid for.",
+     "companies": [
+      "ORCL"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+       "published": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "AstraZeneca to buy Rhythm Pharmaceuticals for about $10.1 billion",
+     "summary": "AstraZeneca agreed to buy Rhythm, a maker of rare-disease obesity drugs, for $128 per share in cash, about $10.1 billion. Rhythm holders may also get up to $14 per share more if drug approval goals are met. The deal is expected to close in the first half of 2027.",
+     "why": "Big drug deals like this show large drugmakers are paying up for rare-disease and obesity treatments, and the deal still needs shareholder and regulator approval.",
+     "companies": [
+      "AZN",
+      "RYTM"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "SEC (AstraZeneca filing)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm",
+       "published": "2026-12-15"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-15T08:09:57-05:00",
@@ -647,129 +738,6 @@
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
        "published": "2026-12-11"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-10T17:09:46-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Stocks sink: Dow falls about 1,600 points, S&P 500 drops 2.9%",
-     "summary": "Wall Street had a rough day. The Dow fell 3.13% to 49,148.59. The S&P 500 lost 2.91% and the Nasdaq lost 3.03%. Fewer than 30 stocks in the S&P 500 rose. Reports blamed worry about AI spending, prices that are still rising fast, and the Fed's rate hike.",
-     "why": "Big drops hit retirement and investment accounts that track the index, and a jump in the VIX, a gauge of market fear, shows how nervous traders were.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
-       "published": "2026-12-10"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "Fed raises rates by 0.25 points to 4%-4.25% and signals more hikes in 2027",
-     "summary": "The Federal Reserve raised its main interest rate by 0.25 percentage points to a range of 4% to 4.25%. All voting members agreed. It was the second hike this year. Fed officials' median forecast points to a rate near 4.6% in 2027, which means more hikes.",
-     "why": "The Fed's rate guides what banks charge on loans, credit cards and mortgages, so more hikes could keep borrowing costs high for households and companies.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "November prices fell 0.1% from October, but yearly inflation stays at 3.7%",
-     "summary": "The government said consumer prices fell 0.1% in November, mostly because gasoline dropped 8.6%. Prices were still up 3.7% from a year earlier. Prices without food and energy rose 0.2% for the month and 2.9% for the year. Both matched what economists expected.",
-     "why": "Inflation staying well above the Fed's 2% goal keeps more rate hikes possible, and stocks fell sharply after the report came out.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nvidia's late report reveals US probes; stock down more than 5% Thursday",
-     "summary": "Nvidia filed its delayed quarterly report. It says the SEC, the Justice Department and the Commerce Department are looking into export rules and a customer called Megaspeed. Nvidia can't say how much it could lose. The stock rose after hours Wednesday, then closed down 5.3% Thursday.",
-     "why": "Nvidia is one of the biggest US companies, so investigations and its share drop weigh on the whole stock index and on chip makers.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Broadcom beats forecasts as AI chip sales jump 245%",
-     "summary": "Broadcom reported sales of $35.44 billion, up 97% from a year earlier and above the $34.88 billion analysts expected. Profit per share was $3.91 versus $3.81 expected. AI chip sales hit $22.3 billion. It forecast $38.7 billion for next quarter and approved a $20 billion share buyback. Shares rose about 4% after hours.",
-     "why": "Strong AI chip demand at Broadcom stood out on a day when other AI stocks fell, and it was one of the few big winners.",
-     "companies": [
-      "AVGO"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nscale pauses Anthropic data center; Caterpillar and AI-related stocks slide",
-     "summary": "Nscale said it will slow, then pause, building a West Virginia data center tied to a $45 billion computing deal with Anthropic. It needs to line up funding, which it hopes to close in early 2027. Caterpillar, which was to supply power, fell about 6%. Applied Digital fell 7%.",
-     "why": "The pause fed worries that AI building projects may struggle to raise money, which hit companies that sell equipment or computing power to them.",
-     "companies": [
-      "CAT",
-      "APLD"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Crypto",
-     "headline": "Bitcoin falls 6% to about $47,660 as inflation data hits",
-     "summary": "Bitcoin dropped 6.24% to $47,660. The whole crypto market lost about $67 billion in value. Reports tied the fall to the inflation report, the Fed's rate hike, and higher Treasury yields, along with the stock sell-off. The 10-year yield reached about 4.97%.",
-     "why": "Higher interest rates make safer investments more attractive than bitcoin, and crypto has been moving closely with stocks lately.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48-000-174630180.html",
-       "published": "2026-12-10"
       }
      ]
     }
