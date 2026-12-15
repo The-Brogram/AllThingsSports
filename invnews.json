@@ -10,8 +10,155 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-14T17:09:48-05:00",
+ "updated": "2026-12-15T08:09:57-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-15T08:09:57-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks fall again Monday: S&P 500 drops 1.15% and ends below 7,000",
+     "summary": "The S&P 500 fell 1.15% to 6,984.58. The Dow lost 494 points, or 1%, and the Nasdaq dropped 1.18%. Stocks gave up an early gain. Banks were among the biggest drags on worries that higher interest rates could slow the economy.",
+     "why": "Falling stocks hit retirement and brokerage account values, and this was the second straight weekly drop for the S&P 500 and Dow.",
+     "companies": [
+      "JPM"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
+       "published": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed official expects more rate hikes; 10-year Treasury yield sits near 4.9%",
+     "summary": "St. Louis Fed President Alberto Musalem said he expects several more rate increases. The 10-year Treasury yield ended near 4.90%, and the 2-year near 4.78%. The Fed raised rates last week and signaled more hikes in 2027.",
+     "why": "Higher Treasury yields push up borrowing costs such as mortgage rates, and they can pull money away from stocks.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+       "published": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Oracle beats expectations as cloud sales jump 80%, but backlog shrinks",
+     "summary": "Oracle reported $22.1 billion in sales, up 38% from a year earlier and above the $21.32 billion expected. Cloud sales rose 80% to $14.3 billion. But its backlog of signed deals fell to $638 billion from $664 billion, and cash flow was negative. Shares rose after hours.",
+     "why": "Oracle is a gauge of AI computing demand, which has been a big worry for tech stocks lately.",
+     "companies": [
+      "ORCL"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+       "published": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Boeing falls more than 5% as GE engine fix fails testing, 777X delay feared",
+     "summary": "GE Aerospace said its first fix for a durability problem in the 777X engine did not pass testing, and it is trying a different approach. Boeing shares fell more than 5% early Monday to a 20-month low. Analysts say deliveries planned for 2027 could slip to 2028.",
+     "why": "A longer delay for Boeing's new big jet could push back sales and cash the company is counting on.",
+     "companies": [
+      "BA",
+      "GE"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-delay-fears.html",
+       "published": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Stellantis idles North American plants; shares fall 8% to a record low",
+     "summary": "Stellantis said it will pause production at plants in North America for one to eight weeks to cut its stock of unsold vehicles. Its Chrysler, Dodge, Ram and Jeep brands held 150 to 180 days of supply, against an industry average of 92. Shares fell 8.1% to $3.07.",
+     "why": "Too many unsold cars can force big discounts and job cuts, and the pause shows weak demand for the maker's trucks and SUVs.",
+     "companies": [
+      "STLA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+       "published": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Bristol Myers shares sink after stroke drug fails late-stage trial",
+     "summary": "A blood-thinner drug called milvexian, made with Johnson & Johnson, did not beat a placebo at preventing repeat strokes in a late-stage trial. Bristol Myers shares fell about 8% to 9% Monday, and J&J fell about 1%. Another trial, in heart rhythm patients, reports in early 2027.",
+     "why": "The drug was seen as a possible future top seller for Bristol Myers, so the miss raises doubts about the company's growth.",
+     "companies": [
+      "BMY",
+      "JNJ"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial.html",
+       "published": "2026-12-14"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "US set to sign Vietnam trade deal at G20; Boeing jet order",
+     "summary": "President Trump was expected to sign a trade deal with Vietnam at the G20 summit in Florida Monday. Vietnam would drop tariffs on U.S. industrial goods and most farm goods. The U.S. tariff rate was not given. It did not say if Boeing's $19.5 billion Vietnam jet order is part of it.",
+     "why": "Tariff deals change what imported goods cost and affect companies that sell or make products abroad.",
+     "companies": [
+      "BA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+       "published": "2026-12-13"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Bitcoin drops about 5% to near $44,600, close to its two-year low",
+     "summary": "Bitcoin briefly fell below $44,000 early Tuesday and traded near $44,578, down 5.3%. It has lost more than 20% since Dec. 2 and sits not far from a two-year low near $41,000. Reports point to rate-hike worries and fears that quantum computers could threaten its security.",
+     "why": "Higher interest rates make coins that pay no income less attractive, and sharp drops can hurt crypto-linked stocks and funds.",
+     "companies": [
+      "COIN"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://uk.finance.yahoo.com/news/wall-street-futures-advance-oracle-100157191.html",
+       "published": "2026-12-15"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-driving-143051950.html",
+       "published": "2026-12-14"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-14T17:09:48-05:00",
@@ -623,150 +770,6 @@
        "outlet": "Yahoo Finance",
        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48-000-174630180.html",
        "published": "2026-12-10"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-10T08:09:49-05:00",
-   "items": [
-    {
-     "topic": "Fed & rates",
-     "headline": "Fed raises rates by 0.25 points and signals more hikes in 2027",
-     "summary": "The Federal Reserve raised its main interest rate by 0.25 percentage points, to a range of 4% to 4.25%. It was the second hike this year. The vote was unanimous. Fed officials now expect at least two more hikes in 2027. The Fed said inflation remains elevated.",
-     "why": "Higher Fed rates push up what banks charge on many loans, and signs of more hikes can shake stock prices.",
-     "companies": [],
-     "official": true,
-     "sources": [
-      {
-       "outlet": "Federal Reserve",
-       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-       "published": "2026-12-09"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks dip after the Fed, then recover to finish about flat",
-     "summary": "Stocks dropped after the Fed raised rates and hinted at more hikes. The Dow fell as much as 587 points, about 1.2%. Then Fed Chair Kevin Warsh said inflation is not getting worse and financial conditions are tighter. Stocks climbed back and ended the day roughly flat. Yields fell.",
-     "why": "A late recovery shows investors were relieved by the Fed chair's comments, though the earlier drop shows how nervous markets are about more rate hikes.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "November inflation report due this morning, expected near 3.7%",
-     "summary": "The government releases November consumer prices at 8:30 a.m. Eastern today. Economists expect prices to be up about 3.7% from a year earlier, and 2.9% without food and energy. They expect a 0.1% drop from October, mostly because energy got cheaper. The Fed's goal is 2%.",
-     "why": "A cooler number could ease worries about more Fed hikes, while a hotter one could push borrowing costs and stock prices around.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Adobe sinks on a weak yearly forecast; Broadcom rises on strong results",
-     "summary": "Adobe fell 5.7% Wednesday after it said it expects $27.9 to $28.1 billion in sales next year. Analysts expected about $29 billion. Its latest quarter beat expectations. Broadcom rose 4% after better-than-expected results and a forecast above estimates.",
-     "why": "Both are large tech names, so their reports show whether software and AI chip demand is holding up as interest rates climb.",
-     "companies": [
-      "ADBE",
-      "AVGO"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
-       "published": "2026-12-10"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nvidia files its late report and reveals government investigations",
-     "summary": "Nvidia filed its delayed quarterly report with the SEC. The filing says the SEC and several state agencies are investigating the company, including matters tied to Megaspeed. CEO Jensen Huang's salary was cut to $1. His stock is down about 44% from its October record.",
-     "why": "Nvidia is one of the biggest US companies and a major driver of the AI trade, so legal trouble can move the whole market.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Senate stalls on funding bill as Friday shutdown deadline nears",
-     "summary": "The Senate failed to pass a key vote on a bill to keep the government funded through March 19. The House passed its own, simpler version 344 to 74. The two chambers disagree on extras. Funding runs out at midnight Friday. Reports say a short shutdown is now more likely.",
-     "why": "A shutdown can delay government data and services, and political fights over money can make investors cautious.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil slips as US fuel stockpiles grow more than expected",
-     "summary": "Brent crude settled at $89.70 a barrel, down 1.2%, its lowest close in over two weeks. US crude settled at $82.01. US crude stocks rose 2.4 million barrels, versus 1.3 million expected. A stronger dollar also weighed. Attacks on ships near Hormuz limited the drop.",
-     "why": "Lower oil can ease gasoline costs and inflation worries, but shipping attacks near the Strait of Hormuz keep supply risks in view.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Crypto",
-     "headline": "Bitcoin jumps 6.5% above $50,000, then gives back gains",
-     "summary": "Bitcoin rose 6.5% Wednesday to top $50,000 for the first time since Dec. 4. A Google-linked study eased fears that quantum computers could soon break bitcoin's security. Crypto stocks jumped, with Coinbase up 9%. Bitcoin fell back toward $48,000 on Thursday.",
-     "why": "Crypto prices swing fast on news, and shares of crypto firms like Coinbase tend to move with bitcoin.",
-     "companies": [
-      "COIN",
-      "MSTR"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-       "published": "2026-12-09"
       }
      ]
     }
