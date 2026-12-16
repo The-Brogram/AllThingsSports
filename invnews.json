@@ -10,8 +10,119 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-16T08:09:38-05:00",
+ "updated": "2026-12-16T17:15:00-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-16T17:15:00-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks jump as chip companies bounce back after Tuesday's sell-off",
+     "summary": "Wall Street rose on Wednesday. The S&P 500 gained 1.2% to 6,974.08. The Nasdaq rose 1.5% and the Dow rose 0.4%. Chip stocks led, including Micron and Nvidia. Reports said the S&P 500 had lost about $4 trillion in value this month through Tuesday. Airline stocks fell as oil rose.",
+     "why": "A big one-day rebound shows how much the market's swings depend on a few large chip companies, which many everyday index funds hold heavily.",
+     "companies": [
+      "MU",
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
+       "published": "2026-12-16"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+       "published": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Apple agrees to an $8.5 billion memory chip deal with Micron",
+     "summary": "Apple and Micron announced a deal worth about $8.5 billion. Micron will make memory chips for Apple's phone modems at a plant in Virginia. Production is expected to start in 2028. Micron shares rose more than 8%. Apple's stock fell slightly. Micron reports its own results on Thursday.",
+     "why": "The deal ties a very large customer to a U.S. chip plant, and it moved Micron's stock a day before the company shares its latest results.",
+     "companies": [
+      "MU",
+      "AAPL"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+       "published": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "U.S. shoppers kept sales flat in November as gas prices fell",
+     "summary": "The Census Bureau said retail sales were flat in November at $748.7 billion. That matched what economists expected. Lower gas prices pulled the total down. Sales without cars and gas rose 0.7%, the biggest gain since early 2023, according to Bloomberg. Restaurant sales rose 0.8% from October.",
+     "why": "Shoppers drive much of the U.S. economy, so steady spending outside gas helps ease worries about a slowdown, though the figures are not adjusted for price changes.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/economy/article/retail-sales-were-flat-in-november-but-not-for-holiday-shoppers-152307551.html",
+       "published": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "Dollar hits its highest level since March 2025 on Fed rate worries",
+     "summary": "The U.S. dollar index rose 0.5% to 106.38. That is its highest since March 2025. It has gained about 1.5% since the Fed raised rates last week. Futures markets showed an 82.7% chance of another quarter-point hike in January. New York Fed leader John Williams said borrowing costs need to rise more next year.",
+     "why": "A stronger dollar and the chance of more rate hikes can mean costlier loans and added pressure on stocks and crypto.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/16/dollar-price-today-euro-federal-reserve.html",
+       "published": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia reportedly stops shipping some chips to China",
+     "summary": "Reuters reported that Nvidia paused shipments of three chips to China, citing two people who know about it. The chips are less powerful than its top systems. Four senators asked the Commerce Secretary to suspend Nvidia's China export licenses. Nvidia said China brought in $11 billion of revenue last quarter.",
+     "why": "China is a big source of Nvidia's sales, and Nvidia is one of the market's largest companies, so export trouble can move the whole tech sector.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html",
+       "published": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Bitcoin slides below $44,000 as money flows out of bitcoin funds",
+     "summary": "Bitcoin fell below $44,000 on Tuesday, down 2.8% in a day and 30.4% in a month. Funds that hold bitcoin, called ETFs, had $289 million of withdrawals on Dec. 14, their third straight day of outflows. The report blamed a strong dollar and talk of more Fed rate hikes.",
+     "why": "Falling bitcoin and fund withdrawals show investors pulling away from riskier assets as rate-hike worries grow, though one report said the dollar link is not proven.",
+     "companies": [
+      "IBIT"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-falling-again-time-211518610.html",
+       "published": "2026-12-15"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-16T08:09:38-05:00",
@@ -597,125 +708,6 @@
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
        "published": "2026-12-13"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-11T17:15:00-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Stocks drop about 3% on Thursday, the Dow's worst day since Nov. 5",
-     "summary": "The Dow fell 1,586 points, or 3.13%. The S&P 500 lost 2.9% and the Nasdaq lost 3.0%. A fear gauge called the VIX rose above 26. Reporters pointed to inflation and the Fed, traders unwinding risky bets, and worries about AI spending. The dollar also hit its highest level since March 2025.",
-     "why": "A drop this big wipes out gains in many retirement and investment accounts, and it shows how nervous investors are about interest rates and AI.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "Fed raises its key interest rate by 0.25 percentage points to 4% to 4.25%",
-     "summary": "The Federal Reserve voted 12 to 0 on Wednesday to raise its main rate. It said the economy is growing at a strong pace and inflation is still high. CNBC reported that the Fed's own forecasts point to at least two more rate hikes in 2027, and traders expect the same.",
-     "why": "Higher Fed rates tend to make loans, credit cards and mortgages cost more, and they can pull down stock prices.",
-     "companies": [],
-     "official": true,
-     "sources": [
-      {
-       "outlet": "Federal Reserve",
-       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-       "published": "2026-12-09"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html",
-       "published": "2026-12-11"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "November inflation is 3.7% a year, as prices fall 0.1% for the month",
-     "summary": "Consumer prices fell 0.1% in November from October, helped by an 8.6% drop in gasoline. Over the past year, prices rose 3.7%. Prices without food and energy rose 0.2% for the month and 2.9% for the year. Food rose 0.5% and housing costs rose 0.4%.",
-     "why": "Inflation that stays well above the Fed's 2% goal keeps pressure on the Fed to hold rates high, and stocks sold off after the report.",
-     "companies": [],
-     "official": true,
-     "sources": [
-      {
-       "outlet": "Bureau of Labor Statistics",
-       "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "AI data center pause adds to worries about how AI projects get paid for",
-     "summary": "Nscale, a company that rents out computing power for AI, began slowing work on a West Virginia data center. It cited project financing. Shares of CoreWeave and Nebius fell. A Texas builder also paused a project during a state power-grid review. Reporters tied the news to Thursday's market drop.",
-     "why": "If AI building slows, companies that sell chips and data center services could earn less, which has been a big driver of the stock market.",
-     "companies": [
-      "CRWV",
-      "NBIS"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Government funding runs out tonight unless the Senate acts",
-     "summary": "Current government funding ends at 11:59 p.m. Friday. A House-passed bill would fund the government through March 19. The Senate needs every senator to agree to move fast. Sen. Rick Scott is holding back until he gets a vote on making daylight saving time permanent.",
-     "why": "A shutdown can delay government data and pay, and past shutdowns have added to market jitters.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-       "published": "2026-12-11"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil falls after the House votes to limit Trump's war powers on Iran",
-     "summary": "Crude oil dropped sharply Friday after the House passed a measure to limit the president's ability to wage war against Iran. CNBC did not give a price. It also reported that the U.S. blockade has kept Iran from exporting oil, and analysts expect Iran may escalate in early 2027.",
-     "why": "Oil prices feed into gasoline costs and inflation, so big swings tied to Iran can move the whole market.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-       "published": "2026-12-11"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks edge up Friday as one trader buys a big bet on a market panic",
-     "summary": "The S&P 500 was up 0.3% in a quiet Friday session, CNBC said, though that figure was reported before the close. One trader bought more than $220,000 of options that pay off only if the VIX, a fear gauge, soars far above its record highs. The same report ranked it among the day's biggest option bets.",
-     "why": "It shows some traders are paying to protect against a sharp drop after Thursday's sell-off, though one bet does not show where the market is going.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-       "published": "2026-12-11"
       }
      ]
     }
