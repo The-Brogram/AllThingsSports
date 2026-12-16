@@ -10,8 +10,124 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-15T17:09:39-05:00",
+ "updated": "2026-12-16T08:09:38-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-16T08:09:38-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks fall again as worries about AI, inflation and rates grow",
+     "summary": "The Dow fell 786 points, or 1.6%, to 47,713 on Tuesday. The S&P 500 lost 1.3% and the Nasdaq dropped 0.9%. Reports blamed worries about AI profits, inflation and interest rates. The Dow is now down for 2026. Stock futures pointed higher early Wednesday.",
+     "why": "Falling stocks hit the value of retirement and brokerage accounts, and the Dow's slide into negative territory for the year shows how broad the worries have become.",
+     "companies": [
+      "NVDA",
+      "AAPL",
+      "MSFT"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance (AP)",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html",
+       "published": "2026-12-15"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+       "published": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "Wholesale price report is mixed, and some measures run hot",
+     "summary": "The producer price index, which tracks prices businesses pay, fell 0.1% in November as energy got cheaper. But a core measure that leaves out food, energy and trade costs rose 0.4% in the month. It was up 4.9% from a year earlier. Prices before seasonal adjustment rose 5.7% from a year earlier.",
+     "why": "Stubborn price increases raise fears the Federal Reserve will lift interest rates again next year, which could keep loan and mortgage costs high.",
+     "companies": [],
+     "official": true,
+     "sources": [
+      {
+       "outlet": "Bureau of Labor Statistics",
+       "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
+       "published": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Oracle jumps almost 10% after strong results and new cloud deals",
+     "summary": "Oracle reported profit per share of $2.04 for its latest quarter, above the $1.89 analysts expected. Sales were $22.1 billion, up 38% from a year earlier, beating the $21.32 billion expected. Its stock rose nearly 10% Tuesday. Its debt is near $135 billion, which worries some investors.",
+     "why": "Oracle's win showed demand for AI computing is strong, but its large debt feeds worries about how companies are paying for the AI build-out.",
+     "companies": [
+      "ORCL"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+       "published": "2026-12-14"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-15-221641519.html",
+       "published": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia reportedly pauses China shipments of some AI chips",
+     "summary": "Reuters reported, citing two unnamed people, that Nvidia told Chinese customers it is pausing shipments of four chip products. U.S. export rules allow selling them. The company also cancelled planned December shipments of another chip. Nvidia did not respond right away to a request for comment.",
+     "why": "China is a big sales market for Nvidia, and the pause adds to pressure on the chip leader that helps lead the whole stock market.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC (Reuters)",
+       "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+       "published": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil slips again as worries about too much supply grow",
+     "summary": "Brent crude fell 1.9% to $83.17 a barrel on Tuesday. U.S. crude also fell 1.9%, to $76.08. Both hit their lowest levels since early August last week. Traders expect more oil than the world needs next year. That outweighed Saudi output cuts and attacks on tankers near the Strait of Hormuz.",
+     "why": "Cheaper oil can lower gas and shipping costs, but it hurts energy companies, which were among the biggest losers in the stock market Tuesday.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html",
+       "published": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Anthropic's first big wave of shares becomes eligible to sell",
+     "summary": "Up to 303 million Anthropic shares could be sold starting Tuesday. That is the first of three such releases, called lockup expirations. Two more come January 5 and January 19. On Monday the stock rose 6% to $128.55 after an early dip. The IPO price was $83.",
+     "why": "When many shares become free to sell at once, the extra supply can push a stock's price around, though holders are not required to sell.",
+     "companies": [
+      "ANT"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-ahead-tuesday-133200628.html",
+       "published": "2026-12-14"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-15T17:09:39-05:00",
@@ -599,144 +715,6 @@
       {
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-       "published": "2026-12-11"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-11T08:09:58-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Stocks drop about 3% in worst day in over a month, led by AI shares",
-     "summary": "Wall Street had a sharp sell-off Thursday. The Dow fell about 1,600 points, or 3.1%. The S&P 500 lost 2.9% and the Nasdaq fell 3%. Nvidia dropped more than 5%. Reports blamed worries about paying for AI projects and the Fed's rate increase. Asian markets fell hard Friday.",
-     "why": "A drop this big in a few big tech names can pull down many retirement and index funds, since those companies make up a large share of the S&P 500.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "Fed raises interest rates by 0.25 points to a range of 4% to 4.25%",
-     "summary": "The Federal Reserve raised its key rate by 0.25 percentage points, to 4% to 4.25%. All 12 voting members agreed. The Fed said inflation is still high and the increase will help bring it back to its 2% goal. Its projections point to two more increases in 2027.",
-     "why": "The Fed's rate sets the base for borrowing costs, so higher rates can mean costlier loans and put pressure on stock prices.",
-     "companies": [],
-     "official": true,
-     "sources": [
-      {
-       "outlet": "Federal Reserve",
-       "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-       "published": "2026-12-09"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "November prices fell 0.1% from October as gasoline dropped, but food costs rose",
-     "summary": "The government's inflation report showed prices down 0.1% in November from October. That was the first monthly drop since June. Prices were up 3.7% from a year earlier. Gasoline fell almost 9%, while groceries rose 0.6% and car insurance rose 0.8%.",
-     "why": "Inflation still well above the Fed's 2% goal is the reason the central bank is raising rates, which affects loan costs and stock prices.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "Treasury yields slip as investors run from falling stocks",
-     "summary": "Yields on US government bonds fell Friday morning. The 10-year yield dropped more than 0.04 percentage points to 4.887%, a two-week low. The 2-year yield fell to 4.710%. Investors moved money into government bonds as the AI-stock sell-off spread around the world. The 10-year yield is a main guide for mortgage rates.",
-     "why": "Falling bond yields can ease pressure on mortgage and car loan rates, which tend to follow the 10-year yield.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/11/treasury-yields-bonds-fed.html",
-       "published": "2026-12-11"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "TSMC's November sales jump 63.5% from a year earlier on AI chip demand",
-     "summary": "Taiwan Semiconductor Manufacturing, the chip maker for Nvidia and Apple, reported November sales of about $17 billion. That was up 63.5% from a year earlier but down 4.3% from October. Taiwan's November exports also rose 44.8%, driven by AI and cloud demand.",
-     "why": "TSMC's sales show AI chip demand is still strong, even as investors worry about how AI building gets paid for.",
-     "companies": [
-      "TSM",
-      "NVDA",
-      "AAPL"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil falls about 5% on hopes the Iran war could ease",
-     "summary": "Oil dropped sharply early Friday. Brent crude fell 4.6% to $85.75 a barrel and US crude fell 4.8% to $78.02. The US House passed a non-binding vote urging an end to military action against Iran. Israel also named a new government under Gadi Eisenkot, who is seen as less aggressive toward Iran.",
-     "why": "Cheaper oil can lower gasoline prices and ease inflation worries, but it can hurt energy company profits.",
-     "companies": [
-      "XOM",
-      "CVX"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "US lost 6,000 jobs in November, far below the 86,000 gain expected",
-     "summary": "The government's jobs report showed employers cut 6,000 jobs in November. Analysts had expected a gain of 86,000. The unemployment rate edged down to 4.0% from 4.1%. The US dollar hit a 21-month high earlier in the week, then eased after the data.",
-     "why": "A weak jobs number clashes with the Fed's rate increases, so reports like this shape how investors read the central bank's next moves.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-       "published": "2026-12-07"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "GameStop falls 13% after filing to sell up to 600 million shares",
-     "summary": "GameStop's stock fell about 13% premarket after it filed to sell up to 600 million new shares over time. The sale could more than double the number of shares it has. The company said some of the money may help pay for its proposed purchase of eBay.",
-     "why": "Selling many new shares spreads company ownership across more shares, which can lower the value of each existing share.",
-     "companies": [
-      "GME",
-      "EBAY"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
        "published": "2026-12-11"
       }
      ]
