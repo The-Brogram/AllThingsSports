@@ -1,4 +1,36 @@
-football run Tue Dec 15 2026 02:43 PM ET: nfl-today (schedule 30 0 * * 5,2)
-== nfl-today
-[nflverse refresh] ok in 1s
-no NFL game today: nothing to run
+football run Wed Dec 16 2026 01:58 AM ET: nfl-review (schedule 15 14 * * 1,2)
+== nfl-review
+[review] FAILED in 2s
+    sync: no site repository | settings in sync
+    -> fetch_data.py results
+       done in 2s
+    
+    No finished slate with saved forecasts to review.
+nothing to review (or stats not posted): refreshing the hub instead
+[hub refresh] ok in 119s
+    CFB leaders: 130 players, 138 FBS defenses, through week 15 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 135 KB
+    CFB: week 1 current, 458 in-scope games across 14 weeks, 125 with our pick, 156 teams, 245 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
+    NHL previous weeks: 546 finished games
+    NHL depth: 1711 players, 1929 games this season and last, 69440 skater games, 884044 shot attempts
+    UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
+    Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
+    Team logos: nba 30, nhl 32, cfb 191, ucl 36
+    Hub: Week 15 is current. 208 final, 0 with a Game Book, 32 with lines, 32 early. 27 reports. 1079 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Data freshness NFL: OK - games final through week 14; player stats through week 14; weekly rosters through week 15
+    Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
+    Data freshness NBA: OK - games final through 2026-12-14; 381/381 with box scores; 381/381 with shot charts
+       done in 117s
+[checkpoint] ok in 13s
+    Most likely tier (highest 70%+ line per player): 751 calls, predicted 75.6%, hit 77.6% (±2.5%, 90%).
+    
+    Closing line value, first-run picks (positive = market moved toward us):
+                    n   mean  share_positive
+    kind flagged                            
+    game False     41 -0.010           0.366
+         True      45 -0.055           0.267
+    prop False    619  0.139           0.339
+         True     478 -0.002           0.299
+    
+    Value-tier props: mean CLV +0.14 on 619 picks, 34% moved our way. That does not yet support trusting the Value tier.
+       done in 14s
+hub copied to the site
