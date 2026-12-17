@@ -10,8 +10,112 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-16T17:15:00-05:00",
+ "updated": "2026-12-17T08:09:45-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-17T08:09:45-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks bounce Wednesday as chip makers surge and the Dow ends a five-day slide",
+     "summary": "The S&P 500 rose 1.2% and the Nasdaq rose 1.5% on Wednesday. The Dow gained 0.4%, or about 203 points, after five straight losses. Tech led, helped by Oracle's strong report. A chip-stock fund rose more than 5%. Futures point higher again this morning.",
+     "why": "A rebound in tech matters because falling tech shares have dragged down the whole market this month, which affects most retirement and index funds.",
+     "companies": [
+      "ORCL",
+      "MU",
+      "AMD"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia pauses some AI chip shipments to China, Reuters reports",
+     "summary": "Reuters, citing two people with knowledge, says Nvidia told Chinese customers it is pausing shipments of several AI chips that US rules allow. It also dropped plans for another chip, the RTX Pro 5500. Chinese customers made up $11.05 billion of Nvidia's latest quarter. No reason or end date was given.",
+     "why": "China is a large source of Nvidia sales, so a pause could affect one of the market's biggest companies and the AI-related stocks that follow it.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+       "published": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Commerce Secretary Lutnick faces Senate questions today over Nvidia chips and China",
+     "summary": "Commerce Secretary Howard Lutnick testifies this morning before the Senate Banking Committee. Senators want to know if the government acted fast enough to stop advanced Nvidia chips from reaching China through middlemen. Four senators from both parties have asked Commerce to suspend export licenses for those chips.",
+     "why": "Tougher chip export limits could cut sales for Nvidia and other chip makers, which is why this hearing is on investors' radar.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "US retail sales were flat in November as gas station sales fell",
+     "summary": "The Commerce Department said shoppers' spending was unchanged in November. October was revised to a 0.3% gain. Gas station sales fell 5.3% as pump prices dropped. Leaving out gas stations, sales rose 0.5%. Economists had expected no change.",
+     "why": "Shopper spending drives much of the US economy, and this report suggests it held up apart from lower gas prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/economy/articles/retail-sales-november-were-unchanged-133727328.html",
+       "published": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "European Central Bank is expected to raise rates again today",
+     "summary": "The European Central Bank is expected to raise its main rate by 0.25 percentage points to 2.75% today. It would be the third increase this year. Prices in the euro area rose 3.7% in November, nearly double the bank's 2% goal. The Bank of England also meets this week.",
+     "why": "Rate hikes by other big central banks add to worries about higher borrowing costs worldwide, which have weighed on US stocks this month.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/economy/policy/articles/ecb-expected-raise-interest-rates-043333303.html",
+       "published": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil rises more than 2% after tanker attacks near the Strait of Hormuz",
+     "summary": "Oil prices rose nearly 3% early Thursday. Brent, the world benchmark, was about $88.57 a barrel. US crude was about $80.70. Iran's Revolutionary Guards said four tankers were on fire in the Strait of Hormuz, though Reuters could not confirm it. Drones also hit tankers near Iraq.",
+     "why": "Higher oil can raise gas prices and costs for businesses, and it can push up inflation, which the Fed is fighting with rate hikes.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/oil-price-today-wti-brent-hormuz.html",
+       "published": "2026-12-16"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-16T17:15:00-05:00",
@@ -576,138 +680,6 @@
        "outlet": "Yahoo Finance",
        "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
        "published": "2026-12-14"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-14T08:09:52-05:00",
-   "items": [
-    {
-     "topic": "Fed & rates",
-     "headline": "Fed raises interest rates again and signals more increases next year",
-     "summary": "The Federal Reserve raised its main interest rate by 0.25 percentage points on Wednesday, to a range of 4% to 4.25%. It was the second increase in three months, and the vote was unanimous. Reports say more increases are expected in 2027, and traders see about an 80% chance of one in January.",
-     "why": "Higher Fed rates tend to make loans like mortgages and credit cards cost more, and they can weigh on stocks that are expensive compared with their profits.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/economy/policy/articles/inflation-holds-steady-3-7-141233216.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "Prices fell 0.1% in November, but yearly inflation is still 3.7%",
-     "summary": "The government said consumer prices dropped 0.1% in November from October, helped by gasoline falling 8.6%. Compared with a year earlier, prices were up 3.7%. Prices without food and energy rose 0.2% for the month and 2.9% for the year. Reports said both readings matched what analysts expected.",
-     "why": "Inflation that is still well above the Fed's 2% goal helps explain why the Fed keeps raising rates, which affects borrowing costs and stock prices.",
-     "companies": [],
-     "official": true,
-     "sources": [
-      {
-       "outlet": "Bureau of Labor Statistics",
-       "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
-       "published": "2026-12-10"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks sink Thursday on rate worries, then bounce a bit Friday",
-     "summary": "The Dow fell almost 1,600 points on Thursday as investors worried about more Fed rate hikes and about AI company financing. On Friday the Nasdaq rose 1.1% and the S&P 500 rose 0.3%, while the Dow slipped 0.3%. For the week, the S&P 500 lost 3.2%.",
-     "why": "Higher borrowing costs can hit heavily indebted tech and AI companies hardest, and these big index moves show how nervous investors were heading into this week.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-sell-off-extends-112226151.html",
-       "published": "2026-12-11"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nvidia's late report reveals government probes and money worries",
-     "summary": "Nvidia filed its overdue quarterly report on Wednesday. It said it found a serious weakness in how it checks its own financial reporting. It also said it faces investor lawsuits and a board review of CEO Jensen Huang's relationships. It added new warnings about relying on its top leaders.",
-     "why": "Nvidia is one of the biggest US companies and a key AI chip maker, so bad news there can pull down many other tech stocks and funds that own it.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil drops about 6% to its lowest price since August",
-     "summary": "US crude oil fell about 6% on Friday to around $77 a barrel. Reports tied the drop to hopes of calmer fighting in the Middle East, after the US House voted to curb the Iran war and Israel's prime minister was ousted. Airline stocks jumped while oil companies fell.",
-     "why": "Cheaper oil can lower gas prices and airline costs, but it cuts into the profits of oil companies such as Chevron.",
-     "companies": [
-      "UAL",
-      "DAL",
-      "LUV",
-      "CVX"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-132056032.html",
-       "published": "2026-12-11"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
-       "published": "2026-12-10"
-      }
-     ]
-    },
-    {
-     "topic": "Crypto",
-     "headline": "Bitcoin slips under $47,000 as fund buying fades",
-     "summary": "Bitcoin traded near $46,900 Monday, down 1.8% in a day and about 63% below its record. It fell as low as $42,000 in early December. US bitcoin funds took in $571 million last week after six weeks of outflows, but Thursday and Friday saw money leave.",
-     "why": "Falling bitcoin prices and money leaving bitcoin funds show weak appetite for risky assets, which can matter to people who own crypto funds.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-back-under-47k-etfs-112837027.html",
-       "published": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Oracle reports tonight as investors look for signs the AI boom holds",
-     "summary": "Oracle reports its results after the market closes today. Reports say investors want to see if demand for AI computing is holding up and how Oracle will pay for new data centers. Producer prices come out Tuesday, and retail sales come out Wednesday.",
-     "why": "Oracle's results and this week's price and sales reports could move stocks, since investors are already worried about AI spending and more Fed rate hikes.",
-     "companies": [
-      "ORCL"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
-       "published": "2026-12-13"
       }
      ]
     }
