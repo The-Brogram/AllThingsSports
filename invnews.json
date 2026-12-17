@@ -10,8 +10,143 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-17T08:09:45-05:00",
+ "updated": "2026-12-17T17:09:37-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-17T17:09:37-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks jump as chip rally lifts S&P 500 more than 3%",
+     "summary": "The S&P 500 rose 3.2% to 7,196.60 on Thursday. The Nasdaq gained 4.1% and the Dow rose 2.2%. Reports say Nvidia and other chip stocks led the move. CNBC said it was the S&P 500's second-best day of 2026 and its best two-day run since April 2025.",
+     "why": "A big rebound after a rough December pulled all three major indexes back above where they started the year, though the S&P 500 is still about 8% below its record.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance (AP)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
+       "published": "2026-12-17"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia jumps nearly 12% after Commerce chief's Senate testimony",
+     "summary": "Nvidia shares rose almost 12% after Commerce Secretary Howard Lutnick testified at a Senate hearing about chip sales to China. He defended the company, saying it sells to server makers, not directly to cloud firms like Megaspeed.",
+     "why": "Nvidia is one of the biggest US companies, so its swings move the whole stock market and many funds that hold it.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/ai-trade-gaining-steam-again-210534167.html",
+       "published": "2026-12-17"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "Weekly jobless claims fall to 181,000, matching the lowest since 1969",
+     "summary": "About 181,000 people filed first-time claims for unemployment aid last week, down 14,000 from the week before. That was below the 195,000 economists expected. Claims have stayed low all year, and the unemployment rate is 4%.",
+     "why": "Few layoffs show the job market is holding up, which matters for whether the Fed keeps raising interest rates.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance (AP)",
+       "url": "https://finance.yahoo.com/economy/articles/number-americans-filing-unemployment-benefits-133304347.html",
+       "published": "2026-12-17"
+      },
+      {
+       "outlet": "Yahoo Finance (Reuters)",
+       "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield climbs to about 5% as rate-hike worries stay",
+     "summary": "The 10-year Treasury yield, a key rate for loans, rose about 0.10 percentage points to 4.995% for a second day. The 2-year yield rose to 4.817%. Reports point to the stock rebound, higher oil and the Fed's signal of at least two more rate increases in 2027.",
+     "why": "The 10-year yield helps set mortgage and business loan rates, so a level near 5% keeps borrowing costs high.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Micron beats forecasts, but shares fall after hours",
+     "summary": "Micron reported $63.61 billion in sales for its latest quarter, more than four times last year's $13.64 billion and above the $62.12 billion expected. Profit per share was $39.93 against $38.34 expected. Shares fell over 5% after the close.",
+     "why": "Micron's forecast of about $68 billion in sales was only slightly above what analysts expected, which shows how high hopes were for the AI chip business.",
+     "companies": [
+      "MU"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Apple signs $8.5 billion memory chip deal with Micron",
+     "summary": "Apple said it will pay Micron $8.5 billion for special memory used in its phone modems, made at Micron's Virginia plant. Production should start in 2028. It does not cover the main memory chips that are in short supply. Micron rose more than 8%.",
+     "why": "A large, long-term deal gives Micron a steady customer and adds to US chip making, a theme investors have been watching.",
+     "companies": [
+      "AAPL",
+      "MU"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+       "published": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "US crude oil jumps about 3.5% as tanker attacks revive supply worries",
+     "summary": "US crude oil rose about 3.5% to $80.64 a barrel on Thursday. Reports tie the move to attacks on tankers in the Middle East that revived worries about supply. Energy stocks rose along with oil.",
+     "why": "Higher oil prices can raise gasoline and shipping costs, which can push up inflation.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+       "published": "2026-12-17"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-17T08:09:45-05:00",
@@ -575,110 +710,6 @@
       {
        "outlet": "Yahoo Finance",
        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-driving-143051950.html",
-       "published": "2026-12-14"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-14T17:09:48-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Stocks slide after early gains fade, extending a rough December",
-     "summary": "US stocks opened higher, then turned lower on Monday. The S&P 500 fell 1.15% to 6,984.58. The Dow lost 1.01% and the Nasdaq dropped 1.18%. Banks and tech companies led the drop. Both the Dow and S&P 500 were down for a second week in a row.",
-     "why": "Two weak weeks in a row show how nervous investors are about rising interest rates and AI spending, which can weigh on retirement and savings accounts tied to stocks.",
-     "companies": [
-      "JPM",
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
-       "published": "2026-12-14"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-       "published": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "Fed official says rates still too low after last week's hike",
-     "summary": "St. Louis Fed president Alberto Musalem told CNBC on Monday that he sees a few more rate increases. He said core inflation, which leaves out food and energy, is near 3.5%. The Fed raised rates by 0.25 percentage points last week. Its projections point to at least two more increases in 2027.",
-     "why": "More rate hikes would keep loans, such as mortgages and credit cards, costly, and they are a main reason reporters give for the recent stock weakness.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-       "published": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Oracle beats forecasts as its cloud sales jump 80%",
-     "summary": "Oracle reported sales of $22.1 billion, above the $21.32 billion analysts expected. Profit per share, adjusted, was $2.04 versus $1.89 expected. Cloud sales rose 80% from a year earlier. Its orders still waiting to be filled fell to $638 billion from $664 billion. Shares rose about 6% after the close.",
-     "why": "Oracle's results are a test of whether heavy spending on AI data centers is paying off, which has worried investors across the tech sector.",
-     "companies": [
-      "ORCL"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-       "published": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Boeing falls on new delay worry for its 777X jet",
-     "summary": "GE Aerospace said its planned fix for a part in the 777X's engine failed testing, so it is trying a different fix. Boeing shares fell more than 5% early Monday to a 20-month low. Boeing said it is studying the results and has not announced a new delivery date.",
-     "why": "A longer delay could push back sales of Boeing's newest jet, and Boeing is one of the 30 companies in the Dow average.",
-     "companies": [
-      "BA",
-      "GE"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/14/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-delay-fears.html",
-       "published": "2026-12-14"
-      },
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/article/boeing-stock-down-on-777x-engine-setback-as-first-deliveries-may-be-at-risk-171214296.html",
-       "published": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil drops 6% on Iran de-escalation hopes, then edges up Monday",
-     "summary": "Brent crude fell 6% on Friday to $84.77 a barrel, and US crude fell 5.8% to $77.20. Reports credit hopes for easing tension over Iran after political changes in the US and Israel. On Monday, Brent rose about 1% on renewed Middle East attacks.",
-     "why": "Oil prices feed into gasoline and shipping costs, which affect inflation and the interest rate decisions that move stocks.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-       "published": "2026-12-11"
-      },
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
        "published": "2026-12-14"
       }
      ]
