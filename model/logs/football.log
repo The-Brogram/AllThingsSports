@@ -1,17 +1,4 @@
-football run Thu Dec 17 2026 07:06 PM ET: nfl-today
+football run Fri Dec 18 2026 12:41 AM ET: nfl-today (schedule 30 0 * * 5,2)
 == nfl-today
-[nflverse refresh] ok in 3s
-[run today] ok in 182s
-    NHL previous weeks: 550 finished games
-    NHL depth: 1712 players, 1944 games this season and last, 69980 skater games, 885751 shot attempts
-    UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
-    Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
-    Team logos: nba 30, nhl 32, cfb 191, ucl 36
-    Hub: Week 15 is current. 208 final, 1 with a Game Book, 31 with lines, 32 early. 28 reports. 1080 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
-    Data freshness NFL: OK - games final through week 14; player stats through week 14; weekly rosters through week 15
-    Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
-    Data freshness NBA: OK - games final through 2026-12-16; 396/396 with box scores; 396/396 with shot charts
-       done in 112s
-    Report: output/nfl_20261217_report.html
-    Hub: output/hub/index.html
-hub copied to the site
+[nflverse refresh] ok in 5s
+no NFL game today: nothing to run
