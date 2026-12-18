@@ -1,0 +1,167 @@
+{
+ "date": "20261219",
+ "week": 15,
+ "built": "2026-12-18 10:05",
+ "games": [
+  {
+   "id": "sea-phi",
+   "a": "SEA",
+   "h": "PHI",
+   "win": "SEA",
+   "pw": 0.8259,
+   "pa": 25.489044077027966,
+   "ph": 14.172729266827297,
+   "ma": 25.735305670134352,
+   "mh": 15.302907568127704,
+   "line": "SEA -11.5",
+   "total": 38.5,
+   "likely": [
+    {
+     "player": "DeVonta Smith",
+     "team": "PHI",
+     "outcome": "30+ receiving yds",
+     "prob": 0.7828380511609117
+    },
+    {
+     "player": "Emanuel Wilson",
+     "team": "SEA",
+     "outcome": "30+ rushing yds",
+     "prob": 0.7663753251185327
+    },
+    {
+     "player": "Makai Lemon",
+     "team": "PHI",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7412928316345895
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "outcome": "70+ receiving yds",
+     "prob": 0.7383774815821088
+    },
+    {
+     "player": "AJ Barner",
+     "team": "SEA",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7165927087274809
+    },
+    {
+     "player": "Sam Darnold",
+     "team": "SEA",
+     "outcome": "190+ passing yds",
+     "prob": 0.7046133295544035
+    }
+   ],
+   "td": [
+    {
+     "player": "Zach Charbonnet",
+     "team": "SEA",
+     "prob": 0.4413653617751545
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "prob": 0.3890852063516722
+    },
+    {
+     "player": "Emanuel Wilson",
+     "team": "SEA",
+     "prob": 0.3076098049254361
+    }
+   ]
+  },
+  {
+   "id": "chi-buf",
+   "a": "CHI",
+   "h": "BUF",
+   "win": "BUF",
+   "pw": 0.5996,
+   "pa": 26.578337315876073,
+   "ph": 29.731336218259152,
+   "ma": 23.8101601907989,
+   "mh": 25.68614921462959,
+   "line": "BUF -3",
+   "total": 56.5,
+   "likely": [
+    {
+     "player": "Khalil Shakir",
+     "team": "BUF",
+     "outcome": "30+ receiving yds",
+     "prob": 0.7575146488248229
+    },
+    {
+     "player": "James Cook",
+     "team": "BUF",
+     "outcome": "50+ rushing yds",
+     "prob": 0.7558572895077212
+    },
+    {
+     "player": "DJ Moore",
+     "team": "BUF",
+     "outcome": "30+ receiving yds",
+     "prob": 0.7407361361805278
+    },
+    {
+     "player": "Luther Burden III",
+     "team": "CHI",
+     "outcome": "30+ receiving yds",
+     "prob": 0.7316574167049511
+    },
+    {
+     "player": "Josh Allen",
+     "team": "BUF",
+     "outcome": "15+ rushing yds",
+     "prob": 0.7253306278166366
+    },
+    {
+     "player": "Keon Coleman",
+     "team": "BUF",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7235828160229884
+    },
+    {
+     "player": "Dalton Kincaid",
+     "team": "BUF",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7151882131002099
+    },
+    {
+     "player": "Rome Odunze",
+     "team": "CHI",
+     "outcome": "40+ receiving yds",
+     "prob": 0.7111396240316074
+    },
+    {
+     "player": "Josh Allen",
+     "team": "BUF",
+     "outcome": "220+ passing yds",
+     "prob": 0.7077329710336314
+    },
+    {
+     "player": "Caleb Williams",
+     "team": "CHI",
+     "outcome": "220+ passing yds",
+     "prob": 0.7020829728702616
+    }
+   ],
+   "td": [
+    {
+     "player": "James Cook",
+     "team": "BUF",
+     "prob": 0.6208566807975515
+    },
+    {
+     "player": "D'Andre Swift",
+     "team": "CHI",
+     "prob": 0.42491704845933526
+    },
+    {
+     "player": "Kyle Monangai",
+     "team": "CHI",
+     "prob": 0.42177575883605006
+    }
+   ]
+  }
+ ]
+}
