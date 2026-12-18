@@ -1,0 +1,99 @@
+{
+ "date": "20261217",
+ "week": 15,
+ "built": "2026-12-17 19:07",
+ "games": [
+  {
+   "id": "sf-lac",
+   "a": "SF",
+   "h": "LAC",
+   "win": "SF",
+   "pw": 0.7787999999999999,
+   "pa": 30.0775411980923,
+   "ph": 20.73386384524511,
+   "ma": 29.407637300303797,
+   "mh": 19.946363771831813,
+   "line": "SF -9.5",
+   "total": 50.5,
+   "likely": [
+    {
+     "player": "Christian McCaffrey",
+     "team": "SF",
+     "outcome": "30+ rushing yds",
+     "prob": 0.8112827007634369
+    },
+    {
+     "player": "Christian McCaffrey",
+     "team": "SF",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7591980975432043
+    },
+    {
+     "player": "Justin Herbert",
+     "team": "LAC",
+     "outcome": "170+ passing yds",
+     "prob": 0.7536960689760432
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "team": "SF",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7521930561404682
+    },
+    {
+     "player": "Brock Purdy",
+     "team": "SF",
+     "outcome": "230+ passing yds",
+     "prob": 0.7256239912849494
+    },
+    {
+     "player": "David Njoku",
+     "team": "LAC",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7249659798054408
+    },
+    {
+     "player": "Ladd McConkey",
+     "team": "LAC",
+     "outcome": "40+ receiving yds",
+     "prob": 0.7161540091454794
+    },
+    {
+     "player": "Keenan Allen",
+     "team": "SF",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7159345893832431
+    },
+    {
+     "player": "George Kittle",
+     "team": "SF",
+     "outcome": "25+ receiving yds",
+     "prob": 0.7156712240743975
+    },
+    {
+     "player": "Kaelon Black",
+     "team": "SF",
+     "outcome": "15+ rushing yds",
+     "prob": 0.7118630668874121
+    }
+   ],
+   "td": [
+    {
+     "player": "Christian McCaffrey",
+     "team": "SF",
+     "prob": 0.6173632062879658
+    },
+    {
+     "player": "Omarion Hampton",
+     "team": "LAC",
+     "prob": 0.48061775597495204
+    },
+    {
+     "player": "George Kittle",
+     "team": "SF",
+     "prob": 0.34400183319760275
+    }
+   ]
+  }
+ ]
+}
