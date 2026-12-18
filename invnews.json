@@ -10,8 +10,153 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-17T17:09:37-05:00",
+ "updated": "2026-12-18T08:09:41-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-18T08:09:41-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks jump as chip makers rebound: S&P 500 up 3.2%, Nasdaq up 4.1%",
+     "summary": "Wall Street had its second-best day of the year on Thursday. The Dow rose 1,057 points, or 2.2%, the S&P 500 gained 3.2% and the Nasdaq climbed 4.1%. Chip stocks led. Nvidia and AMD each rose almost 12%. Even so, the S&P 500 is still about 8% below its record.",
+     "why": "Chip companies are big parts of the major indexes, so their swings move many retirement and index-fund accounts at once.",
+     "companies": [
+      "NVDA",
+      "AMD",
+      "INTC",
+      "AVGO"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+       "published": "2026-12-17"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+       "published": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Micron beats forecasts, but its shares fall after the report",
+     "summary": "Micron, a big maker of computer memory chips, reported sales of $63.61 billion. Analysts expected $62.12 billion. Profit per share was $39.93, above the $38.34 expected. Even so, shares fell more than 6% after the close. Some investors wanted a bigger stock buyback after a strong run.",
+     "why": "Micron's drop shows that even strong results may not lift a stock after a big run-up, which can weigh on other chip stocks.",
+     "companies": [
+      "MU"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Lutnick grilled by senators over Nvidia chips reaching China",
+     "summary": "Commerce Secretary Howard Lutnick faced the Senate Banking Committee about Nvidia chips that reached China. Lawmakers from both parties criticized him, and one called for him to resign. He said trade officials set the export rules. The White House said Trump still has full confidence in him. Nvidia shares rose nearly 9% during the hearing.",
+     "why": "Rules on chip sales to China could change how much money Nvidia and other chip makers earn abroad.",
+     "companies": [
+      "NVDA",
+      "AMD"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil jumps 4% as Iran attacks tankers in the Gulf",
+     "summary": "U.S. crude oil rose 4% to $81.51 a barrel on Thursday. Brent, the world benchmark, gained 4% to $89.66. At least five tankers were attacked in the Persian Gulf and the Strait of Hormuz, a key shipping route, according to a UK maritime monitor. Analysts expect more attacks on ships.",
+     "why": "Higher oil prices can raise gas and shipping costs and add to inflation, which can keep interest rates higher.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "Bank of Japan raises its rate to 1.5%, the highest in 31 years",
+     "summary": "Japan's central bank raised its main interest rate by 0.25 percentage points to 1.5%. Two of nine board members voted against the move. Core inflation in Japan hit 2.6% in November, the highest in a year. The yen stayed near 161 per dollar. Japan's 10-year government bond yield rose to 2.707%.",
+     "why": "Higher Japanese rates can pull money back to Japan and shake global bond and currency markets, which U.S. investors also feel.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "Jobless claims fall to 181,000; import prices up 9.7% from a year ago",
+     "summary": "Fewer people filed for unemployment aid last week: 181,000, below the 195,000 economists expected and tied for the lowest since 1969. Import prices rose 0.8% in November and are up 9.7% from a year earlier, the biggest jump since June 2022. Single-family home starts fell 6.5%.",
+     "why": "A strong job market with rising import prices can make the Fed less willing to cut rates, which affects loan and mortgage costs.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance (Reuters)",
+       "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Lennar misses profit and sales forecasts and warns of fewer home sales",
+     "summary": "Homebuilder Lennar earned $0.79 per share after adjustments. Analysts expected $1.43. Profit on each home sold shrank to 12.2% from 17.0% a year earlier. Lennar expects about 70,000 home deliveries next year, down from 77,670. Its CEO said the market continued to deteriorate. Shares fell after the report.",
+     "why": "Weak results from a top homebuilder point to a slowing housing market, which matters for builders and for people looking to buy homes.",
+     "companies": [
+      "LEN"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-sinks-8-steep-q4-222216130.html",
+       "published": "2026-12-16"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Ether jumps nearly 10% after SEC staff statement on DeFi lending",
+     "summary": "Ether rose 9.6% to about $1,489 on Thursday, and bitcoin gained 4.5% to about $45,960. SEC staff said on Dec. 16 that some DeFi lending, which is lending done by computer programs without a bank, is not a securities deal. It is a staff view, not a binding rule. A chip-stock rally also helped.",
+     "why": "Clearer rules can lower risk for crypto lending projects, but the statement is not a law and does not cover all DeFi.",
+     "companies": [
+      "IBIT"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-17-230406006.html",
+       "published": "2026-12-17"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-17T17:09:37-05:00",
@@ -564,153 +709,6 @@
        "outlet": "SEC (AstraZeneca filing)",
        "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm",
        "published": "2026-12-15"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-15T08:09:57-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Stocks fall again Monday: S&P 500 drops 1.15% and ends below 7,000",
-     "summary": "The S&P 500 fell 1.15% to 6,984.58. The Dow lost 494 points, or 1%, and the Nasdaq dropped 1.18%. Stocks gave up an early gain. Banks were among the biggest drags on worries that higher interest rates could slow the economy.",
-     "why": "Falling stocks hit retirement and brokerage account values, and this was the second straight weekly drop for the S&P 500 and Dow.",
-     "companies": [
-      "JPM"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html",
-       "published": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "Fed official expects more rate hikes; 10-year Treasury yield sits near 4.9%",
-     "summary": "St. Louis Fed President Alberto Musalem said he expects several more rate increases. The 10-year Treasury yield ended near 4.90%, and the 2-year near 4.78%. The Fed raised rates last week and signaled more hikes in 2027.",
-     "why": "Higher Treasury yields push up borrowing costs such as mortgage rates, and they can pull money away from stocks.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-       "published": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Oracle beats expectations as cloud sales jump 80%, but backlog shrinks",
-     "summary": "Oracle reported $22.1 billion in sales, up 38% from a year earlier and above the $21.32 billion expected. Cloud sales rose 80% to $14.3 billion. But its backlog of signed deals fell to $638 billion from $664 billion, and cash flow was negative. Shares rose after hours.",
-     "why": "Oracle is a gauge of AI computing demand, which has been a big worry for tech stocks lately.",
-     "companies": [
-      "ORCL"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-       "published": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Boeing falls more than 5% as GE engine fix fails testing, 777X delay feared",
-     "summary": "GE Aerospace said its first fix for a durability problem in the 777X engine did not pass testing, and it is trying a different approach. Boeing shares fell more than 5% early Monday to a 20-month low. Analysts say deliveries planned for 2027 could slip to 2028.",
-     "why": "A longer delay for Boeing's new big jet could push back sales and cash the company is counting on.",
-     "companies": [
-      "BA",
-      "GE"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/14/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-delay-fears.html",
-       "published": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Stellantis idles North American plants; shares fall 8% to a record low",
-     "summary": "Stellantis said it will pause production at plants in North America for one to eight weeks to cut its stock of unsold vehicles. Its Chrysler, Dodge, Ram and Jeep brands held 150 to 180 days of supply, against an industry average of 92. Shares fell 8.1% to $3.07.",
-     "why": "Too many unsold cars can force big discounts and job cuts, and the pause shows weak demand for the maker's trucks and SUVs.",
-     "companies": [
-      "STLA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-       "published": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Bristol Myers shares sink after stroke drug fails late-stage trial",
-     "summary": "A blood-thinner drug called milvexian, made with Johnson & Johnson, did not beat a placebo at preventing repeat strokes in a late-stage trial. Bristol Myers shares fell about 8% to 9% Monday, and J&J fell about 1%. Another trial, in heart rhythm patients, reports in early 2027.",
-     "why": "The drug was seen as a possible future top seller for Bristol Myers, so the miss raises doubts about the company's growth.",
-     "companies": [
-      "BMY",
-      "JNJ"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial.html",
-       "published": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "US set to sign Vietnam trade deal at G20; Boeing jet order",
-     "summary": "President Trump was expected to sign a trade deal with Vietnam at the G20 summit in Florida Monday. Vietnam would drop tariffs on U.S. industrial goods and most farm goods. The U.S. tariff rate was not given. It did not say if Boeing's $19.5 billion Vietnam jet order is part of it.",
-     "why": "Tariff deals change what imported goods cost and affect companies that sell or make products abroad.",
-     "companies": [
-      "BA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
-       "published": "2026-12-13"
-      }
-     ]
-    },
-    {
-     "topic": "Crypto",
-     "headline": "Bitcoin drops about 5% to near $44,600, close to its two-year low",
-     "summary": "Bitcoin briefly fell below $44,000 early Tuesday and traded near $44,578, down 5.3%. It has lost more than 20% since Dec. 2 and sits not far from a two-year low near $41,000. Reports point to rate-hike worries and fears that quantum computers could threaten its security.",
-     "why": "Higher interest rates make coins that pay no income less attractive, and sharp drops can hurt crypto-linked stocks and funds.",
-     "companies": [
-      "COIN"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://uk.finance.yahoo.com/news/wall-street-futures-advance-oracle-100157191.html",
-       "published": "2026-12-15"
-      },
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-btc-usd-today-driving-143051950.html",
-       "published": "2026-12-14"
       }
      ]
     }
