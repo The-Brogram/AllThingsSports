@@ -10,8 +10,140 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-18T08:09:41-05:00",
+ "updated": "2026-12-18T17:09:53-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-18T17:09:53-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks jump for a third day as tech leads a big rebound",
+     "summary": "The S&P 500 rose 1.46% to 7,301 on Friday. The Nasdaq gained 1.92% and the Dow added 600 points, or 1.23%. Tech led the rally, and cybersecurity stocks rose after a wave of hacking incidents. The S&P 500 gained about 3.3% for the week.",
+     "why": "The rebound helped erase much of this month's losses in stocks, though the Nasdaq is still about 10% below its record high.",
+     "companies": [
+      "CRWD",
+      "ZS"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+       "published": "2026-12-18"
+      },
+      {
+       "outlet": "Yahoo Finance (Investor's Business Daily)",
+       "url": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today-dow-jumps.html",
+       "published": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Micron beats forecasts but its stock falls more than 6%",
+     "summary": "Memory chip maker Micron said sales were $63.61 billion, more than four times a year earlier, and beat what analysts expected. Profit per share was $39.93 versus $38.34 expected. Its forecast for next quarter was only slightly above expectations. Shares fell more than 6% on Friday.",
+     "why": "Even strong results did not satisfy investors in a stock that has roughly tripled this year, which shows how high expectations are for AI-linked chip companies.",
+     "companies": [
+      "MU"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Anthropic stock jumps 12% to top $2 trillion in value",
+     "summary": "Anthropic shares rose 12% on Friday, lifting the company's total stock value above $2 trillion for the first time. It went public in November. It is set to join the Nasdaq-100 index when trading opens Monday, which means index funds will need to buy its shares.",
+     "why": "Because many funds track the Nasdaq-100, adding a company this large can shift money toward it and affect the index's makeup.",
+     "companies": [
+      "ANT"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+       "published": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "ECB raises rates, Bank of England holds, Japan hikes to 31-year high",
+     "summary": "The European Central Bank raised its main rate 0.25 percentage points to 2.75%, its third hike this year. The Bank of England surprised markets by holding at 4%, in a 5-4 vote. Japan's central bank raised its rate 0.25 points to 1.5%, the highest in 31 years.",
+     "why": "Central banks abroad are still raising rates to fight inflation, as the Fed did on Dec. 9, which keeps pressure on borrowing costs worldwide.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+       "published": "2026-12-17"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "Consumer mood improves a bit and inflation worries ease",
+     "summary": "The University of Michigan's final December reading of consumer sentiment rose to 56.4. Analysts expected 55.7. People now expect prices to rise 3.5% over the next year, down from before, and 3.2% a year over the next five years.",
+     "why": "Expectations of lower inflation matter to the Fed, which has been raising rates and is watching how shoppers see prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html#sentiment",
+       "published": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nike misses estimates as sales fall 11%",
+     "summary": "Nike reported sales of $11.02 billion, below the $11.10 billion analysts expected, and down 11% from a year earlier. Profit per share was 37 cents versus 38 cents expected. Sales fell in North America and sank 29% in Greater China. Nike kept its full-year outlook.",
+     "why": "Nike's shares are down nearly 50% this year, and weak sales in China and the US show shoppers pulling back on big consumer brands.",
+     "companies": [
+      "NKE"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+       "published": "2026-12-17"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Nvidia board letter adds questions about Jensen Huang's return as CEO",
+     "summary": "A letter from Nvidia's board to Senator Cory Booker says it had no choice but to bring back CEO Jensen Huang after he stepped down in November. It says the board talked with Trump administration officials the day after he left. Nvidia shares are down as much as 25% this year.",
+     "why": "Leadership turmoil at one of the market's largest companies matters because Nvidia's stock moves the whole tech sector and many index funds.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html",
+       "published": "2026-12-18"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-18T08:09:41-05:00",
@@ -618,97 +750,6 @@
        "outlet": "Yahoo Finance",
        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-ahead-tuesday-133200628.html",
        "published": "2026-12-14"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-15T17:09:39-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Stocks fall as hot inflation data and tech worries hit Wall Street",
-     "summary": "The Dow fell 786 points, or 1.6%, to 47,713. The S&P 500 lost 1.3% and the Nasdaq lost 0.9%. The Dow is now down for 2026. Reports blamed a hotter-than-expected wholesale inflation reading, doubts about AI spending, and a weak Nvidia. A fear gauge called the VIX rose to about 25.",
-     "why": "A drop like this can shrink retirement and brokerage balances, and it shows investors are nervous about higher interest rates and the cost of building AI.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
-       "published": "2026-12-15"
-      },
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html",
-       "published": "2026-12-15"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "Wholesale core prices rise 0.4% in November, more than expected",
-     "summary": "Prices that businesses pay at the wholesale level fell 0.1% in November overall. But the core number, which leaves out food and energy, rose 0.4%. Analysts had expected 0.2%. The government also said October's core reading was up 0.4%.",
-     "why": "Wholesale costs often reach store shelves later, and hot readings raise the chance the Fed keeps raising rates, which makes loans and mortgages cost more.",
-     "companies": [],
-     "official": true,
-     "sources": [
-      {
-       "outlet": "Bureau of Labor Statistics",
-       "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
-       "published": "2026-12-15"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "New York Fed's Williams says more rate hikes likely next year",
-     "summary": "John Williams, who leads the New York Fed, said some further tightening of policy will likely be right next year. He gave no number of hikes. He still expects inflation to return to the Fed's 2% goal by 2029. The Fed just raised rates by 0.25 percentage points to a range of 4% to 4.25%.",
-     "why": "If rates keep rising, borrowing costs for homes, cars and businesses stay high, and that has been weighing on stock prices.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/economy/policy/articles/another-fed-member-sees-more-202256051.html",
-       "published": "2026-12-15"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Oracle beats forecasts as its cloud business grows 80%",
-     "summary": "Oracle earned $2.04 per share, adjusted, versus $1.89 analysts expected. Sales were $22.1 billion, up 38% from a year earlier. Its cloud sales grew 80%. It said it burned $24.4 billion more cash than it took in during the quarter. Shares rose, almost 10% on Tuesday by CNBC's count.",
-     "why": "Oracle's strong results eased some doubts about demand for AI computing, but its huge spending kept worries about how AI projects get paid for.",
-     "companies": [
-      "ORCL"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-       "published": "2026-12-14"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "AstraZeneca to buy Rhythm Pharmaceuticals for about $10.1 billion",
-     "summary": "AstraZeneca agreed to buy Rhythm, a maker of rare-disease obesity drugs, for $128 per share in cash, about $10.1 billion. Rhythm holders may also get up to $14 per share more if drug approval goals are met. The deal is expected to close in the first half of 2027.",
-     "why": "Big drug deals like this show large drugmakers are paying up for rare-disease and obesity treatments, and the deal still needs shareholder and regulator approval.",
-     "companies": [
-      "AZN",
-      "RYTM"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "SEC (AstraZeneca filing)",
-       "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm",
-       "published": "2026-12-15"
       }
      ]
     }
