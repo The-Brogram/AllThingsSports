@@ -1,0 +1,32 @@
+date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
+20261219,401873125,SEA@PHI,prop,Saquon Barkley,3929630.0,Total Rushing Yards (incl. overtime),under,46.5,,0.6143441929936232,0.09053466918409936,True
+20261219,401873125,SEA@PHI,prop,Zach Charbonnet,4426385.0,Total Rushing Yards (incl. overtime),under,70.5,,0.610658501156909,0.08684897734738517,True
+20261219,401873125,SEA@PHI,prop,Emanuel Wilson,4887558.0,Total Rushing Yards (incl. overtime),over,40.5,,0.5687660690581872,0.04495654524866333,False
+20261219,401873125,SEA@PHI,prop,Joe Milton III,4360698.0,Total Rushing Yards (incl. overtime),under,19.5,,0.5616532963653766,0.037843772555852806,True
+20261219,401873125,SEA@PHI,prop,Sam Darnold,3912547.0,Total Passing Yards (incl. overtime),over,215.5,,0.5414586699556742,0.01764914614615032,False
+20261219,401873125,SEA@PHI,prop,Jaxon Smith-Njigba,4430878.0,Total Receiving Yards (incl. overtime),over,102.5,,0.5359894360409808,0.01217991223145698,False
+20261219,401873125,SEA@PHI,prop,Cooper Kupp,2977187.0,Total Receiving Yards (incl. overtime),over,15.5,,0.5340595118553001,0.01024998804577626,True
+20261219,401873125,SEA@PHI,prop,AJ Barner,4576297.0,Total Receiving Yards (incl. overtime),over,19.5,,0.5262365776050837,0.0024270537955598526,False
+20261219,401873125,SEA@PHI,prop,Rashid Shaheed,4032473.0,Total Receiving Yards (incl. overtime),over,17.5,,0.5164744568611453,-0.007335066948378488,False
+20261219,401873125,SEA@PHI,prop,Makai Lemon,4870795.0,Total Receiving Yards (incl. overtime),under,29.5,,0.5164744568611452,-0.007335066948378599,False
+20261219,401873125,SEA@PHI,prop,DeVonta Smith,4241478.0,Total Receiving Yards (incl. overtime),under,58.5,,0.5123718558569241,-0.011437667952599706,False
+20261219,401873125,SEA@PHI,prop,Joe Milton III,4360698.0,Total Passing Yards (incl. overtime),under,166.5,,0.5036461864263917,-0.02016333738313214,False
+20261219,401873125,SEA@PHI,game,,,PHI moneyline,,,508.0,,0.058528000000000024,False
+20261219,401873126,CHI@BUF,prop,Josh Allen,3918298.0,Total Rushing Yards (incl. overtime),under,42.5,,0.6278774768235209,0.10406795301399707,True
+20261219,401873126,CHI@BUF,prop,Sam Roush,4685504.0,Total Receiving Yards (incl. overtime),under,22.5,,0.62764387612189,0.10383435231236615,True
+20261219,401873126,CHI@BUF,prop,D'Andre Swift,4259545.0,Total Rushing Yards (incl. overtime),under,46.5,,0.617708613906941,0.09389909009741715,True
+20261219,401873126,CHI@BUF,prop,Caleb Williams,4431611.0,Total Rushing Yards (incl. overtime),under,17.5,,0.6168387365332517,0.09302921272372788,True
+20261219,401873126,CHI@BUF,prop,James Cook,4379399.0,Total Rushing Yards (incl. overtime),under,94.5,,0.5972874812798241,0.07347795747030028,False
+20261219,401873126,CHI@BUF,prop,Kalif Raymond,2973405.0,Total Receiving Yards (incl. overtime),under,30.5,,0.5962672649775149,0.07245774116799109,True
+20261219,401873126,CHI@BUF,prop,Kyle Monangai,4608686.0,Total Rushing Yards (incl. overtime),under,41.5,,0.5605470280187635,0.03673750420923971,True
+20261219,401873126,CHI@BUF,prop,Keon Coleman,4635008.0,Total Receiving Yards (incl. overtime),over,18.5,,0.5423349757656507,0.01852545195612687,False
+20261219,401873126,CHI@BUF,prop,Dalton Kincaid,4385690.0,Total Receiving Yards (incl. overtime),under,43.5,,0.5420085986006344,0.018199074791110603,True
+20261219,401873126,CHI@BUF,prop,Khalil Shakir,4373678.0,Total Receiving Yards (incl. overtime),over,55.5,,0.5374423042121514,0.013632780402627609,False
+20261219,401873126,CHI@BUF,prop,DJ Moore,3915416.0,Total Receiving Yards (incl. overtime),under,62.5,,0.5279938045896329,0.004184280780109018,False
+20261219,401873126,CHI@BUF,prop,Luther Burden III,4685278.0,Total Receiving Yards (incl. overtime),under,61.5,,0.523440720094707,-0.0003688037148168455,False
+20261219,401873126,CHI@BUF,prop,D'Andre Swift,4259545.0,Total Receiving Yards (incl. overtime),under,16.5,,0.5228524085352536,-0.000957115274270226,False
+20261219,401873126,CHI@BUF,prop,Ty Johnson,3915411.0,Total Receiving Yards (incl. overtime),under,15.5,,0.5201654063127042,-0.0036441174968195877,False
+20261219,401873126,CHI@BUF,prop,Josh Allen,3918298.0,Total Passing Yards (incl. overtime),over,255.5,,0.5182931803572809,-0.005516343452242944,False
+20261219,401873126,CHI@BUF,prop,Caleb Williams,4431611.0,Total Passing Yards (incl. overtime),over,253.5,,0.5140358644420264,-0.009773659367497411,False
+20261219,401873126,CHI@BUF,prop,Rome Odunze,4431299.0,Total Receiving Yards (incl. overtime),over,65.5,,0.5123718558569241,-0.011437667952599706,False
+20261219,401873126,CHI@BUF,game,,,Under 56.5,,,-105.0,,0.024316666666666764,True
