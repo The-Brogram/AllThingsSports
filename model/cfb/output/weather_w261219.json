@@ -1,6 +1,6 @@
 {
  "TENN": {
-  "temp": 38,
+  "temp": 41,
   "wind": "0 mph",
   "dir": "",
   "rain": 0,
@@ -10,9 +10,9 @@
   "rain_end": 0
  },
  "TEX": {
-  "temp": 62,
+  "temp": 64,
   "wind": "5 mph",
-  "dir": "SSE",
+  "dir": "SE",
   "rain": 0,
   "short": "Sunny",
   "temp_end": 63,
