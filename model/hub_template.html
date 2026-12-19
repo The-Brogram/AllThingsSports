@@ -5125,7 +5125,7 @@ function cfcard(g){const s=cfst(g),A=cft(g.a),H=cft(g.h),pk=g.pick,fin=g.done;
   <dl class="ln"><div><dt>Market</dt><dd>${g.line?esc(g.line)+(g.total?` · O/U ${g.total}`:''):'<span class="nl">No line</span>'}</dd></div><div><dt>${fin?'Result':'Model'}</dt><dd>${fin?(res||'<span class="nl">No pick made</span>'):pw!=null?`${pk} ${pc(pw)}`:'<span class="nl">Built game week</span>'}</dd></div></dl>
   <div class="ft"><span class="cfconf">${[...new Set([g.ca,g.ch].filter(Boolean))].join(' · ')||'Non-conference'}${g.neutral?' · neutral':''}</span>${g.report?`<button class="lk go" data-cg="${g.id}">Game Book</button>`:''}</div></article>`}
 function cfgame(g){const A=cft(g.a),H=cft(g.h);
-  return`<div class="gdbar"><a class="lk" href="#cfb-week-${g.wk}">← All Week ${g.wk} games</a><b>${g.ra?'#'+g.ra+' ':''}${esc(A.name)} ${g.neutral?'vs':'at'} ${g.rh?'#'+g.rh+' ':''}${esc(H.name)}</b>${g.report?`<a class="lk" href="${esc(g.report)}">Open as its own page ↗</a>`:''}</div>
+  return`<div class="gdbar"><a class="lk" href="#cfb-week-${g.wk}">← All ${esc(cfwl(g.wk))} games</a><b>${g.ra?'#'+g.ra+' ':''}${esc(A.name)} ${g.neutral?'vs':'at'} ${g.rh?'#'+g.rh+' ':''}${esc(H.name)}</b>${g.report?`<a class="lk" href="${esc(g.report)}">Open as its own page ↗</a>`:''}</div>
   ${g.report?`<div class="gbhost" id="cfbhost"><p class="note">Loading the Game Book…</p></div>`:`<p class="note">No Game Book for this game.</p>`}`}
 
 function cfbrecord(){const box=$('#v-cfb-record');if(!box.dataset.ready){box.dataset.ready=1;box.innerHTML=`<p class="note">Loading…</p>`}
