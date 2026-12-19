@@ -1,0 +1,17 @@
+date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
+20261217,401873124,SF@LAC,prop,Kaelon Black,4696044.0,Total Rushing Yards (incl. overtime),under,35.5,,0.5834273037176441,0.05961777990812023,True
+20261217,401873124,SF@LAC,prop,George Kittle,3040151.0,Total Receiving Yards (incl. overtime),under,54.5,,0.5625664215290911,0.03875689771956725,True
+20261217,401873124,SF@LAC,prop,Christian McCaffrey,3117251.0,Total Rushing Yards (incl. overtime),under,63.5,,0.551962738544651,0.02815321473512722,False
+20261217,401873124,SF@LAC,prop,Brock Purdy,4361741.0,Total Passing Yards (incl. overtime),over,260.5,,0.5474352730202476,0.0236257492107238,False
+20261217,401873124,SF@LAC,prop,Justin Herbert,4038941.0,Total Passing Yards (incl. overtime),under,222.5,,0.5231295906771193,-0.0006799331324045532,False
+20261217,401873124,SF@LAC,prop,Quentin Johnston,4429025.0,Total Receiving Yards (incl. overtime),over,43.5,,0.5230698653959489,-0.0007396584135749285,False
+20261217,401873124,SF@LAC,prop,Ladd McConkey,4612826.0,Total Receiving Yards (incl. overtime),under,63.5,,0.5149996177334812,-0.008809906076042595,False
+20261217,401873124,SF@LAC,prop,Omarion Hampton,4685382.0,Total Rushing Yards (incl. overtime),under,54.5,,0.5123858324089188,-0.011423691400605063,True
+20261217,401873124,SF@LAC,prop,Deebo Samuel Sr.,3126486.0,Total Receiving Yards (incl. overtime),over,39.5,,0.5117753669653831,-0.012034156844140775,False
+20261217,401873124,SF@LAC,prop,Keenan Allen,15818.0,Total Receiving Yards (incl. overtime),under,36.5,,0.503774610382411,-0.020034913427112833,False
+20261217,401873124,SF@LAC,prop,Christian McCaffrey,3117251.0,Total Receiving Yards (incl. overtime),under,34.5,,0.5031384490189634,-0.020671074790560406,False
+20261217,401873124,SF@LAC,prop,Justin Herbert,4038941.0,Total Rushing Yards (incl. overtime),over,26.5,,0.5027726162331928,-0.021036907576331032,False
+20261217,401873124,SF@LAC,prop,Brock Purdy,4361741.0,Total Rushing Yards (incl. overtime),under,18.5,,0.5019875254561482,-0.021821998353375616,False
+20261217,401873124,SF@LAC,prop,Mike Evans,16737.0,Total Receiving Yards (incl. overtime),under,52.5,,0.5015700382789576,-0.022239485530566205,False
+20261217,401873124,SF@LAC,prop,David Njoku,3123076.0,Total Receiving Yards (incl. overtime),over,20.5,,0.5,-0.023809523809523836,False
+20261217,401873124,SF@LAC,game,,,LAC moneyline,,,416.0,,0.14139200000000007,False

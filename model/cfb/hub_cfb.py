@@ -42,16 +42,22 @@ def odds(c):
     return o.get("details"), o.get("overUnder")
 
 
+POST = 16  # the hub's week number for the bowls and playoff
+
+
 def scoreboard_games(ap):
     """Every in-scope game of the season from ESPN's weekly scoreboards, plus team info."""
     games, teams, weeks = [], {}, []
     files = sorted(glob.glob(f"{D}/sb/{SEASON}_2_*.json"), key=lambda f: int(re.search(r"_(\d+)\.json$", f).group(1)))
+    files += [f"{D}/sb/{SEASON}_3_1.json"] if os.path.exists(f"{D}/sb/{SEASON}_3_1.json") else []  # every bowl and playoff game, shown as week POST
     cur = load(f"{D}/sb.json")
     cw = int(cur.get("week", {}).get("number", 0)) if cur else 0
+    if cw > 1000:  # a postseason day slate (fetch_cfb.py numbers it YYMMDD)
+        cw = POST
     for f in files:
-        wk = int(re.search(r"_(\d+)\.json$", f).group(1))
+        wk = POST if "_3_" in f else int(re.search(r"_(\d+)\.json$", f).group(1))
         ev = load(f).get("events", [])
-        if wk == cw and cur.get("events"):
+        if wk == cw and wk != POST and cur.get("events"):
             ev = cur["events"]  # the slate file is fresher
         if not ev:
             continue
@@ -75,15 +81,17 @@ def scoreboard_games(ap):
                 old = teams.get(ab, {})
                 teams[ab] = dict(name=t.get("displayName"), short=t.get("location"), nick=t.get("name"), conf=cf(x) or old.get("conf"),
                                  color="#" + (t.get("color") or "888888"), rec=rec or old.get("rec"), wk=max(wk, old.get("wk", 0)))
+            if "TBD" in (h["team"]["abbreviation"], a["team"]["abbreviation"]):
+                continue  # a playoff game whose opponent is not decided yet
             st = e["status"]["type"]
             det, ou = odds(c)
             kept.append(dict(id=e["id"], wk=wk, kick=e["date"], a=a["team"]["abbreviation"], h=h["team"]["abbreviation"], ra=rk(a) if rk(a) <= 25 else None, rh=rk(h) if rk(h) <= 25 else None,
                              ca=cf(a), ch=cf(h), neutral=bool(c.get("neutralSite")), confg=bool(c.get("conferenceCompetition")), venue=(c.get("venue") or {}).get("fullName"),
                              done=bool(st.get("completed")), live=st.get("state") == "in", sa=int(a["score"]) if st.get("completed") else None, sh=int(h["score"]) if st.get("completed") else None,
-                             line=det, total=ou, tv=next((b.get("names", [None])[0] for b in c.get("broadcasts", []) if b.get("names")), None)))
+                             line=det, total=ou, bowl=((c.get("notes") or [{}])[0].get("headline") if wk == POST else None), tv=next((b.get("names", [None])[0] for b in c.get("broadcasts", []) if b.get("names")), None)))
         if kept:
             ds = sorted(x["kick"] for x in kept)
-            weeks.append(dict(n=wk, start=ds[0][:10], end=ds[-1][:10], games=len(kept)))
+            weeks.append(dict(n=wk, start=ds[0][:10], end=ds[-1][:10], games=len(kept)) | (dict(lab="Bowls and Playoff", short="Bowls") if wk == POST else {}))
             games += kept
     return games, teams, weeks, cw
 
@@ -275,7 +283,9 @@ def build(hub, copy_report):
             teams[t]["rank"] = r
     files = attach_picks(games, copy_report, hub)
     d = C.load()
-    hand = load(os.path.join(HERE, "qb.json")).get(str(cw), {})
+    q = load(os.path.join(HERE, "qb.json"))
+    sw = int(load(f"{D}/sb.json").get("week", {}).get("number", 0) or 0)
+    hand = q.get(str(sw)) or (q.get("1", {}) if sw > 1000 else {}) if cw == POST else q.get(str(cw), {})  # postseason: the day's slate
     data = dict(season=SEASON, built=pd.Timestamp.now().strftime("%a %b %-d, %-I:%M %p"), week=cw, poll=poll, weeks=weeks, teams=teams, games=games,
                 record=record(games), teampos=teampos(d, teams, ranks), qb_notes=hand.get("note", {}), qb_checked=hand.get("checked"),
                 bt=load(f"{OUT}/backtest.json").get("mae_margin"))

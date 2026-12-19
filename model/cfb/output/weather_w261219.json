@@ -1,0 +1,32 @@
+{
+ "TENN": {
+  "temp": 38,
+  "wind": "0 mph",
+  "dir": "",
+  "rain": 0,
+  "short": "Sunny",
+  "temp_end": 42,
+  "wind_end": "0 mph",
+  "rain_end": 0
+ },
+ "TEX": {
+  "temp": 62,
+  "wind": "5 mph",
+  "dir": "SSE",
+  "rain": 0,
+  "short": "Sunny",
+  "temp_end": 63,
+  "wind_end": "0 mph",
+  "rain_end": 0
+ },
+ "MIA": {
+  "temp": 65,
+  "wind": "9 mph",
+  "dir": "N",
+  "rain": 0,
+  "short": "Partly Cloudy",
+  "temp_end": 61,
+  "wind_end": "8 mph",
+  "rain_end": 0
+ }
+}

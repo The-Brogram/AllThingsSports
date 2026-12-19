@@ -1,0 +1,114 @@
+{
+"week": 261219,
+"built": "2026-12-19 13:04",
+"games": [
+{
+"id": "bois-tex",
+"espn": "401874297",
+"kick_utc": "2026-12-19T20:30Z",
+"conf_a": null,
+"conf_h": "SEC",
+"spread_home": 18.5,
+"ml_a": 625,
+"ml_h": -950,
+"name_a": "Boise State Broncos",
+"name_h": "Texas Longhorns",
+"rec_a": "11-2",
+"rec_h": "10-3",
+"venue": "DKR-Texas Memorial Stadium",
+"neutral": false,
+"a": "BOIS",
+"h": "TEX",
+"ra": null,
+"rh": 5,
+"line": "TEX -18.5",
+"total": 51.5,
+"ma": 23.284567809723594,
+"mh": 31.307450648526604,
+"pa": 16.99105,
+"ph": 36.313275,
+"win": "TEX",
+"pw": 0.8977,
+"script": [
+0.75365,
+0.03885,
+0.2075
+],
+"td": [
+[
+"Raleek Brown",
+"TEX",
+0.4809792453966792
+],
+[
+"Arch Manning",
+"TEX",
+0.41337575901766044
+],
+[
+"Ryan Wingo",
+"TEX",
+0.38832365751676934
+]
+],
+"notes": [
+"BOIS",
+"TEX"
+]
+},
+{
+"id": "ttu-mia",
+"espn": "401874298",
+"kick_utc": "2026-12-20T00:30Z",
+"conf_a": "Big 12",
+"conf_h": "ACC",
+"spread_home": 7.5,
+"ml_a": 245,
+"ml_h": -305,
+"name_a": "Texas Tech Red Raiders",
+"name_h": "Miami Hurricanes",
+"rec_a": "11-2",
+"rec_h": "11-2",
+"venue": "Hard Rock Stadium",
+"neutral": false,
+"a": "TTU",
+"h": "MIA",
+"ra": 10,
+"rh": 7,
+"line": "MIA -7.5",
+"total": 62.5,
+"ma": 29.59727700395621,
+"mh": 34.72834755698241,
+"pa": 27.3660875,
+"ph": 35.4007125,
+"win": "MIA",
+"pw": 0.717825,
+"script": [
+0.48545,
+0.1407,
+0.37385
+],
+"td": [
+[
+"Mark Fletcher Jr.",
+"MIA",
+0.5419715868850496
+],
+[
+"Malachi Toney",
+"MIA",
+0.40639820473409377
+],
+[
+"Javian Mallory",
+"MIA",
+0.4009062222819327
+]
+],
+"notes": [
+"TTU",
+"MIA"
+]
+}
+]
+}

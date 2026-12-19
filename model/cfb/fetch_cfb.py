@@ -1,6 +1,8 @@
 """Download ESPN college scoreboards + per-game summaries.
-Run: python3 fetch_cfb.py [--week N] [--today-only]
-The slate (data/sb.json) is ESPN's whole week N (Tue-Sat), default the current week."""
+Run: python3 fetch_cfb.py [--week N] [--today-only] [--date YYYY-MM-DD]
+The slate (data/sb.json) is ESPN's whole week N (Tue-Sat), default the current week.
+In the postseason ESPN puts every bowl and playoff game in one "week 1", so the slate is one day's games instead
+(--date, default today in New York) and its week number becomes YYMMDD (e.g. 261219), which keeps every day's files apart."""
 import json
 import os
 import subprocess
@@ -16,6 +18,23 @@ def week_arg():
     if "--week" in a:
         return int(a[a.index("--week") + 1])
     return None
+
+
+def post_slate():
+    """Postseason: keep one day's games in sb.json and number the slate YYMMDD."""
+    from datetime import datetime, timezone
+    from zoneinfo import ZoneInfo
+    sb = load(f"{D}/sb.json")
+    if (sb.get("season") or {}).get("type") != 3:
+        return
+    ny = ZoneInfo("America/New_York")
+    a = sys.argv
+    day = a[a.index("--date") + 1] if "--date" in a else datetime.now(ny).strftime("%Y-%m-%d")
+    et = lambda e: datetime.strptime(e["date"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc).astimezone(ny).strftime("%Y-%m-%d")
+    sb["events"] = [e for e in sb.get("events", []) if et(e) == day]
+    sb["week"] = dict(number=int(day[2:].replace("-", "")), post=True, day=day, espn_week=(sb.get("week") or {}).get("number"))
+    json.dump(sb, open(f"{D}/sb.json", "w"))
+    print(f"postseason slate {day}: {len(sb['events'])} games")
 
 
 def get(url, out):
@@ -34,6 +53,7 @@ def main():
     os.makedirs(f"{D}/sb", exist_ok=True)
     wk = week_arg()
     get(f"{API}/scoreboard?groups=80&limit=400" + (f"&seasontype=2&week={wk}" if wk else ""), f"{D}/sb.json")
+    post_slate()
     get(f"{API}/rankings", f"{D}/rank.json")
     subprocess.run(["curl", "-s", "-m", "40", "-A", "Mozilla/5.0", "-o", f"{D}/covers_inj.html", "https://www.covers.com/sport/football/ncaaf/injuries"], check=False)
     ids = [e["id"] for e in load(f"{D}/sb.json").get("events", [])]

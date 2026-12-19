@@ -441,7 +441,7 @@ main{padding-block:18px 72px}
 #v-cfb-weeks .tr{grid-template-columns:112px minmax(0,1fr) auto}#v-cfb-weeks .tr b{white-space:nowrap;font-size:22px}.tr b .cfrk{font-size:11px}
 .cfconf{font:500 11.5px var(--mono);color:var(--dim)}
 .cfqb{margin-top:22px;background:var(--pan);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px}.cfqb summary{cursor:pointer;font-weight:600;color:var(--fg)}.cfqb li{margin-block:6px;font-size:14px;color:var(--mut)}.cfqb b{color:var(--fg)}
-#v-cfb-weeks .gdbar{margin-top:14px}
+#v-cfb-weeks .gdbar{margin-top:14px}.cfbowl{font-size:12px;color:var(--dim);margin:-2px 0 6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* NBA */
 .sport.nba .sh i{background:#6b8cff;box-shadow:0 0 0 3px rgba(47,111,228,.16)}
 #v-nba .tr{grid-template-columns:96px minmax(0,1fr) auto}#v-nba .tr b{white-space:nowrap}
@@ -1736,7 +1736,7 @@ function railrows(h){let m;
     return{id:g.id,href:'#nba-game-'+g.id,a:g.away,h:g.home,sa:pre?'':g.as_,sh:pre?'':g.hs,meta:fin?'Final':g.state==='in'?'Live':nbtime(g.t)+' '+TZL,live:g.state==='in',ph:g.ph}})}}
   if(m=h.match(/^nhl-game-(\d+)/)){const r=NHL.rail&&NHL.rail(m[1]);return r?{id:m[1],sp:'nhl',...r}:null}
   if((m=h.match(/^cfb-game-(\d+)$/))&&typeof CF!=='undefined'&&CF){const g0=CF.games.find(g=>g.id===m[1]);if(!g0)return null;
-    return{id:m[1],sp:'cfb',head:'Week '+g0.wk,back:'#cfb-week-'+g0.wk,rows:CF.games.filter(g=>g.wk===g0.wk).sort((x,y)=>x.kick.localeCompare(y.kick)).map(g=>({id:g.id,href:'#cfb-game-'+g.id,a:g.a,h:g.h,sa:g.sa??'',sh:g.sh??'',meta:g.done?'Final':g.live?'Live':cfday(g).replace(/,.*/,'')+' '+cftime(g),live:g.live,ph:g.pw==null?null:(g.pick===g.h?g.pw:1-g.pw)}))}}
+    return{id:m[1],sp:'cfb',head:(CF.weeks.find(x=>x.n===g0.wk)||{}).lab||'Week '+g0.wk,back:'#cfb-week-'+g0.wk,rows:CF.games.filter(g=>g.wk===g0.wk).sort((x,y)=>x.kick.localeCompare(y.kick)).map(g=>({id:g.id,href:'#cfb-game-'+g.id,a:g.a,h:g.h,sa:g.sa??'',sh:g.sh??'',meta:g.done?'Final':g.live?'Live':cfday(g).replace(/,.*/,'')+' '+cftime(g),live:g.live,ph:g.pw==null?null:(g.pick===g.h?g.pw:1-g.pw)}))}}
   if((m=h.match(/^ucl-match-(\d+)/))&&typeof UCL!=='undefined'&&UCL){const f0=UCL.byId[m[1]];if(!f0)return null;
     return{id:m[1],sp:'ucl',head:f0.stage||'Matchday',back:'#ucl-md',rows:UCL.fx.filter(f=>f.md===f0.md&&f.stage===f0.stage).sort((x,y)=>x.date.localeCompare(y.date)).map(f=>({id:f.id,href:'#ucl-match-'+f.id,a:f.h.ab||ush(f.h.name),h:f.a.ab||ush(f.a.name),ka:f.h.id,kh:f.a.id,sa:f.hs??'',sh:f.as??'',meta:f.fin?'Final':f.st==='in'?'Live':uet(f.date,{weekday:'short'})+' '+utime(f.date),live:f.st==='in',ph:null,home1:true}))}}
   return null}
@@ -3763,7 +3763,7 @@ const t12=s=>{if(!s)return'';const[hh,mm]=s.split(':').map(Number);return`${hh%1
 function cashrows(sp){
   if(sp==='nfl')return{slate:wname(D.week),rows:G.filter(g=>g.week===D.week&&g.spread!=null&&Math.abs(g.spread)>=3).map(g=>{const hf=g.spread>0,fin=g.status==='final';return{id:'nfl-'+g.id,fav:hf?g.home:g.away,dog:hf?g.away:g.home,home:hf,sp:Math.abs(g.spread),ml:hf?g.ml_h:g.ml_a,mld:hf?g.ml_a:g.ml_h,model:hf?g.ph:1-g.ph,
     when:`${g.day} ${md(g.date)}, ${t12(g.time)} ET`,won:fin&&g.sh!==g.sa?(g.sh>g.sa)===hf:null,live:false,link:'game-'+slug(g.id),fname:T[hf?g.home:g.away]?.name}})};
-  if(sp==='cfb')return{slate:`Week ${CF.week}`,rows:CF.games.filter(g=>g.wk===CF.week).map(g=>{let s=g.sp;if(s==null&&g.line){const m=String(g.line).match(/^(\S+)\s+-([\d.]+)$/);if(m)s=(m[1]===g.h?1:-1)*+m[2]}if(s==null||Math.abs(s)<3)return null;
+  if(sp==='cfb')return{slate:(CF.weeks.find(x=>x.n===CF.week)||{}).lab||`Week ${CF.week}`,rows:CF.games.filter(g=>g.wk===CF.week).map(g=>{let s=g.sp;if(s==null&&g.line){const m=String(g.line).match(/^(\S+)\s+-([\d.]+)$/);if(m)s=(m[1]===g.h?1:-1)*+m[2]}if(s==null||Math.abs(s)<3)return null;
     const hf=s>0,fav=hf?g.h:g.a,rk=hf?g.rh:g.ra;return{id:'cfb-'+g.id,fav,dog:hf?g.a:g.h,home:hf,neu:!!g.neutral,sp:Math.abs(s),ml:null,model:g.pick?(g.pick===fav?g.pw:1-g.pw):null,when:`${cfday(g)}, ${cftime(g)} ${TZL}`,
     won:g.done&&g.sh!==g.sa?(g.sh>g.sa)===hf:null,live:!!g.live,link:'cfb-game-'+g.id,fname:(rk?`#${rk} `:'')+(cft(fav).short||fav)}}).filter(Boolean)};
   const tn=NB.tonight;return{slate:tn?new Date(tn.date+'T12:00:00').toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'}):'Tonight',rows:(tn?tn.games:[]).filter(g=>g.spread!=null&&Math.abs(g.spread)>=3).map(g=>{const hf=g.spread>0;
@@ -5098,14 +5098,14 @@ function cfbweeks(w,gid){const box=$('#v-cfb-weeks');
   cfwrap('#v-cfb-weeks',()=>{if(w&&cfwk(w))CS.wk=w;const gg=gid&&CF.games.find(x=>x.id===gid);if(gg)CS.wk=gg.wk;cfdraw(gid)})}
 function cfdraw(gid){const wk=CS.wk,all=CF.games.filter(g=>g.wk===wk),gs=all.filter(cfin).sort((a,b)=>a.kick.localeCompare(b.kick)||a.id.localeCompare(b.id));
   const graded=all.filter(g=>'right' in g),right=graded.filter(g=>g.right).length,books=all.filter(g=>g.report).length;
-  const rail=CF.weeks.map(x=>{const done=CF.games.filter(g=>g.wk===x.n).every(g=>g.done);return`<button data-cw="${x.n}" class="${done?'done':''} ${x.n===CF.week?'cur':''}" aria-pressed="${x.n===wk}">W${x.n}<small>${x.n===CF.week?'now':new Date(x.start+'T12:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'})}</small></button>`}).join('');
+  const rail=CF.weeks.map(x=>{const done=CF.games.filter(g=>g.wk===x.n).every(g=>g.done);return`<button data-cw="${x.n}" class="${done?'done':''} ${x.n===CF.week?'cur':''}" aria-pressed="${x.n===wk}">${x.short?esc(x.short):'W'+x.n}<small>${x.n===CF.week?'now':new Date(x.start+'T12:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'})}</small></button>`}).join('');
   const days=[...new Set(gs.map(cfday))];
   const g0=gid&&all.find(g=>g.id===gid);
-  $('#v-cfb-weeks').innerHTML=`<div class="cfhead"><div><div class="eyebrow"><span>College football · ${CF.season}</span><span class="upd">Updated ${esc(CF.built)} ET</span></div><h2>Week ${wk}</h2><p class="note">${cfrange(wk)} · ${all.length} games with a Top 25 team or an SEC, ACC, Big Ten or Big 12 team</p></div></div>
+  $('#v-cfb-weeks').innerHTML=`<div class="cfhead"><div><div class="eyebrow"><span>College football · ${CF.season}</span><span class="upd">Updated ${esc(CF.built)} ET</span></div><h2>${esc(cfwl(wk))}</h2><p class="note">${cfrange(wk)} · ${all.length} games with a Top 25 team or an SEC, ACC, Big Ten or Big 12 team</p></div></div>
   <div class="wstrip cfrail" role="group" aria-label="Week">${rail}</div>
   ${g0?cfgame(g0):`<div class="wsum">${stat(all.length,'Games','book','Games in scope this week')}${books?stat(books,'Game Books','book','Full Game Books for this week'):''}${graded.length?stat(`${right}-${graded.length-right}`,'Picks','pk',`Pre-game winner picks: ${right} right, ${graded.length-right} wrong`):''}</div>
   <div class="chips cffilt" role="group" aria-label="Filter">${CFILT.map(([k,l])=>`<button class="chip" data-cf="${k}" aria-pressed="${CS.filt===k}">${l}</button>`).join('')}</div>
-  ${gs.length?days.map(d=>`<h3 class="day">${d}</h3><div class="grid">${gs.filter(g=>cfday(g)===d).map(cfcard).join('')}</div>`).join(''):`<p class="empty">No games match this filter in Week ${wk}.</p>`}
+  ${gs.length?days.map(d=>`<h3 class="day">${d}</h3><div class="grid">${gs.filter(g=>cfday(g)===d).map(cfcard).join('')}</div>`).join(''):`<p class="empty">No games match this filter in ${esc(cfwl(wk))}.</p>`}
   ${CF.qb_checked&&wk===CF.week&&Object.keys(CF.qb_notes).length?`<details class="cfqb"><summary>Quarterback notes (checked ${esc(CF.qb_checked)})</summary><ul>${Object.entries(CF.qb_notes).map(([t,n])=>`<li><b>${esc(cft(t).short||t)}:</b> ${esc(n)}</li>`).join('')}</ul></details>`:''}`}
   `;
   document.querySelectorAll('[data-cw]').forEach(b=>b.onclick=()=>{location.hash='cfb-week-'+b.dataset.cw});
@@ -5113,13 +5113,14 @@ function cfdraw(gid){const wk=CS.wk,all=CF.games.filter(g=>g.wk===wk),gs=all.fil
   document.querySelectorAll('[data-cg]').forEach(b=>b.onclick=()=>{location.hash='cfb-game-'+b.dataset.cg});
   const r=document.querySelector('.cfrail [aria-pressed=true]');if(r)r.scrollIntoView({block:'nearest',inline:'center'});
   if(g0&&g0.report)book(g0,$('#cfbhost'))}
+const cfwl=wk=>(CF.weeks.find(x=>x.n===wk)||{}).lab||'Week '+wk;
 function cfcard(g){const s=cfst(g),A=cft(g.a),H=cft(g.h),pk=g.pick,fin=g.done;
   const row=(ab,T,r,pts,side)=>{const won=fin&&(side==='a'?g.sa>g.sh:g.sh>g.sa),lost=fin&&!won;
     return`<div class="tr ${!fin&&pk===ab?'fav':''} ${won?'won':''} ${lost?'lost':''}"><b>${cfrk(r)}${slg('cfb',ab)}${ab}</b><span class="nm">${esc(T.short||T.name)}<small>${esc(T.rec||'')}</small></span><span class="pt">${pts==null?'':fin||lv?pts:pts.toFixed(1)}</span></div>`};
   const pw=g.pw,lv=!fin&&g.live&&g.lsa!=null,pa=fin?g.sa:lv?g.lsa:g.pa,ph=fin?g.sh:lv?g.lsh:g.ph;
   const res=fin&&'right' in g?`<span class="tag ${g.right?'good':'bad'}">${g.right?'Pick right':'Pick wrong'}</span>`:'';
   return`<article class="gc s-${s==='book'?'book':''}"><div class="gm"><span>${cftime(g)} ${TZL}${g.tv?' · '+esc(g.tv):''}</span><span class="sd ${s==='live'?'early':s}">${s==='live'&&g.ldet?esc(g.ldet):CFST[s]}</span></div>
-  <div class="teams">${row(g.a,A,g.ra,pa,'a')}${row(g.h,H,g.rh,ph,'h')}</div>
+  ${g.bowl?`<div class="cfbowl">${esc(g.bowl)}</div>`:''}<div class="teams">${row(g.a,A,g.ra,pa,'a')}${row(g.h,H,g.rh,ph,'h')}</div>
   ${pw!=null?`<div class="wb"><span class="${pk===g.a?'on':''}">${g.a} ${pc(pk===g.a?pw:1-pw)}</span><span class="wtrack"><i class="${pk===g.a?'f':''}" style="flex:${(pk===g.a?pw:1-pw).toFixed(3)}"></i><i class="${pk===g.h?'f':''}" style="flex:${(pk===g.h?pw:1-pw).toFixed(3)}"></i></span><span class="${pk===g.h?'on':''}">${pc(pk===g.h?pw:1-pw)} ${g.h}</span></div>`:''}
   <dl class="ln"><div><dt>Market</dt><dd>${g.line?esc(g.line)+(g.total?` · O/U ${g.total}`:''):'<span class="nl">No line</span>'}</dd></div><div><dt>${fin?'Result':'Model'}</dt><dd>${fin?(res||'<span class="nl">No pick made</span>'):pw!=null?`${pk} ${pc(pw)}`:'<span class="nl">Built game week</span>'}</dd></div></dl>
   <div class="ft"><span class="cfconf">${[...new Set([g.ca,g.ch].filter(Boolean))].join(' · ')||'Non-conference'}${g.neutral?' · neutral':''}</span>${g.report?`<button class="lk go" data-cg="${g.id}">Game Book</button>`:''}</div></article>`}

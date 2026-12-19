@@ -21,6 +21,17 @@ def week():
     return int(json.load(open(f"{C.D}/sb.json"))["week"]["number"])
 
 
+def is_post(wk):
+    """Postseason slates are numbered YYMMDD (fetch_cfb.py); regular-season weeks are 1-16."""
+    return wk > 1000
+
+
+def label(wk):
+    if not is_post(wk):
+        return f"Week {wk}"
+    return "Bowls and Playoff, " + pd.Timestamp(f"20{wk // 10000:02d}-{wk // 100 % 100:02d}-{wk % 100:02d}").strftime("%a %b %-d")
+
+
 def cache(wk):
     return os.environ.get("CFB_CACHE", f"{C.D}/cfb_slate_w{wk}.pkl")
 
@@ -29,7 +40,13 @@ def hand(wk):
     """Starters and notes confirmed by hand for week wk: {"pick": {team: name}, "note": {team: text}}."""
     f = os.path.join(HERE, "qb.json")
     q = json.load(open(f)) if os.path.exists(f) else {}
-    return q.get(str(wk), {"pick": {}, "note": {}})
+    if str(wk) in q:
+        return q[str(wk)]
+    if is_post(wk) and "1" in q:  # the cloud QB check files the postseason under ESPN's "week 1": use it only if it was checked for this day
+        day = pd.Timestamp(f"20{wk // 10000:02d}-{wk // 100 % 100:02d}-{wk % 100:02d}").strftime("%a %b %-d, %Y")
+        if q["1"].get("checked", "").startswith(day):
+            return q["1"]
+    return {"pick": {}, "note": {}}
 THR = {"rec": [20, 30, 40, 50, 60, 70, 80, 90, 100, 120], "rush": [20, 30, 40, 50, 60, 70, 80, 90, 100, 120], "pass": [150, 175, 200, 225, 250, 275, 300, 325]}
 QB_DISCOUNT = .88  # backup/new starter: yards per attempt versus the team's sample
 
@@ -146,8 +163,8 @@ def main():
     cal = {k: tuple(v) for k, v in bt["cal"].items()}
     g = d["games"]
     res = C.residuals(g[g.season == 2026])
-    t = C.t_of(2026, wk)
-    fit = E.fit_script(C.script_rows(d, C.t_of(2026, 4), C.t_of(2026, wk - 1)))
+    t = C.t_of(2026, 1, 3) if is_post(wk) else C.t_of(2026, wk)  # postseason: after every regular-season game
+    fit = E.fit_script(C.script_rows(d, C.t_of(2026, 4), C.t_of(2026, 16) if is_post(wk) else C.t_of(2026, wk - 1)))
     r = C.ratings(d, t)
     sim = C.Sim(d, fit, res, 0.0)  # backtest: our line adds nothing to the close, so game script uses the market
     rng = np.random.default_rng(2026_00 + wk)
@@ -158,6 +175,9 @@ def main():
         if gm["espn_status"] != "STATUS_SCHEDULED" and gm["id"] in old:
             out.append(dict(old[gm["id"]], kept=True))
             print("kept pre-kick forecast:", gm["away"], "@", gm["home"], gm["status"])
+            continue
+        if gm["espn_status"] != "STATUS_SCHEDULED":  # never forecast a game after kickoff
+            print("started before the first run, no forecast:", gm["away"], "@", gm["home"], gm["status"])
             continue
         flags = {}
         for tm, op in ((gm["home"], gm["away"]), (gm["away"], gm["home"])):

@@ -701,9 +701,32 @@
   },
   "20261220": {
    "notes": {
-    "JAX_": "Trevor Lawrence (concussion) missed practice Wednesday and Thursday and is listed questionable; Ian Rapoport (NFL Network, via Bleacher Report, Dec 17) says he is trending toward not playing and Quinn Ewers is expected to start, but Liam Coen has not ruled Lawrence out. Starter unconfirmed, so the depth chart (Lawrence) is left in place; check Sunday inactives.",
-    "CIN_": "Joe Burrow (ribs) was a limited participant Thursday and is listed questionable; ESPN (Dec 17) says it would be a surprise if he can't play. Not ruled out; unconfirmed."
-   }
+    "CIN_": "Joe Burrow (ribs) was limited Thursday and left practice early, then led the offense in Friday's red-zone work (CBS Sports, Dec 18); he is expected to play. Burrow stays the starter.",
+    "JAX": "Trevor Lawrence (concussion) has been ruled out for Week 15, Liam Coen said Friday (NFL.com / Yahoo, Dec 18); Quinn Ewers starts. WR Parker Washington (shoulder) was 'full-go' in practice and is set to play (Yahoo, Dec 16). The backfield is still settling after Bhayshul Tuten's return and J.K. Dobbins' debut last week, so Jacksonville rushing stays held.",
+    "NO_": "Spencer Rattler starts again: Tyler Shough (right shoulder) did not practice Wednesday or Thursday and the Saints are playing without him (Buccaneers.com, Dec 16). The depth chart still lists Shough first, so the starter is set by hand.",
+    "TB_": "RB Bucky Irving (ankle; excused for personal reasons) missed practice Wednesday and Thursday after social posts hinting at retirement; Todd Bowles says the situation is 'fluid' and has not ruled him out (AP / Buccaneers.com, Dec 16-17). Sean Tucker and Josh Williams are being prepared for bigger roles, so Tampa Bay rushing is held.",
+    "ARI": "Kedon Slovis starts, Carson Beck backs up (Mike LaFleur, Dec 16). Rookie RB Jeremiyah Love is expected back from injured reserve (LaFleur via AP, Dec 16) but the roster file still has him on reserve, so the model leaves him out; Arizona rushing is held and its props are flagged.",
+    "MIA": "Jeff Hafley had not named a starter by Wednesday (Dec 16); Kyle McCord and Malik Willis (groin/core, on reserve) are splitting first-team reps. The model starts McCord; if Willis is activated and starts, rerun."
+   },
+   "qb": {
+    "JAX": "00-0040234",
+    "NO": "00-0039376"
+   },
+   "out": {
+    "JAX": [
+     "00-0036971"
+    ]
+   },
+   "play": {
+    "JAX": {
+     "00-0038606": 0.95
+    }
+   },
+   "hold_rushing": [
+    "JAX",
+    "TB",
+    "ARI"
+   ]
   }
  }
 }
