@@ -130,12 +130,18 @@
     }
   },
   "1": {
-    "checked": "Thu Dec 17, 2026",
-    "pick": {},
+    "checked": "Sat Dec 19, 2026",
+    "pick": {
+      "TTU": "Thomas Castellanos"
+    },
     "note": {
       "TENN": "George MacIntyre is Tennessee's starter against Iowa and the role is his alone (Chattanooga Times Free Press, Dec 14). Faizon Brandon is out for the season after a knee injury at Vanderbilt (Bleacher Report, Nov 30). The modeled starter is confirmed.",
-      "TTU": "Unconfirmed. ESPN reported Dec 15 that a Kentucky appeals court overturned Thomas Castellanos' extra year of eligibility, and Texas Tech says it will fight to keep him eligible. He was at practice and expected to take first-team reps (Bleacher Report summary of ESPN, Dec 15). Will Hammond is the alternative. No ruling on his eligibility was found, so no pick is set and Texas Tech passing numbers are low confidence.",
-      "IU": "No report newer than the Dec 1 AP note that Curt Cignetti called Josh Hoover close to 100 percent after his shoulder injury was found, so Hoover is likely but unconfirmed."
+      "TTU": "A Lubbock judge granted Thomas Castellanos a temporary restraining order Thursday night and a Texas appeals court denied the NCAA's emergency motion (CBS Sports, Dec 18; Yahoo/NBC Sports, Dec 18-19), and reports say the CFP backed off its forfeit threat, so he is the expected starter at Miami. The order could still be lifted, in which case Will Hammond is the fallback, and Castellanos has a small Texas Tech sample.",
+      "IU": "No report newer than the Dec 1 AP note that Curt Cignetti called Josh Hoover close to 100 percent after his shoulder injury was found, so Hoover is likely but unconfirmed.",
+      "IOWA": "Hank Brown is Iowa's starter at Tennessee (On3 and Yahoo Sports previews, Dec 17-19), and he is the modeled passer, so no change.",
+      "BOIS": "Maddux Madsen is the reported Boise State starter at Texas (SI and Yahoo previews, Dec 17-19). The Dec 16 injury report in SI's preview lists no Boise State or Texas QB as out or questionable, and no report of a change was found, so no change.",
+      "TEX": "Arch Manning is Texas's starter. A Dec 8 Bleacher Report story described his sling as precautionary for a minor clavicle issue, and SI's Dec 16 injury report lists no Texas QB as out or questionable, so no change.",
+      "MIA": "Darian Mensah is Miami's starter (Yahoo Sports preview, Dec 18-19) and is the modeled passer. No report of a change was found, so no change."
     }
   }
 }
