@@ -1,72 +1,58 @@
 {
  "ALA": {
-  "temp": 68,
-  "wind": "7 mph",
-  "dir": "NNE",
-  "rain": 1,
-  "short": "Mostly Cloudy",
-  "temp_end": 66,
-  "wind_end": "5 mph",
-  "rain_end": 3
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "BYU": {
-  "temp": 39,
-  "wind": "1 mph",
-  "dir": "NW",
-  "rain": 0,
-  "short": "Mostly Cloudy",
-  "temp_end": 36,
-  "wind_end": "2 mph",
-  "rain_end": 0
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "TENN": {
-  "temp": 39,
+  "temp": 38,
   "wind": "0 mph",
   "dir": "",
   "rain": 0,
   "short": "Sunny",
-  "temp_end": 43,
+  "temp_end": 42,
   "wind_end": "0 mph",
   "rain_end": 0
  },
  "TEX": {
-  "temp": 62,
+  "temp": 64,
   "wind": "5 mph",
   "dir": "SE",
   "rain": 0,
   "short": "Sunny",
-  "temp_end": 59,
+  "temp_end": 63,
   "wind_end": "0 mph",
   "rain_end": 0
  },
  "MIA": {
-  "temp": 64,
-  "wind": "10 mph",
+  "temp": 65,
+  "wind": "9 mph",
   "dir": "N",
   "rain": 0,
-  "short": "Mostly Cloudy",
-  "temp_end": 60,
-  "wind_end": "10 mph",
+  "short": "Partly Cloudy",
+  "temp_end": 61,
+  "wind_end": "8 mph",
   "rain_end": 0
  },
  "WASH": {
   "temp": 65,
-  "wind": "10 mph",
+  "wind": "15 mph",
   "dir": "S",
-  "rain": 68,
-  "short": "Rain Showers Likely",
+  "rain": 84,
+  "short": "Showers And Thunderstorms",
   "temp_end": 61,
   "wind_end": "10 mph",
-  "rain_end": 68
+  "rain_end": 84
  },
  "ORST": {
-  "temp": 61,
+  "temp": 60,
   "wind": "5 mph",
-  "dir": "N",
+  "dir": "NW",
   "rain": 0,
   "short": "Sunny",
-  "temp_end": 55,
-  "wind_end": "5 mph",
+  "temp_end": 54,
+  "wind_end": "10 mph",
   "rain_end": 0
  },
  "NU": {
@@ -112,6 +98,9 @@
   "indoor": true
  },
  "MIZ": {
+  "indoor": true
+ },
+ "UGA": {
   "indoor": true
  },
  "WIS": {

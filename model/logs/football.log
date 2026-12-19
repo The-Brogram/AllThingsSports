@@ -1,8 +1,34 @@
-football run Fri Dec 18 2026 02:51 PM ET: nfl-next (schedule 20 15 * * 5)
-== nfl-next
-[nflverse refresh] ok in 3s
-[run] ok in 227s
-    NHL previous weeks: 558 finished games
+football run Sat Dec 19 2026 10:07 AM ET: cfb-run
+== cfb-run
+[nflverse refresh] ok in 2s
+[fetch_cfb.py] ok in 16s
+    1883 games on file; 47 fetched
+[parse_cfb.py] ok in 29s
+    1842 games {2025: 934, 2026: 908} 0.5434310532030402 240112 plays 101073 targets 116331 passes 119776 rushes
+    target parse rate 0.9363293444328824 rec tie 0.6812303978312705
+[weather_cfb.py] ok in 7s
+    no line TBD @ UTAH
+    no line TBD @ ND
+    no line TBD @ WAKE
+    Week 1: 5 forecasts, 4 indoor, 16 unavailable
+[run_cfb.py] FAILED in 2s
+      File "/home/runner/work/AllThingsSports/AllThingsSports/model/cfb/run_cfb.py", line 211, in <module>
+        main()
+        ~~~~^^
+      File "/home/runner/work/AllThingsSports/AllThingsSports/model/cfb/run_cfb.py", line 150, in main
+        fit = E.fit_script(C.script_rows(d, C.t_of(2026, 4), C.t_of(2026, wk - 1)))
+      File "/home/runner/work/AllThingsSports/AllThingsSports/model/cfb/../engine.py", line 234, in fit_script
+        m, ex = rows.margin.values, rows.pf.values - rows.exp_pf.values
+                ^^^^^^^^^^^
+      File "/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages/pandas/core/generic.py", line 6434, in __getattr__
+        return object.__getattribute__(self, name)
+               ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+    AttributeError: 'DataFrame' object has no attribute 'margin'
+[season.py] ok in 125s
+    Fantasy: 2026 week 15, 2 slate(s), 58 players, 0.23 MB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/fantasy.json
+    CFB leaders: 130 players, 138 FBS defenses, through week 15 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 135 KB
+    CFB: week 1 current, 458 in-scope games across 14 weeks, 125 with our pick, 156 teams, 247 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
+    NHL previous weeks: 566 finished games
     NHL depth: 1712 players, 1952 games this season and last, 70268 skater games, 886688 shot attempts
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
@@ -10,8 +36,5 @@ football run Fri Dec 18 2026 02:51 PM ET: nfl-next (schedule 20 15 * * 5)
     Hub: Week 15 is current. 209 final, 2 with a Game Book, 29 with lines, 32 early. 29 reports. 1081 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 15; player stats through week 15; weekly rosters through week 15
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
-    Data freshness NBA: OK - games final through 2026-12-17; 399/399 with box scores; 399/399 with shot charts
-       done in 126s
-    Report: output/nfl_20261219_report.html
-    Hub: output/hub/index.html
+    Data freshness NBA: OK - games final through 2026-12-18; 411/411 with box scores; 411/411 with shot charts
 hub copied to the site
