@@ -1,17 +1,36 @@
-football run Sun Dec 20 2026 11:42 AM ET: nfl-today
-== nfl-today
-[nflverse refresh] ok in 3s
-[run today] ok in 509s
+football run Sun Dec 20 2026 02:17 PM ET: cfb-review (schedule 10 15 * * 0)
+== cfb-review
+[nflverse refresh] ok in 2s
+[fetch_cfb.py] ok in 16s
+    postseason slate 2026-12-20: 0 games
+    1845 games on file; 3 fetched
+[parse_cfb.py] ok in 29s
+    1845 games {2025: 934, 2026: 911} 0.5441734417344174 240553 plays 101302 targets 116587 passes 119954 rushes
+    target parse rate 0.9363777104133642 rec tie 0.6811316657124242
+[review_cfb.py] FAILED in 2s
+        parser = TextFileReader(filepath_or_buffer, **kwds)
+      File "/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 2721, in __init__
+        self._engine = self._make_engine(f, self.engine)
+                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+      File "/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 3006, in _make_engine
+        return mapping[engine](f, **self.options)
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+      File "/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 107, in __init__
+        self._reader = parsers.TextReader(src, **kwds)
+                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+      File "pandas/_libs/parsers.pyx", line 735, in pandas._libs.parsers.TextReader.__cinit__
+    pandas.errors.EmptyDataError: No columns to parse from file
+[season.py] ok in 125s
+    Fantasy: 2026 week 15, 3 slate(s), 296 players, 1.15 MB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/fantasy.json
+    CFB leaders: 130 players, 138 FBS defenses, through week 15 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 135 KB
+    CFB: week 16 current, 518 in-scope games across 15 weeks, 127 with our pick, 188 teams, 276 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
     NHL previous weeks: 576 finished games
-    NHL depth: 1713 players, 1960 games this season and last, 70556 skater games, 887566 shot attempts
+    NHL depth: 1713 players, 1970 games this season and last, 70916 skater games, 888750 shot attempts
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
     Team logos: nba 30, nhl 32, cfb 191, ucl 36
-    Hub: Week 15 is current. 211 final, 12 with a Game Book, 17 with lines, 32 early. 31 reports. 1090 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Hub: Week 15 is current. 211 final, 12 with a Game Book, 1 with lines, 48 early. 31 reports. 1090 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 15; player stats through week 15; weekly rosters through week 15
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
     Data freshness NBA: OK - games final through 2026-12-19; 415/415 with box scores; 415/415 with shot charts
-       done in 128s
-    Report: output/nfl_20261220_report.html
-    Hub: output/hub/index.html
 hub copied to the site
