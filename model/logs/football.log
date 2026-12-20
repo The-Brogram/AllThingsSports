@@ -1,26 +1,17 @@
-football run Sat Dec 19 2026 01:20 PM ET: cfb-run (schedule 10 14 * * 6)
-== cfb-run
-[nflverse refresh] ok in 2s
-[fetch_cfb.py] ok in 11s
-    postseason slate 2026-12-19: 3 games
-    1845 games on file; 9 fetched
-[parse_cfb.py] ok in 15s
-    1842 games {2025: 934, 2026: 908} 0.5434310532030402 240112 plays 101073 targets 116331 passes 119776 rushes
-    target parse rate 0.9363293444328824 rec tie 0.6812303978312705
-[weather_cfb.py] ok in 1s
-    Week 261219: 3 forecasts, 0 indoor, 0 unavailable
-week 261219 already has saved forecasts but its simulation cache is not here: sim skipped so games that have started keep their original forecasts
-[season.py] ok in 62s
-    Fantasy: 2026 week 15, 2 slate(s), 58 players, 0.23 MB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/fantasy.json
-    CFB leaders: 130 players, 138 FBS defenses, through week 15 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 135 KB
-    CFB: week 16 current, 515 in-scope games across 15 weeks, 127 with our pick, 189 teams, 275 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
-    NHL previous weeks: 566 finished games
-    NHL depth: 1712 players, 1952 games this season and last, 70268 skater games, 886688 shot attempts
+football run Sun Dec 20 2026 08:05 AM ET: nfl-today
+== nfl-today
+[nflverse refresh] ok in 3s
+[run today] ok in 497s
+    NHL previous weeks: 575 finished games
+    NHL depth: 1713 players, 1960 games this season and last, 70556 skater games, 887566 shot attempts
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
     Team logos: nba 30, nhl 32, cfb 191, ucl 36
-    Hub: Week 15 is current. 209 final, 14 with a Game Book, 17 with lines, 32 early. 31 reports. 1090 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Hub: Week 15 is current. 211 final, 12 with a Game Book, 17 with lines, 32 early. 31 reports. 1091 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 15; player stats through week 15; weekly rosters through week 15
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
-    Data freshness NBA: OK - games final through 2026-12-18; 411/411 with box scores; 411/411 with shot charts
+    Data freshness NBA: OK - games final through 2026-12-19; 415/415 with box scores; 415/415 with shot charts
+       done in 132s
+    Report: output/nfl_20261220_report.html
+    Hub: output/hub/index.html
 hub copied to the site
