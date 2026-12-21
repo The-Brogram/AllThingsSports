@@ -1,0 +1,75 @@
+{
+ "date": "20261221",
+ "week": 15,
+ "built": "2026-12-21 08:38",
+ "games": [
+  {
+   "id": "ne-kc",
+   "a": "NE",
+   "h": "KC",
+   "win": "KC",
+   "pw": 0.7882,
+   "pa": 14.521414183907021,
+   "ph": 24.431059011869195,
+   "ma": 19.442163591454104,
+   "mh": 24.210611871075795,
+   "line": "KC -10.5",
+   "total": 37.5,
+   "likely": [
+    {
+     "player": "Mack Hollins",
+     "team": "NE",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7786422283844584
+    },
+    {
+     "player": "Hunter Henry",
+     "team": "NE",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7446692250506478
+    },
+    {
+     "player": "Travis Kelce",
+     "team": "KC",
+     "outcome": "25+ receiving yds",
+     "prob": 0.7359272355903232
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "team": "NE",
+     "outcome": "30+ rushing yds",
+     "prob": 0.7306440328936096
+    },
+    {
+     "player": "Rashee Rice",
+     "team": "KC",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7212314735893737
+    },
+    {
+     "player": "Patrick Mahomes",
+     "team": "KC",
+     "outcome": "200+ passing yds",
+     "prob": 0.703075794284875
+    }
+   ],
+   "td": [
+    {
+     "player": "Kenneth Walker III",
+     "team": "KC",
+     "prob": 0.5337778945485676
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "team": "NE",
+     "prob": 0.3363815848196965
+    },
+    {
+     "player": "Emmett Johnson",
+     "team": "KC",
+     "prob": 0.2875178804390284
+    }
+   ]
+  }
+ ]
+}
