@@ -765,6 +765,17 @@
     "ATL",
     "DET"
    ]
+  },
+  "20261221": {
+   "notes": {
+    "NE_": "Drake Maye (fibula) is out; Tommy DeVito (chest/rib) is questionable but expects to play, and rookie Behren Morton would start if he cannot (Newstribune, Dec 21; ESPN feed Dec 14 and Dec 19). RB TreVeyon Henderson (illness) was downgraded to out (ESPN feed, Dec 20), so Rhamondre Stevenson carries the load; WR DeMario Douglas (ankle/hip) is questionable (ESPN feed, Dec 19). Final inactives not yet posted.",
+    "KC_": "Patrick Mahomes (hamstring) was a full practice participant and is expected to play; Andy Reid said he will be able to do everything (ESPN feed, Dec 19; Newstribune, Dec 21). RB Kenneth Walker III is back from a groin injury, his snap share is undetermined. Final inactives not yet posted."
+   },
+   "out": {
+    "NE": [
+     "00-0040734"
+    ]
+   }
   }
  }
 }
