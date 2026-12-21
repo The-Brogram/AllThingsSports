@@ -1,0 +1,19 @@
+date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
+20261221,401873139,NE@KC,prop,Tommy DeVito,4240391.0,Total Passing Yards (incl. overtime),over,158.5,,0.6163700024918115,0.09256047868228767,True
+20261221,401873139,NE@KC,prop,Kenneth Walker III,4567048.0,Total Rushing Yards (incl. overtime),under,87.5,,0.608897813133904,0.08508828932438017,True
+20261221,401873139,NE@KC,prop,Kenneth Walker III,4567048.0,Total Receiving Yards (incl. overtime),under,17.5,,0.5765014152592495,0.052691891449725636,True
+20261221,401873139,NE@KC,prop,Rhamondre Stevenson,4569173.0,Total Receiving Yards (incl. overtime),under,19.5,,0.5735606499129537,0.04975112610342991,True
+20261221,401873139,NE@KC,prop,Cyrus Allen,4912218.0,Total Receiving Yards (incl. overtime),under,19.5,,0.5620859844814642,0.03827646067194035,True
+20261221,401873139,NE@KC,prop,Rhamondre Stevenson,4569173.0,Total Rushing Yards (incl. overtime),under,52.5,,0.5447373048851103,0.02092778107558646,False
+20261221,401873139,NE@KC,prop,Josh Downs,4688813.0,Total Receiving Yards (incl. overtime),under,41.5,,0.5442546123961753,0.020445088586651505,True
+20261221,401873139,NE@KC,prop,Corey Kiner,4431431.0,Total Rushing Yards (incl. overtime),over,18.5,,0.5436743866015157,0.019864862791991844,False
+20261221,401873139,NE@KC,prop,Tommy DeVito,4240391.0,Total Rushing Yards (incl. overtime),under,15.5,,0.5274714308983488,0.003661907088824967,True
+20261221,401873139,NE@KC,prop,Patrick Mahomes,3139477.0,Total Passing Yards (incl. overtime),over,228.5,,0.5249928906178716,0.001183366808347741,False
+20261221,401873139,NE@KC,prop,Mack Hollins,2991662.0,Total Receiving Yards (incl. overtime),over,27.5,,0.5153186904685508,-0.008490833340973003,False
+20261221,401873139,NE@KC,prop,DeMario Douglas,4427095.0,Total Receiving Yards (incl. overtime),over,22.5,,0.514753923557715,-0.009055600251808849,True
+20261221,401873139,NE@KC,prop,Eli Raridon,4831959.0,Total Receiving Yards (incl. overtime),under,18.5,,0.5123813786807075,-0.011428145128816292,False
+20261221,401873139,NE@KC,prop,Travis Kelce,15847.0,Total Receiving Yards (incl. overtime),under,43.5,,0.5096824519235121,-0.0141270718860117,False
+20261221,401873139,NE@KC,prop,Hunter Henry,3046439.0,Total Receiving Yards (incl. overtime),over,26.5,,0.5032353757676171,-0.020574148041906715,False
+20261221,401873139,NE@KC,prop,Rashee Rice,4428331.0,Total Receiving Yards (incl. overtime),under,35.5,,0.5032353757676171,-0.020574148041906715,False
+20261221,401873139,NE@KC,prop,Romeo Doubs,4361432.0,Total Receiving Yards (incl. overtime),over,26.5,,0.5031833964261411,-0.020626127383382764,True
+20261221,401873139,NE@KC,game,,,NE moneyline,,,457.0,,0.17972599999999994,False
