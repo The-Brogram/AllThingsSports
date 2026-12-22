@@ -10,8 +10,100 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-21T17:13:02-05:00",
+ "updated": "2026-12-22T08:09:56-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-22T08:09:56-05:00",
+   "items": [
+    {
+     "topic": "Policy & trade",
+     "headline": "Congress passes AI chip export limits; Nvidia and AMD fall about 5%",
+     "summary": "The House voted 331-0 on Monday for a package of bills that tighten sales of advanced AI chips to China. It now goes to President Trump. Nvidia and AMD fell about 5% in early Tuesday trading. Chip stocks in Europe and Asia also dropped.",
+     "why": "Chip companies are among the biggest stocks in major indexes, so rules that could limit their sales abroad can pull on the whole market, and Europe is already pushing back.",
+     "companies": [
+      "NVDA",
+      "AMD",
+      "INTC",
+      "QCOM",
+      "MU"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+       "published": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield climbs back above 5% as traders expect a January Fed hike",
+     "summary": "The yield on the 10-year Treasury note rose about 0.03 percentage points to roughly 5.02% on Monday. Traders see an 85% chance the Fed raises rates by 0.25 percentage points in January. The Fed's key inflation reading, the PCE report, comes out Wednesday.",
+     "why": "Higher Treasury yields tend to push up what banks charge for mortgages and other loans, and they make stocks look less attractive next to safe bonds.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+       "published": "2026-12-21"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks rise for a fourth day on Monday as AI shares recover",
+     "summary": "The S&P 500 gained 0.7% to 7,349.16. The Dow rose 0.5% and the Nasdaq rose 0.5%. Renewed strength in some AI-related stocks helped. The S&P 500 is now within about 6% of its record, after it fell nearly 12% below that high the week before.",
+     "why": "The rebound shows how much big AI-linked companies steer the overall market, though Tuesday's early drop in chip stocks points to a bumpy start for the day.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance (AP)",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
+       "published": "2026-12-21"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+       "published": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil jumps over 5% in a week after Iran hits tankers",
+     "summary": "Brent crude, the world price for oil, closed at $90.02 a barrel on Friday. US oil settled at $81.25. Iran hit at least eight tankers in one day, the most since the war began on Feb. 28, according to Reuters. Early Tuesday, Brent was near $90.49.",
+     "why": "Pricier oil can raise gas and shipping costs, which feeds inflation, and inflation is what the Fed is fighting with higher rates.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+       "published": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Gold slips near a three-week low as Treasury yields rise",
+     "summary": "Gold fell 0.9% on Monday to $3,625.57 an ounce, close to its lowest price in three weeks. Gold is down more than 15% this year. Traders expect the Fed to raise rates, which pushed Treasury yields above 5%.",
+     "why": "When safe bonds pay more interest, gold, which pays nothing, becomes less attractive to hold, which is how reporters link rising yields to its drop.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html",
+       "published": "2026-12-21"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-21T17:13:02-05:00",
@@ -673,110 +765,6 @@
        "outlet": "Yahoo Finance",
        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
        "published": "2026-12-17"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-17T08:09:45-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Stocks bounce Wednesday as chip makers surge and the Dow ends a five-day slide",
-     "summary": "The S&P 500 rose 1.2% and the Nasdaq rose 1.5% on Wednesday. The Dow gained 0.4%, or about 203 points, after five straight losses. Tech led, helped by Oracle's strong report. A chip-stock fund rose more than 5%. Futures point higher again this morning.",
-     "why": "A rebound in tech matters because falling tech shares have dragged down the whole market this month, which affects most retirement and index funds.",
-     "companies": [
-      "ORCL",
-      "MU",
-      "AMD"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nvidia pauses some AI chip shipments to China, Reuters reports",
-     "summary": "Reuters, citing two people with knowledge, says Nvidia told Chinese customers it is pausing shipments of several AI chips that US rules allow. It also dropped plans for another chip, the RTX Pro 5500. Chinese customers made up $11.05 billion of Nvidia's latest quarter. No reason or end date was given.",
-     "why": "China is a large source of Nvidia sales, so a pause could affect one of the market's biggest companies and the AI-related stocks that follow it.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
-       "published": "2026-12-15"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Commerce Secretary Lutnick faces Senate questions today over Nvidia chips and China",
-     "summary": "Commerce Secretary Howard Lutnick testifies this morning before the Senate Banking Committee. Senators want to know if the government acted fast enough to stop advanced Nvidia chips from reaching China through middlemen. Four senators from both parties have asked Commerce to suspend export licenses for those chips.",
-     "why": "Tougher chip export limits could cut sales for Nvidia and other chip makers, which is why this hearing is on investors' radar.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "US retail sales were flat in November as gas station sales fell",
-     "summary": "The Commerce Department said shoppers' spending was unchanged in November. October was revised to a 0.3% gain. Gas station sales fell 5.3% as pump prices dropped. Leaving out gas stations, sales rose 0.5%. Economists had expected no change.",
-     "why": "Shopper spending drives much of the US economy, and this report suggests it held up apart from lower gas prices.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/economy/articles/retail-sales-november-were-unchanged-133727328.html",
-       "published": "2026-12-16"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "European Central Bank is expected to raise rates again today",
-     "summary": "The European Central Bank is expected to raise its main rate by 0.25 percentage points to 2.75% today. It would be the third increase this year. Prices in the euro area rose 3.7% in November, nearly double the bank's 2% goal. The Bank of England also meets this week.",
-     "why": "Rate hikes by other big central banks add to worries about higher borrowing costs worldwide, which have weighed on US stocks this month.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/economy/policy/articles/ecb-expected-raise-interest-rates-043333303.html",
-       "published": "2026-12-16"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil rises more than 2% after tanker attacks near the Strait of Hormuz",
-     "summary": "Oil prices rose nearly 3% early Thursday. Brent, the world benchmark, was about $88.57 a barrel. US crude was about $80.70. Iran's Revolutionary Guards said four tankers were on fire in the Strait of Hormuz, though Reuters could not confirm it. Drones also hit tankers near Iraq.",
-     "why": "Higher oil can raise gas prices and costs for businesses, and it can push up inflation, which the Fed is fighting with rate hikes.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/17/oil-price-today-wti-brent-hormuz.html",
-       "published": "2026-12-16"
       }
      ]
     }
