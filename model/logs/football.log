@@ -1,17 +1,9 @@
-football run Mon Dec 21 2026 05:03 PM ET: nfl-review (schedule 15 14 * * 1,2)
-== nfl-review
-[review] FAILED in 2s
-    sync: no site repository | settings in sync
-    -> fetch_data.py results
-       done in 1s
-    
-    No finished slate with saved forecasts to review.
-nothing to review (or stats not posted): refreshing the hub instead
-[hub refresh] ok in 122s
-    CFB leaders: 130 players, 138 FBS defenses, through week 15 -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfbl.json 135 KB
-    CFB: week 16 current, 518 in-scope games across 15 weeks, 127 with our pick, 188 teams, 276 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/cfb.json
+football run Mon Dec 21 2026 07:05 PM ET: nfl-today
+== nfl-today
+[nflverse refresh] ok in 2s
+[run today] ok in 192s
     NHL previous weeks: 585 finished games
-    NHL depth: 1713 players, 1970 games this season and last, 70916 skater games, 888750 shot attempts
+    NHL depth: 1714 players, 1979 games this season and last, 71240 skater games, 889805 shot attempts
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
     Team logos: nba 30, nhl 32, cfb 191, ucl 36
@@ -20,17 +12,6 @@ nothing to review (or stats not posted): refreshing the hub instead
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
     Data freshness NBA: OK - games final through 2026-12-20; 425/425 with box scores; 425/425 with shot charts
        done in 121s
-[checkpoint] ok in 21s
-    Most likely tier (highest 70%+ line per player): 867 calls, predicted 75.6%, hit 76.9% (±2.3%, 90%).
-    
-    Closing line value, first-run picks (positive = market moved toward us):
-                    n   mean  share_positive
-    kind flagged                            
-    game False     50 -0.009           0.340
-         True      52 -0.086           0.269
-    prop False    743  0.129           0.342
-         True     571 -0.007           0.303
-    
-    Value-tier props: mean CLV +0.13 on 743 picks, 34% moved our way. That does not yet support trusting the Value tier.
-       done in 22s
+    Report: output/nfl_20261221_report.html
+    Hub: output/hub/index.html
 hub copied to the site
