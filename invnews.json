@@ -10,8 +10,120 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-22T08:09:56-05:00",
+ "updated": "2026-12-22T17:19:39-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-22T17:19:39-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Chip stocks drag Nasdaq down 1.1% and end a four-day winning run",
+     "summary": "The Nasdaq fell 1.08% on Tuesday, and the S&P 500 lost 0.42%. The Dow was nearly flat, down 0.04%. Chip makers led the drop after Congress passed limits on selling advanced AI chip technology to China. A major chip fund fell about 4%.",
+     "why": "Chip companies are a big part of the major stock indexes, so a sharp fall in them can pull down funds that track those indexes.",
+     "companies": [
+      "NVDA",
+      "AMD",
+      "MU",
+      "AVGO"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+       "published": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Congress passes chip export limits aimed at China; chip makers slide",
+     "summary": "Both chambers of Congress passed bills that tighten limits on selling advanced AI chips and chip equipment to China. They now go to President Trump. China warned of countermeasures. ASML said the bills could disrupt global chip supply. AMD fell about 6%.",
+     "why": "If signed, the rules could shrink the market for US chip sellers, which is why chip stocks fell sharply.",
+     "companies": [
+      "AMD",
+      "MRVL",
+      "AVGO",
+      "LRCX"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance (New York Post)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-tanks-nvidia-slides-china-213204508.html",
+       "published": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "S&P Global cuts Nvidia's credit rating as its shares drop about 4%",
+     "summary": "S&P Global lowered Nvidia's long-term credit rating one step, to AA- from AA, with a negative outlook. It cited governance and internal control problems. Nvidia shares fell more than 4% on Tuesday.",
+     "why": "A lower credit rating can raise a company's borrowing costs, and it adds to worries about Nvidia's legal and China-related risks.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+       "published": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "Consumer confidence drops to 92.2, far below what experts expected",
+     "summary": "The Conference Board's December confidence reading fell to 92.2 from 102.4 in November. Economists polled by Reuters expected 102. Shoppers pointed to high prices, job worries and the war. Plans to buy cars fell to the lowest level since April 2023.",
+     "why": "Shoppers drive much of the US economy, so weaker confidence can mean slower spending, which matters for company sales.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance (Reuters)",
+       "url": "https://finance.yahoo.com/economy/articles/us-consumer-confidence-falls-december-151855587.html",
+       "published": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield stays above 5% as traders eye a January Fed hike",
+     "summary": "The 10-year Treasury yield sat near 5.01% on Tuesday. The 30-year was about 5.4%. Traders see an 85% chance the Fed raises rates by 0.25 percentage points in January. Wednesday's PCE report, a key inflation gauge, is expected to show prices up 3.7% from a year earlier.",
+     "why": "Higher Treasury yields push up rates on mortgages and other loans, and they can weigh on stock prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+       "published": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil jumps about 3% as ship attacks near the Strait of Hormuz increase",
+     "summary": "US crude oil rose $2.45, about 3%, to $84.13 a barrel on Tuesday. Brent, the global price, rose about 3% to $93.31. Reports tied the rise to more attacks on ships in the Strait of Hormuz. Exxon, Chevron and ConocoPhillips shares rose.",
+     "why": "Higher oil prices can raise gas and shipping costs, which can push up inflation and help energy company profits.",
+     "companies": [
+      "XOM",
+      "CVX",
+      "COP"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
+       "published": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-22T08:09:56-05:00",
@@ -629,141 +741,6 @@
       {
        "outlet": "Yahoo Finance",
        "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-17-230406006.html",
-       "published": "2026-12-17"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-17T17:09:37-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Stocks jump as chip rally lifts S&P 500 more than 3%",
-     "summary": "The S&P 500 rose 3.2% to 7,196.60 on Thursday. The Nasdaq gained 4.1% and the Dow rose 2.2%. Reports say Nvidia and other chip stocks led the move. CNBC said it was the S&P 500's second-best day of 2026 and its best two-day run since April 2025.",
-     "why": "A big rebound after a rough December pulled all three major indexes back above where they started the year, though the S&P 500 is still about 8% below its record.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance (AP)",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
-       "published": "2026-12-17"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nvidia jumps nearly 12% after Commerce chief's Senate testimony",
-     "summary": "Nvidia shares rose almost 12% after Commerce Secretary Howard Lutnick testified at a Senate hearing about chip sales to China. He defended the company, saying it sells to server makers, not directly to cloud firms like Megaspeed.",
-     "why": "Nvidia is one of the biggest US companies, so its swings move the whole stock market and many funds that hold it.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/ai-trade-gaining-steam-again-210534167.html",
-       "published": "2026-12-17"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "Weekly jobless claims fall to 181,000, matching the lowest since 1969",
-     "summary": "About 181,000 people filed first-time claims for unemployment aid last week, down 14,000 from the week before. That was below the 195,000 economists expected. Claims have stayed low all year, and the unemployment rate is 4%.",
-     "why": "Few layoffs show the job market is holding up, which matters for whether the Fed keeps raising interest rates.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance (AP)",
-       "url": "https://finance.yahoo.com/economy/articles/number-americans-filing-unemployment-benefits-133304347.html",
-       "published": "2026-12-17"
-      },
-      {
-       "outlet": "Yahoo Finance (Reuters)",
-       "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "10-year Treasury yield climbs to about 5% as rate-hike worries stay",
-     "summary": "The 10-year Treasury yield, a key rate for loans, rose about 0.10 percentage points to 4.995% for a second day. The 2-year yield rose to 4.817%. Reports point to the stock rebound, higher oil and the Fed's signal of at least two more rate increases in 2027.",
-     "why": "The 10-year yield helps set mortgage and business loan rates, so a level near 5% keeps borrowing costs high.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Micron beats forecasts, but shares fall after hours",
-     "summary": "Micron reported $63.61 billion in sales for its latest quarter, more than four times last year's $13.64 billion and above the $62.12 billion expected. Profit per share was $39.93 against $38.34 expected. Shares fell over 5% after the close.",
-     "why": "Micron's forecast of about $68 billion in sales was only slightly above what analysts expected, which shows how high hopes were for the AI chip business.",
-     "companies": [
-      "MU"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Apple signs $8.5 billion memory chip deal with Micron",
-     "summary": "Apple said it will pay Micron $8.5 billion for special memory used in its phone modems, made at Micron's Virginia plant. Production should start in 2028. It does not cover the main memory chips that are in short supply. Micron rose more than 8%.",
-     "why": "A large, long-term deal gives Micron a steady customer and adds to US chip making, a theme investors have been watching.",
-     "companies": [
-      "AAPL",
-      "MU"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-       "published": "2026-12-16"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "US crude oil jumps about 3.5% as tanker attacks revive supply worries",
-     "summary": "US crude oil rose about 3.5% to $80.64 a barrel on Thursday. Reports tie the move to attacks on tankers in the Middle East that revived worries about supply. Energy stocks rose along with oil.",
-     "why": "Higher oil prices can raise gasoline and shipping costs, which can push up inflation.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
        "published": "2026-12-17"
       }
      ]
