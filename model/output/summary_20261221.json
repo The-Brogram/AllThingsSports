@@ -1,7 +1,7 @@
 {
  "date": "20261221",
  "week": 15,
- "built": "2026-12-21 19:07",
+ "built": "2026-12-21 20:06",
  "games": [
   {
    "id": "ne-kc",
@@ -11,8 +11,8 @@
    "pw": 0.7882,
    "pa": 14.09882416577601,
    "ph": 24.008468993738177,
-   "ma": 19.442163591454104,
-   "mh": 24.210611871075795,
+   "ma": 19.44216359145411,
+   "mh": 24.21061187107579,
    "line": "KC -10.5",
    "total": 36.5,
    "likely": [
@@ -47,16 +47,16 @@
      "prob": 0.7282844753502153
     },
     {
-     "player": "Tommy DeVito",
-     "team": "NE",
-     "outcome": "160+ passing yds",
-     "prob": 0.7207317632975659
-    },
-    {
      "player": "Rashee Rice",
      "team": "KC",
      "outcome": "20+ receiving yds",
      "prob": 0.7179076886915547
+    },
+    {
+     "player": "Tommy DeVito",
+     "team": "NE",
+     "outcome": "162+ passing yds",
+     "prob": 0.708326422292512
     },
     {
      "player": "DeMario Douglas",
