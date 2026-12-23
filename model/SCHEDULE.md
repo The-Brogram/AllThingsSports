@@ -108,6 +108,13 @@ Sunday slate in under 6 minutes, all 1,686 college game files downloaded in 21 s
 To run a job by hand without a GitHub login: put job names (one per line) in `site/model/run_once.txt` and publish.
 Known limits: no lineup or quarterback news check on GitHub (slate.json and cfb/qb.json come from this computer), and the college sim
 is skipped for a week already forecast when its simulation cache is not on GitHub (so started games keep their original forecasts).
+
+College bowls and playoff (Dec 19, 2026): ESPN files every postseason game under one "week 1", so `fetch_cfb.py` makes each day its own slate
+(that day's games in New York time, numbered YYMMDD, e.g. 261226; files `summary_w261226.json`, `cfb_w261226_report.html`, `qb.json` key "261226").
+The cloud routine "College QB check" runs every day at 9 AM ET: in the regular season it works only Thursday and Saturday; in the postseason it checks
+that day's in-scope games (Top 25 or SEC/ACC/Big Ten/Big 12) and pushes `cfb-run`, and does nothing on a day without one. GitHub's `cfb-day` job
+(10:40 AM ET daily) is the backup: it runs only in the postseason and only when the day has an in-scope game with a line. A game already under way
+gets no forecast. The hub shows every bowl and playoff game as the "Bowls" week (week 16 in cfb.json). Bowl player forecasts are not graded yet.
 The score checker runs only in game hours, every 15 minutes (nightly 7 PM to 2 AM ET, weekend afternoons, two weekday catch-ups).
 
 NFL post-game reviews: `nfl_reviews.py` builds `nflrev.json` for every finished game (kept in `output/nfl_reviews.json`, fetched once each).

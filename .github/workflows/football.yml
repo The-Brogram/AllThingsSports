@@ -15,10 +15,11 @@ on:
     - cron: "15 16 * * 4"     # Thu 11:15 AM: first sims of the week
     - cron: "10 14 * * 6"     # Sat 9:10 AM: rerun
     - cron: "10 15 * * 0"     # Sun 10:10 AM: grade the week
+    - cron: "40 15 * * *"     # every day 10:40 AM: bowl and playoff games today (backup for the 9 AM quarterback check; skips outside the postseason)
   workflow_dispatch:
     inputs:
       mode:
-        description: "nfl-review, nfl-hub, nfl-today, nfl-next, nfl-odds, cfb-run, cfb-review or hub"
+        description: "nfl-review, nfl-hub, nfl-today, nfl-next, nfl-odds, cfb-run, cfb-day, cfb-review or hub"
         default: hub
   push:
     paths: [".github/workflows/football.yml", "model/run_once.txt"]

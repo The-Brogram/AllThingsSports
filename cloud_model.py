@@ -5,6 +5,7 @@ The "football" workflow calls this with the schedule line that fired, and the ta
   nfl-today   run today's slate if there is a game        nfl-next   run the next slate (Friday: the Sunday games)
   nfl-odds    log a line snapshot for closing line value  hub        rebuild the hub only
   cfb-run     fetch, simulate and write the week's college Game Books      cfb-review   grade the college week
+  cfb-day     bowls and playoff: cfb-run for today's games, only in the postseason and only if a game is in scope
 Run by hand: python3 cloud_model.py "" <job>. A push that adds model/run_once.txt (one job per line) runs those jobs once.
 Every run writes model/logs/football.log and model/output/cloud_model.json, which the workflow commits with the results.
 Lineup and quarterback news: cloud Claude routines (Dec 2, 2026) check the news, write model/slate.json or model/cfb/qb.json and push
@@ -21,7 +22,7 @@ from datetime import datetime, timedelta, timezone
 SITE = os.path.dirname(os.path.abspath(__file__))
 M = os.path.join(SITE, "model")
 CRON = {"15 14 * * 1,2": "nfl-review", "15 15 * * 3": "nfl-hub", "55 13 * * 1": "nfl-today", "30 0 * * 5,2": "nfl-today", "20 15 * * 5": "nfl-next", "30 13 * * 0": "nfl-today",
-        "45 16 * * 0": "nfl-today", "45 20 * * 0": "nfl-odds", "5 1 * * 1": "nfl-odds", "15 16 * * 4": "cfb-run", "10 14 * * 6": "cfb-run", "10 15 * * 0": "cfb-review"}
+        "45 16 * * 0": "nfl-today", "45 20 * * 0": "nfl-odds", "5 1 * * 1": "nfl-odds", "15 16 * * 4": "cfb-run", "10 14 * * 6": "cfb-run", "10 15 * * 0": "cfb-review", "40 15 * * *": "cfb-day"}
 LOG = []
 LAST = [""]
 
@@ -46,6 +47,20 @@ def step(name, cmd, sub=""):
 def game_today():
     r = subprocess.run([sys.executable, "-c", "import slate,sys; s=slate.slates(); sys.exit(0 if (s.date==slate.today()).any() else 3)"], cwd=M)
     return r.returncode == 0
+
+
+def postseason():
+    r = subprocess.run(["curl", "-s", "-m", "40", "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=400"], capture_output=True, text=True)
+    try:
+        return json.loads(r.stdout).get("season", {}).get("type") == 3
+    except ValueError:
+        return False
+
+
+def cfb_slate_empty():
+    """No in-scope game with a line on this slate (e.g. a bowl day with only Group of Five teams)."""
+    r = subprocess.run([sys.executable, "-c", "import run_cfb,sys;g,_=run_cfb.slate();sys.exit(0 if g else 3)"], cwd=os.path.join(M, "cfb"), capture_output=True, text=True)
+    return r.returncode == 3
 
 
 def cfb_guard():
@@ -104,11 +119,19 @@ def job(mode):
         return (ok := nfl("run")), ok
     if mode == "nfl-odds":
         return nfl("odds"), False
+    if mode == "cfb-day":
+        if not postseason():
+            say("not the postseason: the Thursday and Saturday college runs cover the week")
+            return True, False
+        mode = "cfb-run"
     if mode in ("cfb-run", "cfb-review"):
         fresh()
         seq = ["fetch_cfb.py", "parse_cfb.py"] + (["weather_cfb.py", "run_cfb.py", "report_cfb.py"] if mode == "cfb-run" else ["review_cfb.py"])
         ok = True
         for s in seq:
+            if s == "run_cfb.py" and cfb_slate_empty():
+                say("no in-scope college game with a line on this slate: nothing to simulate")
+                break
             if s == "run_cfb.py" and not cfb_sim_safe():
                 break
             good = step(s, [s], "cfb")

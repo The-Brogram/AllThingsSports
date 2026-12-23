@@ -1,0 +1,12 @@
+{
+ "ORST": {
+  "temp": 62,
+  "wind": "5 mph",
+  "dir": "N",
+  "rain": 0,
+  "short": "Sunny",
+  "temp_end": 55,
+  "wind_end": "5 mph",
+  "rain_end": 0
+ }
+}

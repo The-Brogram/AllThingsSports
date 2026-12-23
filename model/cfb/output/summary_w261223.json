@@ -1,0 +1,60 @@
+{
+"week": 261223,
+"built": "2026-12-23 16:04",
+"games": [
+{
+"id": "stan-orst",
+"espn": "401915245",
+"kick_utc": "2026-12-24T00:30Z",
+"conf_a": "ACC",
+"conf_h": null,
+"spread_home": 1.5,
+"ml_a": -105,
+"ml_h": -115,
+"name_a": "Stanford Cardinal",
+"name_h": "Oregon State Beavers",
+"rec_a": "7-5",
+"rec_h": "7-5",
+"venue": "Snapdragon Stadium",
+"neutral": true,
+"a": "STAN",
+"h": "ORST",
+"ra": null,
+"rh": null,
+"line": "ORST -1.5",
+"total": 64.5,
+"ma": 28.991054363253554,
+"mh": 34.590613054891364,
+"pa": 31.3871125,
+"ph": 32.8925375,
+"win": "ORST",
+"pw": 0.5301,
+"script": [
+0.30715,
+0.25125,
+0.4416
+],
+"td": [
+[
+"Micah Ford",
+"STAN",
+0.642048071922251
+],
+[
+"Jake Reichle",
+"ORST",
+0.4811803934715768
+],
+[
+"Cornell Hatcher Jr.",
+"ORST",
+0.39181345465633094
+]
+],
+"notes": [
+"STAN",
+"ORST"
+]
+}
+]
+}
