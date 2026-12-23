@@ -2545,12 +2545,12 @@ function nhteam(ab){const box=$('#v-nhl-teams'),x=ST[ab];if(!x){box.innerHTML='<
 /* ---------- Stat leaders: players (sk), goalies (gl), teams (tl); one stat at a time, leaders first ---------- */
 /* each stat: [key, chip label, column head, format, 'lo' when lowest is best, qualifier test, qualifier note] */
 const fx1=v=>v==null||isNaN(v)?'–':(+v).toFixed(1),fpm=v=>v==null?'–':(v>0?'+':'')+v,fpc=v=>v==null||isNaN(v)?'–':(+v).toFixed(1)+'%';
-const SKS=[['g','Goals','G'],['a','Assists','A'],['pts','Points','PTS'],['pim','Penalty minutes','PIM'],['pm','+/-','+/-',fpm],['ppp','PP points','PPP'],['ppg','PP goals','PPG'],['shg','SH goals','SHG'],['gwg','Game-winning goals','GWG'],['sog','Shots','SOG'],
+const SKS=[['g','Goals','G'],['a','Assists','A'],['pts','Points','PTS'],['pim','Penalty minutes','PIM'],['pm','+/-','+/-',fpm],['ppg','PP goals','PPG'],['shg','SH goals','SHG'],['gwg','Game-winning goals','GWG'],['sog','Shots','SOG'],
   ['shp','Shooting %','S%',fpc,0,s=>s.sog>=20,'minimum 20 shots'],['toi_s','TOI per game','TOI',(v,s)=>esc(s.toi),0,s=>s.gp>=10,'minimum 10 games'],['fo','Faceoff %','FO%',fpc,0,s=>s.gp>=10&&s.pos==='C'&&s.toi_s>=720,'centers with 10+ games and 12+ minutes a night'],['hit','Hits','HIT'],['blk','Blocks','BLK']];
 const GLS=[['w','Wins','W'],['sv','Save %','SV%',v=>esc(v)],['gaa','Goals against avg','GAA',v=>esc(v),'lo'],['so','Shutouts','SO'],['svs','Saves','SVS'],['gs','Starts','GS']];
 const TMS=[['pts','Points','PTS'],['gf','Goals scored','GF'],['ga','Goals against','GA',null,'lo'],['diff','Goal differential','DIFF',fpm],['pim','Penalty minutes','PIM'],['pp','Power play %','PP%',fpc],['pk','Penalty kill %','PK%',fpc],
   ['sfpg','Shots for per game','SF/GP',fx1],['sapg','Shots against per game','SA/GP',fx1,'lo'],['fo','Faceoff %','FO%',fpc],['rw','Regulation wins','RW'],['sho','Shutouts','SHO'],['hit','Hits','HIT'],['blk','Blocks','BLK'],['drawn','Penalties drawn','DRAWN']];
-const SKBASE=['g','a','pts','pm','pim','ppp','sog','toi_s'],GLBASE=['w','sv','gaa','so','svs'],TMBASE=['pts','gf','ga','diff','pim','pp','pk'];
+const SKBASE=['g','a','pts','pm','pim','ppg','sog','toi_s'],GLBASE=['w','sv','gaa','so','svs'],TMBASE=['pts','gf','ga','diff','pim','pp','pk'];
 let NLT='sk',NLSK='pts',NLGS='w',NLTM='pts',NLP='all',NLQ='',NGM=8,NALL=false;
 const SVAL=(o,k)=>{const v=o[k];return typeof v==='string'?parseFloat(v):v};
 let NLM='tot';
@@ -2592,7 +2592,7 @@ function nhlead(tab){if(tab)NLT=tab;const box=$('#v-nhl-leaders');
     <div class="nhctl">${chips}</div>${ctl?`<div class="nhctl">${ctl}</div>`:''}
     <p class="note nhwhat">Sorted by <b>${what}</b> · showing ${Math.min(total,shown.length)} of ${total}</p>${table}
     ${NLT==='g'?'<p class="note">Why the slider: save percentage over a handful of starts is mostly luck, so a goalie with one good start can top an unfiltered list.</p>':''}
-    <p class="note">Stats: NHL.com.${NLT==='sk'?' TOI = average ice time per game. Shooting % needs 20+ shots; faceoff % covers centers with 10+ games and 12+ minutes a night (the feed has no faceoff counts).':''}${NLT==='tm'?' Goals against and shots against rank lowest first.':''}</p>`;
+    <p class="note">Stats: NHL.com club stats${NLT==='g'?'':', with hits, blocks'+(NLT==='tm'?', power play, penalty kill, shots, faceoffs and penalties':'')+' added up from ESPN box scores'}.${NLT==='sk'?' TOI = average ice time per game. Shooting % needs 20+ shots; faceoff % covers centers with 10+ games and 12+ minutes a night. Power-play points are not in either feed.':''}${NLT==='tm'?' Goals against and shots against rank lowest first.':''}</p>`;
   box.querySelectorAll('[data-nlm]').forEach(b=>b.onclick=()=>{NLM=b.dataset.nlm;nhlead()});
   const setS=k=>{if(NLT==='sk')NLSK=k;else if(NLT==='g')NLGS=k;else NLTM=k;NALL=false;nhlead()};
   box.querySelectorAll('[data-lt]').forEach(b=>b.onclick=()=>{NLT=b.dataset.lt;NALL=false;nhlead()});

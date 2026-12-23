@@ -159,17 +159,89 @@ def nhl_rows(kind, report, sort="points"):
 
 
 def season_stats():
-    """Skaters, goalies and teams for this season, keyed for the hub and the props model."""
-    sk = {r["playerId"]: r for r in nhl_rows("skater", "summary")}
-    for r in nhl_rows("skater", "realtime", "hits"):
-        if r["playerId"] in sk:
-            sk[r["playerId"]].update(hits=r.get("hits"), blockedShots=r.get("blockedShots"))
-    gl = nhl_rows("goalie", "summary", "wins")
-    tm = {r["teamId"]: r for r in nhl_rows("team", "summary")}
-    for r in nhl_rows("team", "penalties", "penaltyMinutes"):
-        if r["teamId"] in tm:
-            tm[r["teamId"]].update(penaltyMinutes=r.get("penaltyMinutes"), penalties=r.get("penalties"), drawn=r.get("totalPenaltiesDrawn"))
-    for r in nhl_rows("team", "realtime", "hits"):
-        if r["teamId"] in tm:
-            tm[r["teamId"]].update(hits=r.get("hits"), blockedShots=r.get("blockedShots"))
-    return dict(sk=list(sk.values()), gl=gl, tm=list(tm.values()))
+    """Skaters, goalies and teams for this season, in the old NHL stats-API row shape the hub reads.
+
+    Since mid-December 2026 api.nhle.com/stats/rest refuses every season query ("Unsupported request (SEASON)"),
+    so this reads NHL.com's per-team club stats (api-web) and adds what that feed lacks (hits, blocks, team
+    power play, penalty kill, shots and faceoffs) from our own ESPN box scores in data/hub/. Power-play points
+    are in neither source, so they stay empty."""
+    import pandas as pd
+    st = (get("https://api-web.nhle.com/v1/standings/now") or {}).get("standings", [])
+    hub = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "hub")
+    yr = int(SEASON[4:])
+    try:
+        P = pd.read_csv(os.path.join(hub, f"players_{yr}.csv.gz"))
+        P = P[P.stype == 2].sort_values("date")
+    except (OSError, ValueError):
+        P = pd.DataFrame(columns=["name", "tm", "ht", "bs", "date"])
+    last_tm = {name_key(n): t for n, t in zip(P.name, P.tm)}  # latest ESPN team per player (traded players)
+    hb = P.groupby(P.name.map(name_key))[["ht", "bs"]].sum() if len(P) else None
+    sk, gl = {}, {}
+    for t in st:
+        club = t["teamAbbrev"]["default"]
+        d = get(f"https://api-web.nhle.com/v1/club-stats/{club}/now") or {}
+        for r in d.get("skaters", []):
+            n = f"{r['firstName']['default']} {r['lastName']['default']}"
+            x = sk.setdefault(r["playerId"], dict(playerId=r["playerId"], skaterFullName=n, positionCode=r.get("positionCode"), teams=[], gamesPlayed=0,
+                                                  goals=0, assists=0, points=0, plusMinus=0, penaltyMinutes=0, ppGoals=0, shGoals=0,
+                                                  gameWinningGoals=0, shots=0, _toi=0.0, _fo=0.0, _fog=0, ppPoints=None))
+            gp = r.get("gamesPlayed") or 0
+            x["teams"].append(club)
+            for a, b in (("gamesPlayed", "gamesPlayed"), ("goals", "goals"), ("assists", "assists"), ("points", "points"), ("plusMinus", "plusMinus"),
+                         ("penaltyMinutes", "penaltyMinutes"), ("ppGoals", "powerPlayGoals"), ("shGoals", "shorthandedGoals"),
+                         ("gameWinningGoals", "gameWinningGoals"), ("shots", "shots")):
+                x[a] += r.get(b) or 0
+            x["_toi"] += (r.get("avgTimeOnIcePerGame") or 0) * gp
+            if r.get("faceoffWinPctg"):
+                x["_fo"] += r["faceoffWinPctg"] * gp
+                x["_fog"] += gp
+        for r in d.get("goalies", []):
+            n = f"{r['firstName']['default']} {r['lastName']['default']}"
+            x = gl.setdefault(r["playerId"], dict(goalieFullName=n, teams=[], gamesPlayed=0, gamesStarted=0, wins=0, losses=0, otLosses=0,
+                                                  shotsAgainst=0, saves=0, goalsAgainst=0, shutouts=0, timeOnIce=0))
+            x["teams"].append(club)
+            for a, b in (("gamesPlayed", "gamesPlayed"), ("gamesStarted", "gamesStarted"), ("wins", "wins"), ("losses", "losses"),
+                         ("otLosses", "overtimeLosses"), ("shotsAgainst", "shotsAgainst"), ("saves", "saves"), ("goalsAgainst", "goalsAgainst"),
+                         ("shutouts", "shutouts"), ("timeOnIce", "timeOnIce")):
+                x[a] += r.get(b) or 0
+    for x in sk.values():
+        gp, k = x["gamesPlayed"] or 1, name_key(x["skaterFullName"])
+        x["teamAbbrevs"] = last_tm.get(k) or x["teams"][-1]
+        x["shootingPct"] = x["goals"] / x["shots"] if x["shots"] else None
+        x["timeOnIcePerGame"] = x.pop("_toi") / gp
+        fo, fog = x.pop("_fo"), x.pop("_fog")
+        x["faceoffWinPct"] = fo / fog if fog else None
+        if hb is not None and k in hb.index:
+            x["hits"], x["blockedShots"] = int(hb.at[k, "ht"]), int(hb.at[k, "bs"])
+    for x in gl.values():
+        x["teamAbbrevs"] = last_tm.get(name_key(x["goalieFullName"])) or x["teams"][-1]
+        x["savePct"] = x["saves"] / x["shotsAgainst"] if x["shotsAgainst"] else None
+        x["goalsAgainstAverage"] = 3600 * x["goalsAgainst"] / x["timeOnIce"] if x["timeOnIce"] else None
+    try:
+        T = pd.read_csv(os.path.join(hub, f"teams_{yr}.csv.gz"))
+        T = T[T.stype == 2]
+        O = T[["gid", "tm", "sog", "fw", "ppg", "ppo", "pen"]].rename(columns=lambda c: "o_" + c if c != "gid" else c)
+        T = T.merge(O, on="gid")
+        T = T[T.tm != T.o_tm]
+        agg = T.groupby("tm").agg(n=("gid", "size"), sog=("sog", "sum"), osog=("o_sog", "sum"), fw=("fw", "sum"), ofw=("o_fw", "sum"),
+                                  ppg=("ppg", "sum"), ppo=("ppo", "sum"), oppg=("o_ppg", "sum"), oppo=("o_ppo", "sum"), pim=("pim", "sum"),
+                                  pen=("pen", "sum"), drawn=("o_pen", "sum"), hit=("hit", "sum"), blk=("blk", "sum"),
+                                  sho=("ga", lambda v: int((v == 0).sum())))
+    except (OSError, ValueError, KeyError):
+        agg = None
+    tm = []
+    for t in st:
+        a = ab(t["teamAbbrev"]["default"])
+        gp = t["gamesPlayed"] or 1
+        r = dict(ab=a, teamFullName=t["teamName"]["default"], gamesPlayed=t["gamesPlayed"], wins=t["wins"], losses=t["losses"], otLosses=t["otLosses"],
+                 points=t["points"], pointPct=t["pointPctg"], goalsFor=t["goalFor"], goalsAgainst=t["goalAgainst"], goalsForPerGame=t["goalFor"] / gp,
+                 goalsAgainstPerGame=t["goalAgainst"] / gp, winsInRegulation=t.get("regulationWins"),
+                 powerPlayPct=None, penaltyKillPct=None, shotsForPerGame=None, shotsAgainstPerGame=None, faceoffWinPct=None)
+        if agg is not None and a in agg.index:
+            g = agg.loc[a]
+            r.update(powerPlayPct=float(g.ppg / g.ppo) if g.ppo else None, penaltyKillPct=float(1 - g.oppg / g.oppo) if g.oppo else None,
+                     shotsForPerGame=float(g.sog / g.n), shotsAgainstPerGame=float(g.osog / g.n),
+                     faceoffWinPct=float(g.fw / (g.fw + g.ofw)) if g.fw + g.ofw else None, penaltyMinutes=int(g.pim), penalties=int(g.pen),
+                     drawn=int(g.drawn), hits=int(g.hit), blockedShots=int(g.blk), teamShutouts=int(g.sho))
+        tm.append(r)
+    return dict(sk=list(sk.values()), gl=list(gl.values()), tm=tm)

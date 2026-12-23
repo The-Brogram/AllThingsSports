@@ -207,7 +207,7 @@ def leaders(st, teams):
                    "svs": (r["shotsAgainst"] - r["goalsAgainst"]) if r.get("shotsAgainst") is not None and r.get("goalsAgainst") is not None else r.get("saves")})
     tl = []
     for r in st["tm"]:
-        a = by_name.get(ND.name_key(r["teamFullName"]))
+        a = r.get("ab") or by_name.get(ND.name_key(r["teamFullName"]))
         if not a:
             continue
         gp = r["gamesPlayed"] or 1
@@ -216,7 +216,8 @@ def leaders(st, teams):
                    "gfpg": round(r["goalsForPerGame"], 2), "gapg": round(r["goalsAgainstPerGame"], 2),
                    "pp": round(100 * r["powerPlayPct"], 1) if r.get("powerPlayPct") is not None else None,
                    "pk": round(100 * r["penaltyKillPct"], 1) if r.get("penaltyKillPct") is not None else None,
-                   "sfpg": round(r["shotsForPerGame"], 1), "sapg": round(r["shotsAgainstPerGame"], 1),
+                   "sfpg": round(r["shotsForPerGame"], 1) if r.get("shotsForPerGame") is not None else None,
+                   "sapg": round(r["shotsAgainstPerGame"], 1) if r.get("shotsAgainstPerGame") is not None else None,
                    "fo": round(100 * r["faceoffWinPct"], 1) if r.get("faceoffWinPct") else None, "pim": r.get("penaltyMinutes"),
                    "pimpg": round((r.get("penaltyMinutes") or 0) / gp, 1), "pen": r.get("penalties"), "drawn": r.get("drawn"),
                    "rw": r.get("winsInRegulation"), "sho": r.get("teamShutouts"), "hit": r.get("hits"), "blk": r.get("blockedShots")})
