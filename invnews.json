@@ -10,8 +10,119 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-23T08:09:44-05:00",
+ "updated": "2026-12-23T17:09:52-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-23T17:09:52-05:00",
+   "items": [
+    {
+     "topic": "Economy",
+     "headline": "Fed's favorite inflation gauge hits a three-year high, above forecasts",
+     "summary": "Prices rose 3.8% in November from a year earlier, above the 3.7% economists expected. Core prices, which leave out food and energy, rose 3.4%, the highest in three years. Stock futures fell and Treasury yields rose after the report. The 10-year yield moved above 5.02%.",
+     "why": "Stubborn inflation makes more Fed rate hikes likely, which can mean higher loan and mortgage rates and pressure on stock prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+       "published": "2026-12-23"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "US and China extend their trade truce by six months",
+     "summary": "Treasury Secretary Scott Bessent and trade chief Jamieson Greer said the truce now runs to July 10. It was set to end Jan. 10. They said it avoids needless harm to the economy. Reports did not give a direct market reaction to the news.",
+     "why": "The extension delays the risk of new tariffs between the two biggest economies, which matters for companies that sell to or build in China.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Chip stocks fall on a bill limiting AI chip sales to China, then bounce",
+     "summary": "Congress passed a bill tightening limits on advanced chip exports to China. Chip stocks fell sharply Tuesday, with Nvidia and AMD among the losers. Trump has not said whether he will sign it and told the Wall Street Journal it could cause a trade war. Nvidia rose about 4% Wednesday.",
+     "why": "Chip makers are among the market's biggest companies, so swings in their shares move major stock indexes and many retirement funds.",
+     "companies": [
+      "NVDA",
+      "AMD",
+      "AVGO",
+      "MU"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
+       "published": "2026-12-22"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Dow closes above 50,000 for the first time as stocks rally",
+     "summary": "The Dow rose 325 points, or 0.65%, to 50,106. The S&P 500 gained 0.8% to 7,378 and the Nasdaq rose 1.1%. Chip stocks bounced after Tuesday's drop. Lower oil prices also helped airline stocks.",
+     "why": "A 50,000 Dow is a milestone, and the rebound shows stocks held up despite hotter inflation news that day.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil drops about 3.5% after Trump says no immediate plans to hit Iran",
+     "summary": "US crude and Brent both fell about 3.5%, wiping out Tuesday's gains. Trump said no military action against Iran is planned for now. A strong dollar and a rise in US oil stockpiles also weighed on prices. Attacks on tankers kept the drop from being bigger.",
+     "why": "Cheaper oil can lower gasoline and shipping costs, which helps airlines and consumers, while oil producers' shares can suffer.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html",
+       "published": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "New home sales fall to lowest level since 2022",
+     "summary": "New home sales fell to a yearly pace of 562,000 in November. That is down 26% from a year earlier and the lowest since September 2022. The median new home price was $411,800. Mortgage rates are ending 2026 above 7%, and the 10-year Treasury yield is about 5%.",
+     "why": "Weak home sales show higher borrowing costs are hurting buyers, which matters for homebuilders and the wider economy.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+       "published": "2026-12-23"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-23T08:09:44-05:00",
@@ -586,138 +697,6 @@
       {
        "outlet": "Yahoo Finance",
        "url": "https://finance.yahoo.com/markets/stocks/article/nike-posts-weaker-than-expected-q2-earnings-reiterates-outlook-as-stock-sinks-further-214309759.html",
-       "published": "2026-12-18"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-18T17:09:53-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Stocks jump for a third day as tech leads a big rebound",
-     "summary": "The S&P 500 rose 1.46% to 7,301 on Friday. The Nasdaq gained 1.92% and the Dow added 600 points, or 1.23%. Tech led the rally, and cybersecurity stocks rose after a wave of hacking incidents. The S&P 500 gained about 3.3% for the week.",
-     "why": "The rebound helped erase much of this month's losses in stocks, though the Nasdaq is still about 10% below its record high.",
-     "companies": [
-      "CRWD",
-      "ZS"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-       "published": "2026-12-18"
-      },
-      {
-       "outlet": "Yahoo Finance (Investor's Business Daily)",
-       "url": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today-dow-jumps.html",
-       "published": "2026-12-18"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Micron beats forecasts but its stock falls more than 6%",
-     "summary": "Memory chip maker Micron said sales were $63.61 billion, more than four times a year earlier, and beat what analysts expected. Profit per share was $39.93 versus $38.34 expected. Its forecast for next quarter was only slightly above expectations. Shares fell more than 6% on Friday.",
-     "why": "Even strong results did not satisfy investors in a stock that has roughly tripled this year, which shows how high expectations are for AI-linked chip companies.",
-     "companies": [
-      "MU"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Anthropic stock jumps 12% to top $2 trillion in value",
-     "summary": "Anthropic shares rose 12% on Friday, lifting the company's total stock value above $2 trillion for the first time. It went public in November. It is set to join the Nasdaq-100 index when trading opens Monday, which means index funds will need to buy its shares.",
-     "why": "Because many funds track the Nasdaq-100, adding a company this large can shift money toward it and affect the index's makeup.",
-     "companies": [
-      "ANT"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-       "published": "2026-12-18"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "ECB raises rates, Bank of England holds, Japan hikes to 31-year high",
-     "summary": "The European Central Bank raised its main rate 0.25 percentage points to 2.75%, its third hike this year. The Bank of England surprised markets by holding at 4%, in a 5-4 vote. Japan's central bank raised its rate 0.25 points to 1.5%, the highest in 31 years.",
-     "why": "Central banks abroad are still raising rates to fight inflation, as the Fed did on Dec. 9, which keeps pressure on borrowing costs worldwide.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-       "published": "2026-12-17"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "Consumer mood improves a bit and inflation worries ease",
-     "summary": "The University of Michigan's final December reading of consumer sentiment rose to 56.4. Analysts expected 55.7. People now expect prices to rise 3.5% over the next year, down from before, and 3.2% a year over the next five years.",
-     "why": "Expectations of lower inflation matter to the Fed, which has been raising rates and is watching how shoppers see prices.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html#sentiment",
-       "published": "2026-12-18"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nike misses estimates as sales fall 11%",
-     "summary": "Nike reported sales of $11.02 billion, below the $11.10 billion analysts expected, and down 11% from a year earlier. Profit per share was 37 cents versus 38 cents expected. Sales fell in North America and sank 29% in Greater China. Nike kept its full-year outlook.",
-     "why": "Nike's shares are down nearly 50% this year, and weak sales in China and the US show shoppers pulling back on big consumer brands.",
-     "companies": [
-      "NKE"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nvidia board letter adds questions about Jensen Huang's return as CEO",
-     "summary": "A letter from Nvidia's board to Senator Cory Booker says it had no choice but to bring back CEO Jensen Huang after he stepped down in November. It says the board talked with Trump administration officials the day after he left. Nvidia shares are down as much as 25% this year.",
-     "why": "Leadership turmoil at one of the market's largest companies matters because Nvidia's stock moves the whole tech sector and many index funds.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html",
        "published": "2026-12-18"
       }
      ]
