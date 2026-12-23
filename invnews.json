@@ -10,8 +10,130 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-22T17:19:39-05:00",
+ "updated": "2026-12-23T08:09:44-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-23T08:09:44-05:00",
+   "items": [
+    {
+     "topic": "Policy & trade",
+     "headline": "Congress passes chip export limits on China; chip stocks drop",
+     "summary": "The House voted 331 to 0 to pass a bill that tightens exports of advanced AI chips to China. It goes to President Trump next. The chip index fell 4.6% Tuesday and AMD fell 5.8%. Nvidia fell 4.6%, also hit by a credit rating cut from S&P Global to AA-.",
+     "why": "The bill could limit chip sales to China, so chip makers saw the sharpest drops, and a lower credit rating can make borrowing costlier for Nvidia.",
+     "companies": [
+      "NVDA",
+      "AMD",
+      "AVGO"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Reuters (via Yahoo Finance)",
+       "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html",
+       "published": "2026-12-22"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
+       "published": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Trump warns chip bill could spark a trade war; China weighs rare earth ban",
+     "summary": "Trump told the Wall Street Journal the chip bill could hurt chip stocks and cause a large trade war. He has not said if he will sign it. Reuters reported, citing two unnamed sources, that China is weighing broader limits on rare earth exports as payback. Rare earth miner shares rose after hours.",
+     "why": "A trade fight over chips and the rare earth metals used in many products could raise costs and rattle stocks across tech and industry.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Nasdaq falls 1.1% as a four-day stock rally ends",
+     "summary": "Stocks ended lower Tuesday. The S&P 500 fell 0.4%, ending a four-day winning run. The Nasdaq dropped 1.1%, and the Dow slipped a tiny amount. Chip stocks led the drop after Congress passed new limits on chip exports to China. Futures pointed higher early Wednesday.",
+     "why": "Chip makers carry a lot of weight in the big stock indexes, so their drop pulled down funds many people own in retirement accounts.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield stays above 5% before key inflation data",
+     "summary": "The 10-year Treasury yield, a main guide for loan rates, held near 5.01% on Tuesday. Traders see an 85% chance the Fed raises rates by 0.25 percentage points in January. Wednesday brings the November PCE report, the Fed's favorite inflation gauge. Economists expect prices up 3.7% from a year earlier.",
+     "why": "Higher yields tend to push up mortgage and other loan rates, and a hot inflation report could keep the Fed raising rates.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+       "published": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "Consumer confidence falls to 92.2, far below what economists expected",
+     "summary": "The Conference Board's gauge of consumer mood dropped to 92.2 in December from 102.4 in November. Economists had expected about 102. People cited the tech stock sell-off, job worries and higher borrowing costs. The share planning to buy a home fell to 5.3%.",
+     "why": "Shoppers who feel worse about jobs and prices may spend less, and consumer spending drives most of the US economy.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Reuters (via Yahoo Finance)",
+       "url": "https://finance.yahoo.com/economy/articles/us-consumer-confidence-falls-december-151855587.html",
+       "published": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil jumps more than 3% on Middle East attacks on ships and Saudi sites",
+     "summary": "Brent crude rose about 3.6% to settle at $93.90 a barrel Tuesday, its highest close in nearly three weeks. US crude settled at $84.34. Yemen's Houthis said they hit Saudi sites, and Iran's Guards said tankers burned in the Strait of Hormuz.",
+     "why": "Pricier oil can raise gasoline and shipping costs and add to inflation worries, which matters for what the Fed does next.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html",
+       "published": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "KB Home profit drops and it holds back its full-year forecast",
+     "summary": "Homebuilder KB Home earned $1.07 per share in its latest quarter, down from $1.55 a year earlier. Revenue fell 9% to $1.54 billion. New orders dropped 24%. It gave no full-year forecast and said early 2027 should be the low point. Shares fell after hours.",
+     "why": "Weak orders at a large homebuilder show higher mortgage rates are hurting home sales, which matters for builders and for buyers.",
+     "companies": [
+      "KBH"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "PR Newswire (via Yahoo Finance)",
+       "url": "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html",
+       "published": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-22T17:19:39-05:00",
@@ -597,151 +719,6 @@
        "outlet": "Yahoo Finance",
        "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html",
        "published": "2026-12-18"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-18T08:09:41-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Stocks jump as chip makers rebound: S&P 500 up 3.2%, Nasdaq up 4.1%",
-     "summary": "Wall Street had its second-best day of the year on Thursday. The Dow rose 1,057 points, or 2.2%, the S&P 500 gained 3.2% and the Nasdaq climbed 4.1%. Chip stocks led. Nvidia and AMD each rose almost 12%. Even so, the S&P 500 is still about 8% below its record.",
-     "why": "Chip companies are big parts of the major indexes, so their swings move many retirement and index-fund accounts at once.",
-     "companies": [
-      "NVDA",
-      "AMD",
-      "INTC",
-      "AVGO"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-       "published": "2026-12-17"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-       "published": "2026-12-18"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Micron beats forecasts, but its shares fall after the report",
-     "summary": "Micron, a big maker of computer memory chips, reported sales of $63.61 billion. Analysts expected $62.12 billion. Profit per share was $39.93, above the $38.34 expected. Even so, shares fell more than 6% after the close. Some investors wanted a bigger stock buyback after a strong run.",
-     "why": "Micron's drop shows that even strong results may not lift a stock after a big run-up, which can weigh on other chip stocks.",
-     "companies": [
-      "MU"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Lutnick grilled by senators over Nvidia chips reaching China",
-     "summary": "Commerce Secretary Howard Lutnick faced the Senate Banking Committee about Nvidia chips that reached China. Lawmakers from both parties criticized him, and one called for him to resign. He said trade officials set the export rules. The White House said Trump still has full confidence in him. Nvidia shares rose nearly 9% during the hearing.",
-     "why": "Rules on chip sales to China could change how much money Nvidia and other chip makers earn abroad.",
-     "companies": [
-      "NVDA",
-      "AMD"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil jumps 4% as Iran attacks tankers in the Gulf",
-     "summary": "U.S. crude oil rose 4% to $81.51 a barrel on Thursday. Brent, the world benchmark, gained 4% to $89.66. At least five tankers were attacked in the Persian Gulf and the Strait of Hormuz, a key shipping route, according to a UK maritime monitor. Analysts expect more attacks on ships.",
-     "why": "Higher oil prices can raise gas and shipping costs and add to inflation, which can keep interest rates higher.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "Bank of Japan raises its rate to 1.5%, the highest in 31 years",
-     "summary": "Japan's central bank raised its main interest rate by 0.25 percentage points to 1.5%. Two of nine board members voted against the move. Core inflation in Japan hit 2.6% in November, the highest in a year. The yen stayed near 161 per dollar. Japan's 10-year government bond yield rose to 2.707%.",
-     "why": "Higher Japanese rates can pull money back to Japan and shake global bond and currency markets, which U.S. investors also feel.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "Jobless claims fall to 181,000; import prices up 9.7% from a year ago",
-     "summary": "Fewer people filed for unemployment aid last week: 181,000, below the 195,000 economists expected and tied for the lowest since 1969. Import prices rose 0.8% in November and are up 9.7% from a year earlier, the biggest jump since June 2022. Single-family home starts fell 6.5%.",
-     "why": "A strong job market with rising import prices can make the Fed less willing to cut rates, which affects loan and mortgage costs.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance (Reuters)",
-       "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Lennar misses profit and sales forecasts and warns of fewer home sales",
-     "summary": "Homebuilder Lennar earned $0.79 per share after adjustments. Analysts expected $1.43. Profit on each home sold shrank to 12.2% from 17.0% a year earlier. Lennar expects about 70,000 home deliveries next year, down from 77,670. Its CEO said the market continued to deteriorate. Shares fell after the report.",
-     "why": "Weak results from a top homebuilder point to a slowing housing market, which matters for builders and for people looking to buy homes.",
-     "companies": [
-      "LEN"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-sinks-8-steep-q4-222216130.html",
-       "published": "2026-12-16"
-      }
-     ]
-    },
-    {
-     "topic": "Crypto",
-     "headline": "Ether jumps nearly 10% after SEC staff statement on DeFi lending",
-     "summary": "Ether rose 9.6% to about $1,489 on Thursday, and bitcoin gained 4.5% to about $45,960. SEC staff said on Dec. 16 that some DeFi lending, which is lending done by computer programs without a bank, is not a securities deal. It is a staff view, not a binding rule. A chip-stock rally also helped.",
-     "why": "Clearer rules can lower risk for crypto lending projects, but the statement is not a law and does not cover all DeFi.",
-     "companies": [
-      "IBIT"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-17-230406006.html",
-       "published": "2026-12-17"
       }
      ]
     }
