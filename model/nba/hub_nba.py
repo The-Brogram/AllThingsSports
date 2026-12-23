@@ -627,6 +627,13 @@ def build(hub):
         files.update(past_weeks(hub))
     except Exception as e:  # noqa: BLE001
         print("NBA previous weeks skipped:", repr(e))
+    try:  # Players -> Player charts (reads nba.json for tonight's DraftKings lines)
+        import sys
+        sys.path.insert(0, os.path.join(HERE, ".."))
+        import hub_pcharts
+        files.update(hub_pcharts.nba(hub))
+    except Exception as e:  # noqa: BLE001  an extra: never block the hub
+        print("NBA player charts skipped:", repr(e))
     return files
 
 

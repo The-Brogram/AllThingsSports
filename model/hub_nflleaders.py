@@ -50,11 +50,42 @@ def vals(r, kind):
     return [n("fg_made"), n("fg_att"), n("fg_made_50_59") + n("fg_made_60_"), n("fg_long"), n("pat_made"), n("pat_att")]
 
 
+def adv():
+    """Player charts: rushing yards after and before contact and broken tackles per game (PFR via nflverse), keyed by player id then "season-week"."""
+    ids = {}
+    for s in SEASONS:
+        f = os.path.join(D, f"roster_{s}.csv")
+        if os.path.exists(f):
+            for r in csv.DictReader(open(f)):
+                if r.get("pfr_id") not in (None, "", "NA") and r.get("gsis_id") not in (None, "", "NA"):
+                    ids[r["pfr_id"]] = r["gsis_id"]
+    out = defaultdict(dict)
+    for s in SEASONS:
+        for kind in ("rush", "rec"):
+            f = os.path.join(D, f"advstats_week_{kind}_{s}.csv")
+            if not os.path.exists(f):
+                continue
+            for r in csv.DictReader(open(f)):
+                pid = ids.get(r["pfr_player_id"])
+                if not pid or r.get("game_type", "REG") != "REG":
+                    continue
+                k = f"{s}-{int(r['week'])}"
+                v = out[pid].setdefault(k, [0, 0, 0])
+                if kind == "rush":
+                    v[0], v[1] = r1(num(r["rushing_yards_after_contact"])), r1(num(r["rushing_yards_before_contact"]))
+                    v[2] += int(num(r["rushing_broken_tackles"]))
+                else:
+                    v[2] += int(num(r["receiving_broken_tackles"]))
+    return out
+
+
 def build(dst):
-    games = {}
+    games, day = {}, {}
     for r in csv.DictReader(open(os.path.join(D, "games.csv"))):
         if r["season"] in map(str, SEASONS) and r["game_type"] == "REG":
             games[r["game_id"]] = (r["home_team"], r["away_team"])
+            for t in (r["home_team"], r["away_team"]):
+                day[f"{r['season']}-{r['week']}-{t}"] = r["gameday"]
     players, rows, through = {}, {}, {}
     hs = {}
     for s in SEASONS:
@@ -81,7 +112,7 @@ def build(dst):
         rows[s] = R
     for p, u in hs.items():
         players[p]["hs"] = u
-    out = {"seasons": SEASONS, "through": through, "cols": COLS, "players": players, "rows": rows}
+    out = {"seasons": SEASONS, "through": through, "cols": COLS, "players": players, "rows": rows, "day": day, "adv": adv(), "advk": ["ryac", "rybc", "btk"]}
     with open(dst, "w") as f:
         json.dump(out, f, separators=(",", ":"))
     n = sum(len(v) for v in rows.values())

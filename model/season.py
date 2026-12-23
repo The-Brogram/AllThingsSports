@@ -362,6 +362,12 @@ def main():
         files.update(hub_nhl.build(HUB))
     except Exception as e:  # noqa: BLE001  an NHL data problem must not stop the hub from building
         print("NHL hub data skipped:", repr(e))
+    try:  # Players -> Player charts for the NFL and college (NBA and NHL build theirs in hub_nba / hub_nhl)
+        import hub_pcharts
+        files.update(hub_pcharts.nfl(HUB))
+        files.update(hub_pcharts.cfb(HUB))
+    except Exception as e:  # noqa: BLE001  an extra: never block the hub
+        print("Player charts skipped:", repr(e))
     try:  # Champions League pages (built from TheBrogram/soccer on this computer; GitHub reuses the kept copy)
         import hub_ucl
         files.update(hub_ucl.build(HUB))

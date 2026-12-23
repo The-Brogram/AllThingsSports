@@ -387,6 +387,12 @@ def build(hub):
         print("NHL depth pages skipped:", repr(ex))
     json.dump(out, open(os.path.join(hub, "nhl.json"), "w"), separators=(",", ":"))
     files["nhl.json"] = os.path.abspath(os.path.join(hub, "nhl.json"))
+    try:  # Players -> Player charts (needs nhlp/ and nhl.json, so it runs last)
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+        import hub_pcharts
+        files.update(hub_pcharts.nhl(hub))
+    except Exception as e:  # noqa: BLE001  an extra: never block the hub
+        print("NHL player charts skipped:", repr(e))
     return files
 
 

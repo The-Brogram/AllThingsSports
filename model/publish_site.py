@@ -34,7 +34,7 @@ HEAD = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
 # this season's nflverse files: fetch_data.py re-downloads them on every run, so they are not stored in the repository
 VOLATILE = ["stats_player_week_2026.csv", "play_by_play_2026.csv.gz", "snap_counts_2026.csv", "injuries_2026.csv", "ftn_charting_2026.csv", "ngs_receiving.csv.gz",
             "ngs_passing.csv.gz", "ngs_rushing.csv.gz", "depth_charts_2026.csv", "roster_2026.csv", "advstats_week_pass_2026.csv", "advstats_week_rec_2026.csv",
-            "advstats_week_rush_2026.csv", "advstats_week_def_2026.csv", "roster_weekly_2026.csv"]
+            "advstats_week_rush_2026.csv", "advstats_week_def_2026.csv", "roster_weekly_2026.csv", "advstats_week_rush_2025.csv", "advstats_week_rec_2025.csv", "roster_2025.csv"]
 SKIP = ["__pycache__", "*.pyc", "*.part", "*.tmp", "*.log", ".DS_Store", "cloud_*.json"]
 # (folder, extra names to leave out) for NFL + college outputs and data, and for the NBA
 STATE = {"model": [("output", ["hub", "fs", "fantasy_bt_rows.pkl", "fantasy_bt_draws.npy", "factor_study.html"]),
@@ -47,8 +47,8 @@ MARK = {"model": ["output/predictions_*.csv", "output/track_record.csv", "output
         "nba": ["nba/output/predictions_*.csv", "nba/output/review_*.json"],
         "nhl": ["nhl/output/slate_*.json", "nhl/output/review_*.json"]}
 STAMP = {"model": "output/cloud_model.json", "nba": "nba/output/cloud_stamp.json", "nhl": "nhl/output/cloud_stamp.json"}
-NHL_HUB = ("nhl.json", "nhlw.json", "nhlx.json", "nhls.json", "nhlp", "nhlsh")
-NBA_HUB = ("nba.json", "nbap.json", "nbl.json", "nblh.json", "nbm.json", "nbw.json", "heads.json")
+NHL_HUB = ("nhl.json", "nhlw.json", "nhlx.json", "nhls.json", "nhlp", "nhlsh", "pc_nhl.json", "pc_nhl")
+NBA_HUB = ("nba.json", "nbap.json", "nbl.json", "nblh.json", "nbm.json", "nbw.json", "heads.json", "pc_nba.json", "pc_nba")
 IGNORE = "\n".join(["__pycache__/", "*.pyc", "*.part", "*.tmp", ".DS_Store", "model/output/hub/", "model/data/slate_*.pkl", "model/cfb/data/*.pkl", "model/cfb/data/games/", "model/nhl/data/raw/", "soccer/data/"]
                    + ["model/data/" + v for v in VOLATILE]) + "\n"
 

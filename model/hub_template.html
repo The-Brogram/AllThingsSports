@@ -1543,6 +1543,31 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 #ivfoot .ivffine{max-width:1240px;margin:18px auto 0;font-size:12px;color:var(--ivdim)}
 @media (max-width:820px){#ivfoot .ivfin{grid-template-columns:minmax(0,1fr)}}
 /* ---- end AllThingsInvesting ---- */
+/* player charts */
+.pccard{display:grid;gap:12px;min-width:0}
+.pchd{display:flex;gap:12px;align-items:center}.pchd .tlg,.pchd img{width:44px;height:44px}
+.pchd h3{margin:0;font:600 22px var(--disp)}.pcvs{color:var(--mut);font-weight:500}.pcsub{margin:2px 0 0;color:var(--mut);font-size:14px}.pcsub b{color:var(--hi)}
+.pcdk{display:inline-block;font:600 12px var(--mono);color:var(--grn);border:1px solid var(--line2);border-radius:999px;padding:1px 8px;margin-left:4px}
+.pcmenu{max-width:100%;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}.pcmenu button{white-space:nowrap}
+.pcctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:end}
+.pcstep{display:inline-flex;align-items:center;gap:0;margin-left:6px}.pcstep input{width:64px;text-align:center}
+.pcstep button{font:600 16px var(--body);width:32px;height:32px;background:var(--pan2);border:1px solid var(--line2);color:var(--hi);cursor:pointer}
+.pcstep button:first-child{border-radius:8px 0 0 8px}.pcstep button:last-child{border-radius:0 8px 8px 0}
+.pcrung{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.pcrung .chip{padding:3px 10px}.pcrung .chip[aria-pressed="true"]{color:var(--hi);border-color:var(--grn)}
+.pctiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pctiles>div{background:var(--pan2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:2px}
+.pct{font:600 11.5px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}.pct small{text-transform:none;letter-spacing:0;font-weight:500}
+.pctiles b{font:700 26px var(--disp);color:var(--hi)}.pcf{font:500 13px var(--mono);color:var(--mut)}
+.pcwrap{display:flex;min-width:0;border:1px solid var(--line);border-radius:12px;background:var(--pan)}.pcax{flex:none}.pcsc{overflow-x:auto;min-width:0;flex:1}
+.pcsvg{display:block}.pcsvg .pch{fill:var(--grn)}.pcsvg .pcm{fill:var(--red);opacity:.85}.pcsvg .pc2{stroke:var(--hi);stroke-width:2}
+.pcsvg .pcg{stroke:var(--line);stroke-width:1}.pcsvg .pcl{stroke:var(--hi);stroke-width:2;stroke-dasharray:6 4}
+.pcsvg text{fill:var(--mut);font:500 10.5px var(--mono)}.pcsvg .pcv{fill:var(--hi);font-weight:700;text-anchor:middle}.pcsvg .pcy{text-anchor:end}
+.pcsvg .pcd{text-anchor:end;font-size:10px}.pcsvg .pco{text-anchor:middle;font-size:9px;font-weight:700}
+.pcpick{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.pcpick a{display:grid;grid-template-columns:24px 1fr;gap:2px 8px;align-items:center;padding:9px 12px;background:var(--pan);border:1px solid var(--line);border-radius:12px;color:var(--fg);text-decoration:none}
+.pcpick a:hover{border-color:var(--line2)}.pcpick small{grid-column:2;color:var(--mut);font:500 12px var(--mono)}
+.pclink{margin:6px 0 0}
+@media (max-width:560px){.pctiles{gap:6px}.pctiles>div{padding:8px}.pctiles b{font-size:21px}.pchd h3{font-size:19px}}
 </style>
 <div class="shell">
 <aside id="side" aria-label="Sections">
@@ -1637,6 +1662,10 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 <section id="v-nhl-players" class="nhv" hidden></section>
 <section id="v-nhl-goalies" class="nhv" hidden></section>
 <section id="v-nhl-leaders" class="nhv" hidden></section>
+<section id="v-nhl-pc" hidden></section>
+<section id="v-nfl-pc" hidden></section>
+<section id="v-cfb-pc" hidden></section>
+<section id="v-nba-pc" hidden></section>
 <section id="v-nhl-record" class="nhv" hidden></section>
 <section id="v-ucl" hidden></section>
 <section id="v-ucl-md" hidden></section>
@@ -1681,6 +1710,151 @@ const nfltime=g=>{if(TZL==='ET'||!g.date||!g.time)return hm(g.time);try{return e
 const NFLT=new Set('ARI ATL BAL BUF CAR CHI CIN CLE DAL DEN DET GB HOU IND JAX KC LA LAC LV MIA MIN NE NO NYG NYJ PHI PIT SEA SF TB TEN WAS'.split(' '));
 const slg=(sp,k,c)=>k&&sp?`<img class="tlg${c?' '+c:''}" src="logos/${sp}/${encodeURIComponent(k)}.png" alt="" width="18" height="18" loading="lazy" onerror="this.remove()">`:'';
 const lgo=(sp,k)=>sp==='nfl'?tlg(k):slg(sp,k);
+/* Player charts (every sport's Players tab): game-by-game bars against a line, with recent form, head to head and venue hit rates.
+   Data: pc_<sport>.json (index, DraftKings lines) and pc_<sport>/<id>.json (this season and last). */
+const PCH=(()=>{
+const SPN={nfl:'NFL',cfb:'College football',nba:'NBA',nhl:'NHL'};
+const memo={},get=u=>memo[u]=memo[u]||fetch(u).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});
+const IX=sp=>get(`pc_${sp}.json`),PF=(sp,id)=>get(`pc_${sp}/${encodeURIComponent(id)}.json`);
+// stat menus: [key, label, short, how to read it]; combos are sums of stored columns
+const S={
+ nfl:{py:['Passing yards','Pass Yds'],att:['Pass attempts','Pass Att'],cmp:['Completions','Comp'],ptd:['Passing TDs','Pass TD'],int:['Interceptions','INT'],sk:['Sacks taken','Sacked'],
+  ry:['Rushing yards','Rush Yds'],car:['Carries','Carries'],rtd:['Rushing TDs','Rush TD'],pry:['Pass + rush yards','Pass+Rush Yds',['py','ry']],
+  ryd:['Receiving yards','Rec Yds'],rec:['Receptions','Rec'],tgt:['Targets','Targets'],yac:['Yards after catch','YAC'],air:['Air yards','Air Yds'],rctd:['Receiving TDs','Rec TD'],
+  rry:['Rush + rec yards','Rush+Rec Yds',['ry','ryd']],ryac:['Yards after contact','Yds After Contact'],rybc:['Yards before contact','Yds Before Contact'],btk:['Broken tackles','Broken Tkl'],
+  td:['Total TDs (rush + rec)','TDs',['rtd','rctd']],fp:['Fantasy points (PPR)','PPR Pts']},
+ cfb:{py:['Passing yards','Pass Yds'],att:['Pass attempts','Pass Att'],cmp:['Completions','Comp'],ptd:['Passing TDs','Pass TD'],int:['Interceptions','INT'],ry:['Rushing yards','Rush Yds'],
+  car:['Carries','Carries'],rtd:['Rushing TDs','Rush TD'],pry:['Pass + rush yards','Pass+Rush Yds',['py','ry']],ryd:['Receiving yards','Rec Yds'],rec:['Receptions','Rec'],tgt:['Targets','Targets'],
+  rctd:['Receiving TDs','Rec TD'],rry:['Rush + rec yards','Rush+Rec Yds',['ry','ryd']],td:['Total TDs (rush + rec)','TDs',['rtd','rctd']]},
+ nba:{pts:['Points','Pts'],reb:['Rebounds','Reb'],ast:['Assists','Ast'],fg3:['3-pointers made','3PM'],pra:['Pts + reb + ast','PRA',['pts','reb','ast']],pr:['Pts + reb','P+R',['pts','reb']],
+  pa:['Pts + ast','P+A',['pts','ast']],ra:['Reb + ast','R+A',['reb','ast']],stl:['Steals','Stl'],blk:['Blocks','Blk'],sb:['Steals + blocks','Stl+Blk',['stl','blk']],tov:['Turnovers','TO'],
+  oreb:['Offensive rebounds','OReb'],fga:['Field goal attempts','FGA'],fg3a:['3-point attempts','3PA'],fta:['Free throw attempts','FTA'],min:['Minutes','Min']},
+ nhl:{sog:['Shots on goal','SOG'],pts:['Points','Pts',['g','a']],g:['Goals','Goals'],a:['Assists','Ast'],ht:['Hits','Hits'],bs:['Blocked shots','Blocks'],sa2:['Shot attempts (on goal + missed)','Shot Att',['sog','sm']],
+  toi:['Ice time (minutes)','TOI'],pptoi:['Power-play time (minutes)','PP TOI'],fw:['Faceoffs won','FO Won'],pim:['Penalty minutes','PIM'],tk:['Takeaways','Takeaways'],
+  sv:['Saves','Saves'],sa:['Shots against','Shots Against'],ga:['Goals against','GA']}};
+const MENU={nfl:{QB:['py','att','cmp','ptd','int','ry','car','pry','sk','fp'],RB:['ry','car','rry','rec','ryd','tgt','ryac','rybc','btk','yac','rtd','td','fp'],
+   WR:['ryd','rec','tgt','yac','air','rctd','rry','ry','btk','fp'],TE:['ryd','rec','tgt','yac','air','rctd','btk','fp']},
+ cfb:{QB:['py','att','cmp','ptd','int','ry','car','pry'],RB:['ry','car','rry','rec','ryd','tgt','rtd','td'],WR:['ryd','rec','tgt','rctd','rry','ry']},
+ nba:{G:['pts','ast','fg3','pra','pa','reb','pr','ra','stl','tov','sb','fga','fg3a','fta','min'],F:['pts','reb','pra','pr','ast','fg3','ra','pa','blk','stl','sb','oreb','fga','min'],
+   C:['reb','pts','pra','pr','blk','ast','ra','oreb','sb','stl','fga','min']},
+ nhl:{F:['sog','pts','g','a','sa2','ht','bs','toi','pptoi','fw','pim','tk'],D:['bs','sog','pts','a','ht','sa2','g','toi','pptoi','pim','tk'],G:['sv','sa','ga','toi']}};
+const grp=(sp,pos)=>sp==='nhl'?(pos==='G'?'G':pos==='D'?'D':'F'):sp==='nba'?((pos||'G')[0]==='C'?'C':(pos||'G')[0]==='F'?'F':'G'):sp==='cfb'?(MENU.cfb[pos]?pos:'WR'):(MENU.nfl[pos]?pos:'WR');
+const PNAME={QB:'Quarterback',RB:'Running back',WR:'Wide receiver',TE:'Tight end',G:'Guard',F:'Forward',C:'Center',D:'Defenseman',L:'Left wing',R:'Right wing',LW:'Left wing',RW:'Right wing',FB:'Fullback'};
+const ST={};  // per sport: {id, stat, line, span, opp, venue, n}
+const st=sp=>ST[sp]=ST[sp]||{id:null,stat:null,line:null,span:'both',opp:null,venue:null,n:'all',q:''};
+// value of one stat in one game row
+function val(ix,row,k,sp){const d=S[sp][k],cols=d&&d[2]||[k],o=7;let t=0,seen=false;
+  for(const c of cols){const i=ix.keys.indexOf(c);if(i<0)return null;const v=row[o+i];if(v==null)continue;seen=true;t+=+v}
+  if(!seen)return null;if(sp==='nhl'&&(k==='toi'||k==='pptoi'))return Math.round(t/6)/10;return t}
+// next game: {opp, home(1/0/2), date, label}
+async function nextGame(sp,tm){const today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'});
+  try{
+   if(sp==='nfl'&&typeof D!=='undefined'&&D&&D.games){const t8=today.replace(/-/g,''),g=D.games.filter(g=>(g.away===tm||g.home===tm)&&g.status!=='final'&&String(g.date)>=t8).sort((a,b)=>String(a.date).localeCompare(String(b.date)))[0];
+     if(g){const d=String(g.date);return{opp:g.away===tm?g.home:g.away,home:g.home===tm?1:0,date:`${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6)}`,lab:`Week ${g.week}, ${g.day||''} ${md(d.slice(0,4)+'-'+d.slice(4,6)+'-'+d.slice(6))}`}}}
+   if(sp==='cfb'){const C=await get('cfb.json');const g=(C.games||[]).filter(g=>(g.a===tm||g.h===tm)&&!g.done).sort((a,b)=>a.kick.localeCompare(b.kick))[0];
+     if(g){const dt=new Date(g.kick).toLocaleDateString('en-CA',{timeZone:'America/New_York'});return{opp:g.a===tm?g.h:g.a,home:g.neutral?2:g.h===tm?1:0,date:dt,lab:(g.bowl?g.bowl+', ':'')+md(dt)}}}
+   if(sp==='nba'){const N=await get('nba.json'),g=((N.tonight||{}).games||[]).find(g=>(g.home===tm||g.away===tm)&&g.state!=='post');
+     if(g)return{opp:g.home===tm?g.away:g.home,home:g.home===tm?1:0,date:(N.tonight||{}).date,lab:(N.tonight||{}).date===today?'tonight':md((N.tonight||{}).date)}}
+   if(sp==='nhl'){const N=await get('nhl.json');for(const [day,gs] of Object.entries(N.days||{}).sort()){if(day<today)continue;
+     const g=gs.find(g=>(g.h.ab===tm||g.a.ab===tm)&&g.st!=='post');if(g)return{opp:g.h.ab===tm?g.a.ab:g.h.ab,home:g.h.ab===tm?1:0,date:day,lab:day===today?'tonight':md(day)}}}
+  }catch(e){}
+  return null}
+const md=d=>{if(!d)return'';const [y,m,dd]=d.slice(0,10).split('-');return`${m}/${dd}/${y.slice(2)}`};
+const fmt=v=>v==null?'–':Number.isInteger(v)?String(v):v.toFixed(1);
+const isInt=(sp,k)=>!(sp==='nhl'&&(k==='toi'||k==='pptoi'))&&!(sp==='nfl'&&k==='fp');
+// the line is "N+": hit when the value reaches N. DraftKings x.5 lines become the next whole number.
+const fromDK=(x)=>Array.isArray(x)?null:Math.floor(x)+1;
+function defLine(sp,k,lines,games){const d=lines&&lines[k];if(d!=null&&!Array.isArray(d))return fromDK(d);
+  const v=games.slice(-10).map(r=>r.v).filter(x=>x!=null).sort((a,b)=>a-b);if(!v.length)return 1;
+  const h=v.length>>1,m=v.length%2?v[h]:(v[h-1]+v[h])/2;if(Array.isArray(d)&&d.length){return d.reduce((a,b)=>Math.abs(b-m)<Math.abs(a-m)?b:a)}
+  return isInt(sp,k)?Math.max(1,m>=40?Math.round(m/5)*5:Math.round(m)):Math.max(.5,Math.round(m*2)/2)}
+
+function card(box,sp,ix,P,meta,nx){const s=st(sp),g=grp(sp,meta[3]),menu=MENU[sp][g].filter(k=>S[sp][k]);
+  if(!menu.includes(s.stat))s.stat=menu[0];
+  const seasons=ix.seasons,cur=seasons[seasons.length-1],prev=seasons[0],rows=P.g;
+  const hasPrev=rows.some(r=>r[1]===prev),hasCur=rows.some(r=>r[1]===cur);
+  if(!hasPrev)s.span='cur';else if(!hasCur&&s.span==='cur')s.span='prev';
+  let G=rows.filter(r=>s.span==='both'||(s.span==='cur'?r[1]===cur:r[1]===prev));
+  if(sp==='nhl'&&g==='G'){const i=ix.keys.indexOf('start');G=G.filter(r=>r[7+i]===1)}
+  G=G.map(r=>({r,v:val(ix,r,s.stat,sp)})).filter(x=>x.v!=null);
+  if(sp==='nfl'||sp==='cfb'){const ks=(S[sp][s.stat][2]||[s.stat]);if(['ryac','rybc','btk','yac','air'].includes(s.stat))G=G.filter(x=>x.r[7+ix.keys.indexOf(s.stat)]!=null)}
+  const lines=ix.lines[P.id||s.id]||{},dk=lines[s.stat];
+  if(s.line==null||s.lineFor!==s.stat+'|'+s.id)s.line=defLine(sp,s.stat,lines,G),s.lineFor=s.stat+'|'+s.id;
+  const L=s.line,hit=v=>v>=L,lab=S[sp][s.stat];
+  const opp=s.opp||(nx&&nx.opp)||null,ven=s.venue!=null?s.venue:(nx?nx.home:1);
+  const show=s.n==='all'?G:G.slice(-(+s.n));
+  const rate=a=>a.length?`<b>${Math.round(100*a.filter(x=>hit(x.v)).length/a.length)}%</b><span class="pcf">${a.filter(x=>hit(x.v)).length}/${a.length}</span>`:'<b>–</b><span class="pcf">0 games</span>';
+  const l10=G.slice(-10),h2h=opp?G.filter(x=>x.r[3]===opp):[],vg=G.filter(x=>ven===2?x.r[4]===2:x.r[4]===ven);
+  const venL=ven===1?'Home split':ven===0?'Away split':'Neutral site';
+  const tm=meta[2],nm=meta[1];
+  // chart
+  const vals=show.map(x=>x.v),top=Math.max(L,...vals,1),e=Math.pow(10,Math.floor(Math.log10(top/4))),stp=[1,2,2.5,5,10].map(k=>k*e).find(k=>top/k<=5)||10*e,mx=Math.ceil(top*1.1/stp)*stp,bw=26,gap=8,H=250,pb=84,pt=22,W=Math.max(280,show.length*(bw+gap)+24);
+  const y=v=>pt+(H-pt-pb)*(1-v/mx),thr=isInt(sp,s.stat)?L-.5:L;
+  const ticks=[];for(let t=0;t<=mx+1e-9;t+=stp)ticks.push(t);
+  let bars='';show.forEach((x,i)=>{const X=20+i*(bw+gap),Y=y(x.v),ok=hit(x.v),h2=opp&&x.r[3]===opp;
+    bars+=`<g><title>${md(x.r[0])} ${x.r[4]===1?'vs':x.r[4]===2?'vs (neutral)':'@'} ${x.r[3]}: ${fmt(x.v)} ${lab[1]}${x.r[5]?' · '+x.r[5]:''}</title><rect x="${X}" y="${Y}" width="${bw}" height="${Math.max(1,H-pb-Y)}" rx="3" class="${ok?'pch':'pcm'}${h2?' pc2':''}"/>
+      <text x="${X+bw/2}" y="${Y-5}" class="pcv">${fmt(x.v)}</text>
+      ${ix.logos&&!ix.logos.includes(x.r[3])?`<text x="${X+bw/2}" y="${H-pb+bw/2+6}" class="pco">${esc(x.r[3].slice(0,4))}</text>`:`<image href="${sp==='nfl'?`logos/${x.r[3]}.png`:`logos/${sp}/${encodeURIComponent(x.r[3])}.png`}" x="${X+3}" y="${H-pb+6}" width="${bw-6}" height="${bw-6}"/>`}
+      <text x="${X+bw/2}" y="${H-pb+bw+8}" class="pcd" transform="rotate(-50 ${X+bw/2} ${H-pb+bw+8})">${md(x.r[0])}</text></g>`});
+  const svg=show.length?`<div class="pcwrap"><svg class="pcsvg pcax" viewBox="0 0 34 ${H}" width="34" height="${H}" aria-hidden="true">${ticks.map(t=>`<text x="30" y="${y(t)+4}" class="pcy">${fmt(Math.round(t*10)/10)}</text>`).join('')}</svg>
+    <div class="pcsc"><svg class="pcsvg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(nm)}, ${esc(lab[0])} by game, line ${L}">
+    ${ticks.map(t=>`<line x1="0" x2="${W}" y1="${y(t)}" y2="${y(t)}" class="pcg"/>`).join('')}
+    ${bars}<line x1="0" x2="${W}" y1="${y(thr)}" y2="${y(thr)}" class="pcl"/></svg></div></div>`:`<p class="empty">No games with ${esc(lab[0].toLowerCase())} in this view.</p>`;
+  const span=hasPrev&&hasCur?`<div class="segs" role="group" aria-label="Seasons">${[['both','Both seasons'],['cur',SLB(sp,cur)],['prev',SLB(sp,prev)]].map(([k,l])=>`<button data-pcs="${k}" aria-pressed="${s.span===k}">${l}</button>`).join('')}</div>`
+    :`<span class="note">${hasCur?'Rookie or first season on file: this season only':'Last season only'}</span>`;
+  const opps=[...new Set(rows.map(r=>r[3]))].sort();if(opp&&!opps.includes(opp))opps.unshift(opp);
+  const rungs=Array.isArray(dk)?`<div class="pcrung"><span class="note">DraftKings milestones:</span>${dk.map(v=>`<button class="chip" data-pcr="${v}" aria-pressed="${v===L}">${v}+</button>`).join('')}</div>`:'';
+  const dkn=dk!=null&&!Array.isArray(dk)?`<span class="pcdk">DraftKings line ${dk} · over = ${fromDK(dk)}+</span>`:'';
+  box.innerHTML=`<div class="pccard">
+   <div class="pchd">${lgo(sp,tm)}<div><h3>${esc(nm)} <span class="pcvs">${nx?(nx.home===1?'vs ':nx.home===2?'vs ':'@ ')+esc(nx.opp):''}</span></h3>
+     <p class="pcsub"><b>${fmt(L)}+ ${esc(lab[1])}</b> · ${esc(sp==='nhl'&&meta[3]==='G'?'Goalie':PNAME[meta[3]]||meta[3]||'')} · ${esc(tm)}${nx?` · next game ${esc(nx.lab||md(nx.date))}`:''} ${dkn}</p></div></div>
+   <div class="pcmenu segs" role="group" aria-label="Stat">${menu.map(k=>`<button data-pck="${k}" aria-pressed="${k===s.stat}" title="${esc(S[sp][k][0])}">${esc(S[sp][k][1])}</button>`).join('')}</div>
+   <div class="ctl pcctl">${span}
+     <label>Line<span class="pcstep"><button type="button" data-pcd="-1" aria-label="Lower the line">−</button><input id="pcln-${sp}" type="number" inputmode="decimal" step="${isInt(sp,s.stat)?1:.5}" min="0" value="${L}"><button type="button" data-pcd="1" aria-label="Raise the line">+</button></span></label>
+     <label>Opponent<select data-pco>${opp?'':'<option value="" selected>Pick one</option>'}${opps.map(o=>`<option value="${o}"${o===opp?' selected':''}>${o}</option>`).join('')}</select></label>
+     <label>Venue<select data-pcv><option value="1"${ven===1?' selected':''}>Home</option><option value="0"${ven===0?' selected':''}>Away</option><option value="2"${ven===2?' selected':''}>Neutral</option></select></label>
+     <label>Chart<select data-pcn>${[['all','Every game'],['20','Last 20'],['10','Last 10'],['5','Last 5']].map(([k,l])=>`<option value="${k}"${s.n===k?' selected':''}>${l}</option>`).join('')}</select></label></div>
+   ${rungs}
+   <div class="pctiles"><div><span class="pct">Recent form <small>last ${l10.length}</small></span>${rate(l10)}</div><div><span class="pct">Head to head <small>vs ${esc(opp||'–')}</small></span>${rate(h2h)}</div><div><span class="pct">${venL}</span>${rate(vg)}</div></div>
+   ${svg}
+   <p class="note">Green = reached ${fmt(L)}+ ${esc(lab[0].toLowerCase())}; red = fell short. Outlined bars are games against ${esc(opp||'the chosen opponent')}. ${show.length} game${show.length===1?'':'s'} shown, oldest on the left; scroll sideways for more.
+   Hit rates are past results, not a forecast: they ignore role changes, injuries and who is playing.${sp==='nfl'&&['ryac','rybc','btk'].includes(s.stat)?' Contact stats are Pro Football Reference charting (via nflverse).':''}${sp==='nhl'&&g==='G'?' Goalie charts count only games he started.':''}</p></div>`;
+  const sc=box.querySelector('.pcsc');if(sc)sc.scrollLeft=sc.scrollWidth;
+  const redraw=()=>card(box,sp,ix,P,meta,nx);
+  box.querySelectorAll('[data-pck]').forEach(b=>b.onclick=()=>{s.stat=b.dataset.pck;s.line=null;redraw()});
+  box.querySelectorAll('[data-pcs]').forEach(b=>b.onclick=()=>{s.span=b.dataset.pcs;redraw()});
+  box.querySelectorAll('[data-pcr]').forEach(b=>b.onclick=()=>{s.line=+b.dataset.pcr;redraw()});
+  box.querySelectorAll('[data-pcd]').forEach(b=>b.onclick=()=>{const stp=isInt(sp,s.stat)?1:.5;s.line=Math.max(0,+(s.line+stp*b.dataset.pcd).toFixed(1));redraw()});
+  const inp=box.querySelector(`#pcln-${sp}`);inp.onchange=()=>{const v=parseFloat(inp.value);if(!isNaN(v)&&v>=0){s.line=v;redraw()}};
+  box.querySelector('[data-pco]').onchange=e=>{s.opp=e.target.value;redraw()};
+  box.querySelector('[data-pcv]').onchange=e=>{s.venue=+e.target.value;redraw()};
+  box.querySelector('[data-pcn]').onchange=e=>{s.n=e.target.value;redraw()}}
+const SLB=(sp,y)=>sp==='nba'||sp==='nhl'?`${y-1}-${String(y).slice(2)}`:String(y);
+// mount a chart for one player into an element (player pages)
+async function mount(el,sp,id){if(!el)return;const s=st(sp);if(s.id!==id){Object.assign(s,{id,opp:null,venue:null,line:null})}
+  el.innerHTML='<p class="note">Loading the player chart…</p>';
+  try{const ix=await IX(sp),meta=ix.players.find(p=>p[0]===id);if(!meta){el.innerHTML='';return}
+    const P=await PF(sp,id);P.id=id;const nx=await nextGame(sp,meta[2]);card(el,sp,ix,P,meta,nx)}
+  catch(e){el.innerHTML=`<p class="empty">The player chart did not load (${esc(e.message)}).</p>`}}
+// the Player charts view: search + card
+function view(sp,id){const box=$(`#v-${sp}-pc`);const s=st(sp);
+  if(!box.dataset.ready){box.dataset.ready=1;box.innerHTML=`<div class="pl-head"><h2>Player charts</h2><span class="note" id="pcnote-${sp}">Loading…</span></div>
+    <div class="search"><input id="pcq-${sp}" type="search" placeholder="Search a player or team" autocomplete="off" aria-label="Search players"><ul class="sres" id="pcr-${sp}" hidden role="listbox"></ul></div><div id="pcb-${sp}"></div>`}
+  IX(sp).then(ix=>{$(`#pcnote-${sp}`).textContent=`${SPN[sp]} · ${SLB(sp,ix.seasons[0])} and ${SLB(sp,ix.seasons[1])} · ${ix.players.length.toLocaleString()} players · every game, with a line to test`;
+    const q=$(`#pcq-${sp}`),L=$(`#pcr-${sp}`);let hits=[];
+    const go=pid=>{L.hidden=true;q.value='';q.blur();location.hash=`${sp}-pc-${pid}`};
+    q.oninput=()=>{const t=q.value.trim().toLowerCase();hits=t.length<2?[]:ix.players.filter(p=>(p[1]+' '+p[2]).toLowerCase().includes(t)).slice(0,12);
+      L.hidden=!hits.length;L.innerHTML=hits.map(p=>`<li><button type="button" data-id="${p[0]}">${lgo(sp,p[2])}<span>${esc(p[1])}</span><small>${esc(p[2])} · ${esc(p[3])} · ${p[4]} games this season</small></button></li>`).join('');
+      L.querySelectorAll('button').forEach(b=>b.onmousedown=e=>{e.preventDefault();go(b.dataset.id)})};
+    q.onkeydown=e=>{if(e.key==='Enter'&&hits[0])go(hits[0][0])};q.onblur=()=>setTimeout(()=>L.hidden=true,150);
+    const body=$(`#pcb-${sp}`);
+    if(id&&ix.players.some(p=>p[0]===id)){mount(body,sp,id);return}
+    // landing: players with a DraftKings line next, then the busiest
+    const withL=ix.players.filter(p=>ix.lines[p[0]]).slice(0,24),top=withL.length?withL:ix.players.slice(0,24);
+    body.innerHTML=`<h3 class="ush">${withL.length?'Players with a DraftKings line for their next game':'Most games this season'}</h3><div class="pcpick">${top.map(p=>`<a href="#${sp}-pc-${p[0]}">${lgo(sp,p[2])}<b>${esc(p[1])}</b><small>${esc(p[2])} · ${esc(p[3])}</small></a>`).join('')}</div>`})
+  .catch(e=>{$(`#pcb-${sp}`).innerHTML=`<p class="empty">Player charts did not load (${esc(e.message)}). Reload the page to try again.</p>`})}
+return{view,mount}})();
+
 const tlg=t=>NFLT.has(t)?`<img class="tlg" src="logos/${t}.png" alt="" width="18" height="18" loading="lazy" onerror="this.remove()">`:'';
 const hm=t=>{if(!t)return'';let[h,m]=t.split(':').map(Number);const ap=h>=12?'PM':'AM';h=h%12||12;return`${h}:${String(m).padStart(2,'0')} ${ap}`};
 const T=D.teams,G=D.games,weeks=[...new Set(G.map(g=>g.week))].sort((a,b)=>a-b);
@@ -1695,16 +1869,16 @@ $('#live').lastChild.textContent=`${wname(D.week)} · now`;
 $('#upd').textContent=`Updated ${D.built} ET`;
 
 /* ---- views ---- */
-const VIEWS=['home','weeks','cash','tracker','compare','nfl-team','nfl-standings','nfl-race','nfl-leaders','record','players','nfl-sl','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-compare','nhl-teampos','nhl-shots','nhl-players','nhl-goalies','nhl-leaders','nhl-record','ucl','ucl-md','ucl-record','about','investing','inv-news','inv-big','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn','inv-about'];let cur=D.week;
-const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-big':'Big Picture','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','inv-about':'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup','nfl-sl':'Stat leaders',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-compare':'Compare teams','nhl-teampos':'Team vs position','nhl-shots':'Shot map','nhl-players':'Player lookup','nhl-goalies':'Goalie lookup','nhl-leaders':'Stat leaders','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
+const VIEWS=['home','weeks','cash','tracker','compare','nfl-team','nfl-standings','nfl-race','nfl-leaders','record','players','nfl-sl','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-compare','nhl-teampos','nhl-shots','nhl-players','nhl-goalies','nhl-leaders','nhl-record','nfl-pc','cfb-pc','nba-pc','nhl-pc','ucl','ucl-md','ucl-record','about','investing','inv-news','inv-big','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn','inv-about'];let cur=D.week;
+const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-big':'Big Picture','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','inv-about':'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup','nfl-sl':'Stat leaders',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-compare':'Compare teams','nhl-teampos':'Team vs position','nhl-shots':'Shot map','nhl-players':'Player lookup','nhl-goalies':'Goalie lookup','nhl-leaders':'Stat leaders','nfl-pc':'Player charts','cfb-pc':'Player charts','nba-pc':'Player charts','nhl-pc':'Player charts','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
 function menu(o){document.body.classList.toggle('menu',o);$('#menu').setAttribute('aria-expanded',String(o))}
 /* ---- Top navigation: sports across the top; inside every sport the same tabs in the same order (Games · Picks · Teams · Players · Track record), shown when that sport has them ---- */
 const NAV=[
  {k:'home',n:'Home',v:['home']},
- {k:'nfl',n:'NFL',tabs:[{n:'Games',v:['weeks']},{n:'Picks',v:['cash-nfl']},{n:'Teams',v:['nfl-team','compare','teampos'],subs:[['Team lookup','nfl-team'],['Compare teams','compare'],['Team vs position','teampos']]},{n:'Standings',v:['nfl-standings','nfl-race','nfl-leaders'],subs:[['Divisions','nfl-standings'],['Playoff race','nfl-race'],['Leaders','nfl-leaders']]},{n:'Players',v:['players','nfl-sl','wrcb'],subs:[['Player lookup','players'],['Stat leaders','nfl-sl'],['WR / CB matchups','wrcb']]},{n:'Track record',v:['record']}]},
- {k:'cfb',n:'College',tabs:[{n:'Games',v:['cfb-weeks']},{n:'Picks',v:['cash-cfb']},{n:'Players',v:['cfb-leaders','cfb-teampos'],subs:[['Season leaders','cfb-leaders'],['Team vs position','cfb-teampos']]},{n:'Track record',v:['cfb-record']}]},
- {k:'nba',n:'NBA',tabs:[{n:'Games',v:['nba','nba-weeks'],subs:[['Tonight','nba'],['Previous weeks','nba-weeks']]},{n:'Picks',v:['cash-nba']},{n:'Players',v:['nba-leaders']},{n:'Track record',v:['nba-record']}]},
- {k:'nhl',n:'NHL',tabs:[{n:'Games',v:['nhl','nhl-weeks'],subs:[['Tonight','nhl'],['Previous weeks','nhl-weeks']]},{n:'Teams',v:['nhl-standings','nhl-teams','nhl-compare','nhl-teampos','nhl-shots'],subs:[['Standings','nhl-standings'],['Teams','nhl-teams'],['Compare teams','nhl-compare'],['Team vs position','nhl-teampos'],['Shot map','nhl-shots']]},{n:'Players',v:['nhl-players','nhl-goalies','nhl-leaders'],subs:[['Player lookup','nhl-players'],['Goalie lookup','nhl-goalies'],['Stat leaders','nhl-leaders']]},{n:'Track record',v:['nhl-record']}]},
+ {k:'nfl',n:'NFL',tabs:[{n:'Games',v:['weeks']},{n:'Picks',v:['cash-nfl']},{n:'Teams',v:['nfl-team','compare','teampos'],subs:[['Team lookup','nfl-team'],['Compare teams','compare'],['Team vs position','teampos']]},{n:'Standings',v:['nfl-standings','nfl-race','nfl-leaders'],subs:[['Divisions','nfl-standings'],['Playoff race','nfl-race'],['Leaders','nfl-leaders']]},{n:'Players',v:['players','nfl-pc','nfl-sl','wrcb'],subs:[['Player lookup','players'],['Player charts','nfl-pc'],['Stat leaders','nfl-sl'],['WR / CB matchups','wrcb']]},{n:'Track record',v:['record']}]},
+ {k:'cfb',n:'College',tabs:[{n:'Games',v:['cfb-weeks']},{n:'Picks',v:['cash-cfb']},{n:'Players',v:['cfb-leaders','cfb-pc','cfb-teampos'],subs:[['Season leaders','cfb-leaders'],['Player charts','cfb-pc'],['Team vs position','cfb-teampos']]},{n:'Track record',v:['cfb-record']}]},
+ {k:'nba',n:'NBA',tabs:[{n:'Games',v:['nba','nba-weeks'],subs:[['Tonight','nba'],['Previous weeks','nba-weeks']]},{n:'Picks',v:['cash-nba']},{n:'Players',v:['nba-leaders','nba-pc'],subs:[['Season leaders','nba-leaders'],['Player charts','nba-pc']]},{n:'Track record',v:['nba-record']}]},
+ {k:'nhl',n:'NHL',tabs:[{n:'Games',v:['nhl','nhl-weeks'],subs:[['Tonight','nhl'],['Previous weeks','nhl-weeks']]},{n:'Teams',v:['nhl-standings','nhl-teams','nhl-compare','nhl-teampos','nhl-shots'],subs:[['Standings','nhl-standings'],['Teams','nhl-teams'],['Compare teams','nhl-compare'],['Team vs position','nhl-teampos'],['Shot map','nhl-shots']]},{n:'Players',v:['nhl-players','nhl-pc','nhl-goalies','nhl-leaders'],subs:[['Player lookup','nhl-players'],['Player charts','nhl-pc'],['Goalie lookup','nhl-goalies'],['Stat leaders','nhl-leaders']]},{n:'Track record',v:['nhl-record']}]},
  {k:'ucl',n:'Champions League',tabs:[{n:'Games',v:['ucl-md']},{n:'Teams',v:['ucl']},{n:'Track record',v:['ucl-record']}]},
  {k:'fantasy',n:'Fantasy',tabs:[{n:'NFL',v:['fantasy']}],soon:'More sports are on the way.'},
  {k:'about',n:'About',v:['about'],hide:true},
@@ -2574,10 +2748,7 @@ function nhdash(p,gk){const box=$('#nhpbody'),seasons=[...new Set(p.g.map(r=>r[1
       ${t('Ice time / game',mmss(toi/n),`PP ${mmss(sum2(rs,r=>r[SKI.pptoi])/n)} · PK ${mmss(sum2(rs,r=>r[SKI.shtoi])/n)}`)}${t('Hits / game',per(sum2(rs,SKV.ht),n),`${per(sum2(rs,SKV.bs),n)} blocks`)}
       ${t('+/-',(v=>(v>0?'+':'')+v)(sum2(rs,SKV.pm)),'total')}${fw+fl>=50?t('Faceoffs',(fw/(fw+fl)*100).toFixed(1)+'%',`${fw} won of ${fw+fl}`):''}</div>`}
   // game by game with a line to test
-  const V=gk?GKV:SKV,LB=gk?GKL:SKL,f=V[NPS.stat]||V[gk?'sv':'pts'],ln=NPS.line===''?null:+NPS.line,vals=rs.map(f),hit=ln==null?null:vals.filter(v=>v>=ln).length,l10=rs.slice(-10),h10=ln==null?0:l10.filter(r=>f(r)>=ln).length;
-  const ch=`<section class="mblock"><h4>Game by game</h4><div class="ctl"><div class="segs" role="group" aria-label="Stat">${Object.keys(V).map(k=>`<button data-nst="${k}" aria-pressed="${k===NPS.stat}">${esc(LB[k].replace(/ \(.*\)/,''))}</button>`).join('')}</div>
-    <label>Line to test<input id="nfl" type="number" inputmode="decimal" step="0.5" min="0" placeholder="e.g. ${gk?'25.5':'2.5'}" value="${esc(NPS.line)}"></label></div>${nhchart(rs,f,LB[NPS.stat],ln,NPS.stat==='svp')}
-    ${ln!=null&&rs.length?`<p class="hit">Reached ${ln}+ ${esc(LB[NPS.stat].toLowerCase())} in <b>${hit} of ${rs.length}</b> games (${pc(hit/rs.length)}) · last ${l10.length}: <b>${h10} of ${l10.length}</b></p>`:`<p class="note">Type a line to see how often ${gk?'he reached it':'he reached it'} in the games shown. Past hit rates are context, not a forecast: they ignore line changes, injuries and the opponent.</p>`}</section>`;
+  const V=gk?GKV:SKV,ch='<section class="mblock"><div id="pcm-nhl"></div></section>';
   // splits
   const rd=rest(all),RD=new Map(all.map((r,i)=>[r,rd[i]]));
   const SP=[['All games in view',rs],['Home',rs.filter(r=>r[5])],['Road',rs.filter(r=>!r[5])],['Last 5',rs.slice(-5)],['Last 10',rs.slice(-10)],['Last 20',rs.slice(-20)],
@@ -2608,7 +2779,7 @@ function nhdash(p,gk){const box=$('#nhpbody'),seasons=[...new Set(p.g.map(r=>r[1
   $('#nfs').onchange=e=>{NPS.season=e.target.value;re()};$('#nft').onchange=e=>{NPS.type=e.target.value;re()};
   $('#nfo').onchange=e=>{NPS.opp=e.target.value;re();$('#nhglog').scrollIntoView({block:'start'})};$('#nfv').onchange=e=>{NPS.venue=e.target.value;re();$('#nhglog').scrollIntoView({block:'start'})};
   box.querySelectorAll('[data-nst]').forEach(b=>b.onclick=()=>{NPS.stat=b.dataset.nst;NPS.line='';re()});
-  const fl=$('#nfl');fl.onchange=()=>{NPS.line=fl.value;re();$('#nfl').focus()};
+  PCH.mount($('#pcm-nhl'),'nhl',String(p.id));
   box.querySelectorAll('tr[data-no]').forEach(t=>t.onclick=()=>{NPS.opp=t.dataset.no;NPS.venue='all';re();$('#nhglog').scrollIntoView({block:'start'})})}
 
 /* ---------- Stat leaders built from every game: filters for season, last N games, team, home/road, opponent defense ---------- */
@@ -3653,6 +3824,7 @@ function route(){const h=location.hash.slice(1)||(window.HUBSTART||''),m=h.match
   if(h===''||h==='home'){show('home');home()}
   else if(h==='about'){show('about');about()}
   else if(h==='investing'||/^inv-/.test(h)){IV.route(h)}
+  else if(/^(nfl|cfb|nba|nhl)-pc(-[\w-]+)?$/.test(h)){const m=h.match(/^(nfl|cfb|nba|nhl)-pc(?:-([\w-]+))?$/);show(m[1]+'-pc');PCH.view(m[1],m[2]||null);scrollTo(0,0)}
   else if(gg){cur=gg.week;show('weeks');week(cur,gg.id)}
   else if(/^cash(-bets|-build)?$/.test(h)){location.replace('#tracker'+h.slice(4));return}
   else if(/^cash-(nfl|cfb|nba)$/.test(h)){show('cash');cash(h.slice(5))}
@@ -4583,10 +4755,7 @@ function pdash(p){const pos=p.pos,seasons=[...new Set(p.g.map(r=>r[PC.s]))];
     ${byS.length>1?`<tr><td><b>Total</b></td><td></td><td><b>${allT.length}</b></td>${cols.map(k=>`<td><b>${cell(allT,k)}</b></td>`).join('')}<td><b>${div(sum(allT,CHART[pos][0]),allT.length)}</b></td></tr>`:''}</tbody></table></div>
     <p class="note">${PS.type==='reg'?'Regular season only.':PS.type==='post'?'Playoffs only.':'Regular season and playoffs.'} Totals for the whole span; rate columns are computed from the totals.</p></section>`;
   // game chart with a line to test
-  const ln=PS.line===''?null:+PS.line,vals=rs.map(r=>pv(r,PS.stat)),hit=ln==null?null:vals.filter(v=>v>=ln).length,l10=rs.slice(-10),h10=ln==null?0:l10.filter(r=>pv(r,PS.stat)>=ln).length;
-  const ch=`<section class="mblock"><h4>Game by game</h4><div class="ctl"><div class="segs" role="group" aria-label="Stat">${CHART[pos].map(k=>`<button data-st="${k}" aria-pressed="${k===PS.stat}">${SL[k]}</button>`).join('')}</div>
-    <label>Line to test<input id="fl" type="number" inputmode="decimal" step="0.5" min="0" placeholder="e.g. 60.5" value="${esc(PS.line)}"></label></div>${chart(rs,PS.stat,ln)}
-    ${ln!=null&&rs.length?`<p class="hit">Cleared ${ln}+ ${esc(SL[PS.stat])} in <b>${hit} of ${rs.length}</b> games (${pc(hit/rs.length)}) · last ${l10.length}: <b>${h10} of ${l10.length}</b></p>`:`<p class="note">Type a line to see how often he cleared it in the games shown. Past hit rates are context, not a forecast: they ignore role changes, injuries and the opponent.</p>`}</section>`;
+  const ch='<section class="mblock"><div id="pcm-nfl"></div></section>';
   // vs every opponent
   const vc=VSC[pos],opps=[...new Set(rs.map(r=>r[PC.opp]))].map(o=>{const x=rs.filter(r=>r[PC.opp]===o),best=x.reduce((a,r)=>pv(r,vc[1])>pv(a,vc[1])?r:a,x[0]);
     const w=x.filter(r=>r[PC.pf]>r[PC.pa]).length,l=x.filter(r=>r[PC.pf]<r[PC.pa]).length;return{o,x,best,w,l}}).sort((a,b)=>b.x.length-a.x.length||sum(b.x,vc[1])/b.x.length-sum(a.x,vc[1])/a.x.length);
@@ -4607,7 +4776,7 @@ function pdash(p){const pos=p.pos,seasons=[...new Set(p.g.map(r=>r[PC.s]))];
   $('#fs').onchange=e=>{PS.season=e.target.value;re()};$('#ft').onchange=e=>{PS.type=e.target.value;re()};
   $('#fo').onchange=e=>{PS.opp=e.target.value;re();$('#glog').scrollIntoView({block:'start'})};$('#fv').onchange=e=>{PS.venue=e.target.value;re();$('#glog').scrollIntoView({block:'start'})};
   document.querySelectorAll('#pbody [data-st]').forEach(b=>b.onclick=()=>{PS.stat=b.dataset.st;re()});
-  const fl=$('#fl');fl.onchange=()=>{PS.line=fl.value;re();$('#fl').focus()};
+  PCH.mount($('#pcm-nfl'),'nfl',p.id);
   document.querySelectorAll('#pbody tr[data-o]').forEach(t=>t.onclick=()=>{PS.opp=t.dataset.o;PS.venue='all';re();$('#glog').scrollIntoView({block:'start'})});
   $('#pback').onclick=()=>{location.hash='players'}}
 const stat=(v,lab,cls,tip)=>`<div class="ws ${cls||''}"${tip?` title="${esc(tip)}"`:''}><b>${v}</b><span>${lab}</span></div>`;
@@ -4841,7 +5010,7 @@ function nbprof(){const sh=$('#nbsheet'),p=NB.tonight.players.find(x=>x.id===NPS
   const dkrow=ch.kind<2;
   sh.innerHTML=`<div class="nbsh" tabindex="-1" role="dialog" aria-label="${esc(p.n)} profile" style="--tc:${tcol(p.t)}">
   <button class="x" aria-label="Close" onclick="nbclose()">✕</button>
-  <header class="ph">${face(p,'lg')}<div><h3>${esc(p.n)} <small>${esc(p.pos||'')}</small></h3><p>${esc(nbt(p.t).name)} ${p.t===G.home?'vs':'at'} ${esc(nbt(p.o).name)} · ${nbtime(G.t)} ${TZL}</p><p class="ll">${lineLab}</p>${nbinj(p)}${p.note?`<p class="inote">${esc(p.note)}</p>`:''}</div></header>
+  <header class="ph">${face(p,'lg')}<div><h3>${esc(p.n)} <small>${esc(p.pos||'')}</small></h3><p>${esc(nbt(p.t).name)} ${p.t===G.home?'vs':'at'} ${esc(nbt(p.o).name)} · ${nbtime(G.t)} ${TZL}</p><p class="ll">${lineLab}</p><p class="pclink"><a class="lk" href="#nba-pc-${p.id}" onclick="nbclose()">Both seasons, every game: player chart →</a></p>${nbinj(p)}${p.note?`<p class="inote">${esc(p.note)}</p>`:''}</div></header>
   <div class="lrow"><span class="lbox"><small>Line</small><button data-ld="-1" aria-label="Lower the line">−</button><b>${L}</b><button data-ld="1" aria-label="Raise the line">+</button></span>
    ${dkrow?`<span class="pill ${po>=.5?'on':''}">O ${amer(ch.pov)||'–'}</span><span class="pill ${po<.5?'on':''}">U ${amer(ch.pun)||'–'}</span>`:`<span class="pill nd">${ch.kind<4?'Model line':'Not a DraftKings line'}</span>`}
    <span class="lch">${p.l.filter(l=>l[0]===mk&&l[2]<2).map(l=>l[1]).filter((v,j,a)=>a.indexOf(v)===j).sort((a,b)=>a-b).map(v=>`<button class="chip" data-lset="${v}" aria-pressed="${Math.abs(v-L)<.01}">${v}</button>`).join('')}</span></div>
@@ -5192,8 +5361,9 @@ function clprof(pid){const box=$('#v-cfb-leaders'),p=CL.players[pid],[n,t,pos,g]
    <div class="ctiles">${tiles}</div>
    <section><h3 class="sec">Upcoming games</h3>${cards?`<div class="cupg">${cards}</div>`:'<p class="note">No regular-season games left on the schedule.</p>'}
    <p class="note">What each defense has allowed per game to all ${CLN[pos].toLowerCase()} combined in ${CL.season}. Rank 1 = gives up the most (best for ${esc(n.split(' ').slice(-1)[0])}), ${N} = gives up the least; for interceptions, 1 = forces the fewest. Green is the top third for him, yellow the middle, red the bottom third. Raw totals, not adjusted for the offenses each defense faced.</p></section>
+   <section><h3 class="sec">Player chart</h3><div id="pcm-cfb"></div></section>
    <section><h3 class="sec">2026 game log</h3>${log}</section></div>`;
-  scrollTo(0,0)}
+  PCH.mount($('#pcm-cfb'),'cfb',String(pid));scrollTo(0,0)}
 function cfbteampos(){const box=$('#v-cfb-teampos');if(!box.dataset.ready){box.dataset.ready=1;box.innerHTML=`<div class="pl-head"><h2>Team vs position</h2><span class="note" id="ctpnote">Loading…</span></div><div id="ctpbody"></div>`}
   cfwrap('#ctpbody',ctpdraw)}
 const CTPN={QB:'Quarterbacks',RB:'Running backs',WR:'Receivers (WR + TE)'};
