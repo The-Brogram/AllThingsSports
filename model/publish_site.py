@@ -173,6 +173,36 @@ jobs:
     steps:
 """ + SETUP + """      - run: python cloud_nhl.py "${{ github.event.schedule == '0 15 * * *' && 'morning' || (github.event.inputs.mode || 'pregame') }}"
 """ + SAVE % ("nhl-bot", "nhl-bot", "nhl run")
+CHECK_FLOW = """name: site check
+# Reads the live site and its outside sources (site_check.py). Never commits. A red run means something on the
+# public site is broken, empty or stale: GitHub emails the owner. Runs every 3 hours and after each publish from
+# this computer (pushes by GitHub's own runs do not start it).
+on:
+  schedule:
+    - cron: "20 */3 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site-check
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: America/New_York
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: site_check.py
+          sparse-checkout-cone-mode: false
+      - if: github.event_name == 'push'
+        run: sleep 180   # let GitHub Pages finish deploying the new files first
+      - run: python3 site_check.py
+"""
 MODEL_FLOW = """name: football
 on:
   schedule:
@@ -377,9 +407,9 @@ def main():
     big_local = os.path.join(ROOT, "investing", "data", "big.json")
     if not os.path.exists(os.path.join(SITE, BIG)) and os.path.exists(big_local):  # first fill only; after that the routine owns it
         shutil.copy2(big_local, os.path.join(SITE, BIG))
-    for f in ("cloud_scores.py", "cloud_lineups.py", "cloud_nba.py", "cloud_nhl.py") + (("cloud_model.py",) if FOOTBALL_PUBLIC else ()):
+    for f in ("cloud_scores.py", "cloud_lineups.py", "cloud_nba.py", "cloud_nhl.py", "site_check.py") + (("cloud_model.py",) if FOOTBALL_PUBLIC else ()):
         shutil.copy2(os.path.join(ROOT, f), os.path.join(SITE, f))
-    for name, text in (("scores.yml", SCORES_FLOW), ("lineups.yml", LINEUPS_FLOW), ("nba.yml", NBA_FLOW), ("nhl.yml", NHL_FLOW)) + ((("football.yml", MODEL_FLOW),) if FOOTBALL_PUBLIC else ()):
+    for name, text in (("scores.yml", SCORES_FLOW), ("lineups.yml", LINEUPS_FLOW), ("nba.yml", NBA_FLOW), ("nhl.yml", NHL_FLOW), ("site-check.yml", CHECK_FLOW)) + ((("football.yml", MODEL_FLOW),) if FOOTBALL_PUBLIC else ()):
         open(os.path.join(SITE, ".github", "workflows", name), "w").write(text)
     open(os.path.join(SITE, ".nojekyll"), "w").write("")
     open(os.path.join(SITE, ".gitignore"), "w").write(IGNORE)

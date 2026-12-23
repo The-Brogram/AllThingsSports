@@ -1,0 +1,29 @@
+name: site check
+# Reads the live site and its outside sources (site_check.py). Never commits. A red run means something on the
+# public site is broken, empty or stale: GitHub emails the owner. Runs every 3 hours and after each publish from
+# this computer (pushes by GitHub's own runs do not start it).
+on:
+  schedule:
+    - cron: "20 */3 * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site-check
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TZ: America/New_York
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: site_check.py
+          sparse-checkout-cone-mode: false
+      - if: github.event_name == 'push'
+        run: sleep 180   # let GitHub Pages finish deploying the new files first
+      - run: python3 site_check.py
