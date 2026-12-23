@@ -152,3 +152,8 @@ Everything else: no job of its own yet. Every `season.py` run on this computer r
 hours, fund names weekly), so they refresh whenever a sports job builds and publishes the hub. GitHub's runs do not
 have `program/investing/` and keep the last published copy. A nightly GitHub job needs Josh to add an `SEC_CONTACT`
 secret first. To add a well-known new listing, put its ticker in `program/investing/listings.json`.
+
+## Site checks
+
+- GitHub `site check` workflow: `site_check.py` against the live site every 3 hours (:20 past, UTC) and 3 minutes after each publish from this computer. Read only; a failed run is emailed to the owner.
+- `site-daily-check` (this computer, 11 AM ET daily): the same script, then every page and tab on desktop and phone, fact spot-checks against ESPN and NHL.com, house-rule checks. Report in `output/site_check/<date>.md`; nothing is changed or published.

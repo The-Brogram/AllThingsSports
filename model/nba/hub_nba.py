@@ -212,10 +212,11 @@ def profiles(hub):
     j = dict(date=m["date"], keys=LOGK, names={k: names[k] for k in used if k in names}, cal=cal and dict(alt=cal["alt"]), p=res)
     f = os.path.join(hub, "nbap.json")
     json.dump(j, open(f, "w"), separators=(",", ":"), allow_nan=False)
-    import heads_nba
-    pids = sorted(set(tp.index))
-    heads_nba.build(pids, os.path.join(hub, "heads.json"))
-    return {"nbap.json": f, "heads.json": os.path.join(hub, "heads.json")}
+    # no player photos on the hub (photo licensing, Dec 23, 2026): faces are initials
+    for old in ("heads.json", "nblh.json"):
+        if os.path.exists(os.path.join(hub, old)):
+            os.remove(os.path.join(hub, old))
+    return {"nbap.json": f}
 
 
 EXHIB = {"STARS", "STRIPES", "WORLD", "USA", "TEAM LEBRON", "LEBRON", "GIANNIS", "DURANT"}  # All-Star / exhibition sides ESPN files as regular season
@@ -245,11 +246,7 @@ def leaders(hub):
                         maxg=int(tg[seas].max())))
     f = os.path.join(hub, "nbl.json")
     json.dump(dict(keys=PLK, seasons=out), open(f, "w"), separators=(",", ":"), allow_nan=False)
-    # photos for the leaders table: rotation players (15+ min a night, 5+ games) from either season, loaded only on that page
-    import heads_nba
-    pids = sorted({r[0] for x in out for r in x["players"] if r[4] >= 5 and r[5] >= 15 * r[4]})
-    heads_nba.build(pids, os.path.join(hub, "nblh.json"))
-    return {"nbl.json": f, "nblh.json": os.path.join(hub, "nblh.json")}
+    return {"nbl.json": f}
 
 
 

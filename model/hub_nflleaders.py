@@ -110,8 +110,7 @@ def build(dst):
             if r.get("headshot_url") not in (None, "", "NA"):
                 hs.setdefault(pid, r["headshot_url"])
         rows[s] = R
-    for p, u in hs.items():
-        players[p]["hs"] = u
+    # no player photos on the hub (photo licensing, Dec 23, 2026): the pages show initials
     out = {"seasons": SEASONS, "through": through, "cols": COLS, "players": players, "rows": rows, "day": day, "adv": adv(), "advk": ["ryac", "rybc", "btk"]}
     with open(dst, "w") as f:
         json.dump(out, f, separators=(",", ":"))

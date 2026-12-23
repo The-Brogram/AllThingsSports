@@ -227,18 +227,19 @@ def data(base):
     return J
 
 
-# ---------------------------------------------------------------- logos
+# ---------------------------------------------------------------- team badges (no logos or player photos since Dec 23, 2026)
 def logos(base, J):
-    want = set()
-    for k in (J.get("nflst.json") or {}).get("teams") or {}:
-        want.add(f"logos/{k}.png")
-    for sp, f in (("nba", "nba.json"), ("nhl", "nhl.json"), ("cfb", "cfb.json")):
-        for k in (J.get(f) or {}).get("teams") or {}:
-            want.add(f"logos/{sp}/{k}.png")
-    with ThreadPoolExecutor(16) as ex:
-        codes = dict(zip(sorted(want), ex.map(lambda p: curl(base + p, head=True)[0], sorted(want))))
-    miss = [p for p, c in codes.items() if c != 200]
-    need("logos", not miss, f"{len(miss)} of {len(codes)} team logos missing, e.g. {', '.join(miss[:6])}", "WARN")
+    """The pages draw team-colour badges from the colour table in the page; logo files and player photos must stay gone."""
+    code, html = curl(base)
+    need("badges", code == 200 and 'const TCOL={"nfl":' in html, "the team colour table is missing from the home page (badges would be blank)")
+    need("badges", "logos/" not in html and "espncdn.com/i/headshots" not in html, "the home page still points at logo files or ESPN headshots")
+    gone = ["logos/KC.png", "logos/nba/BOS.png", "heads.json", "nblh.json"]
+    with ThreadPoolExecutor(4) as ex:
+        codes = dict(zip(gone, ex.map(lambda p: curl(base + p, head=True)[0], gone)))
+    left = [p for p, c in codes.items() if c == 200]
+    need("badges", not left, f"retired logo or photo files are still served: {', '.join(left)}")
+    hs = [f for f in ("nflleaders.json", "nflteam.json") if '"hs":"http' in json.dumps(J.get(f) or {})]
+    need("badges", not hs, f"player photo links still in {', '.join(hs)}")
 
 
 # ---------------------------------------------------------------- outside sources the programs depend on

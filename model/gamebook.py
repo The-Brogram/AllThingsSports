@@ -153,22 +153,30 @@ def sos(c, rt, season=2026):
     return out
 
 
-# ---------- team logos (ESPN PNGs cached at 64px in data/logos, embedded once per report) ----------
-LOGO_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "logos")
+# ---------- team badges (team colour + abbreviation; no NFL logos since Dec 23, 2026, for licensing) ----------
+COLORS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "team_colors.json")
 NICK = {"ARI": "Cardinals", "ATL": "Falcons", "BAL": "Ravens", "BUF": "Bills", "CAR": "Panthers", "CHI": "Bears", "CIN": "Bengals", "CLE": "Browns", "DAL": "Cowboys", "DEN": "Broncos",
         "DET": "Lions", "GB": "Packers", "HOU": "Texans", "IND": "Colts", "JAX": "Jaguars", "KC": "Chiefs", "LA": "Rams", "LAC": "Chargers", "LV": "Raiders", "MIA": "Dolphins",
         "MIN": "Vikings", "NE": "Patriots", "NO": "Saints", "NYG": "Giants", "NYJ": "Jets", "PHI": "Eagles", "PIT": "Steelers", "SEA": "Seahawks", "SF": "49ers", "TB": "Buccaneers",
         "TEN": "Titans", "WAS": "Commanders"}
 
 
+def text_on(hexc):
+    """Dark or white text, whichever reads on the badge colour."""
+    n = int(hexc.strip("#")[:6] or "5a6470", 16)
+    lin = [(v / 255) / 12.92 if v / 255 <= .03928 else (((v / 255) + .055) / 1.055) ** 2.4 for v in ((n >> 16) & 255, (n >> 8) & 255, n & 255)]
+    return "#111" if .2126 * lin[0] + .7152 * lin[1] + .0722 * lin[2] > .42 else "#fff"
+
+
 def logo_css():
-    """One CSS rule per team logo; missing logos fall back to the abbreviation (tl() prints it)."""
-    import base64
-    out = [".tl{display:inline-block;width:var(--ls,26px);height:var(--ls,26px);flex:none;background:center/contain no-repeat;vertical-align:middle}"]
-    for t in NICK:
-        f = os.path.join(LOGO_DIR, f"{t}.png")
-        if os.path.exists(f):
-            out.append(f".tl-{t}{{background-image:url(data:image/png;base64,{base64.b64encode(open(f, 'rb').read()).decode()})}}")
+    """Badge CSS: one colour rule per team; tl() prints the abbreviation through aria-label."""
+    import json
+    cols = json.load(open(COLORS)).get("nfl", {}) if os.path.exists(COLORS) else {}
+    out = [".tl{display:inline-grid;place-items:center;width:var(--ls,26px);height:var(--ls,26px);flex:none;border-radius:50%;vertical-align:middle;"
+           "background:#5a6470;color:#fff;container-type:size;overflow:hidden;line-height:1}"
+           ".tl::after{content:attr(aria-label);font:800 40cqw/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:-.03em}"]
+    for t, c in cols.items():
+        out.append(f".tl-{t}{{background:#{c[0]};color:{text_on(c[0])};box-shadow:inset 0 0 0 1.5px #{c[1]}}}")
     return "".join(out)
 
 

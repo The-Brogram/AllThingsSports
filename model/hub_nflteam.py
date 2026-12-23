@@ -105,11 +105,8 @@ def box():
 
 
 def headshots(P):
-    rows = list(csv.DictReader(open(os.path.join(D, f"roster_weekly_{SEASON}.csv"))))
-    for r in rows:
-        if r["gsis_id"] in P and r["headshot_url"] not in ("", "NA"):
-            P[r["gsis_id"]]["hs"] = r["headshot_url"]
-    return rows
+    """The weekly roster rows. No player photos on the hub since Dec 23, 2026 (photo licensing): the pages show initials."""
+    return list(csv.DictReader(open(os.path.join(D, f"roster_weekly_{SEASON}.csv"))))
 
 
 def injuries(roster, played):

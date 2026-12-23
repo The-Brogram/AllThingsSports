@@ -102,7 +102,7 @@ def player(p, tid, oid, season_label):
     pid = p["id"]
     ath = (get(f"{WEB}/{pid}") or {}).get("athlete") or {}
     ov = get(f"{WEB}/{pid}/overview") or {}
-    out = {**p, "age": ath.get("age"), "nat": ath.get("citizenship"), "flag": ((ath.get("flag") or {}).get("href")),
+    out = {**p, "age": ath.get("age"), "nat": ath.get("citizenship"),
            "ht": ath.get("displayHeight"), "role": ((ath.get("position") or {}).get("displayName")), "form": [], "season": [], "vs": []}
     g = ov.get("gameLog") or {}
     ev = g.get("events") or {}
@@ -213,7 +213,7 @@ def build(eid, ko, prev_file=None):
             o = sides["A" if k2 == "H" else "H"]
             for i, p in enumerate(s["xi"]):
                 if p["id"] in old:
-                    keep = {x: old[p["id"]][x] for x in ("age", "nat", "flag", "ht", "role", "form", "season", "vs", "_dom") if x in old[p["id"]]}
+                    keep = {x: old[p["id"]][x] for x in ("age", "nat", "ht", "role", "form", "season", "vs", "_dom") if x in old[p["id"]]}
                     s["xi"][i] = {**p, **keep}
                 else:
                     jobs.append((s, i, ex.submit(player, p, s["tid"], o["tid"], season_label)))

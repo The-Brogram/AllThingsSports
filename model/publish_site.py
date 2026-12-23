@@ -48,7 +48,7 @@ MARK = {"model": ["output/predictions_*.csv", "output/track_record.csv", "output
         "nhl": ["nhl/output/slate_*.json", "nhl/output/review_*.json"]}
 STAMP = {"model": "output/cloud_model.json", "nba": "nba/output/cloud_stamp.json", "nhl": "nhl/output/cloud_stamp.json"}
 NHL_HUB = ("nhl.json", "nhlw.json", "nhlx.json", "nhls.json", "nhlp", "nhlsh", "pc_nhl.json", "pc_nhl")
-NBA_HUB = ("nba.json", "nbap.json", "nbl.json", "nblh.json", "nbm.json", "nbw.json", "heads.json", "pc_nba.json", "pc_nba")
+NBA_HUB = ("nba.json", "nbap.json", "nbl.json", "nbm.json", "nbw.json", "pc_nba.json", "pc_nba")
 IGNORE = "\n".join(["__pycache__/", "*.pyc", "*.part", "*.tmp", ".DS_Store", "model/output/hub/", "model/data/slate_*.pkl", "model/cfb/data/*.pkl", "model/cfb/data/games/", "model/nhl/data/raw/", "soccer/data/"]
                    + ["model/data/" + v for v in VOLATILE]) + "\n"
 
@@ -313,7 +313,7 @@ def pull():
 
 
 SOCCER = os.path.join(os.path.dirname(ROOT), "soccer")
-SETTINGS = ["slate.json", "cfb/qb.json", "ucl/model.json"]
+SETTINGS = ["slate.json", "cfb/qb.json", "ucl/model.json", "data/team_colors.json"]
 NEWS = "invnews.json"  # AllThingsInvesting news: only the cloud routine writes the site copy; this computer keeps investing/data/news.json
 BIG = "invbig.json"  # AllThingsInvesting Big Picture: the weekly routine writes the site copy; this computer keeps investing/data/big.json (and seeds the site once)
 
@@ -402,6 +402,12 @@ def main():
     if not newer["nhl"]:
         keep |= {n for n in NHL_HUB if os.path.exists(os.path.join(SITE, n))}
     copy_hub(HUB, SITE, keep)
+    for old in ("logos", "heads.json", "nblh.json"):  # team logos and player photos retired Dec 23, 2026 (licensing)
+        path = os.path.join(SITE, old)
+        if os.path.isdir(path):
+            shutil.rmtree(path)
+        elif os.path.exists(path):
+            os.remove(path)
     shutil.copy2(os.path.join(ROOT, "investing", "news_check.py"), os.path.join(SITE, "news_check.py"))  # run by the news routine
     shutil.copy2(os.path.join(ROOT, "investing", "big_check.py"), os.path.join(SITE, "big_check.py"))  # run by the Big Picture routine
     big_local = os.path.join(ROOT, "investing", "data", "big.json")

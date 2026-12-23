@@ -68,6 +68,12 @@ def copy_report(src, dst):
         h = '<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1">' + h
     back = '<a href="../index.html" style="color:inherit;opacity:.8;font-size:14px;text-decoration:none">&larr; Season hub</a>'
     h = h.replace('<div class="top">', f'<div class="top">{back}', 1)
+    # older Game Books embed NFL logos: swap them for team-colour badges (licensing, Dec 23, 2026)
+    if "background-image:url(data:image" in h or 'class="tl ' in h:
+        import gamebook
+        h = re.sub(r"\.tl\{[^}]*center/contain no-repeat[^}]*\}", "", h)
+        h = re.sub(r"\.tl-[A-Z]+\{background-image:url\(data:image/[^)]*\)\}", "", h)
+        h = h.replace("</style>", "</style><style>" + gamebook.logo_css() + "</style>", 1)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     open(dst, "w").write(h)
 
@@ -314,6 +320,9 @@ def main():
         copy_report(src, os.path.join(HUB, rel))
         files[rel] = os.path.join(HUB, rel)
     tpl = open(os.path.join(ROOT, "hub_template.html")).read()
+    tcol = os.path.join(ROOT, "data", "team_colors.json")
+    if os.path.exists(tcol):
+        tpl = tpl.replace("/*TCOL*/{}", open(tcol).read().strip())
     page = tpl.replace("/*DATA*/null", json.dumps(data, separators=(",", ":")).replace("</", "<\\/"))
     open(os.path.join(HUB, "index.html"), "w").write(page)
     import players  # Player Lookup data, loaded by the hub on demand
@@ -388,19 +397,9 @@ def main():
             files["picks.json"] = os.path.join(HUB, "picks.json")
     except Exception as e:  # noqa: BLE001  a picks problem must not stop the hub from building
         print("Picks skipped:", repr(e))
-    try:  # NFL team logos for the hub's game tiles (the Game Books embed their own copies)
-        os.makedirs(os.path.join(HUB, "logos"), exist_ok=True)
-        for src in glob.glob(os.path.join(ROOT, "data", "logos", "*.png")):
-            dst = os.path.join(HUB, "logos", os.path.basename(src))
-            shutil.copy2(src, dst)
-            files["logos/" + os.path.basename(src)] = dst
-    except Exception as e:  # noqa: BLE001  missing logos must not stop the hub from building
-        print("Logos skipped:", repr(e))
-    try:  # NBA, NHL, college and Champions League team logos (downloaded once from ESPN, kept in data/logos/<sport>/)
-        import hub_logos
-        hub_logos.build(HUB, files)
-    except Exception as e:  # noqa: BLE001
-        print("Team logos skipped:", repr(e))
+    # No team logos on the hub since Dec 23, 2026 (league and school trademarks): pages draw team-colour badges from
+    # data/team_colors.json, put into the page below. Old logo files are removed from the hub folder.
+    shutil.rmtree(os.path.join(HUB, "logos"), ignore_errors=True)
     try:  # the site's own logo (data/brand, made from TheBrogramLogo.png): top bar, footer, browser tab icon, share image
         os.makedirs(os.path.join(HUB, "brand"), exist_ok=True)
         for n in ("logo-96.png", "icon-32.png", "apple-touch-icon.png", "icon-512.png"):
