@@ -10,8 +10,141 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-23T17:09:52-05:00",
+ "updated": "2026-12-24T08:10:02-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-24T08:10:02-05:00",
+   "items": [
+    {
+     "topic": "Economy",
+     "headline": "Fed's favorite inflation gauge runs hotter than expected in November",
+     "summary": "Prices paid by U.S. shoppers rose 3.8% in November from a year earlier. Analysts expected 3.7%. Prices without food and energy rose 3.4%. That is the fastest pace since November 2023. Prices rose 0.1% from October. The report came out Wednesday.",
+     "why": "Higher inflation makes it more likely the Fed raises interest rates again, which can mean costlier loans and pressure on stock prices.",
+     "companies": [],
+     "official": true,
+     "sources": [
+      {
+       "outlet": "U.S. Bureau of Economic Analysis",
+       "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+       "published": "2026-12-23"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield holds above 5% as traders expect a January rate hike",
+     "summary": "The 10-year Treasury yield, a key rate for mortgages and loans, sat near 5.03% Thursday morning. Traders see about an 85% chance the Fed raises rates by 0.25 percentage points at its January 26-27 meeting, to 4.25%-4.5%, based on the CME FedWatch tool. Bond trading ends at 2 p.m. today.",
+     "why": "Yields above 5% mean borrowing stays costly for homebuyers and companies, and bonds now pay more, which competes with stocks for investors' money.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+       "published": "2026-12-24"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Dow closes above 50,000 as chip stocks rebound",
+     "summary": "On Wednesday the Dow rose 0.65% to 50,106. The S&P 500 gained 0.82% to 7,378. The Nasdaq climbed 1.14%. Nvidia jumped 4.4%, winning back most of Tuesday's loss. Stock futures are slightly higher this morning. Markets close at 1 p.m. today and stay shut Friday.",
+     "why": "A broad rally in a thin holiday week shows investors are calmer about chip and trade worries, though the S&P 500 is still more than 5% below its record.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html",
+       "published": "2026-12-23"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "U.S. and China extend their trade truce by six months",
+     "summary": "The two countries agreed to push their trade truce deadline from January 10 to July 10. Treasury Secretary Scott Bessent and U.S. trade chief Jamieson Greer announced it. Reuters, as cited by CNBC, reports China may add rare earth limits after the chip bill. Nvidia rose 4.4%.",
+     "why": "The extension keeps tariffs from rising for now, which eased worries for chip makers, though talk of new rare earth limits shows the risk is not gone.",
+     "companies": [
+      "MP"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Congress passes chip export bill; Trump says it could hurt chip stocks",
+     "summary": "Congress unanimously passed a bill that limits U.S. chip sales to China and pushes allies to curb chip-making machine sales. Trump has not said he will sign it. He told the Wall Street Journal it could hurt chip stocks. ASML shares fell 3% Tuesday and the company is lobbying for changes.",
+     "why": "The bill could cut sales for chip makers such as Nvidia and ASML in China, and it is a main reason chip stocks swung sharply this week.",
+     "companies": [
+      "NVDA",
+      "ASML"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil falls more than 3% after Trump says no immediate Iran action",
+     "summary": "Brent crude, the global oil price, fell 3.46% to $90.65 a barrel Wednesday. U.S. oil fell 3.62% to $81.29. Trump said there was no immediate plan for new action against Iran. U.S. crude stocks also rose by 828,000 barrels, when a drop was expected.",
+     "why": "Lower oil can ease gas and shipping costs and calm inflation worries, but attacks on Middle East energy sites are still keeping prices from falling further.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html",
+       "published": "2026-12-23"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+       "published": "2026-12-24"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "Consumer confidence falls sharply to 92.2 in December",
+     "summary": "The Conference Board's gauge of how Americans feel about the economy dropped to 92.2 from 102.4 in November. Economists expected 101.5. The group's economist pointed to stock market losses, higher interest rates, ongoing inflation and worries about jobs.",
+     "why": "Shoppers who feel worse about the economy may spend less, and spending drives most of the U.S. economy, which matters for company sales.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/economy/articles/us-consumer-confidence-slumps-92-163332145.html",
+       "published": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-23T17:09:52-05:00",
@@ -558,146 +691,6 @@
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
        "published": "2026-12-21"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-21T08:09:51-05:00",
-   "items": [
-    {
-     "topic": "Fed & rates",
-     "headline": "Inflation report this week may decide if the Fed raises rates again in January",
-     "summary": "Treasury yields held steady near 5% before a short holiday week. The 10-year yield was 4.98%. On Wednesday, the government releases November PCE, the Fed's favorite inflation gauge. Economists expect prices up 3.7% from a year earlier. Traders see about an 83% chance of another quarter-point Fed hike in January.",
-     "why": "Higher rates make loans and mortgages costlier, and a surprise in the inflation number could change what traders expect the Fed to do next.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-       "published": "2026-12-21"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Senate passes AI chip export limits; Nvidia shares set to open higher",
-     "summary": "The Senate unanimously passed bills that would tighten sales of advanced AI chips to China and other rivals. They would also require checking where exported chips end up. The House may vote this week. Nvidia was set to open about 3% higher Monday.",
-     "why": "Chip export rules can change sales for chip makers and their suppliers, so investors are watching the House vote closely.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-       "published": "2026-12-20"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-       "published": "2026-12-21"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks rally on Friday to cap a strong week led by tech",
-     "summary": "On Friday the Dow rose 1.2%, the S&P 500 gained 1.5% and the Nasdaq climbed 1.9%. For the week, the Nasdaq gained nearly 5%, the biggest of the three. Yahoo Finance said optimism about AI and a rebound in tech shares helped.",
-     "why": "A big weekly jump in the major indexes shows how much tech and AI shares are driving the market's mood going into a holiday-shortened week.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/markets-live-us-futures-slip-120900105.html",
-       "published": "2026-12-18"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Micron falls after a record quarter as investors wanted more",
-     "summary": "Micron reported sales of $63.61 billion, above the $62.12 billion analysts expected. Profit per share was $39.93 against $38.34 expected. It forecast next quarter sales near $68 billion. The shares still fell more than 6% after hours. CNBC pointed to profit-taking and a smaller-than-hoped buyback.",
-     "why": "A beat followed by a drop shows that after a big run-up, even strong results can disappoint investors in AI-linked chip companies.",
-     "companies": [
-      "MU"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-       "published": "2026-12-17"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Anthropic joins the Nasdaq-100 index as its shares jump 13%",
-     "summary": "Anthropic begins trading in the Nasdaq-100 index on Monday, after its shares rose 13% in the week of the announcement. JPMorgan estimates $18.7 billion of buying from funds that track the index. Anthropic will be about 2.4% of the index. CoreWeave is among the companies being removed.",
-     "why": "Index funds buy the stocks in the index they copy, which can add demand for a new member and shift money away from removed companies.",
-     "companies": [
-      "ANT",
-      "CRWV"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-       "published": "2026-12-18"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil heads for weekly gain as Iran hits tankers",
-     "summary": "Oil was on track for a gain of about 5% for the week. Brent crude was near $89.54 a barrel and U.S. crude near $81.37. Iran hit at least eight tankers in one day, the most since the war began in February. One analyst said it added to risk but did not cut flows through the Strait of Hormuz.",
-     "why": "Oil prices feed into gasoline and shipping costs, and they affect energy companies and inflation readings.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/18/oil-price-today-wti-brent-hormuz.html",
-       "published": "2026-12-18"
-      }
-     ]
-    },
-    {
-     "topic": "World",
-     "headline": "Bank of Japan raises rates to a 31-year high of 1.5%",
-     "summary": "Japan's central bank raised its main interest rate by 0.25 percentage points to 1.5%, the highest in 31 years. Two of nine board members voted no. Core inflation hit 2.6% in November. The yen stayed weak near 161 per dollar, and Japan's Nikkei stock index rose 1.17%.",
-     "why": "Higher rates in Japan can pull money toward Japanese bonds and move the yen and global markets, which US investors watch closely.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-       "published": "2026-12-18"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Nike sales fall 11% and miss expectations again",
-     "summary": "Nike's sales fell 11% from a year earlier to about $11 billion, just short of the $11.1 billion analysts expected. Profit per share was $0.37 against $0.39 expected. Nike kept its full-year forecast, which calls for a high-single-digit sales drop. Shares fell in early trading Friday.",
-     "why": "Nike is a Dow company, so its slide can weigh on that index and signals a cautious shopper during the holiday season.",
-     "companies": [
-      "NKE"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/article/nike-posts-weaker-than-expected-q2-earnings-reiterates-outlook-as-stock-sinks-further-214309759.html",
-       "published": "2026-12-18"
       }
      ]
     }
