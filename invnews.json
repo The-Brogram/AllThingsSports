@@ -10,8 +10,116 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-24T08:10:02-05:00",
+ "updated": "2026-12-24T17:09:37-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-24T17:09:37-05:00",
+   "items": [
+    {
+     "topic": "Economy",
+     "headline": "Inflation gauge for November comes in hotter than expected",
+     "summary": "The government's favorite inflation gauge, called PCE, showed prices up 3.8% in November from a year earlier. Analysts had expected 3.7%. Prices without food and energy rose 3.4%, the biggest jump since November 2023. One investor said inflation does not look like it is getting better yet.",
+     "why": "Higher inflation makes it more likely the Fed raises interest rates, which can make loans cost more and weigh on stock prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield sits above 5% as rate-hike bets grow",
+     "summary": "The 10-year Treasury yield, which sets the tone for many loan rates, was about 5.03% on Thursday. That is up about 0.89 percentage points this year. Traders see an 85% chance the Fed raises rates by 0.25 percentage points in January.",
+     "why": "A higher Treasury yield tends to push up mortgage and business loan rates and can make stocks look less attractive next to safe bonds.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+       "published": "2026-12-24"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks rise on Christmas Eve and finish the week higher",
+     "summary": "In a short trading day, the Dow gained 0.86% to 50,539, the S&P 500 rose 0.71% to 7,431, and the Nasdaq added 0.63%. The S&P 500 gained 1.78% for the week. Trade hopes and big tech stocks helped. Trading volume was light.",
+     "why": "Gains in the biggest tech companies lift most index funds and retirement accounts, though trading was thin before the holiday.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Reuters",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
+       "published": "2026-12-24"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "US and China extend their trade truce to July 10",
+     "summary": "Treasury Secretary Scott Bessent said the US and China agreed to extend their Busan trade deal, which caps tariffs, until July 10. Stocks rallied on the news. Reuters also reported China is weighing new limits on rare earth minerals, which are used in many tech products.",
+     "why": "A longer truce lowers the chance of new tariffs that could raise costs for companies and prices for shoppers.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Reuters",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html",
+       "published": "2026-12-24"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Trump says he will sign bill tightening AI chip exports to China",
+     "summary": "President Trump told NBC News he will sign a bill that limits sales of advanced AI chips and chip-making tools to China. Chip stocks fell about 5.6% on Tuesday as the bill advanced. Chip stocks hit session lows on Thursday's report, then recovered most of the drop.",
+     "why": "Companies that sell chip-making equipment to China, such as Lam Research and Applied Materials, get much of their sales there, so they face the biggest hit.",
+     "companies": [
+      "NVDA",
+      "LRCX",
+      "AMAT",
+      "KLAC"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+       "published": "2026-12-24"
+      },
+      {
+       "outlet": "Reuters",
+       "url": "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "S&P cuts Nvidia's credit rating one notch, citing oversight worries",
+     "summary": "S&P Global lowered Nvidia's credit rating from AA to AA-, with a negative outlook. It pointed to weak internal controls and export investigations, and said the company's finances remain strong. Nvidia's shares fell 4.6% Tuesday but rose 4.4% on Wednesday.",
+     "why": "Nvidia is one of the largest US companies, so news about its oversight and its debts for other firms can affect many index funds.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Fortune",
+       "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-put-name-behind-118-162000424.html",
+       "published": "2026-12-24"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-24T08:10:02-05:00",
@@ -576,120 +684,6 @@
       {
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html",
-       "published": "2026-12-21"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-21T17:13:02-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Stocks rise for a fourth straight day as tech leads gains",
-     "summary": "The S&P 500 gained 0.66% to 7,349 on Monday. The Nasdaq rose 0.52% and the Dow rose 0.45%. Tech shares led, with Nvidia up. Investors were hoping for a year-end rally. Oil and bond yields also rose. The trading week is short because of Christmas.",
-     "why": "A four-day winning streak shows investors regaining confidence after steep losses in November and early December, though higher rates and oil remain worries.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-       "published": "2026-12-21"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-       "published": "2026-12-21"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "10-year Treasury yield climbs back above 5% as Fed hikes loom",
-     "summary": "The 10-year Treasury yield rose to 5.018% on Monday. The Fed raised its rate by 0.25 percentage points this month and signaled at least two more increases next year. Traders see an 85% chance of another hike in January. Key inflation data comes Wednesday.",
-     "why": "Higher Treasury yields push up borrowing costs, such as mortgage and business loan rates, and can weigh on stock prices.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-       "published": "2026-12-21"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-       "published": "2026-12-18"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Senate passes bill to tighten AI chip exports to China",
-     "summary": "The Senate voted unanimously for a bill that tightens checks on sales of advanced AI chips abroad. It would help track where chips end up, after claims that Nvidia chips reached China. The House could vote this week. Nvidia opened about 3% higher Monday.",
-     "why": "New export limits could cut chip sales for companies like Nvidia, but Nvidia still opened higher Monday and the House has yet to vote.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-       "published": "2026-12-21"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil rises as Iran and Houthi attacks continue",
-     "summary": "Brent crude rose 0.64% to $90.60 a barrel on Monday, and U.S. crude rose 0.75% to $81.86. Tankers were hit in the Middle East, and Houthi rebels struck a gas company in Saudi Arabia. Secretary of State Rubio said the U.S. is not close to ending the Iran conflict.",
-     "why": "Higher oil prices can raise gas and shipping costs and add to inflation, which matters while the Fed is raising rates.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-       "published": "2026-12-21"
-      }
-     ]
-    },
-    {
-     "topic": "Crypto",
-     "headline": "Bitcoin falls below $45,000 as bitcoin funds see withdrawals",
-     "summary": "Bitcoin dropped about 2.2% to near $44,900 and is down about 48% this year. U.S. bitcoin funds, called ETFs, lost about $902 million in the week ended Dec. 18. Reports pointed to higher interest rates and investors avoiding risky assets.",
-     "why": "Steady fund withdrawals and rising rates show investors pulling back from risky assets like bitcoin.",
-     "companies": [
-      "IBIT"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-46-000-044044620.html",
-       "published": "2026-12-20"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Anthropic joins the Nasdaq-100, shares swing after jump",
-     "summary": "Anthropic joined the Nasdaq-100 index on Monday before the market opened. Funds that copy the index now own its stock. Estimates put its weight at about 1.5% to 2.5% of the index. The Invesco QQQ fund, which tracks the index, holds $467 billion.",
-     "why": "Joining a major index means millions of people who own index funds now hold Anthropic, and those funds add its shares, which can move the price.",
-     "companies": [
-      "ANT"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
        "published": "2026-12-21"
       }
      ]
