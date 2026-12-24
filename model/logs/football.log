@@ -1,16 +1,16 @@
-football run Thu Dec 24 2026 03:50 PM ET: cfb-day (schedule 40 15 * * *)
-== cfb-day
-[nflverse refresh] ok in 1s
-[fetch_cfb.py] ok in 16s
+football run Thu Dec 24 2026 04:18 PM ET: cfb-run (schedule 15 16 * * 4)
+== cfb-run
+[nflverse refresh] ok in 2s
+[fetch_cfb.py] ok in 17s
     postseason slate 2026-12-24: 2 games
-    1856 games on file; 11 fetched
-[parse_cfb.py] ok in 17s
+    1856 games on file; 2 fetched
+[parse_cfb.py] ok in 21s
     1854 games {2025: 934, 2026: 920} 0.54638619201726 241714 plays 101793 targets 117155 passes 120527 rushes
     target parse rate 0.936380242448844 rec tie 0.6809996758126786
 [weather_cfb.py] ok in 0s
     Week 261224: 0 forecasts, 0 indoor, 0 unavailable
 no in-scope college game with a line on this slate: nothing to simulate
-[season.py] ok in 98s
+[season.py] ok in 110s
     Player charts nba: 657 players, seasons [2026, 2027]
     NHL previous weeks: 600 finished games
     NHL depth: 1714 players, 1994 games this season and last, 71780 skater games, 891489 shot attempts
