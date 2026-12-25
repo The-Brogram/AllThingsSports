@@ -12,6 +12,29 @@
  ],
  "events": [
   {
+   "id": "2026-12-23-us-china-extend-trade-truce",
+   "date": "2026-12-23",
+   "topic": "Policy & trade",
+   "level": "notable",
+   "headline": "US and China extend their trade truce by six months, to July 10",
+   "summary": "Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer said the trade truce with China, set to end on Jan. 10, will now run to July 10. The deal began in October 2025, when China eased limits on key mineral exports. Stocks rose slightly on Christmas Eve.",
+   "why": "The truce keeps a fight over tariffs from flaring up again, at least for now.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "published": "2026-12-23"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/24/us-china-trade-truce-lends-christmas-lift-to-stocks.html",
+     "published": "2026-12-24"
+    }
+   ]
+  },
+  {
    "id": "2026-12-10-stocks-fall-about-3-percent-after-inflation-report",
    "date": "2026-12-10",
    "topic": "Markets",
@@ -3900,15 +3923,15 @@
    "written": "2026-12-03"
   },
   "2026-Q4": {
-   "text": "The fourth quarter began with the 10-year Treasury yield at its highest since 2002, yet the S&P 500 closed at a record on October 6. Inflation reached 3.7% and oil neared $118 a barrel. The Fed held rates in October. After Democrats won Congress in the midterm elections, the Dow jumped about 1,570 points, but AI chip stocks crashed the next day. Nvidia's chief executive resigned, Anthropic had one of the largest stock market debuts ever, and by November 20 the S&P 500 and Dow were 10% below their records. Warren Buffett died on December 1. Jobs fell by 6,000 in November and bitcoin fell below $50,000. On December 9 the Fed raised its key rate to 4% to 4.25%, and on December 10 stocks fell about 3%.",
-   "written": "2026-12-11",
+   "text": "The fourth quarter began with the 10-year Treasury yield at its highest since 2002, yet the S&P 500 closed at a record on October 6. Inflation reached 3.7% and oil neared $118 a barrel. The Fed held rates in October. After Democrats won Congress in the midterm elections, the Dow jumped about 1,570 points, but AI chip stocks crashed the next day. Nvidia's chief executive resigned, Anthropic had one of the largest stock market debuts ever, and by November 20 the S&P 500 and Dow were 10% below their records. Warren Buffett died on December 1. Jobs fell by 6,000 in November and bitcoin fell below $50,000. On December 9 the Fed raised its key rate to 4% to 4.25%, and on December 10 stocks fell about 3%. On December 23 the US and China extended their trade truce to July 10.",
+   "written": "2026-12-25",
    "so_far": true
   },
   "2026": {
-   "text": "War and interest rates shaped 2026. US and Israeli strikes on Iran in late February halted most shipping through the Strait of Hormuz, and oil later rose above $100 a barrel. Kevin Warsh became Fed chair in May. Fuel costs pushed inflation above 4% in May, and it stayed between 3.4% and 3.7% after that. In September the Fed raised its key rate for the first time since 2023, and raised it again in December, to 4% to 4.25%. The 10-year Treasury yield rose to its highest since 2002. Stocks set records on AI profits into early October, then fell 10% in November as AI chip stocks slid. Warren Buffett died on December 1. In December, jobs fell by 6,000, bitcoin dropped below $50,000 and stocks fell about 3% in one day.",
-   "written": "2026-12-11",
+   "text": "War and interest rates shaped 2026. US and Israeli strikes on Iran in late February halted most shipping through the Strait of Hormuz, and oil later rose above $100 a barrel. Kevin Warsh became Fed chair in May. Fuel costs pushed inflation above 4% in May, and it stayed between 3.4% and 3.7% after that. In September the Fed raised its key rate for the first time since 2023, and raised it again in December, to 4% to 4.25%. The 10-year Treasury yield rose to its highest since 2002. Stocks set records on AI profits into early October, then fell 10% in November as AI chip stocks slid. Warren Buffett died on December 1. In December, jobs fell by 6,000, bitcoin dropped below $50,000 and stocks fell about 3% in one day. The US and China extended their trade truce on December 23.",
+   "written": "2026-12-25",
    "so_far": true
   }
  },
- "updated": "2026-12-11T23:39:25+00:00"
+ "updated": "2026-12-25T23:34:57+00:00"
 }
