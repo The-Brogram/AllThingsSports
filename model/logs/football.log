@@ -1,26 +1,17 @@
-football run Thu Dec 24 2026 04:18 PM ET: cfb-run (schedule 15 16 * * 4)
-== cfb-run
+football run Thu Dec 24 2026 07:06 PM ET: nfl-today
+== nfl-today
 [nflverse refresh] ok in 2s
-[fetch_cfb.py] ok in 17s
-    postseason slate 2026-12-24: 2 games
-    1856 games on file; 2 fetched
-[parse_cfb.py] ok in 21s
-    1854 games {2025: 934, 2026: 920} 0.54638619201726 241714 plays 101793 targets 117155 passes 120527 rushes
-    target parse rate 0.936380242448844 rec tie 0.6809996758126786
-[weather_cfb.py] ok in 0s
-    Week 261224: 0 forecasts, 0 indoor, 0 unavailable
-no in-scope college game with a line on this slate: nothing to simulate
-[season.py] ok in 110s
-    Player charts nba: 657 players, seasons [2026, 2027]
-    NHL previous weeks: 600 finished games
-    NHL depth: 1714 players, 1994 games this season and last, 71780 skater games, 891489 shot attempts
+[run today] ok in 139s
     Player charts nhl: 1127 players, seasons [2026, 2027]
     Player charts nfl: 713 players, seasons [2025, 2026]
     Player charts cfb: 2835 players, seasons [2025, 2026]
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
-    Hub: Week 16 is current. 224 final, 0 with a Game Book, 32 with lines, 16 early. 33 reports. 1123 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Hub: Week 16 is current. 224 final, 1 with a Game Book, 31 with lines, 16 early. 35 reports. 1124 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 15; player stats through week 15; weekly rosters through week 16
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
     Data freshness NBA: OK - games final through 2026-12-23; 453/453 with box scores; 453/453 with shot charts
+       done in 92s
+    Report: output/nfl_20261224_report.html
+    Hub: output/hub/index.html
 hub copied to the site

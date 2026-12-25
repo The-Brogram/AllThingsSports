@@ -1,0 +1,13 @@
+date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
+20261224,401873140,HOU@PHI,prop,Tank Bigsby,4429013.0,Total Rushing Yards (incl. overtime),under,56.5,,0.6151068881024055,0.09129736429288171,True
+20261224,401873140,HOU@PHI,prop,Dallas Goedert,3121023.0,Total Receiving Yards (incl. overtime),under,27.5,,0.5955480082545126,0.07173848444498876,True
+20261224,401873140,HOU@PHI,prop,DeVonta Smith,4241478.0,Total Receiving Yards (incl. overtime),under,57.5,,0.5838168819134246,0.06000735810390079,True
+20261224,401873140,HOU@PHI,prop,Marvin Harrison Jr.,4432708.0,Total Receiving Yards (incl. overtime),under,37.5,,0.5672184967746005,0.04340897296507662,False
+20261224,401873140,HOU@PHI,prop,Makai Lemon,4870795.0,Total Receiving Yards (incl. overtime),under,29.5,,0.5643496714710139,0.040540147661490056,True
+20261224,401873140,HOU@PHI,prop,Tanner McKee,4685201.0,Total Passing Yards (incl. overtime),under,168.5,,0.5564223961254772,0.032612872315953334,False
+20261224,401873140,HOU@PHI,prop,Xavier Hutchinson,4686422.0,Total Receiving Yards (incl. overtime),under,35.5,,0.5322900994965669,0.00848057568704308,True
+20261224,401873140,HOU@PHI,prop,Woody Marks,4429059.0,Total Rushing Yards (incl. overtime),over,53.5,,0.5289752882936236,0.005165764484099777,False
+20261224,401873140,HOU@PHI,prop,C.J. Stroud,4432577.0,Total Passing Yards (incl. overtime),over,214.5,,0.5278757910760694,0.004066267266545576,False
+20261224,401873140,HOU@PHI,prop,Dalton Schultz,3117256.0,Total Receiving Yards (incl. overtime),under,23.5,,0.5180526086867648,-0.005756915122758999,False
+20261224,401873140,HOU@PHI,prop,Nico Collins,4258173.0,Total Receiving Yards (incl. overtime),under,50.5,,0.5077050731585409,-0.016104450650982982,False
+20261224,401873140,HOU@PHI,game,,,PHI moneyline,,,230.0,,0.00484999999999991,True

@@ -1,0 +1,81 @@
+{
+ "date": "20261224",
+ "week": 16,
+ "built": "2026-12-24 19:07",
+ "games": [
+  {
+   "id": "hou-phi",
+   "a": "HOU",
+   "h": "PHI",
+   "win": "HOU",
+   "pw": 0.6955,
+   "pa": 21.509857503242596,
+   "ph": 15.638182724993504,
+   "ma": 25.07010470329195,
+   "mh": 19.47410692080109,
+   "line": "HOU -6",
+   "total": 35.5,
+   "likely": [
+    {
+     "player": "Makai Lemon",
+     "team": "PHI",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7974214558709743
+    },
+    {
+     "player": "C.J. Stroud",
+     "team": "HOU",
+     "outcome": "180+ passing yds",
+     "prob": 0.7504420465531062
+    },
+    {
+     "player": "Dalton Schultz",
+     "team": "HOU",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7412100366638196
+    },
+    {
+     "player": "Woody Marks",
+     "team": "HOU",
+     "outcome": "40+ rushing yds",
+     "prob": 0.7362580636232607
+    },
+    {
+     "player": "Nico Collins",
+     "team": "HOU",
+     "outcome": "30+ receiving yds",
+     "prob": 0.7286274943941236
+    },
+    {
+     "player": "Marvin Harrison Jr.",
+     "team": "HOU",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7192367567471666
+    },
+    {
+     "player": "DeVonta Smith",
+     "team": "PHI",
+     "outcome": "30+ receiving yds",
+     "prob": 0.7009485481956336
+    }
+   ],
+   "td": [
+    {
+     "player": "Woody Marks",
+     "team": "HOU",
+     "prob": 0.37635829328567627
+    },
+    {
+     "player": "Nico Collins",
+     "team": "HOU",
+     "prob": 0.30352335572926975
+    },
+    {
+     "player": "Tank Bigsby",
+     "team": "PHI",
+     "prob": 0.29607295688109797
+    }
+   ]
+  }
+ ]
+}
