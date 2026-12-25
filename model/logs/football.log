@@ -1,17 +1,26 @@
-football run Fri Dec 25 2026 03:40 PM ET: nfl-next (schedule 20 15 * * 5)
-== nfl-next
+football run Fri Dec 25 2026 03:50 PM ET: cfb-day (schedule 40 15 * * *)
+== cfb-day
 [nflverse refresh] ok in 1s
-[run] ok in 192s
+[fetch_cfb.py] ok in 16s
+    postseason slate 2026-12-25: 0 games
+    1856 games on file; 2 fetched
+[parse_cfb.py] ok in 15s
+    1856 games {2025: 934, 2026: 922} 0.546875 241971 plays 101913 targets 117286 passes 120652 rushes
+    target parse rate 0.9364247076494927 rec tie 0.6810318605084729
+[weather_cfb.py] ok in 0s
+    Week 261225: 0 forecasts, 0 indoor, 0 unavailable
+no in-scope college game with a line on this slate: nothing to simulate
+[season.py] ok in 82s
+    Player charts nba: 657 players, seasons [2026, 2027]
+    NHL previous weeks: 600 finished games
+    NHL depth: 1714 players, 1994 games this season and last, 71780 skater games, 891489 shot attempts
     Player charts nhl: 1127 players, seasons [2026, 2027]
     Player charts nfl: 713 players, seasons [2025, 2026]
-    Player charts cfb: 2835 players, seasons [2025, 2026]
+    Player charts cfb: 2837 players, seasons [2025, 2026]
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
     Hub: Week 16 is current. 225 final, 3 with a Game Book, 26 with lines, 18 early. 36 reports. 1125 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 16; player stats through week 16; weekly rosters through week 16
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
     Data freshness NBA: OK - games final through 2026-12-25; 454/454 with box scores; 454/454 with shot charts
-       done in 107s
-    Report: output/nfl_20261225_report.html
-    Hub: output/hub/index.html
 hub copied to the site
