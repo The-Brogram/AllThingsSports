@@ -10,8 +10,112 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-24T17:09:37-05:00",
+ "updated": "2026-12-25T17:09:44-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-25T17:09:44-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "US stocks rise on Christmas Eve; Dow gains about 430 points",
+     "summary": "Wall Street closed early on Thursday, and all three major indexes rose. The Dow gained 0.86% to about 50,539. The S&P 500 rose 0.74% and the Nasdaq rose 0.63%. Reports pointed to easing trade tension with China and hope about artificial intelligence. Markets were closed Friday for Christmas.",
+     "why": "Two straight daily gains and a second weekly gain leave the major indexes ending the holiday-shortened week higher, though trading was thin because of the early close.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-215702860.html",
+       "published": "2026-12-24"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+       "published": "2026-12-24"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "US and China reportedly extend their trade truce by six months",
+     "summary": "The US and China agreed to keep their trade truce going until July 10, 2027. It was set to end Jan. 10. The deal keeps tariffs capped and keeps Chinese exports of key minerals flowing, Fox Business reported. The two sides' trade chiefs announced it Wednesday. No official Chinese statement was reported.",
+     "why": "A longer truce lowers the chance of sudden new tariffs and supply cuts, which matters for tech and car companies that rely on global supply chains, according to the report.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Fox Business",
+       "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
+       "published": "2026-12-24"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "Fed's favorite inflation gauge rises to 3.8%, above forecasts",
+     "summary": "Prices measured by the PCE index, which the Fed prefers, rose 3.8% in November from a year earlier. Economists expected 3.7%. Prices excluding food and energy rose 3.4%, a three-year high. Stock futures fell and Treasury yields rose after the report.",
+     "why": "Hotter inflation keeps pressure on the Fed to hold rates high, and higher rates make loans and mortgages cost more.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield holds near 5.03% as traders expect a January hike",
+     "summary": "The 10-year Treasury yield, a key rate for loans, stayed at about 5.03% on Thursday. It is up about 0.89 percentage points this year. Traders see an 85% chance the Fed raises rates by 0.25 percentage points in January, according to the CME FedWatch tool.",
+     "why": "Higher Treasury yields push up borrowing costs such as mortgages, and they make safe bonds more attractive compared with stocks.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+       "published": "2026-12-24"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil falls about 3% after Trump says no immediate plan to hit Iran",
+     "summary": "Brent crude, the world oil price, fell 3.46% to $90.65 a barrel on Wednesday. US oil fell 3.62% to $81.29. President Trump said there was no immediate plan for new action on Iran. A stronger dollar and a rise in US crude stockpiles also weighed.",
+     "why": "Cheaper oil can ease gas and shipping costs, which helps hold down inflation, though reporters say attacks on ships and Middle East energy sites still support prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html",
+       "published": "2026-12-23"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Trump to sign AI chip export curbs; China weighs rare earth limits",
+     "summary": "Congress passed a bill that tightens China's access to advanced US AI chips, and CNBC says President Trump will sign it. Sources told CNBC that Beijing is weighing broad new limits on rare earth exports in return. Chinese chip stocks fell Friday, and the chipmaking equipment index lost 4%.",
+     "why": "Chip makers with big China sales could lose business, and a rare earth ban could hurt companies that need those minerals.",
+     "companies": [
+      "NVDA",
+      "AMD"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
+       "published": "2026-12-25"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-24T17:09:37-05:00",
@@ -593,98 +697,6 @@
        "outlet": "CNBC",
        "url": "https://cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
        "published": "2026-12-22"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-22T08:09:56-05:00",
-   "items": [
-    {
-     "topic": "Policy & trade",
-     "headline": "Congress passes AI chip export limits; Nvidia and AMD fall about 5%",
-     "summary": "The House voted 331-0 on Monday for a package of bills that tighten sales of advanced AI chips to China. It now goes to President Trump. Nvidia and AMD fell about 5% in early Tuesday trading. Chip stocks in Europe and Asia also dropped.",
-     "why": "Chip companies are among the biggest stocks in major indexes, so rules that could limit their sales abroad can pull on the whole market, and Europe is already pushing back.",
-     "companies": [
-      "NVDA",
-      "AMD",
-      "INTC",
-      "QCOM",
-      "MU"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-       "published": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "10-year Treasury yield climbs back above 5% as traders expect a January Fed hike",
-     "summary": "The yield on the 10-year Treasury note rose about 0.03 percentage points to roughly 5.02% on Monday. Traders see an 85% chance the Fed raises rates by 0.25 percentage points in January. The Fed's key inflation reading, the PCE report, comes out Wednesday.",
-     "why": "Higher Treasury yields tend to push up what banks charge for mortgages and other loans, and they make stocks look less attractive next to safe bonds.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-       "published": "2026-12-21"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks rise for a fourth day on Monday as AI shares recover",
-     "summary": "The S&P 500 gained 0.7% to 7,349.16. The Dow rose 0.5% and the Nasdaq rose 0.5%. Renewed strength in some AI-related stocks helped. The S&P 500 is now within about 6% of its record, after it fell nearly 12% below that high the week before.",
-     "why": "The rebound shows how much big AI-linked companies steer the overall market, though Tuesday's early drop in chip stocks points to a bumpy start for the day.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance (AP)",
-       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
-       "published": "2026-12-21"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-       "published": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil jumps over 5% in a week after Iran hits tankers",
-     "summary": "Brent crude, the world price for oil, closed at $90.02 a barrel on Friday. US oil settled at $81.25. Iran hit at least eight tankers in one day, the most since the war began on Feb. 28, according to Reuters. Early Tuesday, Brent was near $90.49.",
-     "why": "Pricier oil can raise gas and shipping costs, which feeds inflation, and inflation is what the Fed is fighting with higher rates.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-       "published": "2026-12-18"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Gold slips near a three-week low as Treasury yields rise",
-     "summary": "Gold fell 0.9% on Monday to $3,625.57 an ounce, close to its lowest price in three weeks. Gold is down more than 15% this year. Traders expect the Fed to raise rates, which pushed Treasury yields above 5%.",
-     "why": "When safe bonds pay more interest, gold, which pays nothing, becomes less attractive to hold, which is how reporters link rising yields to its drop.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html",
-       "published": "2026-12-21"
       }
      ]
     }
