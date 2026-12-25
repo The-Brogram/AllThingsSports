@@ -1,0 +1,204 @@
+{
+ "date": "20261225",
+ "week": 16,
+ "built": "2026-12-25 15:42",
+ "games": [
+  {
+   "id": "gb-chi",
+   "a": "GB",
+   "h": "CHI",
+   "win": "CHI",
+   "pw": 0.605,
+   "pa": 22.468102796338655,
+   "ph": 25.749348686537076,
+   "ma": 24.2363742202742,
+   "mh": 25.68158312225842,
+   "line": "CHI -3.5",
+   "total": 47.5,
+   "likely": [],
+   "td": [
+    {
+     "player": "Josh Jacobs",
+     "team": "GB",
+     "prob": 0.47416854885793275
+    },
+    {
+     "player": "D'Andre Swift",
+     "team": "CHI",
+     "prob": 0.46493713602929393
+    },
+    {
+     "player": "Kyle Monangai",
+     "team": "CHI",
+     "prob": 0.40524135293220187
+    }
+   ]
+  },
+  {
+   "id": "buf-den",
+   "a": "BUF",
+   "h": "DEN",
+   "win": "BUF",
+   "pw": 0.6132500000000001,
+   "pa": 28.221128762543803,
+   "ph": 25.331994812590285,
+   "ma": 26.151276797181474,
+   "mh": 23.887187297646353,
+   "line": "BUF -3",
+   "total": 53.5,
+   "likely": [
+    {
+     "player": "DJ Moore",
+     "team": "BUF",
+     "outcome": "30+ receiving yds",
+     "prob": 0.7890162235412246
+    },
+    {
+     "player": "James Cook",
+     "team": "BUF",
+     "outcome": "50+ rushing yds",
+     "prob": 0.7653530526389789
+    },
+    {
+     "player": "Khalil Shakir",
+     "team": "BUF",
+     "outcome": "30+ receiving yds",
+     "prob": 0.762472609357077
+    },
+    {
+     "player": "RJ Harvey",
+     "team": "DEN",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7568404682717697
+    },
+    {
+     "player": "Josh Allen",
+     "team": "BUF",
+     "outcome": "15+ rushing yds",
+     "prob": 0.7553654923041742
+    },
+    {
+     "player": "Courtland Sutton",
+     "team": "DEN",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7363310197628056
+    },
+    {
+     "player": "Jaylen Waddle",
+     "team": "DEN",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7348506929576206
+    },
+    {
+     "player": "Pat Bryant",
+     "team": "DEN",
+     "outcome": "30+ receiving yds",
+     "prob": 0.7241092183608191
+    },
+    {
+     "player": "Josh Allen",
+     "team": "BUF",
+     "outcome": "210+ passing yds",
+     "prob": 0.7083758654745668
+    },
+    {
+     "player": "Bo Nix",
+     "team": "DEN",
+     "outcome": "210+ passing yds",
+     "prob": 0.702380890293174
+    }
+   ],
+   "td": [
+    {
+     "player": "Jonah Coleman",
+     "team": "DEN",
+     "prob": 0.5720446974433534
+    },
+    {
+     "player": "James Cook",
+     "team": "BUF",
+     "prob": 0.5515006081677419
+    },
+    {
+     "player": "Josh Allen",
+     "team": "BUF",
+     "prob": 0.3840099307656669
+    }
+   ]
+  },
+  {
+   "id": "la-sea",
+   "a": "LA",
+   "h": "SEA",
+   "win": "SEA",
+   "pw": 0.604,
+   "pa": 17.996414454501256,
+   "ph": 21.469925596478216,
+   "ma": 19.255904014200546,
+   "mh": 22.219765433970064,
+   "line": "SEA -3.5",
+   "total": 38.5,
+   "likely": [
+    {
+     "player": "Matthew Stafford",
+     "team": "LA",
+     "outcome": "150+ passing yds",
+     "prob": 0.7521658205072407
+    },
+    {
+     "player": "Sam Darnold",
+     "team": "SEA",
+     "outcome": "170+ passing yds",
+     "prob": 0.7423183207903208
+    },
+    {
+     "player": "Colby Parkinson",
+     "team": "LA",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7382057280037319
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "outcome": "70+ receiving yds",
+     "prob": 0.7248491489346145
+    },
+    {
+     "player": "Cooper Kupp",
+     "team": "SEA",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7240656763794707
+    },
+    {
+     "player": "Tyler Higbee",
+     "team": "LA",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7233919647660105
+    },
+    {
+     "player": "Emanuel Wilson",
+     "team": "SEA",
+     "outcome": "60+ rushing yds",
+     "prob": 0.7002320864832513
+    }
+   ],
+   "td": [
+    {
+     "player": "Emanuel Wilson",
+     "team": "SEA",
+     "prob": 0.4209084441972846
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "prob": 0.3973685901480076
+    },
+    {
+     "player": "Blake Corum",
+     "team": "LA",
+     "prob": 0.3927641336363234
+    }
+   ]
+  }
+ ]
+}

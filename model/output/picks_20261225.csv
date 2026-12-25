@@ -1,0 +1,48 @@
+date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
+20261225,401873141,GB@CHI,prop,Savion Williams,4431487.0,Total Receiving Yards (incl. overtime),under,35.5,,0.5967526922247706,0.07294316841524673,True
+20261225,401873141,GB@CHI,prop,Caleb Williams,4431611.0,Total Rushing Yards (incl. overtime),under,20.5,,0.5698284222009808,0.04601889839145701,True
+20261225,401873141,GB@CHI,prop,Kyle Monangai,4608686.0,Total Rushing Yards (incl. overtime),under,47.5,,0.5622501766806949,0.038440652871171044,False
+20261225,401873141,GB@CHI,prop,D'Andre Swift,4259545.0,Total Rushing Yards (incl. overtime),under,47.5,,0.5532706356308912,0.029461111821367347,False
+20261225,401873141,GB@CHI,prop,Matthew Golden,4701936.0,Total Receiving Yards (incl. overtime),under,75.5,,0.5452508545741992,0.02144133076467536,False
+20261225,401873141,GB@CHI,prop,Josh Jacobs,4047365.0,Total Rushing Yards (incl. overtime),under,56.5,,0.5424975270664638,0.018688003256939978,False
+20261225,401873141,GB@CHI,prop,Luther Burden III,4685278.0,Total Receiving Yards (incl. overtime),under,54.5,,0.5420724122688998,0.01826288845937596,False
+20261225,401873141,GB@CHI,prop,Josh Jacobs,4047365.0,Total Receiving Yards (incl. overtime),under,17.5,,0.5373327936763754,0.013523269866851595,True
+20261225,401873141,GB@CHI,prop,Caleb Williams,4431611.0,Total Passing Yards (incl. overtime),over,232.5,,0.5326288152308034,0.008819291421279574,False
+20261225,401873141,GB@CHI,prop,Colston Loveland,4723086.0,Total Receiving Yards (incl. overtime),over,27.5,,0.5313679736225325,0.007558449813008683,True
+20261225,401873141,GB@CHI,prop,Rome Odunze,4431299.0,Total Receiving Yards (incl. overtime),under,57.5,,0.5197648039000461,-0.004044719909477745,False
+20261225,401873141,GB@CHI,prop,D'Andre Swift,4259545.0,Total Receiving Yards (incl. overtime),under,16.5,,0.5177143948088768,-0.006095129000647015,False
+20261225,401873141,GB@CHI,prop,Kalif Raymond,2973405.0,Total Receiving Yards (incl. overtime),under,22.5,,0.5156334171787949,-0.008176106630728985,False
+20261225,401873141,GB@CHI,prop,Jordan Love,4036378.0,Total Passing Yards (incl. overtime),under,262.5,,0.5092049753397381,-0.01460454846978576,False
+20261225,401873141,GB@CHI,prop,Christian Watson,4248528.0,Total Receiving Yards (incl. overtime),over,74.5,,0.5,-0.023809523809523836,False
+20261225,401873141,GB@CHI,game,,,GB moneyline,,,153.0,,-0.0006499999999999284,True
+20261225,401873142,BUF@DEN,prop,Josh Allen,3918298.0,Total Rushing Yards (incl. overtime),under,41.5,,0.6046689162174752,0.08085939240795137,True
+20261225,401873142,BUF@DEN,prop,James Cook,4379399.0,Total Rushing Yards (incl. overtime),under,92.5,,0.5844204257784222,0.0606109019688984,False
+20261225,401873142,BUF@DEN,prop,Pat Bryant,4600981.0,Total Receiving Yards (incl. overtime),under,60.5,,0.5725342188359401,0.0487246950264163,True
+20261225,401873142,BUF@DEN,prop,RJ Harvey,4568490.0,Total Rushing Yards (incl. overtime),under,17.5,,0.5653047265351003,0.0414952027255765,True
+20261225,401873142,BUF@DEN,prop,Dalton Kincaid,4385690.0,Total Receiving Yards (incl. overtime),under,41.5,,0.5385893789075682,0.014779855098044359,True
+20261225,401873142,BUF@DEN,prop,Courtland Sutton,3128429.0,Total Receiving Yards (incl. overtime),over,20.5,,0.5300727474759869,0.006263223666463036,False
+20261225,401873142,BUF@DEN,prop,Josh Allen,3918298.0,Total Passing Yards (incl. overtime),over,238.5,,0.528874147095465,0.00506462328594115,False
+20261225,401873142,BUF@DEN,prop,Jonah Coleman,4702555.0,Total Rushing Yards (incl. overtime),over,48.5,,0.5209748497919987,-0.0028346740175251295,True
+20261225,401873142,BUF@DEN,prop,Ty Johnson,3915411.0,Total Receiving Yards (incl. overtime),under,15.5,,0.5162813307203808,-0.007528193089142987,True
+20261225,401873142,BUF@DEN,prop,Evan Engram,3051876.0,Total Receiving Yards (incl. overtime),over,15.5,,0.5140416088768418,-0.009767914932682031,False
+20261225,401873142,BUF@DEN,prop,Keon Coleman,4635008.0,Total Receiving Yards (incl. overtime),over,20.5,,0.5093681338801085,-0.01444138992941535,True
+20261225,401873142,BUF@DEN,prop,Khalil Shakir,4373678.0,Total Receiving Yards (incl. overtime),over,53.5,,0.5093515075210874,-0.01445801628843646,False
+20261225,401873142,BUF@DEN,prop,Bo Nix,4426338.0,Total Passing Yards (incl. overtime),over,241.5,,0.5092049753397382,-0.01460454846978565,False
+20261225,401873142,BUF@DEN,prop,Jaylen Waddle,4372016.0,Total Receiving Yards (incl. overtime),under,40.5,,0.5084659414870877,-0.015343582322436156,False
+20261225,401873142,BUF@DEN,prop,RJ Harvey,4568490.0,Total Receiving Yards (incl. overtime),over,34.5,,0.5065271295468365,-0.017282394262687295,False
+20261225,401873142,BUF@DEN,prop,DJ Moore,3915416.0,Total Receiving Yards (incl. overtime),over,55.5,,0.5027650249320481,-0.021044498877475726,False
+20261225,401873142,BUF@DEN,game,,,BUF moneyline,,,-167.0,,-0.01953443113772446,True
+20261225,401873143,LA@SEA,prop,Emanuel Wilson,4887558.0,Total Rushing Yards (incl. overtime),over,46.5,,0.6890566891514022,0.16524716534187833,True
+20261225,401873143,LA@SEA,prop,Cooper Kupp,2977187.0,Total Receiving Yards (incl. overtime),over,20.5,,0.5799875638558757,0.05617804004635185,False
+20261225,401873143,LA@SEA,prop,Kyren Williams,4430737.0,Total Receiving Yards (incl. overtime),under,15.5,,0.569484164096033,0.04567464028650914,True
+20261225,401873143,LA@SEA,prop,Blake Corum,4429096.0,Total Rushing Yards (incl. overtime),under,74.5,,0.5521294982353893,0.028319974425865424,True
+20261225,401873143,LA@SEA,prop,AJ Barner,4576297.0,Total Receiving Yards (incl. overtime),over,17.5,,0.5368134163922449,0.013003892582721055,False
+20261225,401873143,LA@SEA,prop,Konata Mumpfield,4710855.0,Total Receiving Yards (incl. overtime),under,42.5,,0.53541922040789,0.011609696598366193,True
+20261225,401873143,LA@SEA,prop,Tyler Higbee,2573401.0,Total Receiving Yards (incl. overtime),under,25.5,,0.5353200520400194,0.011510528230495587,False
+20261225,401873143,LA@SEA,prop,Sam Darnold,3912547.0,Total Passing Yards (incl. overtime),under,222.5,,0.5298870164561644,0.006077492646640592,False
+20261225,401873143,LA@SEA,prop,Kyren Williams,4430737.0,Total Rushing Yards (incl. overtime),over,21.5,,0.5290757690556452,0.005266245246121404,True
+20261225,401873143,LA@SEA,prop,Matthew Stafford,12483.0,Total Passing Yards (incl. overtime),under,195.5,,0.5246992801378547,0.0008897563283308818,False
+20261225,401873143,LA@SEA,prop,Rashid Shaheed,4032473.0,Total Receiving Yards (incl. overtime),under,16.5,,0.5039123085148021,-0.01989721529472177,False
+20261225,401873143,LA@SEA,prop,Jaxon Smith-Njigba,4430878.0,Total Receiving Yards (incl. overtime),over,94.5,,0.502326226749714,-0.02148329705980978,False
+20261225,401873143,LA@SEA,prop,Colby Parkinson,4242557.0,Total Receiving Yards (incl. overtime),over,30.5,,0.5,-0.023809523809523836,False
+20261225,401873143,LA@SEA,game,,,LA moneyline,,,164.0,,0.045440000000000036,False
