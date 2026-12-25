@@ -779,19 +779,43 @@
   },
   "20261227": {
    "qb": {
-    "NO": "00-0039376"
+    "NO": "00-0039376",
+    "PIT": "00-0040203"
    },
    "notes": {
     "NO_": "Tyler Shough (shoulder) is out for a fourth straight game; coach Kellen Moore said Monday Dec 21 that Spencer Rattler starts vs ARI, and Shough has not yet practiced (ESPN feed, Dec 21 and Dec 23). WR Barion Brown (knee) will not play (ESPN feed, Dec 23).",
-    "ARI_": "Carson Beck starts at QB; coach Mike LaFleur said Dec 21 that Kedon Slovis (abdomen) is out of practice and at most a backup, and that the Beck decision is not injury-related (ESPN feed, Dec 21). RB Jeremiyah Love activated from IR Thursday Dec 24, listed questionable; his snap share is unconfirmed.",
     "JAX_": "Trevor Lawrence cleared concussion protocol and is back as starter, pushing Quinn Ewers (hip, questionable) to backup (ESPN feed, Dec 24). RB LeQuint Allen (shoulder), RB Bhayshul Tuten (ankle/foot) and WR Travis Hunter (thumb) are questionable (ESPN feed, Dec 23-24).",
-    "PIT_": "Will Howard starts at QB with Mason Rudolph (Grade 3 hamstring strain) expected out for the rest of the regular season; Drew Allar is the backup (ESPN feed, Dec 23). TE Pat Freiermuth (knee/hamstring) did not practice Thursday (ESPN feed, Dec 24).",
-    "ATL_": "RB Bijan Robinson (knee) did not practice Thursday and WR Drake London (concussion) and TE Kyle Pitts (foot) were limited, all questionable (ESPN feed, Dec 24). Statuses unconfirmed until inactives.",
-    "SF_": "WRs Deebo Samuel (shoulder) and Mike Evans (Achilles) did not practice Thursday, both questionable (ESPN feed, Dec 24). Unconfirmed until inactives.",
-    "TB_": "RB Bucky Irving (personal/ankle) is doubtful and did not practice Thursday (ESPN feed, Dec 24).",
+    "TB_": "RB Bucky Irving (personal/ankle) is doubtful and has not practiced since Week 14 (ESPN feed, Dec 24). Sean Tucker led with 21 carries last week, Josh Williams is behind him and Craig Reynolds was signed to the active roster Wednesday, so Tampa Bay rushing is held.",
     "NE_": "Tommy DeVito (chest/ribs) is questionable but no reporting suggests he will miss the game; Drake Maye (fibula) remains out. RB TreVeyon Henderson is on IR and RB Rhamondre Stevenson (knee) was limited Thursday (ESPN feed, Dec 23-24).",
-    "MIA_": "WR Jalen Reagor (groin) is doubtful; RBs Jaylen Wright (shoulder) and Ollie Gordon II (ankle) are limited and questionable (ESPN feed, Dec 24).",
-    "CAR_": "TE Darren Waller (knee) and WR Jalen Coker (quadriceps) did not practice Thursday, both questionable (ESPN feed, Dec 24)."
+    "MIA_": "Malik Willis starts; coach Jeff Hafley confirmed it Wednesday (Dolphins site via The Fantasy Footballers, Dec 23). RBs Ollie Gordon II (ankle, missed two games) and Jaylen Wright (shoulder) were limited Wednesday and Thursday and are hopeful to play (ESPN feed, Dec 24), so Miami rushing is held. WR Jalen Reagor (groin) is doubtful.",
+    "CAR_": "TE Darren Waller (knee) and WR Jalen Coker (quadriceps) did not practice Thursday, both questionable (ESPN feed, Dec 24).",
+    "ATL": "Daniel Jones starts at QB; coach Kevin Stefanski confirmed it Tuesday and Andy Dalton moves to backup (AP via ABC News, Dec 22). RB Bijan Robinson (knee) missed practice Wednesday and Thursday; WR Drake London (concussion) and TE Kyle Pitts (foot) were limited (ESPN feed and NFL.com, Dec 24). None has a game status yet. Brian Robinson Jr. had 11 carries in Week 15 and would lead if Bijan sits, so Atlanta rushing is held. MODEL GAP: Jones has no Atlanta stats this season (all with Indianapolis) and the Dec 23 roster lists him on the practice squad, so THE SIM STARTS ANDY DALTON. Treat every Atlanta passing and receiving number as Dalton-based.",
+    "PIT": "Will Howard makes his first NFL start; Mason Rudolph (hamstring) is out and expected to miss the rest of the regular season, with Drew Allar backing up (NFL Network via ESPN feed, Dec 23-24; Bleacher Report, Dec 21). TE Pat Freiermuth (knee/hamstring) has not practiced this week and Mike McCarthy wants a step forward Friday (ESPN feed, Dec 24). MODEL GAP: Howard has no NFL stats, so THE SIM HAS NO PITTSBURGH QB: no passing lines, and receiving numbers still rest on the Rudolph and Rodgers team rates.",
+    "ARI": "Carson Beck starts at QB; coach Mike LaFleur confirmed it Monday, and Kedon Slovis did not practice Wednesday or Thursday (ESPN feed, Dec 21; Saints.com report, Dec 24). RB Jeremiyah Love (ankle) was activated from injured reserve Thursday, was limited in practice and is questionable (ESPN feed, Dec 24). He last played in Week 8, so his share is unknown and Arizona rushing is held. MODEL GAP: the Dec 23 roster still lists Love on reserve, so the sim leaves him out unless the roster refresh catches up; Tyler Allgeier's share may be overstated.",
+    "SF": "WRs Mike Evans (Achilles) and Deebo Samuel Sr. (shoulder) both missed practice Wednesday and Thursday; neither has been ruled out and neither has a game status yet (NBC Sports Bay Area via ESPN feed, Dec 24; Fox Sports, Dec 23). They hold about two fifths of the modeled targets, so San Francisco receiving roles are uncertain.",
+    "CLE_": "RB Quinshon Judkins (concussion) practiced fully Wednesday and Thursday after missing two games but has no final clearance yet (ESPN feed, Dec 24). Raheim Sanders and Dylan Sampson split the work without him, so Cleveland rushing is held. WR KC Concepcion (knee) was limited Wednesday and Thursday (ESPN feed, Dec 23; NFL.com, Dec 24). Shedeur Sanders is the depth-chart starter with no injury listing.",
+    "TEN_": "WR Carnell Tate (ankle) did not practice Wednesday or Thursday and has no game status yet. RB Tony Pollard's missed practice Thursday was rest, not injury (Titans.com report, Dec 24).",
+    "DAL_": "TE Jake Ferguson (knee) went on injured reserve Wednesday and is out for the season; Brevyn Spann-Ford is the top tight end (DallasCowboys.com; ESPN feed, Dec 23). Removed by hand because the game feed and the Dec 23 roster both missed the move.",
+    "LV_": "TE Brock Bowers (ankle) practiced fully Thursday; TE Michael Mayer (knee) did not practice Wednesday or Thursday and has no game status yet (Titans.com report, Dec 24).",
+    "LAC_": "WR Tre' Harris (back) did not practice Wednesday or Thursday; RB Kimani Vidal (knee), out the last three games, was limited both days (ESPN feed, Dec 23; NFL.com, Dec 24). TE David Njoku practiced fully Thursday."
+   },
+   "hold_rushing": [
+    "ATL",
+    "ARI",
+    "CLE",
+    "MIA",
+    "TB"
+   ],
+   "out": {
+    "DAL": [
+     "00-0038041"
+    ],
+    "PIT": [
+     "00-0034771"
+    ],
+    "NO": [
+     "00-0041099"
+    ]
    }
   }
  }
