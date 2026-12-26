@@ -1,0 +1,42 @@
+{
+ "NU": {
+  "temp": 40,
+  "wind": "10 mph",
+  "dir": "SW",
+  "rain": 2,
+  "short": "Sunny",
+  "temp_end": 43,
+  "wind_end": "10 mph",
+  "rain_end": 2
+ },
+ "PITT": {
+  "temp": 44,
+  "wind": "10 mph",
+  "dir": "SW",
+  "rain": 1,
+  "short": "Sunny",
+  "temp_end": 43,
+  "wind_end": "8 mph",
+  "rain_end": 2
+ },
+ "UNC": {
+  "temp": 50,
+  "wind": "3 mph",
+  "dir": "SSW",
+  "rain": 0,
+  "short": "Sunny",
+  "temp_end": 42,
+  "wind_end": "1 mph",
+  "rain_end": 0
+ },
+ "UCF": {
+  "temp": 65,
+  "wind": "0 mph",
+  "dir": "",
+  "rain": 0,
+  "short": "Sunny",
+  "temp_end": 54,
+  "wind_end": "0 mph",
+  "rain_end": 0
+ }
+}
