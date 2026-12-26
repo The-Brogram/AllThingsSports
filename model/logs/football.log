@@ -1,34 +1,33 @@
-football run Sat Dec 26 2026 09:07 AM ET: cfb-run
+football run Sat Dec 26 2026 01:48 PM ET: cfb-run (schedule 10 14 * * 6)
 == cfb-run
 [nflverse refresh] ok in 1s
-[fetch_cfb.py] ok in 25s
+[fetch_cfb.py] ok in 13s
     postseason slate 2026-12-26: 5 games
     1861 games on file; 5 fetched
-[parse_cfb.py] ok in 23s
+[parse_cfb.py] ok in 21s
     1856 games {2025: 934, 2026: 922} 0.546875 241971 plays 101913 targets 117286 passes 120652 rushes
     target parse rate 0.9364247076494927 rec tie 0.6810318605084729
-[weather_cfb.py] ok in 1s
+[weather_cfb.py] ok in 3s
     Week 261226: 4 forecasts, 0 indoor, 0 unavailable
 [run_cfb.py] ok in 12s
-        Jekail Middlebrook RB 3.1t 20y 8.0c 42r 28% | Xavier Brown RB 1.0t 5y 5.9c 33r 13% | Solomon Beebe RB 1.4t 6y 3.9c 25r 18% | Da'Shawn Martin WR 4.5t 30y 0.1c 1r 17% | Jacquon Gibson WR 3.5t 26y 0.2c 1r 15% | Beau Pribula QB 0.0t 0y 7.9c 26r 23%
-        Caleb Komolafe RB 1.8t 8y 12.3c 74r 40% | Griffin Wilde WR 6.5t 54y 0.1c 1r 23% | Luke Dehnicke WR 4.2t 36y 0.4c 2r 14% | Nicco Marchiol QB 0.0t 0y 10.9c 37r 40% | Joseph Himon II RB 1.5t 7y 4.7c 26r 23% | Drew Wagner WR 3.9t 20y 1.1c 6r 18%
-    JMU @ PITT JMU -7 50.5 | ours 34.5 21.9 | sim 29.0 21.8 | QB ['JC Evans'] ['Corey Dailey'] {'PITT': np.float64(0.26), 'JMU': np.float64(0.33)}
-        Seth Cromwell RB 1.2t 8y 10.8c 51r 40% | Corey Scott WR 4.2t 38y 0.4c 2r 18% | Braeden Wisloski WR 3.6t 30y 0.4c 2r 17% | JC Evans QB 0.0t 0y 8.5c 30r 45% | Jackson McCarter RB 1.0t 5y 4.8c 23r 19% | Nick Herman RB 1.0t 6y 4.6c 20r 17%
-        Damon Ferguson Jr. RB 2.0t 9y 8.3c 43r 36% | Ja'Kyrian Turner RB 2.6t 12y 7.7c 33r 25% | Cataurus Hicks WR 3.5t 31y 0.1c 1r 11% | Malik Knight WR 4.1t 25y 0.3c 1r 19% | La'Vell Wright RB 0.8t 4y 5.1c 21r 27% | Carson Kent WR 3.4t 21y 0.1c 1r 15%
-    ILL @ UNC UNC -7.5 46.5 | ours 22.8 25.5 | sim 19.6 27.2 | QB ['Dane Eisenmenger'] ['Travis Burgess'] {'UNC': np.float64(0.23), 'ILL': np.float64(0.03)}
-        Aidan Laughery RB 1.4t 5y 13.8c 71r 30% | Collin Dixon WR 7.1t 51y 0.2c 1r 26% | Hudson Clement WR 4.2t 34y 0.3c 1r 16% | Jordan Anderson RB 0.8t 3y 6.5c 29r 19% | BJ Thurman WR 2.4t 16y 0.6c 3r 14% | Brayden Trimble WR 2.7t 17y 0.2c 1r 15%
-        Jordan Shipp WR 6.3t 57y 0.1c 1r 30% | Demon June RB 1.0t 7y 7.8c 35r 31% | Benjamin Hall RB 1.3t 9y 5.9c 32r 28% | Travis Burgess QB 0.0t 0y 7.8c 35r 18% | Jaylen McGill RB 1.0t 6y 5.0c 24r 24% | Jelani Thurman WR 3.5t 23y 0.2c 1r 22%
-    MINN @ UCF UCF -3.5 41.5 | ours 24.8 26.4 | sim 19.0 22.8 | QB ['Drake Lindsey'] ['Alonza Barnett III'] {}
-        Darius Taylor RB 4.1t 21y 10.6c 42r 33% | TJ Thomas RB 2.1t 7y 5.8c 32r 21% | Javon Tracy WR 5.3t 32y 0.8c 4r 23% | Jalen Smith WR 4.2t 32y 0.2c 1r 14% | Noah Jennings WR 4.2t 25y 0.2c 1r 18% | Xavier Ford RB 0.5t 3y 4.3c 20r 9%
-        Duke Watson RB 0.7t 3y 8.7c 55r 23% | Josh Derry WR 5.2t 55y 0.3c 1r 24% | Tyren Hornes WR 4.2t 37y 0.6c 3r 19% | Landen Chambers RB 0.5t 3y 5.4c 27r 32% | Duane Thomas Jr. WR 3.5t 21y 1.7c 9r 25% | Taevion Swint RB 0.9t 4y 4.3c 23r 15%
+    kept pre-kick forecast: UVA @ NU Halftime
+    JMU @ PITT JMU -10.5 48.5 | ours 34.5 21.9 | sim 29.7 18.6 | QB ['JC Evans'] ['Corey Dailey'] {'PITT': np.float64(0.26), 'JMU': np.float64(0.33)}
+        Seth Cromwell RB 1.2t 8y 10.9c 51r 41% | Corey Scott WR 4.1t 38y 0.4c 2r 19% | Braeden Wisloski WR 3.5t 30y 0.5c 2r 17% | JC Evans QB 0.0t 0y 8.6c 30r 46% | Jackson McCarter RB 1.0t 5y 4.9c 23r 20% | Nick Herman RB 1.0t 5y 4.7c 21r 18%
+        Damon Ferguson Jr. RB 2.0t 8y 8.1c 42r 30% | Ja'Kyrian Turner RB 2.6t 12y 7.5c 31r 21% | Cataurus Hicks WR 3.5t 29y 0.1c 1r 9% | Malik Knight WR 4.2t 25y 0.3c 2r 17% | La'Vell Wright RB 0.7t 3y 5.0c 20r 23% | Carson Kent WR 3.5t 20y 0.1c 1r 13%
+    ILL @ UNC UNC -7.5 46.5 | ours 22.8 25.5 | sim 19.5 27.4 | QB ['Dane Eisenmenger'] ['Travis Burgess'] {'UNC': np.float64(0.23), 'ILL': np.float64(0.03)}
+        Aidan Laughery RB 1.4t 5y 13.8c 71r 30% | Collin Dixon WR 7.0t 50y 0.2c 1r 25% | Hudson Clement WR 4.2t 34y 0.3c 1r 16% | Jordan Anderson RB 0.8t 3y 6.5c 28r 19% | BJ Thurman WR 2.4t 16y 0.6c 3r 14% | Brayden Trimble WR 2.7t 17y 0.2c 1r 15%
+        Jordan Shipp WR 6.3t 57y 0.1c 1r 30% | Demon June RB 1.0t 7y 7.8c 35r 32% | Benjamin Hall RB 1.3t 9y 5.9c 32r 28% | Travis Burgess QB 0.0t 0y 7.8c 35r 19% | Jaylen McGill RB 1.0t 6y 5.1c 24r 25% | Trech Kekahuna WR 3.2t 23y 0.1c 1r 19%
+    MINN @ UCF UCF -3.5 41.5 | ours 24.8 26.4 | sim 19.0 22.9 | QB ['Drake Lindsey'] ['Alonza Barnett III'] {}
+        Darius Taylor RB 4.1t 21y 10.6c 41r 33% | TJ Thomas RB 2.1t 7y 5.8c 32r 21% | Javon Tracy WR 5.2t 32y 0.7c 4r 23% | Jalen Smith WR 4.2t 32y 0.2c 1r 14% | Noah Jennings WR 4.2t 25y 0.2c 1r 18% | Xavier Ford RB 0.5t 3y 4.4c 20r 10%
+        Josh Derry WR 5.3t 56y 0.3c 2r 25% | Duke Watson RB 0.7t 3y 8.6c 54r 23% | Tyren Hornes WR 4.2t 37y 0.6c 3r 19% | Landen Chambers RB 0.6t 4y 5.5c 27r 32% | Duane Thomas Jr. WR 3.5t 21y 1.8c 9r 25% | Taevion Swint RB 0.9t 4y 4.3c 23r 16%
     Week 261226: 4 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w261226.pkl
-[report_cfb.py] ok in 7s
+[report_cfb.py] ok in 6s
     rendered uva-nu
     rendered jmu-pitt
     rendered ill-unc
     rendered minn-ucf
     output/cfb_w261226_report.html 0.38 MB
-[season.py] ok in 148s
+[season.py] ok in 107s
     Player charts nba: 657 players, seasons [2026, 2027]
     NHL previous weeks: 600 finished games
     NHL depth: 1714 players, 1994 games this season and last, 71780 skater games, 891489 shot attempts

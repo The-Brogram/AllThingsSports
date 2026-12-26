@@ -1,13 +1,13 @@
 {
  "NU": {
-  "temp": 40,
+  "temp": 43,
   "wind": "10 mph",
   "dir": "SW",
-  "rain": 2,
+  "rain": 1,
   "short": "Sunny",
   "temp_end": 43,
   "wind_end": "10 mph",
-  "rain_end": 2
+  "rain_end": 1
  },
  "PITT": {
   "temp": 44,
@@ -35,7 +35,7 @@
   "dir": "",
   "rain": 0,
   "short": "Sunny",
-  "temp_end": 54,
+  "temp_end": 52,
   "wind_end": "0 mph",
   "rain_end": 0
  }
