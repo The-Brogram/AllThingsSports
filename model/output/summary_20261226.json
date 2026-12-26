@@ -1,0 +1,179 @@
+{
+ "date": "20261226",
+ "week": 16,
+ "built": "2026-12-26 16:28",
+ "games": [
+  {
+   "id": "cin-ind",
+   "a": "CIN",
+   "h": "IND",
+   "win": "CIN",
+   "pw": 0.7636499999999999,
+   "pa": 31.007148426348298,
+   "ph": 22.24560353611134,
+   "ma": 25.101598043415194,
+   "mh": 22.23114914104562,
+   "line": "CIN -9.5",
+   "total": 53.5,
+   "likely": [
+    {
+     "player": "Jonathan Taylor",
+     "team": "IND",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7826066193053466
+    },
+    {
+     "player": "Joe Burrow",
+     "team": "CIN",
+     "outcome": "15+ rushing yds",
+     "prob": 0.7816373661279323
+    },
+    {
+     "player": "Tyler Warren",
+     "team": "IND",
+     "outcome": "30+ receiving yds",
+     "prob": 0.7532511932667739
+    },
+    {
+     "player": "Anthony Richardson",
+     "team": "IND",
+     "outcome": "170+ passing yds",
+     "prob": 0.7481879982138488
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "team": "CIN",
+     "outcome": "70+ receiving yds",
+     "prob": 0.7421486861393616
+    },
+    {
+     "player": "Joe Burrow",
+     "team": "CIN",
+     "outcome": "230+ passing yds",
+     "prob": 0.7410156555611539
+    },
+    {
+     "player": "Jonathan Taylor",
+     "team": "IND",
+     "outcome": "30+ rushing yds",
+     "prob": 0.7307800658195256
+    },
+    {
+     "player": "Andrei Iosivas",
+     "team": "CIN",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7130608791554578
+    },
+    {
+     "player": "Tee Higgins",
+     "team": "CIN",
+     "outcome": "40+ receiving yds",
+     "prob": 0.7093302513539818
+    },
+    {
+     "player": "Laquon Treadwell",
+     "team": "IND",
+     "outcome": "10+ receiving yds",
+     "prob": 0.7058095619854291
+    }
+   ],
+   "td": [
+    {
+     "player": "Jonathan Taylor",
+     "team": "IND",
+     "prob": 0.5464457706073717
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "team": "CIN",
+     "prob": 0.5183875942535544
+    },
+    {
+     "player": "Samaje Perine",
+     "team": "CIN",
+     "prob": 0.4566808032804299
+    }
+   ]
+  },
+  {
+   "id": "was-min",
+   "a": "WAS",
+   "h": "MIN",
+   "win": "MIN",
+   "pw": 0.71485,
+   "pa": 17.655696507816938,
+   "ph": 24.336088525117788,
+   "ma": 17.992782709560796,
+   "mh": 21.326452882569296,
+   "line": "MIN -7",
+   "total": 41.5,
+   "likely": [
+    {
+     "player": "Justin Jefferson",
+     "team": "MIN",
+     "outcome": "40+ receiving yds",
+     "prob": 0.7857479577875945
+    },
+    {
+     "player": "Chig Okonkwo",
+     "team": "WAS",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7789719699972801
+    },
+    {
+     "player": "Stefon Diggs",
+     "team": "WAS",
+     "outcome": "25+ receiving yds",
+     "prob": 0.7585671393460368
+    },
+    {
+     "player": "Jordan Addison",
+     "team": "MIN",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7521083566299381
+    },
+    {
+     "player": "Jacory Croskey-Merritt",
+     "team": "WAS",
+     "outcome": "25+ rushing yds",
+     "prob": 0.7421247087205914
+    },
+    {
+     "player": "T.J. Hockenson",
+     "team": "MIN",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7394502804787245
+    },
+    {
+     "player": "Jayden Daniels",
+     "team": "WAS",
+     "outcome": "160+ passing yds",
+     "prob": 0.7295251411528523
+    },
+    {
+     "player": "Kirk Cousins",
+     "team": "MIN",
+     "outcome": "190+ passing yds",
+     "prob": 0.7198493087576473
+    }
+   ],
+   "td": [
+    {
+     "player": "Aaron Jones",
+     "team": "MIN",
+     "prob": 0.4379775778045429
+    },
+    {
+     "player": "Jordan Mason",
+     "team": "MIN",
+     "prob": 0.3953963333328743
+    },
+    {
+     "player": "Justin Jefferson",
+     "team": "MIN",
+     "prob": 0.36794783296568323
+    }
+   ]
+  }
+ ]
+}

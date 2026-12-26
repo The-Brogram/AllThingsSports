@@ -52,12 +52,33 @@ def snapshot():
     df = pd.DataFrame(rows(now))
     df.to_csv(LOG, mode="a", header=not os.path.exists(LOG), index=False)
     print(f"odds snapshot {now}: {len(df)} lines logged to {LOG}")
+    roll()
     return df
+
+
+def roll(limit=60_000_000):
+    """GitHub refuses any file over 100 MB (the log passed it on Dec 26, 2026, and pushes failed). Once the log is past
+    `limit` bytes, move every finished month into its own file, output/odds_log_<YYYY-MM>.csv; closing() reads them all."""
+    if not os.path.exists(LOG) or os.path.getsize(LOG) < limit:
+        return
+    x = pd.read_csv(LOG, low_memory=False, dtype={"date": str})
+    month = x.date.str[:6]
+    cur = datetime.now().strftime("%Y%m")
+    for m, part in x[month < cur].groupby(month[month < cur]):
+        f = os.path.join(os.path.dirname(LOG), f"odds_log_{m[:4]}-{m[4:]}.csv")
+        part.to_csv(f, mode="a", header=not os.path.exists(f), index=False)
+        print(f"odds log: moved {len(part)} rows from {m[:4]}-{m[4:]} to {f}")
+    x[month >= cur].to_csv(LOG, index=False)
+
+
+def logs():
+    """The live log plus every monthly file roll() wrote."""
+    return sorted(glob.glob(os.path.join(os.path.dirname(LOG), "odds_log_????-??.csv"))) + ([LOG] if os.path.exists(LOG) else [])
 
 
 def closing(log=None):
     """Last line seen before each game's kickoff, per market, side and player."""
-    x = pd.read_csv(log or LOG, low_memory=False)
+    x = pd.read_csv(log, low_memory=False) if log else pd.concat([pd.read_csv(f, low_memory=False) for f in logs()], ignore_index=True)
     x = x[pd.to_datetime(x.snap, utc=True) < pd.to_datetime(x.kick, utc=True)]
     return x[x.snap == x.groupby("event").snap.transform("max")]
 
