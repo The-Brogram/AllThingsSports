@@ -161,5 +161,43 @@
     "https://gostanford.com/news/2026/12/20/2026-poinsettia-bowl-notebook-oregon-state"
    ]
   ]
+ },
+ "261226": {
+  "checked": "Sat Dec 26, 2026",
+  "pick": {
+   "ILL": "Dane Eisenmenger"
+  },
+  "note": {
+   "ILL": "True freshman Dane Eisenmenger is Illinois' announced starter for the Duke's Mayo Bowl (Roundtable, Dec 22; Field Level Media, Dec 24). Katin Houser is out with a broken hand and Carson Boyd is also expected to play, so Illinois passing numbers are low confidence.",
+   "UNC": "Freshman Travis Burgess is North Carolina's starter after Billy Edwards Jr. was injured (Field Level Media, Dec 24). He played only three regular-season games, so his sample is small, and he is the modeled passer.",
+   "NU": "David Braun ruled Aidan Chiles out of the Pinstripe Bowl (Heavy.com, Dec 24). Nicco Marchiol, who ran the offense in the Nov 28 win over Illinois, is the likely starter and the modeled passer, but Northwestern has not named him.",
+   "UVA": "Beau Pribula is Virginia's starter and the modeled passer; no report of a change was found.",
+   "PITT": "Unconfirmed: Pat Narduzzi has not named a starter between Holden Geriner and freshman Corey Dailey (Field Level Media, Dec 24). An SI depth chart lists Geriner first. Geriner stays modeled, so Pitt passing numbers are low confidence.",
+   "MINN": "Unconfirmed: Drake Lindsey is entering the transfer portal and is not expected to play, and Max Shikenjanski is expected to start (Field Level Media, Dec 24), but P.J. Fleck has not named him. The model still carries Lindsey, so Minnesota passing numbers are low confidence.",
+   "UCF": "Scott Frost announced Alonza Barnett III will start the Cactus Bowl ahead of Keyone Jenkins (Field Level Media, Dec 24; Roundtable). He is the modeled passer.",
+   "JMU": "No JMU quarterback news was found. Camden Coleman is ESPN's JMU passing leader (1,882 yards) and is assumed, but his start is unconfirmed."
+  },
+  "sources": [
+   [
+    "Roundtable: Illinois starter",
+    "https://roundtable.io/sports/ncaa/illinois/football/bret-bielema-names-illinois-starting-quarterback-for-dukes-mayo-bowl"
+   ],
+   [
+    "Field Level Media: UNC/Illinois",
+    "https://fieldlevelmedia.com/ncaaf/changes-abound-for-north-carolina-illinois-ahead-of-dukes-mayo-bowl/"
+   ],
+   [
+    "Field Level Media: Minnesota/UCF",
+    "https://fieldlevelmedia.com/ncaaf/minnesota-puts-bowl-streak-on-line-vs-ucf-in-cactus-bowl/"
+   ],
+   [
+    "Field Level Media: Pitt/JMU",
+    "https://fieldlevelmedia.com/ncaaf/pitt-james-madison-set-for-fenway-bowl-showdown/"
+   ],
+   [
+    "Heavy: Northwestern Chiles",
+    "https://heavy.com/sports/college-football/northwestern-aidan-chiles-pinstripe-bowl-injury-update/"
+   ]
+  ]
  }
 }
