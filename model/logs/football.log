@@ -1,33 +1,31 @@
-football run Sat Dec 26 2026 01:48 PM ET: cfb-run (schedule 10 14 * * 6)
-== cfb-run
+football run Sat Dec 26 2026 02:40 PM ET: cfb-day (schedule 40 15 * * *)
+== cfb-day
 [nflverse refresh] ok in 1s
-[fetch_cfb.py] ok in 13s
+[fetch_cfb.py] ok in 16s
     postseason slate 2026-12-26: 5 games
     1861 games on file; 5 fetched
-[parse_cfb.py] ok in 21s
+[parse_cfb.py] ok in 29s
     1856 games {2025: 934, 2026: 922} 0.546875 241971 plays 101913 targets 117286 passes 120652 rushes
     target parse rate 0.9364247076494927 rec tie 0.6810318605084729
-[weather_cfb.py] ok in 3s
+[weather_cfb.py] ok in 2s
     Week 261226: 4 forecasts, 0 indoor, 0 unavailable
-[run_cfb.py] ok in 12s
-    kept pre-kick forecast: UVA @ NU Halftime
-    JMU @ PITT JMU -10.5 48.5 | ours 34.5 21.9 | sim 29.7 18.6 | QB ['JC Evans'] ['Corey Dailey'] {'PITT': np.float64(0.26), 'JMU': np.float64(0.33)}
-        Seth Cromwell RB 1.2t 8y 10.9c 51r 41% | Corey Scott WR 4.1t 38y 0.4c 2r 19% | Braeden Wisloski WR 3.5t 30y 0.5c 2r 17% | JC Evans QB 0.0t 0y 8.6c 30r 46% | Jackson McCarter RB 1.0t 5y 4.9c 23r 20% | Nick Herman RB 1.0t 5y 4.7c 21r 18%
-        Damon Ferguson Jr. RB 2.0t 8y 8.1c 42r 30% | Ja'Kyrian Turner RB 2.6t 12y 7.5c 31r 21% | Cataurus Hicks WR 3.5t 29y 0.1c 1r 9% | Malik Knight WR 4.2t 25y 0.3c 2r 17% | La'Vell Wright RB 0.7t 3y 5.0c 20r 23% | Carson Kent WR 3.5t 20y 0.1c 1r 13%
-    ILL @ UNC UNC -7.5 46.5 | ours 22.8 25.5 | sim 19.5 27.4 | QB ['Dane Eisenmenger'] ['Travis Burgess'] {'UNC': np.float64(0.23), 'ILL': np.float64(0.03)}
-        Aidan Laughery RB 1.4t 5y 13.8c 71r 30% | Collin Dixon WR 7.0t 50y 0.2c 1r 25% | Hudson Clement WR 4.2t 34y 0.3c 1r 16% | Jordan Anderson RB 0.8t 3y 6.5c 28r 19% | BJ Thurman WR 2.4t 16y 0.6c 3r 14% | Brayden Trimble WR 2.7t 17y 0.2c 1r 15%
-        Jordan Shipp WR 6.3t 57y 0.1c 1r 30% | Demon June RB 1.0t 7y 7.8c 35r 32% | Benjamin Hall RB 1.3t 9y 5.9c 32r 28% | Travis Burgess QB 0.0t 0y 7.8c 35r 19% | Jaylen McGill RB 1.0t 6y 5.1c 24r 25% | Trech Kekahuna WR 3.2t 23y 0.1c 1r 19%
-    MINN @ UCF UCF -3.5 41.5 | ours 24.8 26.4 | sim 19.0 22.9 | QB ['Drake Lindsey'] ['Alonza Barnett III'] {}
-        Darius Taylor RB 4.1t 21y 10.6c 41r 33% | TJ Thomas RB 2.1t 7y 5.8c 32r 21% | Javon Tracy WR 5.2t 32y 0.7c 4r 23% | Jalen Smith WR 4.2t 32y 0.2c 1r 14% | Noah Jennings WR 4.2t 25y 0.2c 1r 18% | Xavier Ford RB 0.5t 3y 4.4c 20r 10%
-        Josh Derry WR 5.3t 56y 0.3c 2r 25% | Duke Watson RB 0.7t 3y 8.6c 54r 23% | Tyren Hornes WR 4.2t 37y 0.6c 3r 19% | Landen Chambers RB 0.6t 4y 5.5c 27r 32% | Duane Thomas Jr. WR 3.5t 21y 1.8c 9r 25% | Taevion Swint RB 0.9t 4y 4.3c 23r 16%
+[run_cfb.py] ok in 18s
+    kept pre-kick forecast: UVA @ NU In Progress
+    kept pre-kick forecast: JMU @ PITT In Progress
+    ILL @ UNC UNC -8.5 45.5 | ours 22.8 25.5 | sim 18.2 27.4 | QB ['Dane Eisenmenger'] ['Travis Burgess'] {'UNC': np.float64(0.23), 'ILL': np.float64(0.03)}
+        Aidan Laughery RB 1.4t 5y 13.7c 70r 28% | Collin Dixon WR 7.1t 49y 0.2c 1r 24% | Hudson Clement WR 4.2t 33y 0.3c 1r 14% | Jordan Anderson RB 0.8t 3y 6.5c 28r 17% | BJ Thurman WR 2.4t 16y 0.6c 3r 13% | Brayden Trimble WR 2.6t 16y 0.2c 1r 14%
+        Jordan Shipp WR 6.3t 57y 0.1c 1r 30% | Demon June RB 1.0t 7y 7.8c 35r 31% | Benjamin Hall RB 1.3t 9y 5.9c 32r 28% | Travis Burgess QB 0.0t 0y 7.8c 35r 19% | Jaylen McGill RB 1.0t 6y 5.1c 24r 25% | Trech Kekahuna WR 3.2t 23y 0.1c 1r 19%
+    MINN @ UCF UCF -3.5 41.5 | ours 24.8 26.4 | sim 19.2 22.8 | QB ['Drake Lindsey'] ['Alonza Barnett III'] {}
+        Darius Taylor RB 4.1t 21y 10.7c 42r 33% | TJ Thomas RB 2.1t 7y 5.9c 33r 21% | Javon Tracy WR 5.2t 32y 0.7c 4r 22% | Jalen Smith WR 4.2t 33y 0.2c 1r 14% | Noah Jennings WR 4.2t 25y 0.2c 1r 18% | Xavier Ford RB 0.5t 3y 4.3c 20r 10%
+        Duke Watson RB 0.7t 3y 8.7c 55r 23% | Josh Derry WR 5.3t 56y 0.3c 1r 25% | Tyren Hornes WR 4.2t 37y 0.5c 3r 19% | Landen Chambers RB 0.5t 3y 5.4c 27r 32% | Duane Thomas Jr. WR 3.5t 21y 1.7c 9r 25% | Taevion Swint RB 0.9t 4y 4.3c 23r 15%
     Week 261226: 4 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w261226.pkl
-[report_cfb.py] ok in 6s
+[report_cfb.py] ok in 10s
     rendered uva-nu
     rendered jmu-pitt
     rendered ill-unc
     rendered minn-ucf
     output/cfb_w261226_report.html 0.38 MB
-[season.py] ok in 107s
+[season.py] ok in 142s
     Player charts nba: 657 players, seasons [2026, 2027]
     NHL previous weeks: 600 finished games
     NHL depth: 1714 players, 1994 games this season and last, 71780 skater games, 891489 shot attempts
