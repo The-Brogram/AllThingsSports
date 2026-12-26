@@ -120,6 +120,13 @@ def props():
 def main():
     d = E.load()
     games = slate()
+    if not os.path.exists(PRED):  # first run of a slate: a game already under way gets no forecast (its lines are live by then)
+        late = [g for g in games if g["status"] != "Scheduled"]
+        games = [g for g in games if g["status"] == "Scheduled"]
+        for g in late:
+            print(f"skipped {g['away']} @ {g['home']}: {g['status']} (kicked off before this first run, so no forecast)")
+        if not games:
+            raise SystemExit("every game on this slate has started: nothing to forecast")
     av, stat_espn, inj_lists, e2g = availability(games, d)
     g2e = {v: k for k, v in e2g.items()}
     pr = props()
