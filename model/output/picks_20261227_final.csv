@@ -1,142 +1,144 @@
 date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
-20261227,401873146,TB@ATL,prop,Baker Mayfield,3052587.0,Total Rushing Yards (incl. overtime),over,15.5,,0.7060791465252959,0.18226962271577207,True
-20261227,401873146,TB@ATL,prop,Josh Williams,4568024.0,Total Receiving Yards (incl. overtime),under,19.5,,0.5895237427137857,0.06571421890426188,True
-20261227,401873146,TB@ATL,prop,Zachariah Branch,4870612.0,Total Receiving Yards (incl. overtime),under,32.5,,0.5877226697387997,0.06391314592927588,True
-20261227,401873146,TB@ATL,prop,Sean Tucker,4430871.0,Total Rushing Yards (incl. overtime),under,78.5,,0.5733420481803196,0.049532524370795805,True
-20261227,401873146,TB@ATL,prop,Jalen McMillan,4430834.0,Total Receiving Yards (incl. overtime),under,28.5,,0.5676056467561431,0.043796122946619276,True
-20261227,401873146,TB@ATL,prop,Brian Robinson,4241474.0,Total Rushing Yards (incl. overtime),under,64.5,,0.5641974026545689,0.04038787884504502,True
-20261227,401873146,TB@ATL,prop,Emeka Egbuka,4567750.0,Total Receiving Yards (incl. overtime),under,39.5,,0.5477452074692513,0.023935683659727425,True
-20261227,401873146,TB@ATL,prop,Ted Hurst III,5220680.0,Total Receiving Yards (incl. overtime),under,38.5,,0.5375736107126909,0.013764086903167105,True
-20261227,401873146,TB@ATL,prop,Kyle Pitts,4360248.0,Total Receiving Yards (incl. overtime),under,43.5,,0.5342776890271843,0.010468165217660474,True
-20261227,401873146,TB@ATL,prop,Chris Blair,4369886.0,Total Receiving Yards (incl. overtime),under,17.5,,0.523853684738994,4.4160929470127286e-05,True
-20261227,401873146,TB@ATL,prop,Jahan Dotson,4361409.0,Total Receiving Yards (incl. overtime),under,41.5,,0.5186545144776352,-0.005155009331888616,True
-20261227,401873146,TB@ATL,prop,Cade Otton,4243331.0,Total Receiving Yards (incl. overtime),over,26.5,,0.5153672838100154,-0.008442239999508439,False
-20261227,401873146,TB@ATL,prop,Baker Mayfield,3052587.0,Total Passing Yards (incl. overtime),under,209.5,,0.513836020706374,-0.009973503103149817,False
-20261227,401873146,TB@ATL,game,,,ATL +3,,,-101.0,,-0.006940594059405947,True
-20261227,401873150,LAC@MIA,prop,Malik Willis,4242512.0,Total Rushing Yards (incl. overtime),under,25.5,,0.6031157782560811,0.07930625444655726,True
-20261227,401873150,LAC@MIA,prop,Omarion Hampton,4685382.0,Total Rushing Yards (incl. overtime),under,75.5,,0.588211083562075,0.06440155975255113,True
-20261227,401873150,LAC@MIA,prop,Justin Herbert,4038941.0,Total Rushing Yards (incl. overtime),over,20.5,,0.5508093797887673,0.02699985597924348,False
-20261227,401873150,LAC@MIA,prop,Ollie Gordon II,4711533.0,Total Rushing Yards (incl. overtime),under,55.5,,0.5326164163522689,0.008806892542745026,True
-20261227,401873150,LAC@MIA,prop,Malik Willis,4242512.0,Total Passing Yards (incl. overtime),over,190.5,,0.5321650107265349,0.008355486917011046,False
-20261227,401873150,LAC@MIA,prop,David Njoku,3123076.0,Total Receiving Yards (incl. overtime),under,22.5,,0.5268121660830338,0.0030026422735099922,False
-20261227,401873150,LAC@MIA,prop,Chris Bell,4869961.0,Total Receiving Yards (incl. overtime),under,29.5,,0.524539630038555,0.0007301062290311355,False
-20261227,401873150,LAC@MIA,prop,Charlie Kolar,4241263.0,Total Receiving Yards (incl. overtime),under,15.5,,0.523853684738994,4.4160929470127286e-05,False
-20261227,401873150,LAC@MIA,prop,Justin Herbert,4038941.0,Total Passing Yards (incl. overtime),under,224.5,,0.5202565297458228,-0.0035529940637010204,False
-20261227,401873150,LAC@MIA,prop,Ladd McConkey,4612826.0,Total Receiving Yards (incl. overtime),under,59.5,,0.5189086363035018,-0.0049008875060220225,True
-20261227,401873150,LAC@MIA,prop,Greg Dulcich,4367209.0,Total Receiving Yards (incl. overtime),over,29.5,,0.514716392828626,-0.009093130980897812,False
-20261227,401873150,LAC@MIA,prop,Quentin Johnston,4429025.0,Total Receiving Yards (incl. overtime),over,45.5,,0.5065166397850578,-0.01729288402446605,False
-20261227,401873150,LAC@MIA,prop,Caleb Douglas,4869645.0,Total Receiving Yards (incl. overtime),under,45.5,,0.5004795424800084,-0.02332998132951547,False
-20261227,401873150,LAC@MIA,game,,,MIA moneyline,,,193.0,,0.02769750000000004,True
-20261227,401873148,ARI@NO,prop,Jeremiyah Love,4870808.0,Total Rushing Yards (incl. overtime),under,30.5,,0.615754032871576,0.0919445090620522,True
-20261227,401873148,ARI@NO,prop,Simi Fehoko,4360739.0,Total Receiving Yards (incl. overtime),under,17.5,,0.5504597958337889,0.026650272024265065,True
-20261227,401873148,ARI@NO,prop,Jordyn Tyson,4880281.0,Total Receiving Yards (incl. overtime),under,37.5,,0.550026052173783,0.02621652836425914,True
-20261227,401873148,ARI@NO,prop,Juwan Johnson,3929645.0,Total Receiving Yards (incl. overtime),under,34.5,,0.545624884828336,0.021815361018812207,True
-20261227,401873148,ARI@NO,prop,Carson Beck,4430841.0,Total Passing Yards (incl. overtime),over,207.5,,0.5438123256016271,0.02000280179210323,True
-20261227,401873148,ARI@NO,prop,Spencer Rattler,4426339.0,Total Rushing Yards (incl. overtime),under,16.5,,0.5429859224918885,0.019176398682364648,True
-20261227,401873148,ARI@NO,prop,Devaughn Vele,4569559.0,Total Receiving Yards (incl. overtime),under,26.5,,0.5423821117551406,0.01857258794561678,False
-20261227,401873148,ARI@NO,prop,Harrison Wallace III,4699354.0,Total Receiving Yards (incl. overtime),over,50.5,,0.5382394999350313,0.014429976125507449,True
-20261227,401873148,ARI@NO,prop,Reggie Virgil,4869132.0,Total Receiving Yards (incl. overtime),over,35.5,,0.5357320928786857,0.011922569069161892,True
-20261227,401873148,ARI@NO,prop,Audric Estime,4569682.0,Total Rushing Yards (incl. overtime),over,28.5,,0.5349553788512369,0.01114585504171306,False
-20261227,401873148,ARI@NO,prop,Spencer Rattler,4426339.0,Total Passing Yards (incl. overtime),under,239.5,,0.5302343704103636,0.006424846600839751,False
-20261227,401873148,ARI@NO,prop,Travis Etienne,4239996.0,Total Rushing Yards (incl. overtime),over,50.5,,0.5247038838919809,0.0008943600824570241,False
-20261227,401873148,ARI@NO,prop,Chris Olave,4361370.0,Total Receiving Yards (incl. overtime),over,69.5,,0.5156473531818225,-0.008162170627701304,False
-20261227,401873148,ARI@NO,prop,Tyler Allgeier,4373626.0,Total Rushing Yards (incl. overtime),over,44.5,,0.5114198054758468,-0.01238971833367708,True
-20261227,401873148,ARI@NO,prop,Trey McBride,4361307.0,Total Receiving Yards (incl. overtime),under,59.5,,0.5008078771130059,-0.02300164669651794,True
-20261227,401873148,ARI@NO,game,,,ARI moneyline,,,278.0,,-0.006993999999999834,True
-20261227,401873151,NE@NYJ,prop,Kenyon Sadiq,5083315.0,Total Receiving Yards (incl. overtime),under,22.5,,0.6224166956752513,0.09860717186572743,True
-20261227,401873151,NE@NYJ,prop,Tommy DeVito,4240391.0,Total Passing Yards (incl. overtime),over,194.5,,0.5769721389280245,0.05316261511850062,False
-20261227,401873151,NE@NYJ,prop,Breece Hall,4427366.0,Total Receiving Yards (incl. overtime),under,18.5,,0.5654945505122719,0.041685026702748096,True
-20261227,401873151,NE@NYJ,prop,DeMario Douglas,4427095.0,Total Receiving Yards (incl. overtime),over,24.5,,0.5381912968126696,0.014381773003145804,False
-20261227,401873151,NE@NYJ,prop,Eli Raridon,4831959.0,Total Receiving Yards (incl. overtime),over,22.5,,0.5372376345241259,0.013428110714602037,False
-20261227,401873151,NE@NYJ,prop,Braelon Allen,4685247.0,Total Rushing Yards (incl. overtime),over,58.5,,0.5364178380072332,0.012608314197709358,False
-20261227,401873151,NE@NYJ,prop,Omar Cooper Jr.,4723820.0,Total Receiving Yards (incl. overtime),under,28.5,,0.5336781463549156,0.00986862254539178,False
-20261227,401873151,NE@NYJ,prop,Rhamondre Stevenson,4569173.0,Total Rushing Yards (incl. overtime),under,66.5,,0.5333221106779396,0.009512586868415718,True
-20261227,401873151,NE@NYJ,prop,Corey Kiner,4431431.0,Total Rushing Yards (incl. overtime),over,20.5,,0.5290055206363503,0.005195996826826477,True
-20261227,401873151,NE@NYJ,prop,Romeo Doubs,4361432.0,Total Receiving Yards (incl. overtime),under,27.5,,0.5224978800858879,-0.0013116437236359024,False
-20261227,401873151,NE@NYJ,prop,Adonai Mitchell,4597500.0,Total Receiving Yards (incl. overtime),under,32.5,,0.5186855072515517,-0.005124016557972122,False
-20261227,401873151,NE@NYJ,prop,Breece Hall,4427366.0,Total Rushing Yards (incl. overtime),under,42.5,,0.5161798778622468,-0.007629645947276997,False
-20261227,401873151,NE@NYJ,prop,Geno Smith,15864.0,Total Passing Yards (incl. overtime),over,216.5,,0.513836020706374,-0.009973503103149817,False
-20261227,401873151,NE@NYJ,prop,Mason Taylor,4808766.0,Total Receiving Yards (incl. overtime),under,21.5,,0.5117752996124041,-0.012034224197119747,False
-20261227,401873151,NE@NYJ,prop,Rhamondre Stevenson,4569173.0,Total Receiving Yards (incl. overtime),under,20.5,,0.5083131680587556,-0.015496355750768243,True
-20261227,401873151,NE@NYJ,prop,Mack Hollins,2991662.0,Total Receiving Yards (incl. overtime),over,32.5,,0.5067801392405972,-0.017029384568926664,False
-20261227,401873151,NE@NYJ,prop,Garrett Wilson,4569618.0,Total Receiving Yards (incl. overtime),over,57.5,,0.5010007929354652,-0.022808730874058658,False
-20261227,401873151,NE@NYJ,prop,Hunter Henry,3046439.0,Total Receiving Yards (incl. overtime),over,31.5,,0.5,-0.023809523809523836,False
-20261227,401873151,NE@NYJ,game,,,NE +2.5,,,-107.0,,0.05008971962616815,False
-20261227,401873144,CAR@PIT,prop,Jalen Coker,4695883.0,Total Receiving Yards (incl. overtime),under,39.5,,0.6298723250793774,0.10606280126985357,True
-20261227,401873144,CAR@PIT,prop,Tommy Tremble,4372780.0,Total Receiving Yards (incl. overtime),under,39.5,,0.6119408134948625,0.08813128968533868,True
-20261227,401873144,CAR@PIT,prop,Darnell Washington,4430802.0,Total Receiving Yards (incl. overtime),under,22.5,,0.5754483811927236,0.05163885738319973,True
-20261227,401873144,CAR@PIT,prop,Rico Dowdle,4038815.0,Total Rushing Yards (incl. overtime),under,38.5,,0.5709668586760427,0.04715733486651885,True
-20261227,401873144,CAR@PIT,prop,Germie Bernard,4685261.0,Total Receiving Yards (incl. overtime),over,26.5,,0.570829580542195,0.04702005673267118,True
-20261227,401873144,CAR@PIT,prop,Mitchell Evans,4683243.0,Total Receiving Yards (incl. overtime),under,15.5,,0.5644708496304801,0.04066132582095627,True
-20261227,401873144,CAR@PIT,prop,Jaylen Warren,4569987.0,Total Rushing Yards (incl. overtime),over,53.5,,0.5633802884445251,0.03957076463500131,True
-20261227,401873144,CAR@PIT,prop,Chuba Hubbard,4241416.0,Total Receiving Yards (incl. overtime),under,20.5,,0.5548755551722879,0.03106603136276409,True
-20261227,401873144,CAR@PIT,prop,Tetairoa McMillan,4685472.0,Total Receiving Yards (incl. overtime),under,69.5,,0.5322220028257425,0.008412479016218666,False
-20261227,401873144,CAR@PIT,prop,Jaylen Warren,4569987.0,Total Receiving Yards (incl. overtime),under,17.5,,0.5266519739550495,0.0028424501455256435,True
-20261227,401873144,CAR@PIT,prop,Bryce Young,4685720.0,Total Passing Yards (incl. overtime),under,235.5,,0.5170422495102549,-0.006767274299268933,False
-20261227,401873144,CAR@PIT,prop,DK Metcalf,4047650.0,Total Receiving Yards (incl. overtime),over,43.5,,0.511191547658709,-0.012617976150814836,True
-20261227,401873144,CAR@PIT,prop,Jonathon Brooks,4678008.0,Total Rushing Yards (incl. overtime),over,17.5,,0.5015165596855898,-0.022292964123934,False
+20261227,401873146,TB@ATL,prop,Baker Mayfield,3052587.0,Total Rushing Yards (incl. overtime),over,15.5,,0.7099648302718125,0.18615530646228862,True
+20261227,401873146,TB@ATL,prop,Josh Williams,4568024.0,Total Receiving Yards (incl. overtime),under,20.5,,0.5956685579792178,0.07185903416969397,True
+20261227,401873146,TB@ATL,prop,Sean Tucker,4430871.0,Total Rushing Yards (incl. overtime),under,80.5,,0.5886270209980149,0.06481749718849106,True
+20261227,401873146,TB@ATL,prop,Zachariah Branch,4870612.0,Total Receiving Yards (incl. overtime),under,32.5,,0.5850286017466908,0.061219077937166966,True
+20261227,401873146,TB@ATL,prop,Jalen McMillan,4430834.0,Total Receiving Yards (incl. overtime),under,29.5,,0.573990836238327,0.05018131242880319,True
+20261227,401873146,TB@ATL,prop,Brian Robinson,4241474.0,Total Rushing Yards (incl. overtime),under,65.5,,0.5703999590882116,0.04659043527868778,True
+20261227,401873146,TB@ATL,prop,Kyle Pitts,4360248.0,Total Receiving Yards (incl. overtime),under,45.5,,0.5455334377813855,0.021723913971861686,True
+20261227,401873146,TB@ATL,prop,Emeka Egbuka,4567750.0,Total Receiving Yards (incl. overtime),under,38.5,,0.5445419413015773,0.020732417492053457,False
+20261227,401873146,TB@ATL,prop,Ted Hurst III,5220680.0,Total Receiving Yards (incl. overtime),under,37.5,,0.5329142073252464,0.009104683515722578,False
+20261227,401873146,TB@ATL,prop,Chris Blair,4369886.0,Total Receiving Yards (incl. overtime),under,17.5,,0.5238755009413374,6.597713181355491e-05,True
+20261227,401873146,TB@ATL,prop,Baker Mayfield,3052587.0,Total Passing Yards (incl. overtime),under,211.5,,0.5214545991272197,-0.002354924682304138,False
+20261227,401873146,TB@ATL,prop,Cade Otton,4243331.0,Total Receiving Yards (incl. overtime),over,26.5,,0.5126753453561034,-0.011134178453420462,False
+20261227,401873146,TB@ATL,prop,Jahan Dotson,4361409.0,Total Receiving Yards (incl. overtime),under,40.5,,0.5123740319254544,-0.011435491884069449,True
+20261227,401873146,TB@ATL,game,,,Over 41.5,,,-104.0,,-0.016386538461538536,True
+20261227,401873150,LAC@MIA,prop,Omarion Hampton,4685382.0,Total Rushing Yards (incl. overtime),under,76.5,,0.6077110111980852,0.0839014873885614,True
+20261227,401873150,LAC@MIA,prop,Malik Willis,4242512.0,Total Rushing Yards (incl. overtime),under,25.5,,0.5982140929327653,0.07440456912324145,True
+20261227,401873150,LAC@MIA,prop,Justin Herbert,4038941.0,Total Rushing Yards (incl. overtime),over,20.5,,0.5483956254193724,0.024586101609848532,False
+20261227,401873150,LAC@MIA,prop,Ollie Gordon II,4711533.0,Total Rushing Yards (incl. overtime),under,57.5,,0.5471161748194422,0.023306651009918355,True
+20261227,401873150,LAC@MIA,prop,Ladd McConkey,4612826.0,Total Receiving Yards (incl. overtime),under,60.5,,0.5401951035755312,0.016385579766007408,True
+20261227,401873150,LAC@MIA,prop,Justin Herbert,4038941.0,Total Passing Yards (incl. overtime),under,223.5,,0.5296462746469388,0.005836750837414972,False
+20261227,401873150,LAC@MIA,prop,Greg Dulcich,4367209.0,Total Receiving Yards (incl. overtime),over,29.5,,0.521794877581208,-0.0020146462283158195,False
+20261227,401873150,LAC@MIA,prop,Chris Bell,4869961.0,Total Receiving Yards (incl. overtime),under,30.5,,0.5217555546278622,-0.0020539691816616745,False
+20261227,401873150,LAC@MIA,prop,Charlie Kolar,4241263.0,Total Receiving Yards (incl. overtime),under,15.5,,0.5214372315513314,-0.0023722922581924655,False
+20261227,401873150,LAC@MIA,prop,David Njoku,3123076.0,Total Receiving Yards (incl. overtime),under,22.5,,0.5196127366473517,-0.004196787162172089,False
+20261227,401873150,LAC@MIA,prop,Malik Willis,4242512.0,Total Passing Yards (incl. overtime),over,192.5,,0.5191955645574996,-0.004613959252024236,False
+20261227,401873150,LAC@MIA,prop,Caleb Douglas,4869645.0,Total Receiving Yards (incl. overtime),over,46.5,,0.5041033667306642,-0.019706157078859587,False
+20261227,401873150,LAC@MIA,prop,Quentin Johnston,4429025.0,Total Receiving Yards (incl. overtime),under,46.5,,0.5009016203648826,-0.02290790344464122,False
+20261227,401873150,LAC@MIA,game,,,LAC -4.5,,,-105.0,,-0.01346190476190462,True
+20261227,401873148,ARI@NO,prop,Jeremiyah Love,4870808.0,Total Rushing Yards (incl. overtime),under,33.5,,0.6271146073520317,0.10330508354250789,True
+20261227,401873148,ARI@NO,prop,Simi Fehoko,4360739.0,Total Receiving Yards (incl. overtime),under,19.5,,0.571373855386917,0.04756433157739315,True
+20261227,401873148,ARI@NO,prop,Jordyn Tyson,4880281.0,Total Receiving Yards (incl. overtime),under,38.5,,0.5596338280830638,0.03582430427354,True
+20261227,401873148,ARI@NO,prop,Devaughn Vele,4569559.0,Total Receiving Yards (incl. overtime),under,28.5,,0.55559714157846,0.03178761776893613,False
+20261227,401873148,ARI@NO,prop,Juwan Johnson,3929645.0,Total Receiving Yards (incl. overtime),under,35.5,,0.5546341553051151,0.030824631495591226,True
+20261227,401873148,ARI@NO,prop,Tyler Allgeier,4373626.0,Total Rushing Yards (incl. overtime),over,42.5,,0.5379049757067795,0.014095451897255695,True
+20261227,401873148,ARI@NO,prop,Spencer Rattler,4426339.0,Total Rushing Yards (incl. overtime),under,16.5,,0.5374901964245333,0.013680672615009493,True
+20261227,401873148,ARI@NO,prop,Spencer Rattler,4426339.0,Total Passing Yards (incl. overtime),under,239.5,,0.5339854045939808,0.01017588078445697,False
+20261227,401873148,ARI@NO,prop,Audric Estime,4569682.0,Total Rushing Yards (incl. overtime),over,29.5,,0.5290232797725404,0.005213755963016542,False
+20261227,401873148,ARI@NO,prop,Reggie Virgil,4869132.0,Total Receiving Yards (incl. overtime),over,36.5,,0.5290072691398963,0.0051977453303724275,True
+20261227,401873148,ARI@NO,prop,Carson Beck,4430841.0,Total Passing Yards (incl. overtime),over,210.5,,0.5260960439563299,0.0022865201468060814,True
+20261227,401873148,ARI@NO,prop,Trey McBride,4361307.0,Total Receiving Yards (incl. overtime),under,62.5,,0.5227341036110291,-0.0010754201984947143,True
+20261227,401873148,ARI@NO,prop,Harrison Wallace III,4699354.0,Total Receiving Yards (incl. overtime),over,52.5,,0.5188510564615356,-0.004958467347988216,True
+20261227,401873148,ARI@NO,prop,Travis Etienne,4239996.0,Total Rushing Yards (incl. overtime),over,51.5,,0.5144708908974363,-0.009338632912087586,False
+20261227,401873148,ARI@NO,prop,Chris Olave,4361370.0,Total Receiving Yards (incl. overtime),over,71.5,,0.5002721090877659,-0.023537414721757965,False
+20261227,401873148,ARI@NO,game,,,ARI moneyline,,,293.0,,0.05933149999999987,False
+20261227,401873151,NE@NYJ,prop,Kenyon Sadiq,5083315.0,Total Receiving Yards (incl. overtime),under,22.5,,0.6052395968918416,0.08143007308231776,True
+20261227,401873151,NE@NYJ,prop,Tommy DeVito,4240391.0,Total Passing Yards (incl. overtime),over,194.5,,0.5699906354959533,0.046181111686429466,False
+20261227,401873151,NE@NYJ,prop,Breece Hall,4427366.0,Total Receiving Yards (incl. overtime),under,17.5,,0.5465768913553728,0.02276736754584896,True
+20261227,401873151,NE@NYJ,prop,Braelon Allen,4685247.0,Total Rushing Yards (incl. overtime),over,57.5,,0.5454584241653836,0.021648900355859757,False
+20261227,401873151,NE@NYJ,prop,DeMario Douglas,4427095.0,Total Receiving Yards (incl. overtime),over,23.5,,0.5436467827889002,0.019837258979376382,False
+20261227,401873151,NE@NYJ,prop,Rhamondre Stevenson,4569173.0,Total Rushing Yards (incl. overtime),under,66.5,,0.5360558165012006,0.012246292691676763,True
+20261227,401873151,NE@NYJ,prop,Corey Kiner,4431431.0,Total Rushing Yards (incl. overtime),over,20.5,,0.5325178202925193,0.008708296482995426,True
+20261227,401873151,NE@NYJ,prop,Eli Raridon,4831959.0,Total Receiving Yards (incl. overtime),over,23.5,,0.527577073525635,0.0037675497161111515,False
+20261227,401873151,NE@NYJ,prop,Garrett Wilson,4569618.0,Total Receiving Yards (incl. overtime),over,54.5,,0.526746233962438,0.0029367101529141904,False
+20261227,401873151,NE@NYJ,prop,Romeo Doubs,4361432.0,Total Receiving Yards (incl. overtime),under,26.5,,0.5224965442339122,-0.0013129795756116058,False
+20261227,401873151,NE@NYJ,prop,Omar Cooper Jr.,4723820.0,Total Receiving Yards (incl. overtime),under,28.5,,0.514974223905595,-0.00883529990392884,False
+20261227,401873151,NE@NYJ,prop,Breece Hall,4427366.0,Total Rushing Yards (incl. overtime),under,42.5,,0.5131856697058403,-0.010623854103683494,False
+20261227,401873151,NE@NYJ,prop,Rhamondre Stevenson,4569173.0,Total Receiving Yards (incl. overtime),under,20.5,,0.5128463401461707,-0.010963183663353138,True
+20261227,401873151,NE@NYJ,prop,Mason Taylor,4808766.0,Total Receiving Yards (incl. overtime),under,23.5,,0.512242870166365,-0.011566653643158786,False
+20261227,401873151,NE@NYJ,prop,Adonai Mitchell,4597500.0,Total Receiving Yards (incl. overtime),over,30.5,,0.5120757749319468,-0.011733748877577055,False
+20261227,401873151,NE@NYJ,prop,Geno Smith,15864.0,Total Passing Yards (incl. overtime),over,214.5,,0.510881797614904,-0.012927726194619793,False
+20261227,401873151,NE@NYJ,prop,Mack Hollins,2991662.0,Total Receiving Yards (incl. overtime),over,32.5,,0.5038659172062567,-0.019943606603267106,False
+20261227,401873151,NE@NYJ,prop,Hunter Henry,3046439.0,Total Receiving Yards (incl. overtime),over,31.5,,0.5024922905493097,-0.021317233260214175,False
+20261227,401873151,NE@NYJ,game,,,NE +2.5,,,-108.0,,0.050688888888888894,False
+20261227,401873144,CAR@PIT,prop,Tommy Tremble,4372780.0,Total Receiving Yards (incl. overtime),under,37.5,,0.5779883063511722,0.05417878254164832,True
+20261227,401873144,CAR@PIT,prop,Germie Bernard,4685261.0,Total Receiving Yards (incl. overtime),over,27.5,,0.5724382800561795,0.048628756246655636,True
+20261227,401873144,CAR@PIT,prop,Darnell Washington,4430802.0,Total Receiving Yards (incl. overtime),under,22.5,,0.564822948567148,0.04101342475762415,True
+20261227,401873144,CAR@PIT,prop,Rico Dowdle,4038815.0,Total Rushing Yards (incl. overtime),under,38.5,,0.5610446876394675,0.03723516382994363,True
+20261227,401873144,CAR@PIT,prop,Jaylen Warren,4569987.0,Total Rushing Yards (incl. overtime),over,54.5,,0.5569704639312502,0.03316094012172632,True
+20261227,401873144,CAR@PIT,prop,Mitchell Evans,4683243.0,Total Receiving Yards (incl. overtime),under,15.5,,0.5427828316737309,0.018973307864207034,True
+20261227,401873144,CAR@PIT,prop,Chuba Hubbard,4241416.0,Total Receiving Yards (incl. overtime),under,20.5,,0.530295509893651,0.006485986084127204,False
+20261227,401873144,CAR@PIT,prop,Jaylen Warren,4569987.0,Total Receiving Yards (incl. overtime),under,18.5,,0.5280788606219478,0.004269336812423918,True
+20261227,401873144,CAR@PIT,prop,Jalen Coker,4695883.0,Total Receiving Yards (incl. overtime),over,40.5,,0.5145751850317442,-0.009234338777779683,False
+20261227,401873144,CAR@PIT,prop,Bryce Young,4685720.0,Total Passing Yards (incl. overtime),under,241.5,,0.5087280502188898,-0.015081473590634054,False
+20261227,401873144,CAR@PIT,prop,DK Metcalf,4047650.0,Total Receiving Yards (incl. overtime),over,45.5,,0.508048510629288,-0.015761013180235817,True
+20261227,401873144,CAR@PIT,prop,Tetairoa McMillan,4685472.0,Total Receiving Yards (incl. overtime),under,69.5,,0.5052265836176244,-0.018582940191899433,False
+20261227,401873144,CAR@PIT,prop,Jonathon Brooks,4678008.0,Total Rushing Yards (incl. overtime),under,18.5,,0.5041976481284598,-0.01961187568106404,False
 20261227,401873144,CAR@PIT,prop,Chuba Hubbard,4241416.0,Total Rushing Yards (incl. overtime),over,80.5,,0.5,-0.023809523809523836,False
-20261227,401873144,CAR@PIT,game,,,PIT +3,,,-105.0,,-0.018342857142857105,True
-20261227,401873149,CLE@BAL,prop,Denzel Boston,4832800.0,Total Receiving Yards (incl. overtime),under,36.5,,0.6093892020114849,0.0855796782019611,True
-20261227,401873149,CLE@BAL,prop,Shedeur Sanders,4432762.0,Total Rushing Yards (incl. overtime),under,27.5,,0.6090024711936384,0.08519294738411454,True
-20261227,401873149,CLE@BAL,prop,Jacoby Brissett,2578570.0,Total Passing Yards (incl. overtime),under,231.5,,0.5645004017042645,0.040690877894740685,False
-20261227,401873149,CLE@BAL,prop,Jerry Jeudy,4241463.0,Total Receiving Yards (incl. overtime),over,17.5,,0.5556622262290917,0.031852702419567835,False
-20261227,401873149,CLE@BAL,prop,Quinshon Judkins,4685702.0,Total Rushing Yards (incl. overtime),under,38.5,,0.5445574087116989,0.02074788490217505,True
-20261227,401873149,CLE@BAL,prop,Mark Andrews,3116365.0,Total Receiving Yards (incl. overtime),under,23.5,,0.5331394611563216,0.009329937346797768,False
-20261227,401873149,CLE@BAL,prop,Shedeur Sanders,4432762.0,Total Passing Yards (incl. overtime),over,214.5,,0.5323012230433889,0.008491699233865058,False
-20261227,401873149,CLE@BAL,prop,Harold Fannin Jr.,5083076.0,Total Receiving Yards (incl. overtime),over,55.5,,0.5300110346451885,0.00620151083566467,False
-20261227,401873149,CLE@BAL,prop,Justice Hill,4038441.0,Total Rushing Yards (incl. overtime),over,25.5,,0.5291060540784336,0.005296530268909749,False
-20261227,401873149,CLE@BAL,prop,Ja'Kobi Lane,4870847.0,Total Receiving Yards (incl. overtime),under,41.5,,0.5243721444447434,0.0005626206352196128,True
-20261227,401873149,CLE@BAL,prop,Derrick Henry,3043078.0,Total Rushing Yards (incl. overtime),under,61.5,,0.5133755330375973,-0.010433990771926527,False
-20261227,401873149,CLE@BAL,prop,KC Concepcion,4870653.0,Total Receiving Yards (incl. overtime),over,45.5,,0.5077278680522754,-0.016081655757248403,False
-20261227,401873149,CLE@BAL,prop,Dylan Sampson,5081397.0,Total Receiving Yards (incl. overtime),under,20.5,,0.5069259780444617,-0.016883545765062125,False
-20261227,401873149,CLE@BAL,prop,Justice Hill,4038441.0,Total Receiving Yards (incl. overtime),under,17.5,,0.5025910998200093,-0.021218423989514568,False
-20261227,401873149,CLE@BAL,prop,Zay Flowers,4429615.0,Total Receiving Yards (incl. overtime),under,71.5,,0.5009473193591407,-0.022862204450383117,False
-20261227,401873149,CLE@BAL,game,,,CLE +3,,,-109.0,,-0.002456422018348614,True
-20261227,401873152,TEN@LV,prop,Fernando Mendoza,4837248.0,Total Passing Yards (incl. overtime),over,232.5,,0.5891273489961544,0.06531782518663054,False
-20261227,401873152,TEN@LV,prop,Ashton Jeanty,4890973.0,Total Receiving Yards (incl. overtime),over,35.5,,0.5702538359447108,0.04644431213518696,False
-20261227,401873152,TEN@LV,prop,Xavier Restrepo,4431353.0,Total Receiving Yards (incl. overtime),under,50.5,,0.5687149041321402,0.04490538032261637,True
-20261227,401873152,TEN@LV,prop,Calvin Ridley,3925357.0,Total Receiving Yards (incl. overtime),under,27.5,,0.553956184755539,0.030146660946015147,True
-20261227,401873152,TEN@LV,prop,Tre Tucker,4428718.0,Total Receiving Yards (incl. overtime),over,38.5,,0.5464754362777947,0.022665912468270877,False
-20261227,401873152,TEN@LV,prop,Elic Ayomanor,4883647.0,Total Receiving Yards (incl. overtime),under,53.5,,0.5407098375296808,0.01690031372015699,True
-20261227,401873152,TEN@LV,prop,Gunnar Helm,4686728.0,Total Receiving Yards (incl. overtime),over,37.5,,0.5320107157225075,0.00820119191298363,False
-20261227,401873152,TEN@LV,prop,Ashton Jeanty,4890973.0,Total Rushing Yards (incl. overtime),under,46.5,,0.5293412480305951,0.005531724221071288,False
-20261227,401873152,TEN@LV,prop,Tony Pollard,3916148.0,Total Receiving Yards (incl. overtime),over,16.5,,0.5267006207872901,0.0028910969777662388,True
-20261227,401873152,TEN@LV,prop,Tony Pollard,3916148.0,Total Rushing Yards (incl. overtime),under,90.5,,0.5242237009859486,0.00041417717642477925,True
-20261227,401873152,TEN@LV,prop,Cam Ward,4688380.0,Total Passing Yards (incl. overtime),over,239.5,,0.5233420424875769,-0.0004674813219469609,False
-20261227,401873152,TEN@LV,prop,Jack Bech,4603186.0,Total Receiving Yards (incl. overtime),over,22.5,,0.511089585717072,-0.012719938092451866,False
-20261227,401873152,TEN@LV,prop,Mike Washington Jr.,4686658.0,Total Rushing Yards (incl. overtime),under,36.5,,0.51076028647123,-0.013049237338293884,False
-20261227,401873152,TEN@LV,prop,Brock Bowers,4432665.0,Total Receiving Yards (incl. overtime),under,81.5,,0.5066195628826758,-0.01718996092684799,False
-20261227,401873152,TEN@LV,prop,Fernando Mendoza,4837248.0,Total Rushing Yards (incl. overtime),under,19.5,,0.5026502168308613,-0.02115930697866253,False
-20261227,401873152,TEN@LV,game,,,Under 51.5,,,-104.0,,-0.010403846153846263,True
-20261227,401873153,SF@KC,prop,Jordan Watkins,4431466.0,Total Receiving Yards (incl. overtime),under,31.5,,0.6446213193905879,0.12081179558106403,True
-20261227,401873153,SF@KC,prop,George Kittle,3040151.0,Total Receiving Yards (incl. overtime),under,67.5,,0.6386031467853763,0.1147936229758525,True
-20261227,401873153,SF@KC,prop,Demarcus Robinson,3043116.0,Total Receiving Yards (incl. overtime),under,17.5,,0.6212612399977171,0.09745171618819326,True
-20261227,401873153,SF@KC,prop,Kenneth Walker III,4567048.0,Total Rushing Yards (incl. overtime),under,77.5,,0.5782314171012377,0.054421893291713874,True
-20261227,401873153,SF@KC,prop,Keenan Allen,15818.0,Total Receiving Yards (incl. overtime),under,44.5,,0.5780452853352585,0.054235761525734616,True
-20261227,401873153,SF@KC,prop,Kenneth Walker III,4567048.0,Total Receiving Yards (incl. overtime),under,17.5,,0.5567469654108652,0.03293744160134138,True
-20261227,401873153,SF@KC,prop,Patrick Mahomes,3139477.0,Total Passing Yards (incl. overtime),under,246.5,,0.5380526683887185,0.014243144579194622,False
-20261227,401873153,SF@KC,prop,Cyrus Allen,4912218.0,Total Receiving Yards (incl. overtime),under,18.5,,0.5348107060785654,0.011001182269041565,True
-20261227,401873153,SF@KC,prop,Josh Downs,4688813.0,Total Receiving Yards (incl. overtime),under,37.5,,0.532255706067577,0.008446182258053159,False
-20261227,401873153,SF@KC,prop,Brock Purdy,4361741.0,Total Passing Yards (incl. overtime),under,257.5,,0.5316917603975242,0.007882236588000358,True
-20261227,401873153,SF@KC,prop,Travis Kelce,15847.0,Total Receiving Yards (incl. overtime),under,59.5,,0.5295669209234874,0.005757397113963614,False
-20261227,401873153,SF@KC,prop,Christian McCaffrey,3117251.0,Total Receiving Yards (incl. overtime),under,43.5,,0.5182720632582356,-0.005537460551288231,True
-20261227,401873153,SF@KC,prop,Rashee Rice,4428331.0,Total Receiving Yards (incl. overtime),under,37.5,,0.5095050956580116,-0.014304428151512227,True
-20261227,401873153,SF@KC,prop,Brock Purdy,4361741.0,Total Rushing Yards (incl. overtime),under,16.5,,0.5052065037142053,-0.018603020095318556,True
-20261227,401873153,SF@KC,prop,Christian McCaffrey,3117251.0,Total Rushing Yards (incl. overtime),under,59.5,,0.5019566978162713,-0.021852825993252556,True
-20261227,401873153,SF@KC,prop,Kaelon Black,4696044.0,Total Rushing Yards (incl. overtime),under,27.5,,0.5015165596855898,-0.022292964123934,True
-20261227,401873153,SF@KC,game,,,SF moneyline,,,-150.0,,-0.012666666666666604,True
-20261227,401873154,JAX@DAL,prop,Bhayshul Tuten,4882093.0,Total Rushing Yards (incl. overtime),under,66.5,,0.6273026971683153,0.10349317335879149,True
-20261227,401873154,JAX@DAL,prop,J.K. Dobbins,4241985.0,Total Rushing Yards (incl. overtime),under,31.5,,0.5788742363721199,0.05506471256259604,True
-20261227,401873154,JAX@DAL,prop,Brevyn Spann-Ford,4360967.0,Total Receiving Yards (incl. overtime),under,16.5,,0.5773721815687007,0.0535626577591769,True
-20261227,401873154,JAX@DAL,prop,Brenton Strange,4430539.0,Total Receiving Yards (incl. overtime),under,29.5,,0.5750995014130975,0.05128997760357368,True
-20261227,401873154,JAX@DAL,prop,Josh Cameron,4879194.0,Total Receiving Yards (incl. overtime),over,15.5,,0.5695533439567776,0.045743820147253755,True
-20261227,401873154,JAX@DAL,prop,CeeDee Lamb,4241389.0,Total Receiving Yards (incl. overtime),under,89.5,,0.5606075165461446,0.036797992736620766,True
-20261227,401873154,JAX@DAL,prop,Jakobi Meyers,3916433.0,Total Receiving Yards (incl. overtime),over,47.5,,0.5548611246959639,0.0310516008864401,False
-20261227,401873154,JAX@DAL,prop,Trevor Lawrence,4360310.0,Total Passing Yards (incl. overtime),over,255.5,,0.538379808027967,0.014570284218443197,False
-20261227,401873154,JAX@DAL,prop,Javonte Williams,4361579.0,Total Rushing Yards (incl. overtime),over,53.5,,0.5383518833972976,0.014542359587773723,False
-20261227,401873154,JAX@DAL,prop,Dak Prescott,2577417.0,Total Passing Yards (incl. overtime),under,264.5,,0.5262933707068125,0.002483846897288644,False
-20261227,401873154,JAX@DAL,prop,Ryan Flournoy,5083754.0,Total Receiving Yards (incl. overtime),over,29.5,,0.5142432730977565,-0.00956625071176731,False
-20261227,401873154,JAX@DAL,prop,George Pickens,4426354.0,Total Receiving Yards (incl. overtime),over,74.5,,0.509472814757767,-0.01433670905175688,False
-20261227,401873154,JAX@DAL,prop,Parker Washington,4432620.0,Total Receiving Yards (incl. overtime),over,76.5,,0.5,-0.023809523809523836,False
-20261227,401873154,JAX@DAL,game,,,Under 55.5,,,-111.0,,-0.019610360360360513,True
+20261227,401873144,CAR@PIT,game,,,Under 43.5,,,-109.0,,-0.035244495412844024,True
+20261227,401873149,CLE@BAL,prop,Denzel Boston,4832800.0,Total Receiving Yards (incl. overtime),under,37.5,,0.6202839006027654,0.09647437679324156,True
+20261227,401873149,CLE@BAL,prop,Shedeur Sanders,4432762.0,Total Rushing Yards (incl. overtime),under,27.5,,0.603516685826953,0.07970716201742911,True
+20261227,401873149,CLE@BAL,prop,Jacoby Brissett,2578570.0,Total Passing Yards (incl. overtime),under,227.5,,0.5598113801197833,0.03600185631025943,False
+20261227,401873149,CLE@BAL,prop,Jerry Jeudy,4241463.0,Total Receiving Yards (incl. overtime),over,17.5,,0.5541881749633698,0.03037865115384597,False
+20261227,401873149,CLE@BAL,prop,Mark Andrews,3116365.0,Total Receiving Yards (incl. overtime),under,25.5,,0.5536820740111684,0.029872550201644588,False
+20261227,401873149,CLE@BAL,prop,Quinshon Judkins,4685702.0,Total Rushing Yards (incl. overtime),under,38.5,,0.5385642350177776,0.014754711208253779,True
+20261227,401873149,CLE@BAL,prop,Dylan Sampson,5081397.0,Total Rushing Yards (incl. overtime),under,18.5,,0.5291432781969857,0.005333754387461864,True
+20261227,401873149,CLE@BAL,prop,Justice Hill,4038441.0,Total Rushing Yards (incl. overtime),over,26.5,,0.5231238809933924,-0.000685642816131482,False
+20261227,401873149,CLE@BAL,prop,Ja'Kobi Lane,4870847.0,Total Receiving Yards (incl. overtime),under,40.5,,0.5186703297787454,-0.005139194030778449,True
+20261227,401873149,CLE@BAL,prop,Shedeur Sanders,4432762.0,Total Passing Yards (incl. overtime),over,220.5,,0.5087280502188898,-0.015081473590634054,False
+20261227,401873149,CLE@BAL,prop,Harold Fannin Jr.,5083076.0,Total Receiving Yards (incl. overtime),over,57.5,,0.5086902120474744,-0.015119311762049392,False
+20261227,401873149,CLE@BAL,prop,KC Concepcion,4870653.0,Total Receiving Yards (incl. overtime),under,47.5,,0.5071556606203742,-0.01665386318914963,False
+20261227,401873149,CLE@BAL,prop,Zay Flowers,4429615.0,Total Receiving Yards (incl. overtime),over,68.5,,0.5055223417677005,-0.018287182041823336,False
+20261227,401873149,CLE@BAL,prop,Derrick Henry,3043078.0,Total Rushing Yards (incl. overtime),under,58.5,,0.5024610141081953,-0.02134850970132851,False
+20261227,401873149,CLE@BAL,prop,Dylan Sampson,5081397.0,Total Receiving Yards (incl. overtime),over,19.5,,0.5002339326850598,-0.023575591124464057,False
+20261227,401873149,CLE@BAL,prop,Justice Hill,4038441.0,Total Receiving Yards (incl. overtime),under,17.5,,0.5002339326850598,-0.023575591124464057,False
+20261227,401873149,CLE@BAL,game,,,BAL moneyline,,,-132.0,,0.018954545454545446,True
+20261227,401873152,TEN@LV,prop,Fernando Mendoza,4837248.0,Total Passing Yards (incl. overtime),over,234.5,,0.5788743850043256,0.055064861194801806,False
+20261227,401873152,TEN@LV,prop,Xavier Restrepo,4431353.0,Total Receiving Yards (incl. overtime),under,48.5,,0.5754351011687682,0.051625577359244335,True
+20261227,401873152,TEN@LV,prop,Ashton Jeanty,4890973.0,Total Receiving Yards (incl. overtime),over,36.5,,0.5698823883746589,0.04607286456513504,False
+20261227,401873152,TEN@LV,prop,Calvin Ridley,3925357.0,Total Receiving Yards (incl. overtime),under,27.5,,0.5564596799185675,0.03265015610904365,True
+20261227,401873152,TEN@LV,prop,Ashton Jeanty,4890973.0,Total Rushing Yards (incl. overtime),under,49.5,,0.5541171580149322,0.030307634205408385,False
+20261227,401873152,TEN@LV,prop,Elic Ayomanor,4883647.0,Total Receiving Yards (incl. overtime),under,53.5,,0.5519952470889777,0.0281857232794539,True
+20261227,401873152,TEN@LV,prop,Gunnar Helm,4686728.0,Total Receiving Yards (incl. overtime),over,36.5,,0.540102273587455,0.01629274977793116,False
+20261227,401873152,TEN@LV,prop,Tre Tucker,4428718.0,Total Receiving Yards (incl. overtime),over,39.5,,0.5374141415440866,0.013604617734562785,False
+20261227,401873152,TEN@LV,prop,Tony Pollard,3916148.0,Total Rushing Yards (incl. overtime),under,91.5,,0.5340310752524373,0.010221551442913479,True
+20261227,401873152,TEN@LV,prop,Cam Ward,4688380.0,Total Passing Yards (incl. overtime),over,238.5,,0.5271059292957896,0.003296405486265752,False
+20261227,401873152,TEN@LV,prop,Tony Pollard,3916148.0,Total Receiving Yards (incl. overtime),over,16.5,,0.5258761631781572,0.002066639368633383,True
+20261227,401873152,TEN@LV,prop,Jack Bech,4603186.0,Total Receiving Yards (incl. overtime),over,22.5,,0.5118416218497008,-0.011967901959823002,False
+20261227,401873152,TEN@LV,prop,Mike Washington Jr.,4686658.0,Total Rushing Yards (incl. overtime),under,37.5,,0.5117201839471881,-0.012089339862335735,False
+20261227,401873152,TEN@LV,prop,Brock Bowers,4432665.0,Total Receiving Yards (incl. overtime),under,80.5,,0.509066807736297,-0.014742716073226858,False
+20261227,401873152,TEN@LV,prop,Fernando Mendoza,4837248.0,Total Rushing Yards (incl. overtime),over,19.5,,0.5,-0.023809523809523836,False
+20261227,401873152,TEN@LV,game,,,TEN +3,,,-112.0,,-0.0170392857142857,True
+20261227,401873153,SF@KC,prop,George Kittle,3040151.0,Total Receiving Yards (incl. overtime),under,68.5,,0.6495230362679792,0.1257135124584554,True
+20261227,401873153,SF@KC,prop,Jordan Watkins,4431466.0,Total Receiving Yards (incl. overtime),under,31.5,,0.6456365403317957,0.1218270165222719,True
+20261227,401873153,SF@KC,prop,Demarcus Robinson,3043116.0,Total Receiving Yards (incl. overtime),under,17.5,,0.6254451461883775,0.10163562237885371,True
+20261227,401873153,SF@KC,prop,Kenneth Walker III,4567048.0,Total Rushing Yards (incl. overtime),under,78.5,,0.5857056287226802,0.061896104913156336,True
+20261227,401873153,SF@KC,prop,Keenan Allen,15818.0,Total Receiving Yards (incl. overtime),under,44.5,,0.5810800044344371,0.057270480624913245,True
+20261227,401873153,SF@KC,prop,Kenneth Walker III,4567048.0,Total Receiving Yards (incl. overtime),under,17.5,,0.5620015235407204,0.03819199973119658,True
+20261227,401873153,SF@KC,prop,Patrick Mahomes,3139477.0,Total Passing Yards (incl. overtime),under,246.5,,0.550566528403758,0.026757004594234135,False
+20261227,401873153,SF@KC,prop,Cyrus Allen,4912218.0,Total Receiving Yards (incl. overtime),under,18.5,,0.5393896621856764,0.015580138376152575,True
+20261227,401873153,SF@KC,prop,Travis Kelce,15847.0,Total Receiving Yards (incl. overtime),under,58.5,,0.5372969101399686,0.013487386330444773,False
+20261227,401873153,SF@KC,prop,Brock Purdy,4361741.0,Total Passing Yards (incl. overtime),under,255.5,,0.5341526279215751,0.010343104112051305,True
+20261227,401873153,SF@KC,prop,Josh Downs,4688813.0,Total Receiving Yards (incl. overtime),under,37.5,,0.5316135811359872,0.007804057326463387,False
+20261227,401873153,SF@KC,prop,Noah Gray,4240472.0,Total Receiving Yards (incl. overtime),under,15.5,,0.5286658136934039,0.004856289883880094,False
+20261227,401873153,SF@KC,prop,Christian McCaffrey,3117251.0,Total Receiving Yards (incl. overtime),under,43.5,,0.5193023257472265,-0.0045071980622973795,True
+20261227,401873153,SF@KC,prop,Brock Purdy,4361741.0,Total Rushing Yards (incl. overtime),under,17.5,,0.5150378303569985,-0.008771693452525375,True
+20261227,401873153,SF@KC,prop,Rashee Rice,4428331.0,Total Receiving Yards (incl. overtime),under,37.5,,0.5125288768149711,-0.011280646994552779,True
+20261227,401873153,SF@KC,prop,Kaelon Black,4696044.0,Total Rushing Yards (incl. overtime),over,27.5,,0.5014200571686745,-0.022389466640849287,True
+20261227,401873153,SF@KC,prop,Christian McCaffrey,3117251.0,Total Rushing Yards (incl. overtime),under,59.5,,0.5008910154428107,-0.022918508366713164,True
+20261227,401873153,SF@KC,game,,,SF moneyline,,,-143.0,,-0.001405944055944075,True
+20261227,401873154,JAX@DAL,prop,Bhayshul Tuten,4882093.0,Total Rushing Yards (incl. overtime),under,67.5,,0.6308657134525515,0.10705618964302765,True
+20261227,401873154,JAX@DAL,prop,CeeDee Lamb,4241389.0,Total Receiving Yards (incl. overtime),under,91.5,,0.5799294401025201,0.056119916292996286,True
+20261227,401873154,JAX@DAL,prop,Brenton Strange,4430539.0,Total Receiving Yards (incl. overtime),under,29.5,,0.5795915662148212,0.05578204240529738,True
+20261227,401873154,JAX@DAL,prop,J.K. Dobbins,4241985.0,Total Rushing Yards (incl. overtime),under,31.5,,0.5769569156163257,0.053147391806801836,True
+20261227,401873154,JAX@DAL,prop,Brevyn Spann-Ford,4360967.0,Total Receiving Yards (incl. overtime),under,16.5,,0.5761879423312695,0.05237841852174563,True
+20261227,401873154,JAX@DAL,prop,Josh Cameron,4879194.0,Total Receiving Yards (incl. overtime),over,15.5,,0.5740162542985089,0.05020673048898505,True
+20261227,401873154,JAX@DAL,prop,Jakobi Meyers,3916433.0,Total Receiving Yards (incl. overtime),over,48.5,,0.5489692451312889,0.025159721321765027,False
+20261227,401873154,JAX@DAL,prop,Javonte Williams,4361579.0,Total Rushing Yards (incl. overtime),over,53.5,,0.5392992223816485,0.015489698572124677,False
+20261227,401873154,JAX@DAL,prop,Dak Prescott,2577417.0,Total Passing Yards (incl. overtime),under,269.5,,0.5387896296003434,0.014980105790819542,False
+20261227,401873154,JAX@DAL,prop,Trevor Lawrence,4360310.0,Total Passing Yards (incl. overtime),over,259.5,,0.5261779179833846,0.0023683941738608105,False
+20261227,401873154,JAX@DAL,prop,Parker Washington,4432620.0,Total Receiving Yards (incl. overtime),under,79.5,,0.5196522215379695,-0.004157302271554308,False
+20261227,401873154,JAX@DAL,prop,Ryan Flournoy,5083754.0,Total Receiving Yards (incl. overtime),over,30.5,,0.5064603381424656,-0.01734918566705823,False
+20261227,401873154,JAX@DAL,prop,George Pickens,4426354.0,Total Receiving Yards (incl. overtime),over,74.5,,0.5,-0.023809523809523836,False
+20261227,401873154,JAX@DAL,game,,,Under 56.5,,,-105.0,,0.04169285714285709,False
