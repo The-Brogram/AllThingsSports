@@ -1,26 +1,16 @@
-football run Sun Dec 27 2026 02:59 PM ET: cfb-day (schedule 40 15 * * *)
-== cfb-day
+football run Sun Dec 27 2026 04:01 PM ET: nfl-today (schedule 45 16 * * 0)
+== nfl-today
 [nflverse refresh] ok in 1s
-[fetch_cfb.py] ok in 13s
-    postseason slate 2026-12-27: 0 games
-    1861 games on file; 0 fetched
-[parse_cfb.py] ok in 20s
-    1861 games {2025: 934, 2026: 927} 0.5480924234282644 242595 plays 102149 targets 117562 passes 120996 rushes
-    target parse rate 0.93643350985584 rec tie 0.6809464605625116
-[weather_cfb.py] ok in 0s
-    Week 261227: 0 forecasts, 0 indoor, 0 unavailable
-no in-scope college game with a line on this slate: nothing to simulate
-[season.py] ok in 103s
-    Player charts nba: 657 players, seasons [2026, 2027]
-    NHL previous weeks: 611 finished games
-    NHL depth: 1715 players, 2005 games this season and last, 72176 skater games, 892737 shot attempts
-    Player charts nhl: 1128 players, seasons [2026, 2027]
-    Player charts nfl: 714 players, seasons [2025, 2026]
-    Player charts cfb: 2843 players, seasons [2025, 2026]
-    UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
-    Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
-    Hub: Week 16 is current. 230 final, 9 with a Game Book, 1 with lines, 32 early. 39 reports. 1133 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
-    Data freshness NFL: OK - games final through week 16; player stats through week 16; weekly rosters through week 16
-    Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
-    Data freshness NBA: OK - games final through 2026-12-26; 466/466 with box scores; 466/466 with shot charts
-hub copied to the site
+[run today] FAILED in 31s
+    
+    Traceback (most recent call last):
+      File "/home/runner/work/AllThingsSports/AllThingsSports/model/run_week.py", line 180, in <module>
+        main()
+        ~~~~^^
+      File "/home/runner/work/AllThingsSports/AllThingsSports/model/run_week.py", line 122, in main
+        games = slate()
+      File "/home/runner/work/AllThingsSports/AllThingsSports/model/run_week.py", line 33, in slate
+        pc = pc[0] if pc else s["pickcenter"][0]
+                              ~~~~~~~~~~~~~~~^^^
+    IndexError: list index out of range
+    run_week.py failed, so later steps were not run.
