@@ -1,17 +1,36 @@
-football run Sun Dec 27 2026 01:34 PM ET: nfl-today (schedule 30 13 * * 0)
-== nfl-today
+football run Sun Dec 27 2026 02:41 PM ET: cfb-review (schedule 10 15 * * 0)
+== cfb-review
 [nflverse refresh] ok in 1s
-[run today] ok in 287s
-    Player charts nhl: 1127 players, seasons [2026, 2027]
+[fetch_cfb.py] ok in 14s
+    postseason slate 2026-12-27: 0 games
+    1861 games on file; 5 fetched
+[parse_cfb.py] ok in 20s
+    1861 games {2025: 934, 2026: 927} 0.5480924234282644 242595 plays 102149 targets 117562 passes 120996 rushes
+    target parse rate 0.93643350985584 rec tie 0.6809464605625116
+[review_cfb.py] FAILED in 1s
+        parser = TextFileReader(filepath_or_buffer, **kwds)
+      File "/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 2721, in __init__
+        self._engine = self._make_engine(f, self.engine)
+                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+      File "/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 3006, in _make_engine
+        return mapping[engine](f, **self.options)
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+      File "/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 107, in __init__
+        self._reader = parsers.TextReader(src, **kwds)
+                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+      File "pandas/_libs/parsers.pyx", line 735, in pandas._libs.parsers.TextReader.__cinit__
+    pandas.errors.EmptyDataError: No columns to parse from file
+[season.py] ok in 112s
+    Player charts nba: 657 players, seasons [2026, 2027]
+    NHL previous weeks: 611 finished games
+    NHL depth: 1715 players, 2005 games this season and last, 72176 skater games, 892737 shot attempts
+    Player charts nhl: 1128 players, seasons [2026, 2027]
     Player charts nfl: 714 players, seasons [2025, 2026]
-    Player charts cfb: 2837 players, seasons [2025, 2026]
+    Player charts cfb: 2843 players, seasons [2025, 2026]
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
     Hub: Week 16 is current. 230 final, 9 with a Game Book, 1 with lines, 32 early. 39 reports. 1133 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 16; player stats through week 16; weekly rosters through week 16
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
     Data freshness NBA: OK - games final through 2026-12-26; 466/466 with box scores; 466/466 with shot charts
-       done in 103s
-    Report: output/nfl_20261227_report.html
-    Hub: output/hub/index.html
 hub copied to the site
