@@ -1,26 +1,16 @@
-football run Sun Dec 27 2026 02:41 PM ET: cfb-review (schedule 10 15 * * 0)
-== cfb-review
+football run Sun Dec 27 2026 02:59 PM ET: cfb-day (schedule 40 15 * * *)
+== cfb-day
 [nflverse refresh] ok in 1s
-[fetch_cfb.py] ok in 14s
+[fetch_cfb.py] ok in 13s
     postseason slate 2026-12-27: 0 games
-    1861 games on file; 5 fetched
+    1861 games on file; 0 fetched
 [parse_cfb.py] ok in 20s
     1861 games {2025: 934, 2026: 927} 0.5480924234282644 242595 plays 102149 targets 117562 passes 120996 rushes
     target parse rate 0.93643350985584 rec tie 0.6809464605625116
-[review_cfb.py] FAILED in 1s
-        parser = TextFileReader(filepath_or_buffer, **kwds)
-      File "/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 2721, in __init__
-        self._engine = self._make_engine(f, self.engine)
-                       ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
-      File "/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages/pandas/io/parsers/readers.py", line 3006, in _make_engine
-        return mapping[engine](f, **self.options)
-               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
-      File "/opt/hostedtoolcache/Python/3.14.11/x64/lib/python3.14/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 107, in __init__
-        self._reader = parsers.TextReader(src, **kwds)
-                       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
-      File "pandas/_libs/parsers.pyx", line 735, in pandas._libs.parsers.TextReader.__cinit__
-    pandas.errors.EmptyDataError: No columns to parse from file
-[season.py] ok in 112s
+[weather_cfb.py] ok in 0s
+    Week 261227: 0 forecasts, 0 indoor, 0 unavailable
+no in-scope college game with a line on this slate: nothing to simulate
+[season.py] ok in 103s
     Player charts nba: 657 players, seasons [2026, 2027]
     NHL previous weeks: 611 finished games
     NHL depth: 1715 players, 2005 games this season and last, 72176 skater games, 892737 shot attempts
