@@ -1,16 +1,7 @@
-football run Sun Dec 27 2026 04:01 PM ET: nfl-today (schedule 45 16 * * 0)
-== nfl-today
-[nflverse refresh] ok in 1s
-[run today] FAILED in 31s
-    
-    Traceback (most recent call last):
-      File "/home/runner/work/AllThingsSports/AllThingsSports/model/run_week.py", line 180, in <module>
-        main()
-        ~~~~^^
-      File "/home/runner/work/AllThingsSports/AllThingsSports/model/run_week.py", line 122, in main
-        games = slate()
-      File "/home/runner/work/AllThingsSports/AllThingsSports/model/run_week.py", line 33, in slate
-        pc = pc[0] if pc else s["pickcenter"][0]
-                              ~~~~~~~~~~~~~~~^^^
-    IndexError: list index out of range
-    run_week.py failed, so later steps were not run.
+football run Sun Dec 27 2026 07:15 PM ET: nfl-odds (schedule 45 20 * * 0)
+== nfl-odds
+[odds] ok in 16s
+    sync: no site repository | settings in sync
+    -> odds.py [20261227]
+    odds snapshot 2026-12-28T00:16Z: 14471 lines logged to /home/runner/work/AllThingsSports/AllThingsSports/model/output/odds_log.csv
+       done in 16s
