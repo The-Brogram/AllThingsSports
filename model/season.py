@@ -68,6 +68,8 @@ def copy_report(src, dst):
         h = '<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1">' + h
     back = '<a href="../index.html" style="color:inherit;opacity:.8;font-size:14px;text-decoration:none">&larr; Season hub</a>'
     h = h.replace('<div class="top">', f'<div class="top">{back}', 1)
+    # no "Best plays" strip in any Game Book (Josh, 2026-12-28): strip it from books built before the change
+    h = re.sub(r'<section class="mblock best">.*?</section>', "", h, flags=re.S)
     # older Game Books embed NFL logos: swap them for team-colour badges (licensing, Dec 23, 2026)
     if "background-image:url(data:image" in h or 'class="tl ' in h:
         import gamebook

@@ -550,7 +550,7 @@ def render(gm, c, cal, wx, rt):
                             [(p["name"], p["team"], "anytime touchdown", p["atd"]) for p in sorted(gg.pl, key=lambda z: -z["atd"])[:3]], watch,
                             [("All picks", "p", 0), ("Touchdown detail", "p", 1), ("Injuries", "pl", 0)],
                             "Most likely means likely to hit, not good value. No sportsbook posts college prop lines in the free feeds, so each line is our own: the highest mark the player clears in 70%+ of 20,000 simulated games.")
-    overview = best_strip + board + warn + winp + _sec("Key injuries", CTX, inj_cards) + teamb + _sec("Game conditions", CTX, P9)
+    overview = board + warn + winp + _sec("Key injuries", CTX, inj_cards) + teamb + _sec("Game conditions", CTX, P9)
     # Offense & Defense
     od = ""
     for o, d in ((a, h), (h, a)):

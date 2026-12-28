@@ -3912,7 +3912,7 @@ function card(g){
   const row=(t,X,p,c)=>`<div class="tr ${c}"><b>${tlg(t)}${t}</b><span class="nm">${esc(X.name)}<small>${X.rec}</small></span><span class="pt">${p}</span></div>`;
   const mid=fin?(g.right!=null?`<div class="fres"><span class="tag ${g.right?'good':'bad'}">${g.right?'Pick right':'Pick wrong'}</span><span>picked ${esc(fav)} ${pc(fp)} · proj ${f1(g.ba)}–${f1(g.bh)}</span></div>`:'')
     :`<div class="wb" title="Win chance"><span class="${homeFav?'':'on'}">${g.away} ${pc(1-g.ph)}</span><span class="wtrack"><i class="${homeFav?'':'f'}" style="flex:${(1-g.ph).toFixed(3)}"></i><i class="${homeFav?'f':''}" style="flex:${g.ph.toFixed(3)}"></i></span><span class="${homeFav?'on':''}">${pc(g.ph)} ${g.home}</span></div>`;
-  let lk='';if(g.likely&&g.likely.length&&!fin)lk=`<ul class="lkl"><li class="h">Most likely · 70%+</li>${g.likely.slice(0,3).map(r=>`<li><span>${esc(r.player)} <em>${esc(r.outcome)}</em></span><b>${pc(r.prob)}</b></li>`).join('')}</ul>`;
+  const lk='';  // no 'Most likely' picks on game cards (Josh, 2026-12-28: no best-plays predictions site-wide)
   return`<article class="gc s-${g.status}" id="g-${g.id}">
   <div class="gm" title="${esc(g.stadium||'')}"><span>${nflwhen(g)}</span>${lv?`<span class="sd early">${esc(g.ldet||'Live')}</span>`:`<span class="sd ${g.status}" title="${esc(STN[g.status])}">${ST[g.status]}</span>`}</div>
   <div class="teams">${row(g.away,A,pa,ca)}${row(g.home,H,ph,ch)}</div>${mid}
@@ -4949,8 +4949,7 @@ function nbgpane(g){const host=$('#nbgpane');if(!host)return;
   <div class="nbhx"><span>← ${g.away} by 30+</span><span>even</span><span>${g.home} by 30+ →</span></div>
   <p class="note">Middle 50% of sims: ${nbmr(g)}. 80% of sims: ${nbrng(g,g.mq[0],g.mq[4])}.</p></section>
   ${nbtravel(g)}
-  <section class="mblock"><h4>Most likely to hit in this game</h4><div class="tw"><table class="nbt"><tbody>${top.map(x=>`<tr class="click" data-pp="${x.p.id}" data-pm="${x.mk}" data-pl="${x.ln}"><td class="nbp"><b class="${x.pr>=.7?'w':''}">${pc(x.pr)}</b></td><td class="nbn"><a>${esc(x.p.n)}</a><small>${x.p.t} · ${x.p.mn} min</small></td><td>${nblab(x)}${x.kd>=2?' <small class="nbml">model line</small>':''}</td></tr>`).join('')}</tbody></table></div>
-  <p class="note">Tap a row to open the player's profile. The All lines tab has every line in this game.</p></section>`;
+  `;
   nbrows()}
 const nbrows=()=>document.querySelectorAll('[data-pp]').forEach(r=>r.onclick=e=>{e.preventDefault();nbopen(r.dataset.pp,r.dataset.pm,r.dataset.pl?+r.dataset.pl:null)});
 function nbtbl(g,ab){const T=NB.tonight,P=T.players.filter(p=>p.g===g.id&&p.t===ab&&p.mn>=8).sort((a,b)=>b.mn*b.pp-a.mn*a.pp);

@@ -374,6 +374,27 @@ def push_model():
     return newer
 
 
+def fantasy_days(path):
+    """((season, week), {game dates}) of a fantasy.json, or None if it is missing, unreadable or has no slates."""
+    try:
+        d = json.load(open(path))
+        days = {s["date"] for s in d["slates"]}
+        return ((int(d["season"]), int(d["week"])), days) if days else None
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
+def keep_fantasy(hub, site):
+    """True when the published Fantasy page covers a later week, or game days this computer's page lacks.
+    Fantasy only shows slates simulated on the computer that built it (data/slate_*.pkl are not synced), so a build here can have fewer days than GitHub's."""
+    theirs, mine = fantasy_days(os.path.join(site, "fantasy.json")), fantasy_days(os.path.join(hub, "fantasy.json"))
+    if not theirs:
+        return False
+    if not mine or theirs[0] != mine[0]:
+        return not mine or theirs[0] > mine[0]
+    return bool(theirs[1] - mine[1])
+
+
 def copy_hub(hub, site, skip=()):
     """Put a built hub folder at the site root: the page (wrapped as a full HTML document), its data files and the Game Books."""
     for name in os.listdir(hub):
@@ -401,6 +422,9 @@ def main():
         keep |= {n for n in NBA_HUB if os.path.exists(os.path.join(SITE, n))}
     if not newer["nhl"]:
         keep |= {n for n in NHL_HUB if os.path.exists(os.path.join(SITE, n))}
+    if keep_fantasy(HUB, SITE):
+        keep.add("fantasy.json")
+        print("site: kept the published Fantasy page (it covers game days this computer has not simulated)")
     copy_hub(HUB, SITE, keep)
     for old in ("logos", "heads.json", "nblh.json"):  # team logos and player photos retired Dec 23, 2026 (licensing)
         path = os.path.join(SITE, old)
