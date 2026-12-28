@@ -1,7 +1,15 @@
-football run Mon Dec 28 2026 06:33 PM ET: nfl-today (schedule 55 13 * * 1)
-== nfl-today
-[nflverse refresh] ok in 2s
-[run today] ok in 140s
+football run Mon Dec 28 2026 06:48 PM ET: nfl-review (schedule 15 14 * * 1,2)
+== nfl-review
+[review] FAILED in 2s
+    sync: no site repository | settings in sync
+    -> fetch_data.py results
+       done in 2s
+    
+    No finished slate with saved forecasts to review.
+nothing to review (or stats not posted): refreshing the hub instead
+[hub refresh] ok in 113s
+    NHL previous weeks: 619 finished games
+    NHL depth: 1715 players, 2005 games this season and last, 72176 skater games, 892737 shot attempts
     Player charts nhl: 1128 players, seasons [2026, 2027]
     Player charts nfl: 718 players, seasons [2025, 2026]
     Player charts cfb: 2843 players, seasons [2025, 2026]
@@ -11,7 +19,18 @@ football run Mon Dec 28 2026 06:33 PM ET: nfl-today (schedule 55 13 * * 1)
     Data freshness NFL: OK - games final through week 16; player stats through week 16; weekly rosters through week 16
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
     Data freshness NBA: OK - games final through 2026-12-27; 478/478 with box scores; 478/478 with shot charts
-       done in 96s
-    Report: output/nfl_20261228_report.html
-    Hub: output/hub/index.html
+       done in 111s
+[checkpoint] ok in 23s
+    Most likely tier (highest 70%+ line per player): 982 calls, predicted 75.6%, hit 77.1% (±2.2%, 90%).
+    
+    Closing line value, first-run picks (positive = market moved toward us):
+                    n   mean  share_positive
+    kind flagged                            
+    game False     55 -0.009           0.327
+         True      62 -0.130           0.226
+    prop False    858  0.138           0.336
+         True     670 -0.021           0.300
+    
+    Value-tier props: mean CLV +0.14 on 858 picks, 34% moved our way. That does not yet support trusting the Value tier.
+       done in 23s
 hub copied to the site
