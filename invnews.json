@@ -10,8 +10,125 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-25T17:09:44-05:00",
+ "updated": "2026-12-28T08:09:47-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-28T08:09:47-05:00",
+   "items": [
+    {
+     "topic": "Policy & trade",
+     "headline": "Trump won't sign chip export bill; chip stocks fall before the open",
+     "summary": "President Trump said he will not sign a bill that tightens sales of advanced computer chips to China. He said it hurts ties with China. It becomes law anyway without his signature. Early Monday, Nvidia fell more than 2% and Micron fell 3.3%. China has warned it could hit back.",
+     "why": "Chip companies are among the biggest stocks in the market, so new limits on sales to China can pull down the major stock indexes.",
+     "companies": [
+      "NVDA",
+      "MU",
+      "AMD"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+       "published": "2026-12-28"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slips-below-48-500-063059664.html",
+       "published": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "topic": "World",
+     "headline": "US strike on Cuba sends stock futures lower before Monday's open",
+     "summary": "President Trump said the US struck a military site and shipyard in Havana's port on Monday. He said the target was Cuba's drone and missile program and that no ground troops were used. Futures, which are bets on where stocks open, fell. Dow futures lost about 0.4% and S&P 500 futures about 0.6%.",
+     "why": "Military action can make investors nervous and push stocks lower at the open, though Trump told reporters no more strikes are planned for now.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html",
+       "published": "2026-12-28"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
+       "published": "2026-12-27"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "Trump calls the Federal Reserve the country's \"most dangerous enemy\"",
+     "summary": "On Sunday night, Trump wrote online that the Fed is the country's biggest and most dangerous enemy. He wants lower interest rates. The Fed raised rates by 0.25 percentage points on December 9 to a range of 4% to 4.25%. Inflation was 3.7% in November. CNBC did not report a market reaction.",
+     "why": "Public pressure on the Fed matters because its rate choices set the cost of mortgages and other loans, and investors watch whether it stays on its path.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+       "published": "2026-12-27"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield holds near 5% as Fed minutes loom Wednesday",
+     "summary": "The 10-year Treasury yield was about 5.02% early Monday, on track for its biggest yearly rise since 2022. The 30-year was about 5.43%. Traders put about an 87% chance on another 0.25 point Fed rate rise in January. The Fed releases notes from its December meeting on Wednesday.",
+     "why": "Treasury yields guide rates on mortgages and other loans, and the Fed notes could show how much its officials disagree about raising rates further.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
+       "published": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks rise in short Christmas Eve session and finish a second weekly gain",
+     "summary": "The Dow rose 0.9% to 50,539 on Thursday, in a session that ended early for the holiday. The S&P 500 rose 0.7% to 7,431 and the Nasdaq rose 0.6%. Reports tied the gains to the six-month extension of the US-China trade truce. Markets were closed Friday.",
+     "why": "Easing trade tension lowers worry about tariffs, and the S&P 500 ended within 5% of its all-time high, which helps retirement and index fund balances.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html",
+       "published": "2026-12-24"
+      },
+      {
+       "outlet": "Yahoo Finance (Motley Fool)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-215702860.html",
+       "published": "2026-12-24"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Coinbase says a bug let hackers take some of its own cash",
+     "summary": "Coinbase said hackers used a bug in its deposit system on Christmas Day to take a small amount of the company's own money. It says customer funds were not touched and the bug is fixed. Outside trackers guessed about $80 million, but that is unconfirmed. Shares fell over 4% before the open Monday.",
+     "why": "Coinbase is the largest US-listed crypto company, so a security breach there can shake trust in crypto firms and drag on their shares.",
+     "companies": [
+      "COIN"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Fox Business (via Yahoo Finance)",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/hackers-exploit-coinbase-platform-bug-041502807.html",
+       "published": "2026-12-26"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-25T17:09:44-05:00",
@@ -584,118 +701,6 @@
       {
        "outlet": "PR Newswire (via Yahoo Finance)",
        "url": "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html",
-       "published": "2026-12-22"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-22T17:19:39-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "Chip stocks drag Nasdaq down 1.1% and end a four-day winning run",
-     "summary": "The Nasdaq fell 1.08% on Tuesday, and the S&P 500 lost 0.42%. The Dow was nearly flat, down 0.04%. Chip makers led the drop after Congress passed limits on selling advanced AI chip technology to China. A major chip fund fell about 4%.",
-     "why": "Chip companies are a big part of the major stock indexes, so a sharp fall in them can pull down funds that track those indexes.",
-     "companies": [
-      "NVDA",
-      "AMD",
-      "MU",
-      "AVGO"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-       "published": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Congress passes chip export limits aimed at China; chip makers slide",
-     "summary": "Both chambers of Congress passed bills that tighten limits on selling advanced AI chips and chip equipment to China. They now go to President Trump. China warned of countermeasures. ASML said the bills could disrupt global chip supply. AMD fell about 6%.",
-     "why": "If signed, the rules could shrink the market for US chip sellers, which is why chip stocks fell sharply.",
-     "companies": [
-      "AMD",
-      "MRVL",
-      "AVGO",
-      "LRCX"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance (New York Post)",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-tanks-nvidia-slides-china-213204508.html",
-       "published": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "S&P Global cuts Nvidia's credit rating as its shares drop about 4%",
-     "summary": "S&P Global lowered Nvidia's long-term credit rating one step, to AA- from AA, with a negative outlook. It cited governance and internal control problems. Nvidia shares fell more than 4% on Tuesday.",
-     "why": "A lower credit rating can raise a company's borrowing costs, and it adds to worries about Nvidia's legal and China-related risks.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
-       "published": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "Consumer confidence drops to 92.2, far below what experts expected",
-     "summary": "The Conference Board's December confidence reading fell to 92.2 from 102.4 in November. Economists polled by Reuters expected 102. Shoppers pointed to high prices, job worries and the war. Plans to buy cars fell to the lowest level since April 2023.",
-     "why": "Shoppers drive much of the US economy, so weaker confidence can mean slower spending, which matters for company sales.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance (Reuters)",
-       "url": "https://finance.yahoo.com/economy/articles/us-consumer-confidence-falls-december-151855587.html",
-       "published": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "10-year Treasury yield stays above 5% as traders eye a January Fed hike",
-     "summary": "The 10-year Treasury yield sat near 5.01% on Tuesday. The 30-year was about 5.4%. Traders see an 85% chance the Fed raises rates by 0.25 percentage points in January. Wednesday's PCE report, a key inflation gauge, is expected to show prices up 3.7% from a year earlier.",
-     "why": "Higher Treasury yields push up rates on mortgages and other loans, and they can weigh on stock prices.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-       "published": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil jumps about 3% as ship attacks near the Strait of Hormuz increase",
-     "summary": "US crude oil rose $2.45, about 3%, to $84.13 a barrel on Tuesday. Brent, the global price, rose about 3% to $93.31. Reports tied the rise to more attacks on ships in the Strait of Hormuz. Exxon, Chevron and ConocoPhillips shares rose.",
-     "why": "Higher oil prices can raise gas and shipping costs, which can push up inflation and help energy company profits.",
-     "companies": [
-      "XOM",
-      "CVX",
-      "COP"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
        "published": "2026-12-22"
       }
      ]
