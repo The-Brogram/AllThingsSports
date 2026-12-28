@@ -10,8 +10,106 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-28T08:09:47-05:00",
+ "updated": "2026-12-28T17:09:52-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-28T17:09:52-05:00",
+   "items": [
+    {
+     "topic": "World",
+     "headline": "US strike on Cuba rattles travel stocks and weighs on the market",
+     "summary": "President Trump said the US hit Cuba's drone and missile program with a strike on a Havana port facility. Cuba cut ties with the US. American Airlines canceled 24 flights to Cuba. Airline shares fell more than 2% early in the day, and stocks ended slightly lower.",
+     "why": "Fighting near US shores can hurt travel companies first, and it adds to worries that already weigh on stocks.",
+     "companies": [
+      "AAL",
+      "DAL",
+      "UAL",
+      "JBLU"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+       "published": "2026-12-28"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+       "published": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Trump won't sign chip export bill but lets it become law",
+     "summary": "Trump said he will not sign a bill that tightens AI chip sales to China, but he will let it become law. He said it hurts ties with China. The bill bans sales of Nvidia's top Blackwell chips to China. China's Commerce Ministry threatened to hit back.",
+     "why": "The law could cut chip sales to China, and China's threats raise worries about supply chains and trade for chipmakers like Nvidia.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+       "published": "2026-12-27"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks slip a bit as Big Tech and travel shares fall",
+     "summary": "The S&P 500 fell 0.2% to 7,418.97. The Dow lost 0.1% to 50,481.92. The Nasdaq, heavy with tech stocks, dropped 0.4%. Several large tech companies fell, and travel companies dropped after the US strike on Cuba. Treasury yields were mixed.",
+     "why": "The small drop shows investors are cautious about world news and tech stocks as the year ends.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance (AP)",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+       "published": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield sits near 5% before Fed meeting notes",
+     "summary": "The yield on the 10-year US Treasury note was about 5.03% on Monday. Traders see nearly an 83% chance of another 0.25 percentage point Fed rate hike in January. The Fed will release notes from its December meeting on Wednesday.",
+     "why": "A yield near 5% keeps loan rates high, and the Fed notes may show how many officials want more hikes.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
+       "published": "2026-12-28"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/crypto/articles/5-events-could-move-bitcoin-210000235.html",
+       "published": "2026-12-27"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Natural gas futures plunge about 14% in one day",
+     "summary": "US natural gas futures fell nearly 14% to $2.96 per million British thermal units, a unit of energy. That was heading for the biggest one-day drop since February. Brent oil ended 0.7% lower after briefly topping $82. Gold fell about 1%, to over $3,600.",
+     "why": "Sharp drops in energy prices can change costs for utilities and gas producers, and gold slipped as the dollar gained.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+       "published": "2026-12-28"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-28T08:09:47-05:00",
@@ -580,128 +678,6 @@
        "outlet": "Yahoo Finance",
        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
        "published": "2026-12-23"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-23T08:09:44-05:00",
-   "items": [
-    {
-     "topic": "Policy & trade",
-     "headline": "Congress passes chip export limits on China; chip stocks drop",
-     "summary": "The House voted 331 to 0 to pass a bill that tightens exports of advanced AI chips to China. It goes to President Trump next. The chip index fell 4.6% Tuesday and AMD fell 5.8%. Nvidia fell 4.6%, also hit by a credit rating cut from S&P Global to AA-.",
-     "why": "The bill could limit chip sales to China, so chip makers saw the sharpest drops, and a lower credit rating can make borrowing costlier for Nvidia.",
-     "companies": [
-      "NVDA",
-      "AMD",
-      "AVGO"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Reuters (via Yahoo Finance)",
-       "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html",
-       "published": "2026-12-22"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
-       "published": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Trump warns chip bill could spark a trade war; China weighs rare earth ban",
-     "summary": "Trump told the Wall Street Journal the chip bill could hurt chip stocks and cause a large trade war. He has not said if he will sign it. Reuters reported, citing two unnamed sources, that China is weighing broader limits on rare earth exports as payback. Rare earth miner shares rose after hours.",
-     "why": "A trade fight over chips and the rare earth metals used in many products could raise costs and rattle stocks across tech and industry.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Nasdaq falls 1.1% as a four-day stock rally ends",
-     "summary": "Stocks ended lower Tuesday. The S&P 500 fell 0.4%, ending a four-day winning run. The Nasdaq dropped 1.1%, and the Dow slipped a tiny amount. Chip stocks led the drop after Congress passed new limits on chip exports to China. Futures pointed higher early Wednesday.",
-     "why": "Chip makers carry a lot of weight in the big stock indexes, so their drop pulled down funds many people own in retirement accounts.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "10-year Treasury yield stays above 5% before key inflation data",
-     "summary": "The 10-year Treasury yield, a main guide for loan rates, held near 5.01% on Tuesday. Traders see an 85% chance the Fed raises rates by 0.25 percentage points in January. Wednesday brings the November PCE report, the Fed's favorite inflation gauge. Economists expect prices up 3.7% from a year earlier.",
-     "why": "Higher yields tend to push up mortgage and other loan rates, and a hot inflation report could keep the Fed raising rates.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-       "published": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "Consumer confidence falls to 92.2, far below what economists expected",
-     "summary": "The Conference Board's gauge of consumer mood dropped to 92.2 in December from 102.4 in November. Economists had expected about 102. People cited the tech stock sell-off, job worries and higher borrowing costs. The share planning to buy a home fell to 5.3%.",
-     "why": "Shoppers who feel worse about jobs and prices may spend less, and consumer spending drives most of the US economy.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Reuters (via Yahoo Finance)",
-       "url": "https://finance.yahoo.com/economy/articles/us-consumer-confidence-falls-december-151855587.html",
-       "published": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil jumps more than 3% on Middle East attacks on ships and Saudi sites",
-     "summary": "Brent crude rose about 3.6% to settle at $93.90 a barrel Tuesday, its highest close in nearly three weeks. US crude settled at $84.34. Yemen's Houthis said they hit Saudi sites, and Iran's Guards said tankers burned in the Strait of Hormuz.",
-     "why": "Pricier oil can raise gasoline and shipping costs and add to inflation worries, which matters for what the Fed does next.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/22/oil-price-today-wti-brent-hormuz.html",
-       "published": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "KB Home profit drops and it holds back its full-year forecast",
-     "summary": "Homebuilder KB Home earned $1.07 per share in its latest quarter, down from $1.55 a year earlier. Revenue fell 9% to $1.54 billion. New orders dropped 24%. It gave no full-year forecast and said early 2027 should be the low point. Shares fell after hours.",
-     "why": "Weak orders at a large homebuilder show higher mortgage rates are hurting home sales, which matters for builders and for buyers.",
-     "companies": [
-      "KBH"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "PR Newswire (via Yahoo Finance)",
-       "url": "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html",
-       "published": "2026-12-22"
       }
      ]
     }
