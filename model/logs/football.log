@@ -1,17 +1,37 @@
-football run Mon Dec 28 2026 08:36 AM ET: nfl-today
-== nfl-today
+football run Mon Dec 28 2026 09:07 AM ET: cfb-run
+== cfb-run
 [nflverse refresh] ok in 2s
-[run today] ok in 186s
+[fetch_cfb.py] ok in 15s
+    postseason slate 2026-12-28: 2 games
+    1863 games on file; 2 fetched
+[parse_cfb.py] ok in 17s
+    1861 games {2025: 934, 2026: 927} 0.5480924234282644 242595 plays 102149 targets 117562 passes 120996 rushes
+    target parse rate 0.93643350985584 rec tie 0.6809464605625116
+[weather_cfb.py] ok in 1s
+    Week 261228: 2 forecasts, 0 indoor, 0 unavailable
+[run_cfb.py] ok in 8s
+    ARMY @ VT ARMY -3.5 43.5 | ours 29.2 22.4 | sim 23.8 20.1 | QB ['Cale Hellums'] ['Ethan Grunkemeyer'] {}
+        Cale Hellums QB 0.0t 0y 17.2c 81r 55% | Godspower Nwawuihe RB 0.1t 1y 12.5c 70r 25% | Samari Howard RB 1.9t 10y 3.4c 21r 18% | Brady Anderson WR 2.8t 25y 0.4c 2r 14% | Zach Mundell RB 1.1t 6y 2.4c 14r 15% | Jake Rendina RB 0.0t 0y 3.4c 18r 9%
+        Jeffrey Overton Jr. RB 2.4t 13y 11.9c 68r 27% | Que'Sean Brown WR 5.5t 46y 1.1c 6r 23% | Luke Reynolds WR 5.6t 35y 0.2c 1r 22% | Ayden Greene WR 3.9t 32y 0.1c 1r 15% | Marcellous Hawkins Jr. RB 1.3t 7y 3.7c 18r 14% | Marlion Jackson WR 3.0t 21y 0.2c 1r 10%
+    DUKE @ ARIZ ARIZ -10 50.5 | ours 25.4 26.9 | sim 19.5 30.1 | QB ['Dan Mahan'] ['Noah Fifita'] {'DUKE': np.float64(0.11)}
+        Nate Sheppard RB 4.2t 23y 19.4c 106r 61% | Javen Nicholas WR 4.0t 27y 0.3c 1r 9% | Jeremiah Hasley WR 4.5t 21y 0.2c 1r 16% | Jonah Burton WR 3.3t 20y 0.2c 1r 7% | Jaivon Solomon WR 2.9t 19y 0.2c 1r 8% | CJ Campbell Jr. RB 0.6t 2y 3.3c 15r 12%
+        Isaiah Mizell WR 4.8t 59y 0.5c 2r 25% | Giovanni Richardson WR 5.7t 53y 0.7c 4r 32% | Kedrick Reescano RB 0.7t 3y 7.5c 32r 40% | Chris Hunter III WR 3.1t 33y 0.2c 1r 13% | Quincy Craig RB 1.1t 7y 3.6c 21r 20% | Noah Fifita QB 0.0t 0y 9.3c 25r 37%
+    Week 261228: 2 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w261228.pkl
+[report_cfb.py] ok in 3s
+    rendered army-vt
+    rendered duke-ariz
+    output/cfb_w261228_report.html 0.2 MB
+[season.py] ok in 92s
+    Player charts nba: 658 players, seasons [2026, 2027]
+    NHL previous weeks: 618 finished games
+    NHL depth: 1715 players, 2005 games this season and last, 72176 skater games, 892737 shot attempts
     Player charts nhl: 1128 players, seasons [2026, 2027]
     Player charts nfl: 718 players, seasons [2025, 2026]
     Player charts cfb: 2843 players, seasons [2025, 2026]
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
-    Hub: Week 16 is current. 239 final, 1 with a Game Book, 16 with lines, 16 early. 40 reports. 1133 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Hub: Week 16 is current. 239 final, 1 with a Game Book, 16 with lines, 16 early. 41 reports. 1133 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: STALE - games final through week 16; player stats through week 16; weekly rosters through week 16; forecasts never graded: 20261224
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
     Data freshness NBA: OK - games final through 2026-12-27; 478/478 with box scores; 478/478 with shot charts
-       done in 128s
-    Report: output/nfl_20261228_report.html
-    Hub: output/hub/index.html
 hub copied to the site

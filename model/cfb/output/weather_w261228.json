@@ -1,0 +1,22 @@
+{
+ "VT": {
+  "temp": 45,
+  "wind": "28 mph",
+  "dir": "N",
+  "rain": 90,
+  "short": "Light Rain",
+  "temp_end": 45,
+  "wind_end": "23 mph",
+  "rain_end": 79
+ },
+ "ARIZ": {
+  "temp": 70,
+  "wind": "15 mph",
+  "dir": "SW",
+  "rain": 0,
+  "short": "Sunny",
+  "temp_end": 66,
+  "wind_end": "10 mph",
+  "rain_end": 18
+ }
+}

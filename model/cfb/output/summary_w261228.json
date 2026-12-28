@@ -1,0 +1,114 @@
+{
+"week": 261228,
+"built": "2026-12-28 09:08",
+"games": [
+{
+"id": "army-vt",
+"espn": "401874423",
+"kick_utc": "2026-12-28T19:00Z",
+"conf_a": null,
+"conf_h": "ACC",
+"spread_home": -3.5,
+"ml_a": -185,
+"ml_h": 154,
+"name_a": "Army Black Knights",
+"name_h": "Virginia Tech Hokies",
+"rec_a": "7-5",
+"rec_h": "6-6",
+"venue": "Navy-Marine Corps Memorial Stadium",
+"neutral": true,
+"a": "ARMY",
+"h": "VT",
+"ra": null,
+"rh": null,
+"line": "ARMY -3.5",
+"total": 43.5,
+"ma": 29.240535642844396,
+"mh": 22.440128121892506,
+"pa": 23.777825,
+"ph": 20.0641,
+"win": "ARMY",
+"pw": 0.6023499999999999,
+"script": [
+0.1981,
+0.35985,
+0.44205
+],
+"td": [
+[
+"Cale Hellums",
+"ARMY",
+0.5452619237324743
+],
+[
+"Jeffrey Overton Jr.",
+"VT",
+0.2678556492003644
+],
+[
+"Godspower Nwawuihe",
+"ARMY",
+0.2525500340569461
+]
+],
+"notes": [
+"ARMY",
+"VT"
+]
+},
+{
+"id": "duke-ariz",
+"espn": "401915453",
+"kick_utc": "2026-12-28T22:00Z",
+"conf_a": "ACC",
+"conf_h": "Big 12",
+"spread_home": 10.0,
+"ml_a": 295,
+"ml_h": -375,
+"name_a": "Duke Blue Devils",
+"name_h": "Arizona Wildcats",
+"rec_a": "7-5",
+"rec_h": "9-3",
+"venue": "Snapdragon Stadium",
+"neutral": true,
+"a": "DUKE",
+"h": "ARIZ",
+"ra": null,
+"rh": 16,
+"line": "ARIZ -10",
+"total": 50.5,
+"ma": 25.351875647447642,
+"mh": 26.853680699181588,
+"pa": 19.4696875,
+"ph": 30.0946125,
+"win": "ARIZ",
+"pw": 0.762625,
+"script": [
+0.55585,
+0.09365,
+0.3505
+],
+"td": [
+[
+"Nate Sheppard",
+"DUKE",
+0.606829889902238
+],
+[
+"Kedrick Reescano",
+"ARIZ",
+0.40370549265621064
+],
+[
+"Noah Fifita",
+"ARIZ",
+0.3720095476178228
+]
+],
+"notes": [
+"DUKE",
+"ARIZ"
+]
+}
+]
+}
