@@ -136,6 +136,54 @@ def injuries(roster, played):
     return {"week": wk, "report": rep, "res": res, "res_week": lw}
 
 
+# team dashboard cards: (key, higher is better?) -- rank 1 is the best team either way, except blitz rate (1 = blitzes most)
+DASH = [("ppg", True), ("ppp", True), ("epa", True), ("succ", True), ("prs", False), ("sk", False),
+        ("papg", False), ("pappp", False), ("depa", False), ("blitz", True), ("dprs", True), ("dsk", True)]
+
+
+def dash():
+    """Season-to-date cards for the top of each team page (regular season, finished games only). Facts, not estimates:
+    points from the schedule file, plays and dropbacks from nflverse play-by-play, pressures and blitzes from PFR's charting
+    (nflverse advstats). Pressure and blitz rates use only games PFR has charted, over the same games' dropbacks."""
+    import pandas as pd
+    g = pd.read_csv(os.path.join(D, "games.csv"), low_memory=False)
+    g = g[(g.season == SEASON) & (g.game_type == "REG") & g.home_score.notna()]
+    sc = pd.concat([pd.DataFrame({"game_id": g.game_id, "t": g.home_team, "pf": g.home_score, "pa": g.away_score}),
+                    pd.DataFrame({"game_id": g.game_id, "t": g.away_team, "pf": g.away_score, "pa": g.home_score})])
+    p = pd.read_csv(os.path.join(D, f"play_by_play_{SEASON}.csv.gz"), low_memory=False,
+                    usecols=["game_id", "season_type", "posteam", "defteam", "play_type", "two_point_attempt", "qb_dropback", "epa", "success", "sack"])
+    p = p[(p.season_type == "REG") & p.game_id.isin(g.game_id) & (p.two_point_attempt != 1)]
+    pl = p[p.play_type.isin(["pass", "run"])]
+    db = p[(p.qb_dropback == 1) & p.epa.notna()]
+    a = pd.read_csv(os.path.join(D, f"advstats_week_pass_{SEASON}.csv"))
+    a = a[(a.season == SEASON) & (a.game_type == "REG")]
+    charted = set(a.game_id)
+    dbc = db[db.game_id.isin(charted)]
+    T = sorted(set(sc.t))
+    gp = sc.groupby("t").size()
+    v = pd.DataFrame(index=T)
+    v["ppg"] = sc.groupby("t").pf.sum() / gp
+    v["papg"] = sc.groupby("t").pa.sum() / gp
+    v["ppp"] = sc.groupby("t").pf.sum() / pl.groupby("posteam").size()
+    v["pappp"] = sc.groupby("t").pa.sum() / pl.groupby("defteam").size()
+    v["epa"] = db.groupby("posteam").epa.mean()
+    v["depa"] = db.groupby("defteam").epa.mean()
+    v["succ"] = db.groupby("posteam").success.mean()
+    v["sk"] = db.groupby("posteam").sack.mean()
+    v["dsk"] = db.groupby("defteam").sack.mean()
+    v["prs"] = a.groupby("team").times_pressured.sum() / dbc.groupby("posteam").size()
+    v["dprs"] = a.groupby("opponent").times_pressured.sum() / dbc.groupby("defteam").size()
+    v["blitz"] = a.groupby("opponent").times_blitzed.sum() / dbc.groupby("defteam").size()
+    teams = {}
+    for k, hi in DASH:
+        rk = v[k].rank(ascending=not hi, method="min")
+        for t in T:
+            if pd.notna(v.at[t, k]):
+                teams.setdefault(t, {})[k] = [round(float(v.at[t, k]), 4), int(rk[t])]
+    avg = {k: round(float(v[k].mean()), 4) for k, _ in DASH}
+    return {"teams": teams, "avg": avg, "games": int(len(g)), "charted": len(charted)}
+
+
 def build(dst):
     TS = team_stats()
     B, P = box()
@@ -185,7 +233,7 @@ def build(dst):
     out = {"season": SEASON, "through": st.get("through"), "last": st.get("last"),
            "standings": {"teams": st["teams"], "divs": st["divs"]},
            "inj_week": INJ["week"], "res_week": INJ["res_week"], "report": INJ["report"], "res": INJ["res"],
-           "games": games, "sched": sched, "players": {p: P[p] for p in used if p in P}}
+           "games": games, "sched": sched, "dash": dash(), "players": {p: P[p] for p in used if p in P}}
     with open(dst, "w") as f:
         json.dump(out, f, separators=(",", ":"))
     fin = sum(1 for g in games.values() if g["fin"])

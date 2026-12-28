@@ -13,6 +13,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
@@ -116,6 +117,19 @@ def fetch_game(e, force):
         save(p, props(gid))
 
 
+def injuries(waits=(5, 15, 30)):
+    """ESPN's injury feed, tried again after each wait. Stops the run if it is still empty: the league always has someone listed, so an
+    empty feed is a failed download, and saving it would sim every injured player as healthy (Dec 25, 2026)."""
+    for w in (*waits, None):
+        inj = get(f"{SITE}/injuries")
+        if any(t.get("injuries") for t in inj.get("injuries", [])):
+            return inj
+        if w is not None:
+            print(f"injury feed came back empty, trying again in {w}s", flush=True)
+            time.sleep(w)
+    sys.exit("STOPPED: ESPN's injury feed is empty after every retry. data/injuries.json was left as it was. Run this again before run_nba.py.")
+
+
 def main():
     today = "--today" in sys.argv
     now = datetime.now(timezone.utc) - timedelta(hours=5)
@@ -130,7 +144,7 @@ def main():
         todo += [x for x in ev if x.get("stype") in (2, 3, 5)]  # regular season, playoffs, play-in
     with ThreadPoolExecutor(8) as ex:
         list(ex.map(lambda e: fetch_game(e, today), todo))
-    inj = get(f"{SITE}/injuries")
+    inj = injuries()
     rows = [dict(team=(i.get("athlete", {}).get("team") or {}).get("abbreviation"), id=(i.get("athlete", {}).get("links") or [{}])[0].get("href", "").split("/id/")[-1].split("/")[0],
                  name=i.get("athlete", {}).get("displayName"), status=i.get("status"), date=i.get("date"), short=i.get("shortComment"), detail=(i.get("details") or {}).get("type"),
                  ret=(i.get("details") or {}).get("returnDate")) for t in inj.get("injuries", []) for i in t.get("injuries", [])]
