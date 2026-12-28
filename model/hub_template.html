@@ -535,6 +535,7 @@ body.noscroll{overflow:hidden}
 .tldivs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.tldv{margin:0;display:flex;flex-direction:column;gap:2px}.tldv h4{margin:0 0 6px}
 .tlpk{display:flex;align-items:center;gap:8px;padding:7px 8px;border-radius:8px;color:var(--fg);text-decoration:none;min-width:0}.tlpk:hover{background:rgba(255,255,255,.05)}.tlpk span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tlpk small{font:12px var(--mono);color:var(--mut)}
 .tlhero{display:flex;align-items:center;gap:16px;margin:8px 0 4px}.tlg.tlhl{width:64px;height:64px;flex:none}.tlhero h3{margin:0;font:800 clamp(22px,4vw,30px)/1.1 var(--body)}.tlhero p{margin:3px 0 0;color:var(--mut)}.tlrec{margin-left:auto;text-align:right}.tlrec b{display:block;font:800 clamp(26px,5vw,36px)/1 var(--mono)}.tlrec small{font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.tldash{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:14px 0}.tldb h4{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.tldb h4 small{font:500 12px var(--sans,inherit);color:var(--mut);text-transform:none;letter-spacing:0}.tldc{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}.tldc>div{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;min-width:0;display:flex;flex-direction:column;gap:2px}.tldc small{font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}.tldc .v{display:flex;align-items:baseline;justify-content:space-between;gap:8px}.tldc b{font:700 22px var(--mono)}.tldc em{font:700 11px var(--mono);font-style:normal;padding:2px 7px;border-radius:999px;background:var(--line);color:var(--fg,inherit);white-space:nowrap}.tldc em.g{background:var(--grn-d);color:var(--grn)}.tldc em.r{background:var(--red-d);color:var(--red)}.tldc span{font-size:12.5px;color:var(--mut)}.tldc span i{font-style:normal;font-weight:600}.tldc span i.g{color:var(--grn)}.tldc span i.r{color:var(--red)}.tldn{font-size:12px;color:var(--mut);margin:2px 0 0}
 .tlkp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}.tlkp>div{background:var(--pan);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;min-width:0}.tlkp small{display:block;font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}.tlkp b{display:block;font:700 20px var(--mono);margin:3px 0}.tlkp b.up{color:var(--grn)}.tlkp b.dn{color:var(--red)}.tlkp span{font-size:12.5px;color:var(--mut)}
 .tlgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px}.tlgrid>.mblock{margin:0;min-width:0}
 .tldt td:first-child,.tldt th:first-child{text-align:left}.tldt td a{color:var(--fg);text-decoration:none}.tldt tr.on td{background:rgba(255,255,255,.05);font-weight:700}
@@ -4119,6 +4120,23 @@ function matchup(a,h,g){
   <section class="mblock"><h4>When ${h} has the ball <span class="kind ctx">Context</span></h4>${units(a,'def',h,'off')}<p class="note">${UNOTE}</p></section>
   ${g&&g.report?`<p><a class="btn fill" href="${esc(g.report)}">Open the full Game Book</a></p>`:''}`}
 
+/* team dashboard: season-to-date offense and defense cards (nflteam.json "dash", built by hub_nflteam.dash()). Facts, ranked 1-32, with league average */
+const TLDS={o:[['ppg','Points per game','pts',1],['ppp','Points per play','pp',1],['epa','EPA per dropback','epa',1],['succ','Dropback success rate','pct',1],['prs','O-line protection','prot',1]],
+ d:[['papg','Points allowed per game','pts',1],['pappp','Points per play allowed','pp',1],['depa','EPA per dropback allowed','epa',1],['blitz','Blitz rate','pct',0],['dprs','Pass rush','rush',1]]};
+function tldash(t){const D=TLD.dash;if(!D||!D.teams[t])return'';const T=D.teams[t],A=D.avg,N=Object.keys(D.teams).length;
+  const f=(k,v)=>k==='pts'?v.toFixed(1):k==='pp'?v.toFixed(3).replace(/^0/,''):k==='epa'?(v>0?'+':'')+v.toFixed(2):(v*100).toFixed(1)+'%';
+  const tier=r=>r<=8?'g':r>N-8?'r':'';
+  const vs=(k,key,v,a,ranked)=>{const lo=['papg','pappp','depa','prs','sk'].includes(key),d=v-a,good=lo?d<0:d>0,
+    dd=k==='pts'?Math.abs(d).toFixed(1):k==='pp'?Math.abs(d).toFixed(3).replace(/^0/,''):k==='epa'?Math.abs(d).toFixed(2):(Math.abs(d)*100).toFixed(1)+' pts';
+    if(Math.abs(d)<1e-9)return`League avg ${f(k,a)} · even`;
+    const w=ranked?(good?'better':'worse'):(d>0?'more':'less');return`League avg ${f(k,a)} · <i class="${ranked?(good?'g':'r'):''}">${dd} ${w}</i>`};
+  const card=([key,l,k,ranked])=>{const x=T[key];if(!x)return'';const[v,r]=x;
+    if(k==='prot'||k==='rush'){const s=T[k==='prot'?'sk':'dsk'],sa=A[k==='prot'?'sk':'dsk'];
+      return`<div><small>${l}</small><div class="v"><b>#${r}</b><em class="${tier(r)}">of ${N}</em></div><span>${k==='prot'?'Pressured on':'Pressure on'} ${f('pct',v)} of dropbacks · ${vs('pct',key,v,A[key],1)}</span>${s?`<span>Sack rate ${f('pct',s[0])} (#${s[1]}) · League avg ${f('pct',sa)}</span>`:''}</div>`}
+    return`<div><small>${l}</small><div class="v"><b>${f(k,v)}</b><em class="${ranked?tier(r):''}">#${r}${ranked?'':' most'}</em></div><span>${vs(k,key,v,A[key],ranked)}</span></div>`};
+  const sec=(c,h,sub)=>`<section class="mblock tldb"><h4>${h}<small>${sub}</small></h4><div class="tldc">${TLDS[c].map(card).join('')}</div></section>`;
+  return`<div class="tldash">${sec('o','Offense','Rank 1 = best in the league')}${sec('d','Defense','Rank 1 = best in the league; blitz rate ranks 1 = blitzes most')}
+   <p class="tldn">Regular season to date (${D.games} games). Points from final scores; plays, EPA and success from nflverse play-by-play; pressures and blitzes from Pro Football Reference charting via nflverse (${D.charted} of ${D.games} games charted so far). EPA (expected points added) is how much each dropback changed the team's expected points, sacks and scrambles included; 0 is roughly league average. Success rate = share of dropbacks with positive EPA.</p></div>`}
 /* ---- NFL Teams -> Team lookup: nflteam.json (hub_nflteam.py) · record, division, injuries, every game with box scores ---- */
 let TLD=null,TLP=null;const TL={t:null,f:'res',d:'all',open:null};
 async function tlload(){if(TLD)return TLD;TLP=TLP||fetch('nflteam.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});TLD=await TLP;return TLD}
@@ -4147,7 +4165,7 @@ function tldraw(){const box=$('#v-nfl-team'),S=TLD.standings,t=TL.t;
    <p class="tlsub">Week ${iw||'–'} injury report</p>${rp.length?`<ul class="tlinj">${rp.map(x=>`<li>${stc(x.st)}<b>${esc(x.n)}</b><small>${esc(x.pos)}${x.inj?' · '+esc(x.inj):''}</small></li>`).join('')}</ul>`:'<p class="note">No one listed Out, Doubtful or Questionable.</p>'}
    <p class="tlsub">On a reserve list (played this season)</p>${rs.length?`<ul class="tlinj">${rs.map(x=>`<li><span class="tlst r">${x.st==='Injured reserve'?'IR':'RES'}</span><b>${esc(x.n)}</b><small>${esc(x.pos)} · ${x.g} game${x.g===1?'':'s'} this season</small></li>`).join('')}</ul>`:'<p class="note">None.</p>'}
    <p class="note">From the NFL's official injury report and weekly roster (nflverse). Check inactives before kickoff.</p></section>`;
-  box.innerHTML=head+hero+`<div class="tlgrid">${dtab}${inj}</div>`+tlsched();tlwire()}
+  box.innerHTML=head+hero+`<div class="tlgrid">${dtab}${inj}</div>`+tldash(t)+tlsched();tlwire()}
 const TLF=[['res','Results'],['pass','Passing yards'],['rush','Rushing yards'],['rec','Receiving yards']];
 function tlline(k,x){return k==='pass'?`${x[1]}/${x[2]}, <b>${x[3]}</b> yds${x[4]?`, ${x[4]} TD`:''}${x[5]?`, ${x[5]} INT`:''}`:k==='rush'?`${x[1]} car, <b>${x[2]}</b> yds${x[3]?`, ${x[3]} TD`:''}`:`${x[1]} rec, <b>${x[3]}</b> yds${x[4]?`, ${x[4]} TD`:''}`}
 function tlcard(k,x){const p=tlpl(x[0]),sk=['QB','RB','WR','TE','FB'].includes(p.pos);return`<${sk?`a href="#player-${x[0]}"`:'div'} class="tlcd">${tlface(x[0])}<span><em>${esc(p.n)}</em><small>${esc(p.pos)} · ${tlline(k,x)}</small></span></${sk?'a':'div'}>`}
