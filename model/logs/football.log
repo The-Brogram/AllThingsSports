@@ -1,7 +1,7 @@
-football run Sun Dec 27 2026 07:15 PM ET: nfl-odds (schedule 45 20 * * 0)
+football run Mon Dec 28 2026 02:48 AM ET: nfl-odds (schedule 5 1 * * 1)
 == nfl-odds
-[odds] ok in 16s
+[odds] ok in 3s
     sync: no site repository | settings in sync
-    -> odds.py [20261227]
-    odds snapshot 2026-12-28T00:16Z: 14471 lines logged to /home/runner/work/AllThingsSports/AllThingsSports/model/output/odds_log.csv
-       done in 16s
+    -> odds.py [20261228]
+    odds snapshot 2026-12-28T07:48Z: 1357 lines logged to /home/runner/work/AllThingsSports/AllThingsSports/model/output/odds_log.csv
+       done in 2s
