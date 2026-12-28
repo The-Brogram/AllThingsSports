@@ -1,0 +1,87 @@
+{
+ "date": "20261228",
+ "week": 16,
+ "built": "2026-12-28 08:37",
+ "games": [
+  {
+   "id": "nyg-det",
+   "a": "NYG",
+   "h": "DET",
+   "win": "DET",
+   "pw": 0.69935,
+   "pa": 22.290044798718544,
+   "ph": 28.65073789052444,
+   "ma": 22.905510805852398,
+   "mh": 27.973941723911395,
+   "line": "DET -6.5",
+   "total": 50.5,
+   "likely": [
+    {
+     "player": "Sam LaPorta",
+     "team": "DET",
+     "outcome": "15+ receiving yds",
+     "prob": 0.8067542796711517
+    },
+    {
+     "player": "Jameson Williams",
+     "team": "DET",
+     "outcome": "30+ receiving yds",
+     "prob": 0.784478514825667
+    },
+    {
+     "player": "Malik Nabers",
+     "team": "NYG",
+     "outcome": "40+ receiving yds",
+     "prob": 0.7772395757212343
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "team": "DET",
+     "outcome": "15+ receiving yds",
+     "prob": 0.7673640854996755
+    },
+    {
+     "player": "Isaiah Likely",
+     "team": "NYG",
+     "outcome": "30+ receiving yds",
+     "prob": 0.7498187484184637
+    },
+    {
+     "player": "J.J. McCarthy",
+     "team": "NYG",
+     "outcome": "190+ passing yds",
+     "prob": 0.7304013442292072
+    },
+    {
+     "player": "Malachi Fields",
+     "team": "NYG",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7129898584536537
+    },
+    {
+     "player": "Jared Goff",
+     "team": "DET",
+     "outcome": "220+ passing yds",
+     "prob": 0.7128680333780094
+    }
+   ],
+   "td": [
+    {
+     "player": "Jahmyr Gibbs",
+     "team": "DET",
+     "prob": 0.6819235712212798
+    },
+    {
+     "player": "Cam Skattebo",
+     "team": "NYG",
+     "prob": 0.38644611353545344
+    },
+    {
+     "player": "Jameson Williams",
+     "team": "DET",
+     "prob": 0.29345212118346814
+    }
+   ]
+  }
+ ]
+}
