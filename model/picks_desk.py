@@ -87,6 +87,11 @@ def save(d):
     json.dump(d, open(SRC, "w"), indent=1)
     if os.path.isdir(os.path.dirname(HUB)):
         shutil.copy2(SRC, HUB)
+        try:  # graded picks join the Bet Tracker's "Follow the Brogram" record
+            import hub_follow
+            hub_follow.build()
+        except Exception as e:  # noqa: BLE001
+            print("Follow the Brogram not updated:", repr(e))
     return d
 
 

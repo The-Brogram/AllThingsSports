@@ -399,6 +399,12 @@ def main():
             files["picks.json"] = os.path.join(HUB, "picks.json")
     except Exception as e:  # noqa: BLE001  a picks problem must not stop the hub from building
         print("Picks skipped:", repr(e))
+    try:  # Bet Tracker "Follow the Brogram": history + graded Picks Desk picks. Only this computer has picks/, so GitHub runs leave follow.json alone
+        import hub_follow
+        if os.path.exists(hub_follow.HIST):
+            files["follow.json"] = hub_follow.build()[0]
+    except Exception as e:  # noqa: BLE001
+        print("Follow the Brogram skipped:", repr(e))
     # No team logos on the hub since Dec 23, 2026 (league and school trademarks): pages draw team-colour badges from
     # data/team_colors.json, put into the page below. Old logo files are removed from the hub folder.
     shutil.rmtree(os.path.join(HUB, "logos"), ignore_errors=True)

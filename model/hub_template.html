@@ -923,6 +923,13 @@ body.noscroll{overflow:hidden}
 .hmopen .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .hmopen .acts button{font:600 12px var(--body);border:1px solid var(--line2);background:var(--bg);color:var(--fg);border-radius:999px;padding:5px 11px;cursor:pointer}
 .hmopen .acts button[data-hs="won"]{border-color:var(--grn);color:var(--grn)}.hmopen .acts button[data-hs="lost"]{border-color:var(--red);color:var(--red)}
+.flw .fsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:6px 0 12px}.flw .fsum>div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-width:0}.flw .fsum small{display:block;font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}.flw .fsum b{display:block;font:700 26px/1.15 var(--disp);font-variant-numeric:tabular-nums;margin-top:4px}.flw .fsum span{font-size:12px;color:var(--mut)}
+.flw .fsum .up{color:var(--grn)}.flw .fsum .dn{color:var(--red)}.flw .fset{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 10px}.flw .fset input{width:80px;font:500 14px var(--body);border:1px solid var(--line2);border-radius:8px;padding:6px 8px;background:var(--bg);color:var(--fg)}
+.flw .fwmon{margin:16px 0 6px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;font:700 13px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}.flw .fwmon b.up{color:var(--grn)}.flw .fwmon b.dn{color:var(--red)}
+.flw .fwp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:10px 12px;border:1px solid var(--line);border-left:4px solid var(--line2);border-radius:10px;margin-bottom:6px;background:var(--bg)}.flw .fwp.won{border-left-color:var(--grn)}.flw .fwp.lost{border-left-color:var(--red)}
+.flw .fwp .fwm{font:600 11px var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.05em;display:flex;gap:8px;flex-wrap:wrap}.flw .fwp .fwb{font-weight:650;min-width:0;overflow-wrap:anywhere}.flw .fwp .fwr{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.flw .fwp .fwr b{display:block;font:700 15px var(--mono)}.flw .fwp .fwr b.up{color:var(--grn)}.flw .fwp .fwr b.dn{color:var(--red)}.flw .fwp .fwr small{color:var(--mut);font-size:12px}
+.flw .fwl{grid-column:1/-1;list-style:none;margin:4px 0 0;padding:0;display:grid;gap:2px;font-size:13px}.flw .fwl li{display:flex;gap:6px;align-items:baseline}.flw .fwl i{font-style:normal;font-weight:800;width:14px;flex:none}.flw .fwl i.won{color:var(--grn)}.flw .fwl i.lost{color:var(--red)}.flw .fwl em{font-style:normal;color:var(--mut);font-size:12px}
+@media (max-width:560px){.flw .fsum b{font-size:21px}}
 .trtop{margin-bottom:6px}.trtop h2{margin:8px 0 6px}
 .hmtease b.up{color:var(--grn)}.hmtease b.dn{color:var(--red)}
 .tcal{background:var(--pan);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
@@ -1888,10 +1895,10 @@ const NAV=[
  {k:'about',n:'About',v:['about'],hide:true},
  {k:'investing',n:'Investing',v:['investing'],hide:true},
  {k:'inv',n:'AllThingsInvesting',hide:true,v:['inv-about'],tabs:[{n:'Big Picture',v:['inv-big']},{n:'News',v:['inv-news']},{n:'Markets',v:['inv-markets']},{n:'Grader',v:['inv-grader','inv-stock']},{n:'Portfolio',v:['inv-portfolio']},{n:'Track record',v:['inv-record']},{n:'Learn',v:['inv-learn']}]},
- {k:'tracker',n:'Bet Tracker',right:true,tabs:[{n:'Overview',v:['tracker']},{n:'All bets',v:['tracker-bets']},{n:'Parlay builder',v:['tracker-build']}]}];
+ {k:'tracker',n:'Bet Tracker',right:true,tabs:[{n:'Overview',v:['tracker']},{n:'Follow the Brogram',v:['tracker-follow']},{n:'All bets',v:['tracker-bets']},{n:'Parlay builder',v:['tracker-build']}]}];
 const navto=v=>v==='weeks'?'week-'+cur:v==='cfb-weeks'?(typeof CS!=='undefined'&&CS.wk?'cfb-week-'+CS.wk:'cfb'):v;
 const navfirst=s=>s.tabs?navto(s.tabs[0].v[0]):navto(s.v[0]);
-function navkey(v){const h=location.hash.slice(1);if(v==='tracker'){const m=h.match(/^tracker-(bets|build)$/);return m?'tracker-'+m[1]:'tracker'}if(v!=='cash')return v;const m=h.match(/^cash-(nfl|cfb|nba)$/);return m?'cash-'+m[1]:'cash-nfl'}
+function navkey(v){const h=location.hash.slice(1);if(v==='tracker'){const m=h.match(/^tracker-(bets|build|follow)$/);return m?'tracker-'+m[1]:'tracker'}if(v!=='cash')return v;const m=h.match(/^cash-(nfl|cfb|nba)$/);return m?'cash-'+m[1]:'cash-nfl'}
 function navsync(v){const key=navkey(v);let S=NAV[0],T=null;
   for(const s of NAV){if(s.v&&s.v.includes(key)){S=s;break}const t=(s.tabs||[]).find(t=>t.v.includes(key));if(t){S=s;T=t;break}}
   const IVT=S.k==='inv';$('#tbs').setAttribute('aria-label',IVT?'AllThingsInvesting sections':'Sports');
@@ -3832,7 +3839,7 @@ function route(){const h=location.hash.slice(1)||(window.HUBSTART||''),m=h.match
   else if(gg){cur=gg.week;show('weeks');week(cur,gg.id)}
   else if(/^cash(-bets|-build)?$/.test(h)){location.replace('#tracker'+h.slice(4));return}
   else if(/^cash-(nfl|cfb|nba)$/.test(h)){show('cash');cash(h.slice(5))}
-  else if(/^tracker(-bets|-build)?$/.test(h)){show('tracker');tracker(h.slice(7))}
+  else if(/^tracker(-bets|-build|-follow)?$/.test(h)){show('tracker');tracker(h.slice(7))}
   else if(m&&weeks.includes(+m[1])){cur=+m[1];show('weeks');week(cur)}else if(h==='compare'){show('compare')}else if(/^nfl-team(-[A-Z]{2,3})?$/.test(h)){show('nfl-team');nflteam(h.slice(9)||null)}else if(/^nfl-(standings|race|leaders)(-[a-z]+)?$/.test(h)){const v=h.split('-').slice(0,2).join('-');show(v);nflst(v,h.split('-')[2]||null)}else if(h==='record'){show('record')}
   else if(h==='players'||p){show('players');players(p?p[1]:null)}
   else if(/^nfl-sl(-[A-Z]{1,2})?$/.test(h)){show('nfl-sl');nflsl(h.slice(7)||null)}
@@ -5568,8 +5575,49 @@ function hmbind(){const host=$('#hmtrack');if(!host)return;
     if(HM.fmt==='x'){b.fmt='x';b.dec=d}CASH.bets.unshift(b);cashsave();HM.msg='Logged. Mark it Won, Lost or Push when it settles.';hmredraw();HM.msg=''}}
 function hmmini(){const w=hmsum(hmin(hmspan('week'))),open=CASH.bets.filter(b=>b&&b.status==='open').length;
   return`<section class="hmtease"><div><h2>Your bet tracker</h2><p class="note">${CASH.bets.length?`This week <b class="${hmcls(w.pr)}">${hmv(w.pr)}</b> · ${w.rec} · ${open} open bet${open===1?'':'s'}`:'Log the bets you place and see your record, ROI chart and a month calendar of wins and losses, in units or dollars. Saved in this browser only; nothing here places a bet.'}</p></div><a class="btn fill" href="#tracker">Open Bet Tracker</a></section>`}
+/* ===================== Bet Tracker: Follow the Brogram (follow.json, written by hub_follow.py) =====================
+   Every graded pick: the record through Dec 27, 2026 from Josh's chosen picks, then graded Picks Desk picks. 1 unit = the visitor's stake at the listed odds, no fees. */
+const FL={P:null,sp:'',res:'',stake:null};
+function trfollow(){const host=$('#trfollow');if(!host)return;
+  if(!FL.P){fetch('follow.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{FL.P=j&&Array.isArray(j.picks)?j:{picks:[],unit:25};trfollow()});return}
+  if(FL.stake==null){const v=+hmget('follow-stake','');FL.stake=v>0?v:(FL.P.unit||25)}
+  const sd=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+  const SPF={nfl:'NFL',cfb:'College football',nba:'NBA',nhl:'NHL',ucl:'Champions League',parlay:'Multi-sport',other:'Other'};
+  const st=FL.stake,dd=o=>o>0?1+o/100:1+100/-o,pl=p=>p.result==='won'?st*(p.units||1)*(dd(p.odds)-1):p.result==='lost'?-st*(p.units||1):0;
+  const all=FL.P.picks.filter(p=>p&&p.date&&+p.odds&&/^(won|lost|push)$/.test(p.result));
+  const L=all.filter(p=>(!FL.sp||p.sp===FL.sp)&&(!FL.res||p.result===FL.res));
+  const sum=A=>{const w=A.filter(p=>p.result==='won').length,l=A.filter(p=>p.result==='lost').length,pu=A.filter(p=>p.result==='push').length,pr=A.reduce((a,p)=>a+pl(p),0),stk=A.filter(p=>p.result!=='push').reduce((a,p)=>a+st*(p.units||1),0);return{w,l,pu,pr,stk,roi:stk?pr/stk:0}};
+  const S=sum(L),cls=v=>v>0.004?'up':v<-0.004?'dn':'',sg=v=>(v>0.004?'+':v<-0.004?'−':'')+usd(Math.abs(v)).replace('−','');
+  const seq=L.slice().reverse();let run=0;const pts=[0,...seq.map(p=>run+=pl(p))];
+  const graph=(()=>{if(seq.length<2)return'';const W=640,H=200,Lm=100,R=14,T=14,Bm=26,lo=Math.min(...pts),hi=Math.max(...pts),spn=(hi-lo)||1,x=i=>Lm+(W-Lm-R)*i/(pts.length-1),y=v=>T+(H-T-Bm)*(1-(v-lo)/spn),col=pts[pts.length-1]>=0?'var(--grn)':'var(--red)';
+    const path=pts.map((v,i)=>`${i?'L':'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+    return`<div class="bgw"><h5 class="rh5">Profit over time at ${usd(st)} a pick</h5><svg class="chart bgraph" viewBox="0 0 ${W} ${H}" role="img" aria-label="Profit over time"><line x1="${Lm}" x2="${W-R}" y1="${y(0)}" y2="${y(0)}" stroke="var(--line2)" stroke-dasharray="4 4"/><path d="${path} L${x(pts.length-1)},${y(0)} L${x(0)},${y(0)} Z" fill="${col}" opacity=".1"/><path d="${path}" fill="none" stroke="${col}" stroke-width="2.2" stroke-linejoin="round"/>
+     <text x="${Lm-8}" y="${y(hi)+4}" text-anchor="end">${sg(hi)}</text><text x="${Lm-8}" y="${y(lo)+4}" text-anchor="end">${hi===lo?'':sg(lo)}</text><text x="${Lm-8}" y="${y(0)+4}" text-anchor="end" class="av">${Math.abs(y(0)-y(hi))>16&&Math.abs(y(0)-y(lo))>16?'$0':''}</text>
+     <text x="${Lm}" y="${H-6}">${sd(seq[0].date)}</text><text x="${W-R}" y="${H-6}" text-anchor="end">${sd(seq[seq.length-1].date)} · ${seq.length} picks</text></svg></div>`})();
+  const months=new Map();L.forEach(p=>{const k=p.date.slice(0,7);if(!months.has(k))months.set(k,[]);months.get(k).push(p)});
+  const mname=k=>new Date(k+'-15T12:00:00').toLocaleDateString('en-US',{month:'long',year:'numeric'});
+  const dname=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+  const card=p=>{const v=pl(p),legs=(p.legs||[]);return`<div class="fwp ${p.result}"><div style="min-width:0"><div class="fwm"><span>${dname(p.date)}</span><span>${esc(SPF[p.sp]||p.sp)}</span>${p.kind!=='single'?`<span>${legs.length} legs</span>`:''}${p.units&&p.units!==1?`<span>${p.units} units</span>`:''}</div><div class="fwb">${esc(p.bet)}</div></div>
+    <div class="fwr"><b class="${cls(v)}">${p.result==='push'?'Push':sg(v)}</b><small>${camer(p.odds)} · ${HRES[p.result]}</small></div>
+    ${legs.length?`<ol class="fwl">${legs.map(l=>`<li><i class="${l.result}">${l.result==='won'?'✓':l.result==='lost'?'✗':'•'}</i><span>${esc(l.bet)}${l.game&&!l.bet.includes(l.game)?` <em>· ${esc(l.game)}</em>`:''}</span></li>`).join('')}</ol>`:''}</div>`};
+  const sports=[...new Set(all.map(p=>p.sp))];
+  host.innerHTML=`<div class="flw">
+   <div class="fsum"><div><small>Record</small><b>${S.w}-${S.l}${S.pu?'-'+S.pu:''}</b><span>${S.w+S.l?Math.round(100*S.w/(S.w+S.l))+'% won':'No graded picks'}</span></div>
+    <div><small>Profit at ${usd(st)} a pick</small><b class="${cls(S.pr)}">${sg(S.pr)}</b><span>${(S.pr/st>=0?'+':'−')+Math.abs(S.pr/st).toFixed(2)} units</span></div>
+    <div><small>Return on money bet</small><b class="${cls(S.roi)}">${(S.roi>=0?'+':'−')+Math.abs(S.roi*100).toFixed(1)}%</b><span>on ${usd(S.stk)} bet</span></div>
+    <div><small>Picks</small><b>${L.length}</b><span>${seq.length?sd(seq[0].date)+' to '+sd(seq[seq.length-1].date):''}</span></div></div>
+   <div class="fset"><label>Your stake per pick $ <input id="flst" inputmode="decimal" value="${st}"></label>
+    <select id="flsp" aria-label="Sport"><option value="">All sports</option>${sports.map(k=>`<option value="${k}"${FL.sp===k?' selected':''}>${esc(SPF[k]||k)}</option>`).join('')}</select>
+    <select id="flres" aria-label="Result"><option value="">Wins and losses</option><option value="won"${FL.res==='won'?' selected':''}>Wins</option><option value="lost"${FL.res==='lost'?' selected':''}>Losses</option></select></div>
+   ${graph}
+   ${[...months].map(([k,A])=>{const m=sum(A);return`<div class="fwmon"><span>${mname(k)}</span><span>${m.w}-${m.l}${m.pu?'-'+m.pu:''} · <b class="${cls(m.pr)}">${sg(m.pr)}</b></span></div>${A.map(card).join('')}`}).join('')||'<p class="note">No picks match these filters.</p>'}
+   <p class="note">Every graded pick is here, wins and losses. Picks through Dec 27, 2026 are the Brogram's own picks at the market price when they were taken; from Dec 28 on, every pick of the day and parlay posted on the home page joins once it is graded. Profit assumes the same stake on every pick (a 2-unit pick counts double) at the listed odds, with no fees. Past results do not predict future results, and nothing here places a bet.</p></div>`;
+  $('#flst').onchange=e=>{const v=+e.target.value;if(v>0){FL.stake=v;hmput('follow-stake',String(v))}trfollow()};
+  $('#flsp').onchange=e=>{FL.sp=e.target.value;trfollow()};$('#flres').onchange=e=>{FL.res=e.target.value;trfollow()}}
+/* ===================== end Follow the Brogram ===================== */
 function tracker(sub){const box=$('#v-tracker');
   if(sub==='-bets'){box.innerHTML=`<div class="trtop"><div><div class="eyebrow"><span>Bet Tracker</span></div><h2>All bets</h2><p class="note">Every bet you have logged, your money over time, and a backup code to move them to another device.</p></div></div><div id="cashbets"></div>`;cashbets();return}
+  if(sub==='-follow'){box.innerHTML=`<div class="trtop"><div><div class="eyebrow"><span>Bet Tracker</span></div><h2>Follow the Brogram</h2><p class="note">Every graded pick, win or lose, as if you had bet each one at the listed odds.</p></div></div><div id="trfollow"><p class="note">Loading…</p></div>`;trfollow();return}
   if(sub==='-build'){box.innerHTML=`<div class="trtop"><div><div class="eyebrow"><span>Bet Tracker</span></div><h2>Parlay builder</h2></div></div><div id="cashbuild"></div>`;cashbuild();return}
   box.innerHTML=`<div id="hmtrack">${hmtrack()}</div>`;hmbind()}
 function home(){const box=$('#v-home');
