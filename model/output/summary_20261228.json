@@ -1,7 +1,7 @@
 {
  "date": "20261228",
  "week": 16,
- "built": "2026-12-28 18:34",
+ "built": "2026-12-28 19:07",
  "games": [
   {
    "id": "nyg-det",
@@ -20,66 +20,72 @@
      "player": "Malik Nabers",
      "team": "NYG",
      "outcome": "40+ receiving yds",
-     "prob": 0.7709440634673835
+     "prob": 0.7704453162438615
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "team": "DET",
+     "outcome": "60+ rushing yds",
+     "prob": 0.763662761953657
     },
     {
      "player": "Isaiah Likely",
      "team": "NYG",
      "outcome": "30+ receiving yds",
-     "prob": 0.7484594637721363
-    },
-    {
-     "player": "Sam LaPorta",
-     "team": "DET",
-     "outcome": "20+ receiving yds",
-     "prob": 0.7428755910290007
-    },
-    {
-     "player": "J.J. McCarthy",
-     "team": "NYG",
-     "outcome": "190+ passing yds",
-     "prob": 0.723718102767043
-    },
-    {
-     "player": "Malachi Fields",
-     "team": "NYG",
-     "outcome": "20+ receiving yds",
-     "prob": 0.713297909617259
-    },
-    {
-     "player": "Jared Goff",
-     "team": "DET",
-     "outcome": "220+ passing yds",
-     "prob": 0.7123750829800558
-    },
-    {
-     "player": "Jahmyr Gibbs",
-     "team": "DET",
-     "outcome": "20+ receiving yds",
-     "prob": 0.702950311317944
+     "prob": 0.7473962365432482
     },
     {
      "player": "Jameson Williams",
      "team": "DET",
      "outcome": "40+ receiving yds",
-     "prob": 0.7013937158769109
+     "prob": 0.7415496643335703
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "team": "DET",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7296673404083365
+    },
+    {
+     "player": "Jared Goff",
+     "team": "DET",
+     "outcome": "220+ passing yds",
+     "prob": 0.7271370240586615
+    },
+    {
+     "player": "J.J. McCarthy",
+     "team": "NYG",
+     "outcome": "190+ passing yds",
+     "prob": 0.7249401329461849
+    },
+    {
+     "player": "Sam LaPorta",
+     "team": "DET",
+     "outcome": "25+ receiving yds",
+     "prob": 0.7165049837353563
+    },
+    {
+     "player": "Malachi Fields",
+     "team": "NYG",
+     "outcome": "20+ receiving yds",
+     "prob": 0.7047264403737303
     }
    ],
    "td": [
     {
      "player": "Jahmyr Gibbs",
      "team": "DET",
-     "prob": 0.6855271208113204
+     "prob": 0.7419428780245471
     },
     {
      "player": "Cam Skattebo",
      "team": "NYG",
-     "prob": 0.3827024884526103
+     "prob": 0.3850704493987819
     },
     {
-     "player": "Isiah Pacheco",
+     "player": "Amon-Ra St. Brown",
      "team": "DET",
-     "prob": 0.29253996059323706
+     "prob": 0.3718246108107664
     }
    ]
   }

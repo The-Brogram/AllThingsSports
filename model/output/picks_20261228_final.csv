@@ -1,14 +1,14 @@
 date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
-20261228,401873155,NYG@DET,prop,Jahmyr Gibbs,4429795.0,Total Rushing Yards (incl. overtime),under,105.5,,0.6808241169476301,0.15701459313810628,True
-20261228,401873155,NYG@DET,prop,Tyrone Tracy Jr.,4360516.0,Total Rushing Yards (incl. overtime),under,22.5,,0.572357582775253,0.04854805896572911,True
-20261228,401873155,NYG@DET,prop,Malik Nabers,4595348.0,Total Receiving Yards (incl. overtime),under,75.5,,0.542295956998774,0.01848643318925014,False
-20261228,401873155,NYG@DET,prop,Amon-Ra St. Brown,4374302.0,Total Receiving Yards (incl. overtime),under,68.5,,0.5251239232443643,0.001314399434840463,True
-20261228,401873155,NYG@DET,prop,J.J. McCarthy,4433970.0,Total Passing Yards (incl. overtime),over,223.5,,0.5159198721175573,-0.007889651691966537,False
-20261228,401873155,NYG@DET,prop,Jahmyr Gibbs,4429795.0,Total Receiving Yards (incl. overtime),under,37.5,,0.5148085105135681,-0.009001013295955707,False
-20261228,401873155,NYG@DET,prop,Jameson Williams,4426388.0,Total Receiving Yards (incl. overtime),under,66.5,,0.5139902826353806,-0.009819241174143234,False
-20261228,401873155,NYG@DET,prop,Sam LaPorta,4430027.0,Total Receiving Yards (incl. overtime),under,39.5,,0.5127653558807818,-0.011044167928742077,False
-20261228,401873155,NYG@DET,prop,Isaiah Likely,4361050.0,Total Receiving Yards (incl. overtime),under,52.5,,0.5114076683981246,-0.012401855411399265,False
-20261228,401873155,NYG@DET,prop,Jared Goff,3046779.0,Total Passing Yards (incl. overtime),over,262.5,,0.5072496544328137,-0.016559869376710168,False
-20261228,401873155,NYG@DET,prop,Cam Skattebo,4696981.0,Total Rushing Yards (incl. overtime),under,45.5,,0.5054313433472102,-0.018378180462313654,True
-20261228,401873155,NYG@DET,prop,Malachi Fields,4682648.0,Total Receiving Yards (incl. overtime),under,36.5,,0.5006646018427847,-0.023144921966739118,False
-20261228,401873155,NYG@DET,game,,,NYG moneyline,,,262.0,,0.02699399999999985,True
+20261228,401873155,NYG@DET,prop,Jahmyr Gibbs,4429795.0,Total Rushing Yards (incl. overtime),under,105.5,,0.5712799578552757,0.04747043404575191,False
+20261228,401873155,NYG@DET,prop,Tyrone Tracy Jr.,4360516.0,Total Rushing Yards (incl. overtime),under,22.5,,0.5708148809454673,0.04700535713594345,True
+20261228,401873155,NYG@DET,prop,Amon-Ra St. Brown,4374302.0,Total Receiving Yards (incl. overtime),over,68.5,,0.5520971805799736,0.028287656770449754,True
+20261228,401873155,NYG@DET,prop,Malik Nabers,4595348.0,Total Receiving Yards (incl. overtime),under,74.5,,0.5362464332897456,0.012436909480221803,False
+20261228,401873155,NYG@DET,prop,Jared Goff,3046779.0,Total Passing Yards (incl. overtime),over,257.5,,0.5287457398541374,0.004936216044613584,False
+20261228,401873155,NYG@DET,prop,Isaiah Likely,4361050.0,Total Receiving Yards (incl. overtime),under,53.5,,0.5215963735137306,-0.002213150295793276,False
+20261228,401873155,NYG@DET,prop,Jameson Williams,4426388.0,Total Receiving Yards (incl. overtime),over,63.5,,0.5204730272526493,-0.003336496556874513,False
+20261228,401873155,NYG@DET,prop,J.J. McCarthy,4433970.0,Total Passing Yards (incl. overtime),over,222.5,,0.5160836242290093,-0.007725899580514506,False
+20261228,401873155,NYG@DET,prop,Malachi Fields,4682648.0,Total Receiving Yards (incl. overtime),under,37.5,,0.5114619091947602,-0.012347614614763636,False
+20261228,401873155,NYG@DET,prop,Jahmyr Gibbs,4429795.0,Total Receiving Yards (incl. overtime),over,36.5,,0.5069002797357993,-0.016909244073724516,False
+20261228,401873155,NYG@DET,prop,Sam LaPorta,4430027.0,Total Receiving Yards (incl. overtime),under,41.5,,0.503251389858272,-0.020558133951251834,False
+20261228,401873155,NYG@DET,prop,Cam Skattebo,4696981.0,Total Rushing Yards (incl. overtime),under,45.5,,0.5021671143276522,-0.021642409481871683,True
+20261228,401873155,NYG@DET,game,,,NYG moneyline,,,275.0,,0.06387499999999979,False
