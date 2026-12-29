@@ -820,12 +820,22 @@
     },
     "20261228": {
       "notes": {
-        "NYG_": "J.J. McCarthy starts at QB; Jaxson Dart (knee) is on injured reserve and the depth-chart feed still lists him (ESPN injury feed, Dec 23; Giants.com, Dec 26). Darnell Mooney (knee) is out (Giants.com injury report, Dec 26).",
-        "DET_": "Isiah Pacheco (ankle) is inactive; Amon-Ra St. Brown (ribs) is active (ESPN injury feed, Dec 28)."
+        "DET_": "Official inactives (detroitlions.com, Dec 28, 6:45 PM ET): RB Isiah Pacheco (ankle), WR Isaac TeSlaa, OT Devin Cochran, OT Blake Miller, CB Ennis Rakestraw Jr., CB Keith Abney II, edge Tyrus Wheat. Amon-Ra St. Brown (ribs) is active. Sione Vaki returns from a concussion as Jahmyr Gibbs' backup, so rushing lines are held. Jared Goff starts at QB (ESPN lineup).",
+        "NYG_": "Official inactives (Giants.com, Dec 28, 6:45 PM ET): WR Darnell Mooney (knee), G Jon Runyan Jr. (knee), CB Paulson Adebo (shoulder), CB Deonte Banks (concussion), TE Thomas Fidone II, OT J.C. Davis, K Dominic Zvada. J.J. McCarthy starts at QB (ESPN lineup). Right guard Francis Mauigoa returns; Ben Sauls kicks."
       },
-      "qb": {
-        "NYG": "00-0039923"
-      }
+      "out": {
+        "DET": [
+          "00-0037197",
+          "00-0040669"
+        ],
+        "NYG": [
+          "00-0036309",
+          "00-0040225"
+        ]
+      },
+      "hold_rushing": [
+        "DET"
+      ]
     }
   }
 }

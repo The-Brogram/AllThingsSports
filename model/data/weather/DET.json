@@ -40,7 +40,7 @@
     "properties": {
         "units": "us",
         "forecastGenerator": "HourlyForecastGenerator",
-        "generatedAt": "2026-12-29T00:05:04+00:00",
+        "generatedAt": "2026-12-29T00:31:53+00:00",
         "updateTime": "2026-12-28T21:13:00+00:00",
         "validTimes": "2026-12-28T15:00:00+00:00/P7DT10H",
         "elevation": {
