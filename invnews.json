@@ -10,8 +10,104 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-28T17:09:52-05:00",
+ "updated": "2026-12-29T08:09:40-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-29T08:09:40-05:00",
+   "items": [
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield climbs above 5.08% before Fed minutes",
+     "summary": "The 10-year Treasury yield rose to about 5.09% on Tuesday. The 30-year yield hit 5.48%. Weak demand at Monday's bond sales added to the rise. Traders see an 83% chance the Fed raises rates by 0.25 percentage points in January. The Fed shares notes from its December meeting on Wednesday.",
+     "why": "Higher Treasury yields push up borrowing costs such as mortgage rates, and the Fed notes may show how many officials want more increases.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+       "published": "2026-12-29"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
+       "published": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks slip as Cuba strike and chip worries weigh on tech",
+     "summary": "Wall Street ended Monday slightly lower. The S&P 500 fell 0.2%, the Nasdaq fell 0.4% and the Dow lost about 57 points. Reports tied the drop to the US strike on Cuba, a tech sell-off and new worries about limits on chip sales to China. Stock futures were a little lower early Tuesday.",
+     "why": "Small daily drops show investors are nervous about world events and tech stocks, which make up a big part of the major stock indexes.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+       "published": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Trump won't sign AI chip export bill, hitting chip stocks",
+     "summary": "President Trump said he will not sign a new law that tightens limits on selling advanced AI chips to China. It is still expected to become law without his signature. Nvidia fell about 2% and Micron about 3% on Monday. US rare earth miners rose on fears China may hit back.",
+     "why": "Tighter chip export rules could cut sales for chip makers and raise the risk of Chinese trade retaliation, which is why chip stocks reacted.",
+     "companies": [
+      "NVDA",
+      "MU"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+       "published": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "topic": "World",
+     "headline": "US strikes Cuba; cruise stocks fall and oil spike fades",
+     "summary": "US warplanes bombed military sites in Havana on Monday. Trump said he was not finished with Cuba. Cruise-line stocks were among the biggest movers, and gold and bitcoin fell. Oil jumped for a short time, then ended lower, since Cuba is not a big oil buyer.",
+     "why": "Travel companies reacted first because trips near Cuba could be disrupted, while the muted oil move shows traders see little direct supply risk.",
+     "companies": [
+      "RCL"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
+       "published": "2026-12-29"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+       "published": "2026-12-28"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil steadies near $90 as tanker attacks rattle Hormuz",
+     "summary": "Brent crude traded near $90 a barrel and US crude near $80 early Tuesday. Two tankers were struck near Oman on Monday in the Strait of Hormuz, a key oil shipping route. Iran says it will not talk with the US until sanctions end. Brent is up nearly 50% this year.",
+     "why": "Attacks on oil tankers keep supply worries alive, and oil prices feed into gasoline costs and company expenses.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html",
+       "published": "2026-12-28"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-28T17:09:52-05:00",
@@ -567,117 +663,6 @@
        "outlet": "Yahoo Finance",
        "url": "https://finance.yahoo.com/economy/articles/us-consumer-confidence-slumps-92-163332145.html",
        "published": "2026-12-22"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-23T17:09:52-05:00",
-   "items": [
-    {
-     "topic": "Economy",
-     "headline": "Fed's favorite inflation gauge hits a three-year high, above forecasts",
-     "summary": "Prices rose 3.8% in November from a year earlier, above the 3.7% economists expected. Core prices, which leave out food and energy, rose 3.4%, the highest in three years. Stock futures fell and Treasury yields rose after the report. The 10-year yield moved above 5.02%.",
-     "why": "Stubborn inflation makes more Fed rate hikes likely, which can mean higher loan and mortgage rates and pressure on stock prices.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-       "published": "2026-12-23"
-      },
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "US and China extend their trade truce by six months",
-     "summary": "Treasury Secretary Scott Bessent and trade chief Jamieson Greer said the truce now runs to July 10. It was set to end Jan. 10. They said it avoids needless harm to the economy. Reports did not give a direct market reaction to the news.",
-     "why": "The extension delays the risk of new tariffs between the two biggest economies, which matters for companies that sell to or build in China.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "Chip stocks fall on a bill limiting AI chip sales to China, then bounce",
-     "summary": "Congress passed a bill tightening limits on advanced chip exports to China. Chip stocks fell sharply Tuesday, with Nvidia and AMD among the losers. Trump has not said whether he will sign it and told the Wall Street Journal it could cause a trade war. Nvidia rose about 4% Wednesday.",
-     "why": "Chip makers are among the market's biggest companies, so swings in their shares move major stock indexes and many retirement funds.",
-     "companies": [
-      "NVDA",
-      "AMD",
-      "AVGO",
-      "MU"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
-       "published": "2026-12-22"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Dow closes above 50,000 for the first time as stocks rally",
-     "summary": "The Dow rose 325 points, or 0.65%, to 50,106. The S&P 500 gained 0.8% to 7,378 and the Nasdaq rose 1.1%. Chip stocks bounced after Tuesday's drop. Lower oil prices also helped airline stocks.",
-     "why": "A 50,000 Dow is a milestone, and the rebound shows stocks held up despite hotter inflation news that day.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil drops about 3.5% after Trump says no immediate plans to hit Iran",
-     "summary": "US crude and Brent both fell about 3.5%, wiping out Tuesday's gains. Trump said no military action against Iran is planned for now. A strong dollar and a rise in US oil stockpiles also weighed on prices. Attacks on tankers kept the drop from being bigger.",
-     "why": "Cheaper oil can lower gasoline and shipping costs, which helps airlines and consumers, while oil producers' shares can suffer.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html",
-       "published": "2026-12-22"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "New home sales fall to lowest level since 2022",
-     "summary": "New home sales fell to a yearly pace of 562,000 in November. That is down 26% from a year earlier and the lowest since September 2022. The median new home price was $411,800. Mortgage rates are ending 2026 above 7%, and the 10-year Treasury yield is about 5%.",
-     "why": "Weak home sales show higher borrowing costs are hurting buyers, which matters for homebuilders and the wider economy.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-       "published": "2026-12-23"
       }
      ]
     }
