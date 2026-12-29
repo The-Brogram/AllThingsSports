@@ -5,17 +5,17 @@
   "dir": "NW",
   "rain": 0,
   "short": "Sunny",
-  "temp_end": 51,
+  "temp_end": 50,
   "wind_end": "5 mph",
   "rain_end": 0
  },
  "CLEM": {
-  "temp": 59,
+  "temp": 60,
   "wind": "10 mph",
   "dir": "WNW",
   "rain": 0,
   "short": "Sunny",
-  "temp_end": 48,
+  "temp_end": 50,
   "wind_end": "5 mph",
   "rain_end": 0
  },

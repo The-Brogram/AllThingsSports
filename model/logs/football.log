@@ -1,9 +1,33 @@
-football run Tue Dec 29 2026 04:11 PM ET: nfl-review (schedule 15 14 * * 1,2)
-== nfl-review
-[review] ok in 138s
+football run Tue Dec 29 2026 04:55 PM ET: cfb-day (schedule 40 15 * * *)
+== cfb-day
+[nflverse refresh] ok in 2s
+[fetch_cfb.py] ok in 27s
+    postseason slate 2026-12-29: 3 games
+    1866 games on file; 3 fetched
+[parse_cfb.py] ok in 43s
+    1863 games {2025: 934, 2026: 929} 0.5485775630703167 242831 plays 102227 targets 117651 passes 121119 rushes
+    target parse rate 0.9364354616444649 rec tie 0.681033386483023
+[weather_cfb.py] ok in 1s
+    Week 261229: 2 forecasts, 1 indoor, 0 unavailable
+[run_cfb.py] ok in 24s
+    kept pre-kick forecast: ECU @ SC In Progress
+    OKST @ CLEM CLEM -5.5 48.5 | ours 29.4 26.6 | sim 21.6 27.2 | QB ['Broderick Vehrs'] ['Trent Pearman'] {'CLEM': np.float64(0.2), 'OKST': np.float64(0.04)}
+        Caleb Hawkins RB 4.4t 30y 17.7c 91r 50% | Wyatt Young WR 6.6t 46y 0.6c 3r 27% | Justin Bowick WR 5.6t 44y 0.2c 1r 19% | Miles Coleman WR 4.2t 32y 0.2c 1r 12% | William Mason RB 0.6t 2y 5.9c 28r 26% | Chris Barnes WR 2.7t 19y 0.2c 1r 10%
+        Jarvis Green RB 1.3t 8y 9.3c 46r 37% | Chris Denson RB 0.5t 3y 7.9c 37r 31% | Gideon Davidson RB 0.9t 4y 6.8c 34r 29% | Bryant Wesco Jr. WR 5.0t 35y 0.2c 1r 20% | T.J. Moore WR 4.3t 26y 0.2c 1r 21% | Juju Preston WR 2.8t 18y 1.0c 5r 14%
+    HOU @ ORE ORE -6 60.5 | ours 24.2 30.1 | sim 27.3 33.6 | QB ['Keisean Henderson'] ['Dylan Raiola'] {'HOU': np.float64(0.18)}
+        Makhi Hughes RB 1.2t 7y 14.0c 69r 53% | Amare Thomas WR 6.4t 53y 0.2c 1r 28% | Re'Shaun Sanford II RB 0.9t 6y 9.4c 47r 24% | Keisean Henderson QB 0.0t 0y 9.7c 40r 34% | Patrick Overmyer WR 5.7t 38y 0.2c 1r 29% | Trent Walker WR 5.4t 38y 0.1c 1r 24%
+        Brandon Smith RB 1.8t 14y 7.8c 46r 38% | Dierre Hill Jr. RB 1.7t 16y 7.6c 41r 40% | Dakorien Moore WR 4.7t 43y 0.7c 3r 27% | Evan Stewart WR 3.4t 34y 0.2c 1r 17% | Jamari Johnson WR 4.2t 33y 0.2c 1r 23% | Jeremiah McClellan WR 2.7t 29y 0.3c 2r 12%
+    Week 261229: 3 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w261229.pkl
+[report_cfb.py] ok in 12s
+    rendered ecu-sc
+    rendered okst-clem
+    rendered hou-ore
+    output/cfb_w261229_report.html 0.29 MB
+[season.py] ok in 228s
+    Player charts nba: 658 players, seasons [2026, 2027]
     NHL previous weeks: 625 finished games
-    NHL depth: 1715 players, 2013 games this season and last, 72464 skater games, 893621 shot attempts
-    Player charts nhl: 1128 players, seasons [2026, 2027]
+    NHL depth: 1716 players, 2019 games this season and last, 72680 skater games, 894292 shot attempts
+    Player charts nhl: 1130 players, seasons [2026, 2027]
     Player charts nfl: 718 players, seasons [2025, 2026]
     Player charts cfb: 2844 players, seasons [2025, 2026]
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
@@ -12,18 +36,4 @@ football run Tue Dec 29 2026 04:11 PM ET: nfl-review (schedule 15 14 * * 1,2)
     Data freshness NFL: OK - games final through week 16; player stats through week 16; weekly rosters through week 17
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
     Data freshness NBA: OK - games final through 2026-12-28; 482/482 with box scores; 482/482 with shot charts
-       done in 134s
-[checkpoint] ok in 29s
-    Most likely tier (highest 70%+ line per player): 994 calls, predicted 75.6%, hit 77.0% (±2.2%, 90%).
-    
-    Closing line value, first-run picks (positive = market moved toward us):
-                    n   mean  share_positive
-    kind flagged                            
-    game False     55 -0.009           0.309
-         True      62 -0.130           0.226
-    prop False    858  0.139           0.337
-         True     670 -0.019           0.299
-    
-    Value-tier props: mean CLV +0.14 on 858 picks, 34% moved our way. That does not yet support trusting the Value tier.
-       done in 29s
 hub copied to the site
