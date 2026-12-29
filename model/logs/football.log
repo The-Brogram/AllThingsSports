@@ -1,32 +1,6 @@
-football run Tue Dec 29 2026 09:07 AM ET: cfb-run
-== cfb-run
-[nflverse refresh] ok in 1s
-[fetch_cfb.py] ok in 20s
-    postseason slate 2026-12-29: 3 games
-    1866 games on file; 4 fetched
-[parse_cfb.py] ok in 20s
-    1863 games {2025: 934, 2026: 929} 0.5485775630703167 242831 plays 102227 targets 117651 passes 121119 rushes
-    target parse rate 0.9364354616444649 rec tie 0.681033386483023
-[weather_cfb.py] ok in 1s
-    Week 261229: 2 forecasts, 1 indoor, 0 unavailable
-[run_cfb.py] ok in 11s
-    ECU @ SC SC -14 47.5 | ours 21.1 23.4 | sim 16.8 31.9 | QB ['Mitch Griffis'] ['LaNorris Sellers'] {}
-        TJ Engleman Jr. RB 1.6t 7y 11.7c 62r 23% | Landon Sides WR 6.7t 45y 0.2c 1r 22% | Ashton Gray RB 1.1t 5y 10.0c 40r 27% | Tyler Johnson WR 3.7t 24y 0.2c 1r 11% | Ray Ray Joseph Jr. WR 3.2t 20y 0.6c 3r 10% | Dillon Lorick WR 2.5t 19y 0.4c 2r 7%
-        LaNorris Sellers QB 0.0t 0y 11.7c 59r 53% | Jabree Coleman RB 1.5t 9y 8.2c 37r 34% | Mazeo Bennett Jr. WR 3.4t 35y 0.4c 2r 20% | Nyck Harbor WR 3.5t 31y 0.3c 1r 23% | DJ Black WR 2.7t 26y 0.2c 1r 16% | Isaiah Augustave RB 0.8t 4y 4.5c 21r 19%
-    OKST @ CLEM CLEM -3 50.5 | ours 29.4 26.6 | sim 23.7 26.8 | QB ['Broderick Vehrs'] ['Trent Pearman'] {'CLEM': np.float64(0.2), 'OKST': np.float64(0.04)}
-        Caleb Hawkins RB 4.4t 31y 18.0c 92r 54% | Wyatt Young WR 6.7t 48y 0.7c 3r 30% | Justin Bowick WR 5.6t 45y 0.2c 1r 20% | Miles Coleman WR 4.1t 33y 0.2c 1r 14% | William Mason RB 0.6t 3y 6.1c 28r 28% | Chris Barnes WR 2.7t 19y 0.2c 1r 12%
-        Jarvis Green RB 1.4t 9y 9.2c 46r 36% | Chris Denson RB 0.5t 3y 7.9c 36r 31% | Gideon Davidson RB 0.9t 4y 6.8c 34r 30% | Bryant Wesco Jr. WR 5.1t 35y 0.2c 1r 19% | T.J. Moore WR 4.4t 27y 0.2c 1r 20% | Juju Preston WR 2.8t 18y 1.0c 5r 14%
-    HOU @ ORE ORE -4.5 60.5 | ours 24.2 30.1 | sim 28.0 32.7 | QB ['Keisean Henderson'] ['Dylan Raiola'] {'HOU': np.float64(0.18)}
-        Makhi Hughes RB 1.2t 7y 14.1c 70r 54% | Amare Thomas WR 6.4t 54y 0.1c 1r 28% | Re'Shaun Sanford II RB 0.9t 6y 9.4c 47r 25% | Keisean Henderson QB 0.0t 0y 9.9c 42r 35% | Patrick Overmyer WR 5.7t 39y 0.2c 1r 30% | Trent Walker WR 5.4t 38y 0.1c 1r 25%
-        Brandon Smith RB 1.8t 14y 7.7c 45r 38% | Dierre Hill Jr. RB 1.7t 16y 7.5c 40r 38% | Dakorien Moore WR 4.8t 43y 0.7c 3r 27% | Evan Stewart WR 3.4t 34y 0.2c 1r 16% | Jamari Johnson WR 4.2t 33y 0.2c 1r 22% | Jeremiah McClellan WR 2.7t 28y 0.3c 2r 12%
-    Week 261229: 3 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w261229.pkl
-[report_cfb.py] ok in 5s
-    rendered ecu-sc
-    rendered okst-clem
-    rendered hou-ore
-    output/cfb_w261229_report.html 0.29 MB
-[season.py] ok in 134s
-    Player charts nba: 658 players, seasons [2026, 2027]
+football run Tue Dec 29 2026 04:11 PM ET: nfl-review (schedule 15 14 * * 1,2)
+== nfl-review
+[review] ok in 138s
     NHL previous weeks: 625 finished games
     NHL depth: 1715 players, 2013 games this season and last, 72464 skater games, 893621 shot attempts
     Player charts nhl: 1128 players, seasons [2026, 2027]
@@ -35,7 +9,21 @@ football run Tue Dec 29 2026 09:07 AM ET: cfb-run
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
     Hub: Week 17 is current. 240 final, 0 with a Game Book, 16 with lines, 16 early. 42 reports. 1149 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
-    Data freshness NFL: OK - games final through week 16; player stats through week 16; weekly rosters through week 16
+    Data freshness NFL: OK - games final through week 16; player stats through week 16; weekly rosters through week 17
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
     Data freshness NBA: OK - games final through 2026-12-28; 482/482 with box scores; 482/482 with shot charts
+       done in 134s
+[checkpoint] ok in 29s
+    Most likely tier (highest 70%+ line per player): 994 calls, predicted 75.6%, hit 77.0% (±2.2%, 90%).
+    
+    Closing line value, first-run picks (positive = market moved toward us):
+                    n   mean  share_positive
+    kind flagged                            
+    game False     55 -0.009           0.309
+         True      62 -0.130           0.226
+    prop False    858  0.139           0.337
+         True     670 -0.019           0.299
+    
+    Value-tier props: mean CLV +0.14 on 858 picks, 34% moved our way. That does not yet support trusting the Value tier.
+       done in 29s
 hub copied to the site
