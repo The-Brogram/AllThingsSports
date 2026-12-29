@@ -1,0 +1,25 @@
+{
+ "SC": {
+  "temp": 52,
+  "wind": "10 mph",
+  "dir": "NW",
+  "rain": 0,
+  "short": "Sunny",
+  "temp_end": 51,
+  "wind_end": "5 mph",
+  "rain_end": 0
+ },
+ "CLEM": {
+  "temp": 59,
+  "wind": "10 mph",
+  "dir": "WNW",
+  "rain": 0,
+  "short": "Sunny",
+  "temp_end": 48,
+  "wind_end": "5 mph",
+  "rain_end": 0
+ },
+ "ORE": {
+  "indoor": true
+ }
+}

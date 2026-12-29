@@ -1,0 +1,168 @@
+{
+"week": 261229,
+"built": "2026-12-29 09:08",
+"games": [
+{
+"id": "ecu-sc",
+"espn": "401874424",
+"kick_utc": "2026-12-29T19:00Z",
+"conf_a": null,
+"conf_h": "SEC",
+"spread_home": 14.0,
+"ml_a": 440,
+"ml_h": -600,
+"name_a": "East Carolina Pirates",
+"name_h": "South Carolina Gamecocks",
+"rec_a": "7-5",
+"rec_h": "6-6",
+"venue": "Protective Stadium",
+"neutral": true,
+"a": "ECU",
+"h": "SC",
+"ra": null,
+"rh": null,
+"line": "SC -14",
+"total": 47.5,
+"ma": 21.119143503584038,
+"mh": 23.445779397777947,
+"pa": 16.80625,
+"ph": 31.88565,
+"win": "SC",
+"pw": 0.85565,
+"script": [
+0.67455,
+0.0662,
+0.25925
+],
+"td": [
+[
+"LaNorris Sellers",
+"SC",
+0.5313361137621977
+],
+[
+"Jabree Coleman",
+"SC",
+0.3358729934018145
+],
+[
+"Christian Clark",
+"SC",
+0.26965967148386866
+]
+],
+"notes": [
+"ECU",
+"SC"
+]
+},
+{
+"id": "okst-clem",
+"espn": "401874425",
+"kick_utc": "2026-12-29T22:30Z",
+"conf_a": "Big 12",
+"conf_h": "ACC",
+"spread_home": 3.0,
+"ml_a": 130,
+"ml_h": -155,
+"name_a": "Oklahoma State Cowboys",
+"name_h": "Clemson Tigers",
+"rec_a": "8-4",
+"rec_h": "8-4",
+"venue": "Camping World Stadium",
+"neutral": true,
+"a": "OKST",
+"h": "CLEM",
+"ra": null,
+"rh": null,
+"line": "CLEM -3",
+"total": 50.5,
+"ma": 29.414557268217138,
+"mh": 26.579873625092223,
+"pa": 23.6908875,
+"ph": 26.7854125,
+"win": "CLEM",
+"pw": 0.583775,
+"script": [
+0.3249,
+0.2018,
+0.4733
+],
+"td": [
+[
+"Caleb Hawkins",
+"OKST",
+0.5441819632226735
+],
+[
+"Jarvis Green",
+"CLEM",
+0.3627077478975725
+],
+[
+"Chris Denson",
+"CLEM",
+0.3100395804992988
+]
+],
+"notes": [
+"OKST",
+"CLEM"
+]
+},
+{
+"id": "hou-ore",
+"espn": "401874426",
+"kick_utc": "2026-12-30T02:00Z",
+"conf_a": "Big 12",
+"conf_h": "Big Ten",
+"spread_home": 4.5,
+"ml_a": 160,
+"ml_h": -192,
+"name_a": "Houston Cougars",
+"name_h": "Oregon Ducks",
+"rec_a": "9-3",
+"rec_h": "8-4",
+"venue": "Alamodome",
+"neutral": true,
+"a": "HOU",
+"h": "ORE",
+"ra": 18,
+"rh": 17,
+"line": "ORE -4.5",
+"total": 60.5,
+"ma": 24.196288792744074,
+"mh": 30.07866215181473,
+"pa": 28.03265,
+"ph": 32.7092,
+"win": "ORE",
+"pw": 0.6303000000000001,
+"script": [
+0.40095,
+0.1869,
+0.41215
+],
+"td": [
+[
+"Makhi Hughes",
+"HOU",
+0.5438382474957338
+],
+[
+"Dierre Hill Jr.",
+"ORE",
+0.3849856656008413
+],
+[
+"Brandon Smith",
+"ORE",
+0.383158354693814
+]
+],
+"notes": [
+"HOU",
+"ORE"
+]
+}
+]
+}
