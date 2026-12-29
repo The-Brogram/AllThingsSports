@@ -1,22 +1,15 @@
 {
  "VT": {
-  "temp": 45,
-  "wind": "28 mph",
-  "dir": "N",
-  "rain": 90,
-  "short": "Light Rain",
-  "temp_end": 45,
-  "wind_end": "23 mph",
-  "rain_end": 79
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "ARIZ": {
-  "temp": 70,
-  "wind": "15 mph",
+  "temp": 69,
+  "wind": "10 mph",
   "dir": "SW",
   "rain": 0,
-  "short": "Sunny",
+  "short": "Mostly Sunny",
   "temp_end": 66,
   "wind_end": "10 mph",
-  "rain_end": 18
+  "rain_end": 12
  }
 }
