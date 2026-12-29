@@ -820,8 +820,11 @@
     },
     "20261228": {
       "notes": {
-        "DET_": "Amon-Ra St. Brown (ribs) and Isiah Pacheco (ankle) are listed questionable and Giovanni Manu (knee) is out; St. Brown believes he can play (ESPN injury feed, Dec 26-27). Inactives not yet posted.",
-        "NYG_": "Darnell Mooney (knee) is out and Jon Runyan Jr. (knee) is out; J.J. McCarthy is the listed starter at QB (ESPN injury feed Dec 26-27; Giants.com preview Dec 24). Inactives not yet posted."
+        "NYG_": "J.J. McCarthy starts at QB; Jaxson Dart (knee) is on injured reserve and the depth-chart feed still lists him (ESPN injury feed, Dec 23; Giants.com, Dec 26). Darnell Mooney (knee) is out (Giants.com injury report, Dec 26).",
+        "DET_": "Isiah Pacheco (ankle) is inactive; Amon-Ra St. Brown (ribs) is active (ESPN injury feed, Dec 28)."
+      },
+      "qb": {
+        "NYG": "00-0039923"
       }
     }
   }
