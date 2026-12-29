@@ -10,8 +10,120 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-29T08:09:40-05:00",
+ "updated": "2026-12-29T17:09:46-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-29T17:09:46-05:00",
+   "items": [
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield tops 5.06% after weak bond auction",
+     "summary": "The yield on the 10-year U.S. Treasury, a key rate for home loans, rose to about 5.06%. A $44 billion sale of 7-year government bonds drew weak demand. Investors are waiting for notes from the Fed's December meeting, due Wednesday. Traders see an 85% chance of another rate hike in January.",
+     "why": "Higher Treasury yields tend to push up rates on mortgages and other loans, and they can pull money away from stocks.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+       "published": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks slip as chip shares fall; Nasdaq drops 0.6%",
+     "summary": "The S&P 500 fell 0.34% to 7,393.40. The Nasdaq lost 0.61%, and the Dow slipped 0.05%. Chip stocks led the drop, with Micron down about 4.8%. Rising Treasury yields also weighed on stocks. The reports say the S&P 500's short-term trend line fell below its long-term line.",
+     "why": "Falling chip and tech shares weigh on the big stock indexes, which many retirement accounts and index funds follow.",
+     "companies": [
+      "MU",
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+       "published": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Trump lets chip export bill become law without his signature",
+     "summary": "President Trump said he will not sign a bill that tightens limits on selling advanced AI chips to China, but he will not veto it. It bans sales of Nvidia's top Blackwell chips to China. China's Commerce Ministry threatened to hit back. Trump warned it could cause a large trade war.",
+     "why": "The law could cut sales for U.S. chip makers like Nvidia and raise the risk of China hitting back on trade, which is why chip shares have been under pressure.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+       "published": "2026-12-27"
+      }
+     ]
+    },
+    {
+     "topic": "World",
+     "headline": "US strike on Cuba hits cruise and airline shares",
+     "summary": "The U.S. struck a military site and shipyard in Havana on Monday. Cuba then cut diplomatic ties. Cruise lines and airlines fell: Norwegian Cruise Line dropped almost 3% and Carnival about 1.9%. The S&P 500 fell less than 0.2%. Trump said he is not looking for more strikes.",
+     "why": "Travel companies with Caribbean routes can lose business when tensions rise, though the wider market's reaction was mild.",
+     "companies": [
+      "CCL",
+      "NCLH",
+      "RCL"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+       "published": "2026-12-28"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/investors-dumped-travel-tourism-cruise-085002068.html",
+       "published": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Judge freezes stock-linked crypto contracts; Coinbase shares fall",
+     "summary": "A New York federal judge put on hold U.S. regulator approvals for single-stock perpetual contracts at Coinbase, Kalshi and Bitnomial. These are leveraged bets on stock prices that never expire. The judge said the regulator likely acted unlawfully. The ruling is preliminary. Coinbase shares fell about 2% to 3%.",
+     "why": "It slows a new product that Coinbase had launched, and it shows how unsettled the rules for crypto-style trading still are.",
+     "companies": [
+      "COIN"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+       "published": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil dips Monday as Hormuz tanker attacks keep supply worries alive",
+     "summary": "Brent crude settled down 0.87% at $89.37 a barrel, and U.S. crude fell 1.2% to $78.93. Prices rose early after tankers were hit near the Strait of Hormuz. Iran says it will not talk with the U.S. yet. U.S. crude stocks in the emergency reserve hit a record low.",
+     "why": "Oil that stays near $90 keeps gasoline and shipping costs high, which feeds the inflation that has pushed interest rates up.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html",
+       "published": "2026-12-28"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-29T08:09:40-05:00",
@@ -530,139 +642,6 @@
        "outlet": "Fortune",
        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-put-name-behind-118-162000424.html",
        "published": "2026-12-24"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-24T08:10:02-05:00",
-   "items": [
-    {
-     "topic": "Economy",
-     "headline": "Fed's favorite inflation gauge runs hotter than expected in November",
-     "summary": "Prices paid by U.S. shoppers rose 3.8% in November from a year earlier. Analysts expected 3.7%. Prices without food and energy rose 3.4%. That is the fastest pace since November 2023. Prices rose 0.1% from October. The report came out Wednesday.",
-     "why": "Higher inflation makes it more likely the Fed raises interest rates again, which can mean costlier loans and pressure on stock prices.",
-     "companies": [],
-     "official": true,
-     "sources": [
-      {
-       "outlet": "U.S. Bureau of Economic Analysis",
-       "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-       "published": "2026-12-23"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "10-year Treasury yield holds above 5% as traders expect a January rate hike",
-     "summary": "The 10-year Treasury yield, a key rate for mortgages and loans, sat near 5.03% Thursday morning. Traders see about an 85% chance the Fed raises rates by 0.25 percentage points at its January 26-27 meeting, to 4.25%-4.5%, based on the CME FedWatch tool. Bond trading ends at 2 p.m. today.",
-     "why": "Yields above 5% mean borrowing stays costly for homebuyers and companies, and bonds now pay more, which competes with stocks for investors' money.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
-       "published": "2026-12-24"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Dow closes above 50,000 as chip stocks rebound",
-     "summary": "On Wednesday the Dow rose 0.65% to 50,106. The S&P 500 gained 0.82% to 7,378. The Nasdaq climbed 1.14%. Nvidia jumped 4.4%, winning back most of Tuesday's loss. Stock futures are slightly higher this morning. Markets close at 1 p.m. today and stay shut Friday.",
-     "why": "A broad rally in a thin holiday week shows investors are calmer about chip and trade worries, though the S&P 500 is still more than 5% below its record.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html",
-       "published": "2026-12-23"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "U.S. and China extend their trade truce by six months",
-     "summary": "The two countries agreed to push their trade truce deadline from January 10 to July 10. Treasury Secretary Scott Bessent and U.S. trade chief Jamieson Greer announced it. Reuters, as cited by CNBC, reports China may add rare earth limits after the chip bill. Nvidia rose 4.4%.",
-     "why": "The extension keeps tariffs from rising for now, which eased worries for chip makers, though talk of new rare earth limits shows the risk is not gone.",
-     "companies": [
-      "MP"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Congress passes chip export bill; Trump says it could hurt chip stocks",
-     "summary": "Congress unanimously passed a bill that limits U.S. chip sales to China and pushes allies to curb chip-making machine sales. Trump has not said he will sign it. He told the Wall Street Journal it could hurt chip stocks. ASML shares fell 3% Tuesday and the company is lobbying for changes.",
-     "why": "The bill could cut sales for chip makers such as Nvidia and ASML in China, and it is a main reason chip stocks swung sharply this week.",
-     "companies": [
-      "NVDA",
-      "ASML"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil falls more than 3% after Trump says no immediate Iran action",
-     "summary": "Brent crude, the global oil price, fell 3.46% to $90.65 a barrel Wednesday. U.S. oil fell 3.62% to $81.29. Trump said there was no immediate plan for new action against Iran. U.S. crude stocks also rose by 828,000 barrels, when a drop was expected.",
-     "why": "Lower oil can ease gas and shipping costs and calm inflation worries, but attacks on Middle East energy sites are still keeping prices from falling further.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html",
-       "published": "2026-12-23"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
-       "published": "2026-12-24"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "Consumer confidence falls sharply to 92.2 in December",
-     "summary": "The Conference Board's gauge of how Americans feel about the economy dropped to 92.2 from 102.4 in November. Economists expected 101.5. The group's economist pointed to stock market losses, higher interest rates, ongoing inflation and worries about jobs.",
-     "why": "Shoppers who feel worse about the economy may spend less, and spending drives most of the U.S. economy, which matters for company sales.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/economy/articles/us-consumer-confidence-slumps-92-163332145.html",
-       "published": "2026-12-22"
       }
      ]
     }
