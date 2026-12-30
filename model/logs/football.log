@@ -1,37 +1,33 @@
-football run Wed Dec 30 2026 09:07 AM ET: cfb-run
-== cfb-run
-[nflverse refresh] ok in 3s
-[fetch_cfb.py] ok in 20s
+football run Wed Dec 30 2026 04:39 PM ET: cfb-day (schedule 40 15 * * *)
+== cfb-day
+[nflverse refresh] ok in 2s
+[fetch_cfb.py] ok in 31s
     postseason slate 2026-12-30: 3 games
-    1869 games on file; 6 fetched
-[parse_cfb.py] ok in 27s
-    1866 games {2025: 934, 2026: 932} 0.5493033226152197 243275 plays 102420 targets 117876 passes 121334 rushes
-    target parse rate 0.9364529173887927 rec tie 0.6809509861355204
+    1869 games on file; 3 fetched
+[parse_cfb.py] ok in 16s
+    1867 games {2025: 934, 2026: 933} 0.5495447241564007 243419 plays 102482 targets 117947 passes 121404 rushes
+    target parse rate 0.9364375326472448 rec tie 0.6810269120430905
 [weather_cfb.py] ok in 1s
-    Week 261230: 2 forecasts, 1 indoor, 0 unavailable
-[run_cfb.py] ok in 14s
-    LOU @ AUB AUB -14.5 50.5 | ours 29.9 25.8 | sim 18.0 33.7 | QB ['Lincoln Kienholz'] ['Byrum Brown'] {}
-        Keyjuan Brown RB 1.4t 6y 8.4c 48r 26% | Tre Richardson WR 5.2t 42y 1.1c 7r 15% | Isaac Brown RB 1.0t 6y 5.6c 37r 17% | Lawayne McCoy WR 5.5t 38y 0.2c 1r 13% | TreyShun Hurry WR 4.5t 31y 0.1c 1r 17% | Lincoln Kienholz QB 0.0t 0y 7.8c 29r 24%
-        Byrum Brown QB 0.0t 0y 14.6c 61r 53% | Jeremiah Cobb RB 1.4t 10y 7.9c 43r 40% | Keshaun Singleton WR 4.7t 48y 0.1c 1r 28% | Chas Nimrod WR 5.0t 43y 0.1c 1r 35% | Omar Mabson II RB 1.1t 6y 5.0c 24r 32% | Jeremiah Koger WR 2.4t 23y 0.2c 1r 13%
-    PSU @ UK UK -1.5 42.5 | ours 26.3 22.5 | sim 20.7 22.1 | QB ['Rocco Becht'] ['Kenny Minchey'] {}
-        Cam Wallace RB 1.2t 5y 7.9c 46r 26% | Carson Hansen RB 1.2t 6y 7.5c 41r 25% | Chase Sowell WR 4.7t 46y 0.2c 1r 20% | Quinton Martin Jr. RB 1.2t 6y 4.8c 23r 17% | Benjamin Brahmer WR 3.7t 23y 0.1c 1r 17% | Brett Eskildsen WR 2.6t 20y 0.2c 1r 8%
-        Kenny Darby WR 4.9t 40y 0.1c 1r 13% | Jovantae Barnes RB 0.5t 3y 7.4c 37r 32% | Willie Rodriguez WR 5.7t 38y 0.3c 1r 27% | CJ Baxter RB 1.1t 6y 6.0c 32r 28% | Jason Patterson RB 0.9t 5y 5.0c 27r 23% | Mikkel Skinner RB 1.3t 6y 4.3c 23r 17%
-    MIA @ UTAH UTAH -1.5 63.5 | ours 31.4 31.5 | sim 30.9 32.6 | QB ['Darian Mensah'] ['Devon Dampier'] {}
-        Malachi Toney WR 9.2t 91y 0.6c 4r 37% | Mark Fletcher Jr. RB 1.6t 11y 11.2c 51r 50% | Cooper Barkate WR 5.2t 52y 0.1c 1r 27% | Javian Mallory RB 1.2t 9y 6.4c 36r 37% | Daylyn Upshaw WR 3.2t 33y 0.1c 1r 15% | Vandrevius Jacobs WR 3.2t 30y 0.3c 1r 15%
-        Braden Pegan WR 5.7t 61y 0.2c 1r 34% | Devon Dampier QB 0.0t 0y 10.5c 45r 47% | Wayshawn Parker RB 1.5t 11y 6.0c 31r 34% | Daniel Bray RB 1.4t 9y 4.6c 26r 27% | Kyri Shoels WR 3.2t 31y 0.5c 2r 15% | Creed Whittemore WR 3.0t 31y 0.1c 0r 14%
+    Week 261230: 1 forecasts, 1 indoor, 1 unavailable
+[run_cfb.py] ok in 8s
+    kept pre-kick forecast: LOU @ AUB Final
+    kept pre-kick forecast: PSU @ UK Halftime
+    MIA @ UTAH MIA -1.5 60.5 | ours 31.4 31.5 | sim 31.1 29.5 | QB ['Darian Mensah'] ['Devon Dampier'] {}
+        Malachi Toney WR 9.1t 92y 0.6c 4r 37% | Mark Fletcher Jr. RB 1.7t 11y 11.5c 53r 49% | Cooper Barkate WR 5.1t 52y 0.1c 1r 27% | Javian Mallory RB 1.2t 9y 6.4c 36r 36% | Daylyn Upshaw WR 3.2t 33y 0.1c 1r 15% | Vandrevius Jacobs WR 3.2t 30y 0.3c 1r 15%
+        Braden Pegan WR 5.7t 59y 0.2c 1r 31% | Devon Dampier QB 0.0t 0y 10.3c 44r 45% | Wayshawn Parker RB 1.5t 11y 5.9c 31r 32% | Daniel Bray RB 1.4t 9y 4.5c 26r 24% | Kyri Shoels WR 3.2t 30y 0.5c 2r 13% | Creed Whittemore WR 3.0t 29y 0.1c 0r 13%
     Week 261230: 3 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w261230.pkl
-[report_cfb.py] ok in 7s
+[report_cfb.py] ok in 4s
     rendered lou-aub
     rendered psu-uk
     rendered mia-utah
     output/cfb_w261230_report.html 0.29 MB
-[season.py] ok in 159s
+[season.py] ok in 117s
     Player charts nba: 658 players, seasons [2026, 2027]
     NHL previous weeks: 636 finished games
-    NHL depth: 1716 players, 2019 games this season and last, 72680 skater games, 894292 shot attempts
-    Player charts nhl: 1130 players, seasons [2026, 2027]
+    NHL depth: 1717 players, 2030 games this season and last, 73076 skater games, 895523 shot attempts
+    Player charts nhl: 1131 players, seasons [2026, 2027]
     Player charts nfl: 718 players, seasons [2025, 2026]
-    Player charts cfb: 2845 players, seasons [2025, 2026]
+    Player charts cfb: 2847 players, seasons [2025, 2026]
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
     Hub: Week 17 is current. 240 final, 0 with a Game Book, 16 with lines, 16 early. 43 reports. 1149 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
