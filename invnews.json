@@ -10,8 +10,113 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-30T08:09:48-05:00",
+ "updated": "2026-12-30T17:20:00-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-30T17:20:00-05:00",
+   "items": [
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed minutes show most officials expect more rate hikes in 2027",
+     "summary": "Notes from the Fed's December meeting came out Wednesday. Almost all officials said more rate hikes would likely be right. A couple liked a bigger half-point hike in December. They said prices have run above the 2% goal for nearly six years. The Fed raised its rate to 4%-4.25% that month.",
+     "why": "Higher Fed rates tend to make loans, credit cards and mortgages cost more, and the minutes suggest borrowing costs may stay high.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+       "published": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks fall for a third straight day; Dow drops nearly 500 points",
+     "summary": "US stocks closed lower Wednesday. The Dow lost 493 points, or 0.98%, to 49,962. The S&P 500 fell 0.84% and the Nasdaq fell 0.83%. Chip stocks were weak. The 10-year Treasury yield stayed above 5%, and the dollar hit its highest level since March 2025.",
+     "why": "Three losing days, high borrowing rates and a strong dollar leave the market on a weak note at year end.",
+     "companies": [
+      "NVDA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+       "published": "2026-12-30"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
+       "published": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Alphabet says a hacker got into a Gemini AI testing system; cyber stocks jump",
+     "summary": "Alphabet said a hacker got into a cloud testing system that holds its Gemini AI models. The company says it found no sign that customer, user or training data was reached. Cybersecurity stocks rose about 3% to 4% before the open, led by Okta, Zscaler and CrowdStrike.",
+     "why": "The break-in raised worries about attacks on AI systems, and security companies were the clear winners on the day.",
+     "companies": [
+      "GOOGL",
+      "CRWD",
+      "PANW",
+      "OKTA"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-cybersecurity-stocks-jump-125223652.html",
+       "published": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil falls below $77 as US crude stockpiles rise; airline stocks gain",
+     "summary": "US crude oil futures fell more than 2% Wednesday, to below $77 a barrel. Reuters reported that US oil stockpiles grew in the week ended Dec. 25. Airline stocks rose as fuel got cheaper. United, American, Delta and Southwest each gained more than 2%.",
+     "why": "Cheaper oil lowers fuel costs for airlines and can ease gas prices and inflation worries for everyday shoppers.",
+     "companies": [
+      "UAL",
+      "AAL",
+      "DAL",
+      "LUV"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+       "published": "2026-12-30"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+       "published": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Snap to pay up to $500 million to settle states' teen-safety claims",
+     "summary": "Snap, the maker of Snapchat, agreed to pay about $350 million to 38 states, territories and Washington, D.C., over teen use of its app. The total could reach $500 million if more states join. Snap must also change teen features. Its shares rose 5.7%.",
+     "why": "The deal clears a legal threat for Snap, and it shows how much pressure states are putting on social media companies over young users.",
+     "companies": [
+      "SNAP"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+       "published": "2026-12-30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-30T08:09:48-05:00",
@@ -523,110 +628,6 @@
        "outlet": "Fox Business (via Yahoo Finance)",
        "url": "https://finance.yahoo.com/markets/crypto/articles/hackers-exploit-coinbase-platform-bug-041502807.html",
        "published": "2026-12-26"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-25T17:09:44-05:00",
-   "items": [
-    {
-     "topic": "Markets",
-     "headline": "US stocks rise on Christmas Eve; Dow gains about 430 points",
-     "summary": "Wall Street closed early on Thursday, and all three major indexes rose. The Dow gained 0.86% to about 50,539. The S&P 500 rose 0.74% and the Nasdaq rose 0.63%. Reports pointed to easing trade tension with China and hope about artificial intelligence. Markets were closed Friday for Christmas.",
-     "why": "Two straight daily gains and a second weekly gain leave the major indexes ending the holiday-shortened week higher, though trading was thin because of the early close.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-215702860.html",
-       "published": "2026-12-24"
-      },
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
-       "published": "2026-12-24"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "US and China reportedly extend their trade truce by six months",
-     "summary": "The US and China agreed to keep their trade truce going until July 10, 2027. It was set to end Jan. 10. The deal keeps tariffs capped and keeps Chinese exports of key minerals flowing, Fox Business reported. The two sides' trade chiefs announced it Wednesday. No official Chinese statement was reported.",
-     "why": "A longer truce lowers the chance of sudden new tariffs and supply cuts, which matters for tech and car companies that rely on global supply chains, according to the report.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Fox Business",
-       "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
-       "published": "2026-12-24"
-      }
-     ]
-    },
-    {
-     "topic": "Economy",
-     "headline": "Fed's favorite inflation gauge rises to 3.8%, above forecasts",
-     "summary": "Prices measured by the PCE index, which the Fed prefers, rose 3.8% in November from a year earlier. Economists expected 3.7%. Prices excluding food and energy rose 3.4%, a three-year high. Stock futures fell and Treasury yields rose after the report.",
-     "why": "Hotter inflation keeps pressure on the Fed to hold rates high, and higher rates make loans and mortgages cost more.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "10-year Treasury yield holds near 5.03% as traders expect a January hike",
-     "summary": "The 10-year Treasury yield, a key rate for loans, stayed at about 5.03% on Thursday. It is up about 0.89 percentage points this year. Traders see an 85% chance the Fed raises rates by 0.25 percentage points in January, according to the CME FedWatch tool.",
-     "why": "Higher Treasury yields push up borrowing costs such as mortgages, and they make safe bonds more attractive compared with stocks.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
-       "published": "2026-12-24"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil falls about 3% after Trump says no immediate plan to hit Iran",
-     "summary": "Brent crude, the world oil price, fell 3.46% to $90.65 a barrel on Wednesday. US oil fell 3.62% to $81.29. President Trump said there was no immediate plan for new action on Iran. A stronger dollar and a rise in US crude stockpiles also weighed.",
-     "why": "Cheaper oil can ease gas and shipping costs, which helps hold down inflation, though reporters say attacks on ships and Middle East energy sites still support prices.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Trump to sign AI chip export curbs; China weighs rare earth limits",
-     "summary": "Congress passed a bill that tightens China's access to advanced US AI chips, and CNBC says President Trump will sign it. Sources told CNBC that Beijing is weighing broad new limits on rare earth exports in return. Chinese chip stocks fell Friday, and the chipmaking equipment index lost 4%.",
-     "why": "Chip makers with big China sales could lose business, and a rare earth ban could hurt companies that need those minerals.",
-     "companies": [
-      "NVDA",
-      "AMD"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
-       "published": "2026-12-25"
       }
      ]
     }
