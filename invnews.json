@@ -10,8 +10,101 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-29T17:09:46-05:00",
+ "updated": "2026-12-30T08:09:48-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-30T08:09:48-05:00",
+   "items": [
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield stays near 5% as traders wait for Fed meeting notes",
+     "summary": "The 10-year Treasury yield was about 5.08% early Wednesday. The Fed releases notes from its December 8-9 meeting later today, when it raised rates by 0.25 percentage points to 4% to 4.25%. Traders see an 85% chance of another 0.25-point increase on January 27.",
+     "why": "Higher Treasury yields push up borrowing costs such as mortgages, and the notes could show how many more rate increases Fed officials are considering.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+       "published": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks slip Tuesday as chip shares and bond-yield worries weigh",
+     "summary": "The S&P 500 fell 0.34% and the Nasdaq 100 fell 0.60%. The Dow dipped 0.05%. Chip stocks dropped on US limits on chip sales to China, and the 10-year Treasury yield rose to 5.06%. A weak sale of 7-year Treasury notes also hurt bonds.",
+     "why": "Rising yields and trade worries about chips are weighing on the biggest tech companies, which carry a large share of the S&P 500 and many index funds.",
+     "companies": [
+      "NVDA",
+      "MU"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-finish-lower-tech-weakness-213551977.html",
+       "published": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Johnson & Johnson to move ahead with $5.5 billion talc lawsuit settlement",
+     "summary": "Johnson & Johnson plans to push ahead with a $5.5 billion deal to settle lawsuits claiming its talc products caused ovarian cancer. The deal was reached in July. It covers about 76,000 claims, nearly all the talc claims still left against the company.",
+     "why": "Settling most talc lawsuits removes a long-running legal risk at one of the largest US health companies, whose stock is up 28% this year.",
+     "companies": [
+      "JNJ"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+       "published": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "topic": "Big companies",
+     "headline": "Hacker copies Google Gemini AI code; cybersecurity stocks rise",
+     "summary": "Alphabet told regulators an attacker got into a cloud test area on December 24 and 25 and copied code from two Gemini AI models. Google says it blocked the attacker and found no sign of customer data being touched. Alphabet fell 1.6% Tuesday. CrowdStrike and Palo Alto Networks each rose about 1.5%.",
+     "why": "Alphabet is one of the biggest US companies, and the break-in lifted security stocks as investors weighed how much firms may spend on protecting data.",
+     "companies": [
+      "GOOGL",
+      "CRWD",
+      "PANW"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+       "published": "2026-12-29"
+      }
+     ]
+    },
+    {
+     "topic": "Crypto",
+     "headline": "Judge freezes approval of stock-linked crypto contracts, Coinbase shares fall",
+     "summary": "A New York federal judge paused the CFTC's November approval of contracts that track single stocks and never expire, offered by Coinbase, Kalshi and Bitnomial. She said the agency likely overstepped its power. Coinbase fell about 3% and Robinhood more than 2% Tuesday afternoon. This is a temporary order.",
+     "why": "The ruling slows a new, risky product that crypto firms hoped would bring in trading business, and shows the limits of the CFTC's reach.",
+     "companies": [
+      "COIN",
+      "HOOD"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+       "published": "2026-12-29"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-29T17:09:46-05:00",
@@ -534,114 +627,6 @@
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html",
        "published": "2026-12-25"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-24T17:09:37-05:00",
-   "items": [
-    {
-     "topic": "Economy",
-     "headline": "Inflation gauge for November comes in hotter than expected",
-     "summary": "The government's favorite inflation gauge, called PCE, showed prices up 3.8% in November from a year earlier. Analysts had expected 3.7%. Prices without food and energy rose 3.4%, the biggest jump since November 2023. One investor said inflation does not look like it is getting better yet.",
-     "why": "Higher inflation makes it more likely the Fed raises interest rates, which can make loans cost more and weigh on stock prices.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "10-year Treasury yield sits above 5% as rate-hike bets grow",
-     "summary": "The 10-year Treasury yield, which sets the tone for many loan rates, was about 5.03% on Thursday. That is up about 0.89 percentage points this year. Traders see an 85% chance the Fed raises rates by 0.25 percentage points in January.",
-     "why": "A higher Treasury yield tends to push up mortgage and business loan rates and can make stocks look less attractive next to safe bonds.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
-       "published": "2026-12-24"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks rise on Christmas Eve and finish the week higher",
-     "summary": "In a short trading day, the Dow gained 0.86% to 50,539, the S&P 500 rose 0.71% to 7,431, and the Nasdaq added 0.63%. The S&P 500 gained 1.78% for the week. Trade hopes and big tech stocks helped. Trading volume was light.",
-     "why": "Gains in the biggest tech companies lift most index funds and retirement accounts, though trading was thin before the holiday.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Reuters",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html",
-       "published": "2026-12-24"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "US and China extend their trade truce to July 10",
-     "summary": "Treasury Secretary Scott Bessent said the US and China agreed to extend their Busan trade deal, which caps tariffs, until July 10. Stocks rallied on the news. Reuters also reported China is weighing new limits on rare earth minerals, which are used in many tech products.",
-     "why": "A longer truce lowers the chance of new tariffs that could raise costs for companies and prices for shoppers.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Reuters",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/us-china-trade-truce-lends-044137650.html",
-       "published": "2026-12-24"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Trump says he will sign bill tightening AI chip exports to China",
-     "summary": "President Trump told NBC News he will sign a bill that limits sales of advanced AI chips and chip-making tools to China. Chip stocks fell about 5.6% on Tuesday as the bill advanced. Chip stocks hit session lows on Thursday's report, then recovered most of the drop.",
-     "why": "Companies that sell chip-making equipment to China, such as Lam Research and Applied Materials, get much of their sales there, so they face the biggest hit.",
-     "companies": [
-      "NVDA",
-      "LRCX",
-      "AMAT",
-      "KLAC"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
-       "published": "2026-12-24"
-      },
-      {
-       "outlet": "Reuters",
-       "url": "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html",
-       "published": "2026-12-23"
-      }
-     ]
-    },
-    {
-     "topic": "Big companies",
-     "headline": "S&P cuts Nvidia's credit rating one notch, citing oversight worries",
-     "summary": "S&P Global lowered Nvidia's credit rating from AA to AA-, with a negative outlook. It pointed to weak internal controls and export investigations, and said the company's finances remain strong. Nvidia's shares fell 4.6% Tuesday but rose 4.4% on Wednesday.",
-     "why": "Nvidia is one of the largest US companies, so news about its oversight and its debts for other firms can affect many index funds.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Fortune",
-       "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-put-name-behind-118-162000424.html",
-       "published": "2026-12-24"
       }
      ]
     }
