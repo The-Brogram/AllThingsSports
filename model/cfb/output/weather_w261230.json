@@ -1,0 +1,25 @@
+{
+ "AUB": {
+  "temp": 48,
+  "wind": "8 mph",
+  "dir": "N",
+  "rain": 0,
+  "short": "Partly Sunny",
+  "temp_end": 54,
+  "wind_end": "7 mph",
+  "rain_end": 0
+ },
+ "UK": {
+  "temp": 47,
+  "wind": "0 mph",
+  "dir": "",
+  "rain": 0,
+  "short": "Partly Sunny",
+  "temp_end": 43,
+  "wind_end": "0 mph",
+  "rain_end": 0
+ },
+ "UTAH": {
+  "indoor": true
+ }
+}

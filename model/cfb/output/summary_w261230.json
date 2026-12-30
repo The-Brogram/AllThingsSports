@@ -1,0 +1,168 @@
+{
+"week": 261230,
+"built": "2026-12-30 09:09",
+"games": [
+{
+"id": "lou-aub",
+"espn": "401874427",
+"kick_utc": "2026-12-30T16:30Z",
+"conf_a": "ACC",
+"conf_h": "SEC",
+"spread_home": 14.5,
+"ml_a": 390,
+"ml_h": -520,
+"name_a": "Louisville Cardinals",
+"name_h": "Auburn Tigers",
+"rec_a": "8-4",
+"rec_h": "8-4",
+"venue": "EverBank Stadium",
+"neutral": true,
+"a": "LOU",
+"h": "AUB",
+"ra": null,
+"rh": 23,
+"line": "AUB -14.5",
+"total": 50.5,
+"ma": 29.86327471301893,
+"mh": 25.82998889210681,
+"pa": 18.0222875,
+"ph": 33.6551875,
+"win": "AUB",
+"pw": 0.8682,
+"script": [
+0.70055,
+0.06895,
+0.2305
+],
+"td": [
+[
+"Byrum Brown",
+"AUB",
+0.525903473125793
+],
+[
+"Jeremiah Cobb",
+"AUB",
+0.40033562595123534
+],
+[
+"Chas Nimrod",
+"AUB",
+0.35252609446564465
+]
+],
+"notes": [
+"LOU",
+"AUB"
+]
+},
+{
+"id": "psu-uk",
+"espn": "401874428",
+"kick_utc": "2026-12-30T20:00Z",
+"conf_a": "Big Ten",
+"conf_h": "SEC",
+"spread_home": 1.5,
+"ml_a": 105,
+"ml_h": -125,
+"name_a": "Penn State Nittany Lions",
+"name_h": "Kentucky Wildcats",
+"rec_a": "7-5",
+"rec_h": "8-4",
+"venue": "Nissan Stadium",
+"neutral": true,
+"a": "PSU",
+"h": "UK",
+"ra": null,
+"rh": 24,
+"line": "UK -1.5",
+"total": 42.5,
+"ma": 26.33826948410996,
+"mh": 22.5253246833433,
+"pa": 20.6830875,
+"ph": 22.0802875,
+"win": "UK",
+"pw": 0.53395,
+"script": [
+0.311,
+0.2495,
+0.4395
+],
+"td": [
+[
+"Jovantae Barnes",
+"UK",
+0.32216043569237035
+],
+[
+"Rocco Becht",
+"PSU",
+0.2887664461602788
+],
+[
+"CJ Baxter",
+"UK",
+0.28442463874096025
+]
+],
+"notes": [
+"PSU",
+"UK"
+]
+},
+{
+"id": "mia-utah",
+"espn": "401874299",
+"kick_utc": "2026-12-31T00:30Z",
+"conf_a": "ACC",
+"conf_h": "Big 12",
+"spread_home": 1.5,
+"ml_a": -108,
+"ml_h": -112,
+"name_a": "Miami Hurricanes",
+"name_h": "Utah Utes",
+"rec_a": "12-2",
+"rec_h": "13-0",
+"venue": "State Farm Stadium",
+"neutral": true,
+"a": "MIA",
+"h": "UTAH",
+"ra": 7,
+"rh": 2,
+"line": "UTAH -1.5",
+"total": 63.5,
+"ma": 31.393468341432282,
+"mh": 31.47375861389379,
+"pa": 30.9233625,
+"ph": 32.5829875,
+"win": "UTAH",
+"pw": 0.5367999999999999,
+"script": [
+0.31515,
+0.24475,
+0.4401
+],
+"td": [
+[
+"Mark Fletcher Jr.",
+"MIA",
+0.49787209157662493
+],
+[
+"Devon Dampier",
+"UTAH",
+0.4712049547497621
+],
+[
+"Javian Mallory",
+"MIA",
+0.36681104300927453
+]
+],
+"notes": [
+"MIA",
+"UTAH"
+]
+}
+]
+}
