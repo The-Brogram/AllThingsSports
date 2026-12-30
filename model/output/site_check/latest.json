@@ -1,7 +1,13 @@
 {
- "at": "2026-12-28T17:35:01.934597+00:00",
+ "at": "2026-12-30T16:33:32.478176+00:00",
  "base": "https://the-brogram.github.io/AllThingsSports/",
- "fail": 0,
+ "fail": 1,
  "warn": 0,
- "findings": []
+ "findings": [
+  {
+   "level": "FAIL",
+   "area": "badges",
+   "msg": "the team colour table is missing from the home page (badges would be blank)"
+  }
+ ]
 }
