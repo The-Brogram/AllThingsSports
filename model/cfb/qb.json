@@ -248,13 +248,13 @@
    "BAY": "Nate Bennett"
   },
   "note": {
-   "MIZ": "Matt Zollers starts the Texas Bowl; Eli Drinkwitz confirmed earlier this month that he replaces Austin Simmons, who opted out (Field Level Media via News Tribune, Dec 30-31). Zollers has little college sample (9 of 18 for 96 yards), so passing numbers are low confidence.",
-   "BAY": "DJ Lagway is gone to the transfer portal; Nate Bennett is the reported starter, but interim coach Joe Klanderman said 'You're going to see multiple quarterbacks' (Field Level Media via News Tribune, Dec 30-31). Passing numbers are low confidence.",
-   "SMU": "Unconfirmed. Kevin Jennings has a lingering ankle injury; Rhett Lashlee said he will play if he can and he practiced fully in recent days, with redshirt freshman Ty Hawkins next if not (On3 and Dallas News, Dec 2026). No pick recorded.",
-   "FLA": "Aaron Philo is reported healthy after a shoulder injury and is listed as the starter (Field Level Media, Dec 30; Yahoo Sports and Fox Sports listings). Sumrall had not formally named a starter in the Alligator's report. Modeled starter stands.",
-   "NEB": "Anthony Colandrea is listed as the starter (Fox Sports). Modeled starter stands.",
-   "USC": "Lincoln Riley confirmed on Dec. 18 that Jayden Maiava plays; freshman Jonas Williams may get some snaps (Yahoo Sports). Modeled starter stands.",
-   "MISS": "Trinidad Chambliss starts his final game for Ole Miss (Yahoo Sports Las Vegas Bowl previews). Modeled starter stands.",
+   "MIZ": "Matt Zollers starts the Texas Bowl; Eli Drinkwitz confirmed earlier this month that he replaces Austin Simmons, who opted out (Field Level Media via News Tribune, Dec 30-31). Zollers has little college sample (9 of 18 for 96 yards), so passing numbers are low confidence. Not in the model: TE Brett Norfleet is out per Drinkwitz but still projected (Rock M Nation, Dec 31).",
+   "BAY": "DJ Lagway is out (transfer portal). Interim coach Joe Klanderman said 'It looks like it's going to be Nate Bennett' and that multiple quarterbacks will play (Yahoo Sports, Dec 30). Known limit: the forecast still shows DJ Lagway because the model skips players who missed the last three games, so ignore every Baylor quarterback number. RB Caden Knighten (portal) is also reported out but still projected.",
+   "SMU": "Unconfirmed. Kevin Jennings (ankles) is questionable and expected to be a game-time decision, with redshirt freshman Ty Hawkins starting if he cannot go (CBS Sports, Dec 31). Jennings stays modeled and no pick is recorded, so SMU passing numbers are low confidence. Not in the model: RB Kendrick Raphael is expected out (portal, not formally confirmed) and TE Theo Melin Ohrstrom opted out, but both are still projected (El Paso Times, Dec 28).",
+   "FLA": "Jon Sumrall said on or before Dec. 7 that Aaron Philo would stay the starter through the bowl (Fox Sports, Dec 7), and an opt-out tracker updated Dec. 31 lists him as starting (Sports Betting Dime). Modeled starter stands. Not in the model: RB Jadan Baugh opted out and WR Bailey Stockton is out hurt, but both are still projected; Duke Clark is in line to start (Sports Betting Dime, Dec 31; Gators Wire, Dec 27).",
+   "NEB": "Anthony Colandrea is listed as the starter (Fox Sports). Modeled starter stands. Not in the model: WR Jacory Barney Jr. (portal) is widely reported out, not confirmed by the team, but still projected.",
+   "USC": "Lincoln Riley confirmed on Dec. 18 that Jayden Maiava plays; freshman Jonas Williams may get some snaps (Yahoo Sports). Modeled starter stands. Not in the model: WR Zacharyus Williams is inactive but still projected (SI, Dec 24).",
+   "MISS": "Trinidad Chambliss starts his final game for Ole Miss (Yahoo Sports Las Vegas Bowl previews). Modeled starter stands. Not in the model: WR Traylon Ray (knee) and RB Makhi Frazier (portal) are reported out but still projected (Rebel Walk, Dec 31).",
    "UCLA": "Ty Dieffenbach starts because Nico Iamaleava is out with a knee injury (SI and El Balad Sun Bowl reports, Dec 2026). Modeled starter stands."
   }
  }
