@@ -1,0 +1,28 @@
+{
+ "NEB": {
+  "temp": 58,
+  "wind": "8 mph",
+  "dir": "NNE",
+  "rain": 0,
+  "short": "Sunny",
+  "temp_end": 65,
+  "wind_end": "8 mph",
+  "rain_end": 0
+ },
+ "UCLA": {
+  "temp": 60,
+  "wind": "2 mph",
+  "dir": "S",
+  "rain": 0,
+  "short": "Mostly Sunny",
+  "temp_end": 65,
+  "wind_end": "2 mph",
+  "rain_end": 0
+ },
+ "MISS": {
+  "indoor": true
+ },
+ "MIZ": {
+  "indoor": true
+ }
+}

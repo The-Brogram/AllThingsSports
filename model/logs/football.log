@@ -1,37 +1,44 @@
-football run Wed Dec 30 2026 04:39 PM ET: cfb-day (schedule 40 15 * * *)
-== cfb-day
-[nflverse refresh] ok in 2s
-[fetch_cfb.py] ok in 31s
-    postseason slate 2026-12-30: 3 games
-    1869 games on file; 3 fetched
-[parse_cfb.py] ok in 16s
-    1867 games {2025: 934, 2026: 933} 0.5495447241564007 243419 plays 102482 targets 117947 passes 121404 rushes
-    target parse rate 0.9364375326472448 rec tie 0.6810269120430905
+football run Thu Dec 31 2026 09:07 AM ET: cfb-run
+== cfb-run
+[nflverse refresh] ok in 1s
+[fetch_cfb.py] ok in 14s
+    postseason slate 2026-12-31: 4 games
+    1873 games on file; 6 fetched
+[parse_cfb.py] ok in 17s
+    1869 games {2025: 934, 2026: 935} 0.5500267522739433 243671 plays 102606 targets 118088 passes 121510 rushes
+    target parse rate 0.9364582475217618 rec tie 0.6809738221936339
 [weather_cfb.py] ok in 1s
-    Week 261230: 1 forecasts, 1 indoor, 1 unavailable
-[run_cfb.py] ok in 8s
-    kept pre-kick forecast: LOU @ AUB Final
-    kept pre-kick forecast: PSU @ UK Halftime
-    MIA @ UTAH MIA -1.5 60.5 | ours 31.4 31.5 | sim 31.1 29.5 | QB ['Darian Mensah'] ['Devon Dampier'] {}
-        Malachi Toney WR 9.1t 92y 0.6c 4r 37% | Mark Fletcher Jr. RB 1.7t 11y 11.5c 53r 49% | Cooper Barkate WR 5.1t 52y 0.1c 1r 27% | Javian Mallory RB 1.2t 9y 6.4c 36r 36% | Daylyn Upshaw WR 3.2t 33y 0.1c 1r 15% | Vandrevius Jacobs WR 3.2t 30y 0.3c 1r 15%
-        Braden Pegan WR 5.7t 59y 0.2c 1r 31% | Devon Dampier QB 0.0t 0y 10.3c 44r 45% | Wayshawn Parker RB 1.5t 11y 5.9c 31r 32% | Daniel Bray RB 1.4t 9y 4.5c 26r 24% | Kyri Shoels WR 3.2t 30y 0.5c 2r 13% | Creed Whittemore WR 3.0t 29y 0.1c 0r 13%
-    Week 261230: 3 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w261230.pkl
-[report_cfb.py] ok in 4s
-    rendered lou-aub
-    rendered psu-uk
-    rendered mia-utah
-    output/cfb_w261230_report.html 0.29 MB
-[season.py] ok in 117s
-    Player charts nba: 658 players, seasons [2026, 2027]
-    NHL previous weeks: 636 finished games
-    NHL depth: 1717 players, 2030 games this season and last, 73076 skater games, 895523 shot attempts
-    Player charts nhl: 1131 players, seasons [2026, 2027]
+    Week 261231: 2 forecasts, 2 indoor, 0 unavailable
+[run_cfb.py] ok in 9s
+        Jadan Baugh RB 1.3t 8y 15.8c 65r 58% | Eric Singleton Jr. WR 4.0t 32y 0.8c 4r 17% | Duke Clark RB 1.3t 8y 5.2c 27r 17% | Aaron Philo QB 0.0t 0y 8.5c 34r 39% | Dallas Wilson WR 4.5t 29y 0.2c 1r 16% | Bailey Stockton WR 2.5t 21y 0.2c 1r 12%
+        Jamal Rule RB 1.2t 7y 12.8c 62r 33% | Kwazi Gilmer WR 5.4t 40y 0.2c 1r 20% | Jacory Barney Jr. WR 4.0t 30y 1.0c 5r 17% | Anthony Colandrea QB 0.0t 0y 7.1c 32r 30% | Luke Lindenmeyer WR 4.3t 30y 0.1c 1r 19% | Isaiah Mozee RB 2.2t 12y 3.8c 18r 17%
+    SMU @ UCLA UCLA -10.5 48.5 | ours 25.2 25.8 | sim 18.7 29.7 | QB ['Kevin Jennings'] ['Ty Dieffenbach'] {}
+        Kendrick Raphael RB 1.6t 8y 12.1c 57r 34% | Yamir Knight WR 5.0t 42y 0.5c 2r 16% | Yannick Smith WR 3.7t 28y 0.1c 1r 14% | Jalen Cooper WR 3.0t 23y 0.2c 1r 11% | Christian Rhodes RB 0.9t 4y 3.7c 19r 11% | Dramekco Green RB 0.7t 4y 3.9c 17r 15%
+        Wayne Knight RB 2.3t 13y 13.1c 68r 53% | Aidan Mizell WR 3.8t 45y 0.2c 1r 22% | Semaj Morgan WR 5.4t 44y 0.2c 1r 31% | Anthony Woods RB 0.9t 5y 6.5c 33r 25% | Jaivian Thomas RB 0.7t 3y 4.9c 23r 28% | Brian Rowe Jr. WR 2.8t 23y 0.5c 3r 15%
+    USC @ MISS MISS -4 69.5 | ours 28.9 27.8 | sim 32.7 37.1 | QB ['Jayden Maiava'] ['Trinidad Chambliss'] {}
+        Waymond Jordan RB 1.9t 12y 11.3c 50r 62% | Trent Mosley WR 6.0t 56y 0.4c 2r 28% | King Miller RB 1.3t 9y 9.8c 49r 43% | Mark Bowman WR 4.1t 40y 0.2c 1r 27% | Kayden Dixon-Wyatt WR 3.5t 33y 0.2c 1r 20% | Zacharyus Williams WR 2.1t 24y 0.5c 2r 12%
+        Deuce Alexander WR 4.2t 39y 0.6c 3r 29% | Shekai Mills-Knight RB 0.9t 6y 6.3c 32r 31% | Darrell Gill Jr. WR 3.3t 36y 0.4c 2r 20% | Joshua Dye RB 1.2t 10y 5.4c 26r 40% | Horatio Fields WR 3.1t 32y 0.1c 1r 22% | Caleb Odom WR 3.1t 31y 0.1c 1r 23%
+    BAY @ MIZ MIZ -2.5 43.5 | ours 25.0 24.3 | sim 20.5 23.1 | QB ['DJ Lagway'] ['Matt Zollers'] {'MIZ': np.float64(0.05)}
+        Gavin Freeman WR 7.6t 51y 0.1c 1r 18% | Ryelan Morris RB 0.7t 3y 6.2c 33r 22% | Caden Knighten RB 0.6t 3y 6.0c 33r 22% | DJ Lagway QB 0.0t 0y 7.8c 28r 24% | Jadon Porter WR 3.0t 24y 0.1c 1r 9% | Louis Brown IV WR 3.0t 22y 0.2c 1r 9%
+        Jamal Roberts RB 1.1t 6y 20.3c 88r 46% | Cayden Lee WR 6.1t 46y 0.2c 1r 32% | Donovan Olugbode WR 5.1t 39y 0.2c 1r 27% | Naeshaun Montgomery WR 3.3t 27y 0.2c 1r 19% | Caleb Goodie Sr. WR 2.2t 20y 0.4c 2r 9% | Ahmad Hardy RB 0.3t 1y 3.8c 15r 7%
+    Week 261231: 4 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w261231.pkl
+[report_cfb.py] ok in 5s
+    rendered fla-neb
+    rendered smu-ucla
+    rendered usc-miss
+    rendered bay-miz
+    output/cfb_w261231_report.html 0.38 MB
+[season.py] ok in 188s
     Player charts nfl: 718 players, seasons [2025, 2026]
-    Player charts cfb: 2847 players, seasons [2025, 2026]
+    Player charts cfb: 2848 players, seasons [2025, 2026]
     UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
+    Premier League: 380 fixtures (180 final, 180 box scores, 199 with DraftKings prices), 20 in the table
+      (34s)
+    La Liga: 380 fixtures (172 final, 172 box scores, 192 with DraftKings prices), 20 in the table
+      (40s)
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
-    Hub: Week 17 is current. 240 final, 0 with a Game Book, 16 with lines, 16 early. 43 reports. 1149 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Hub: Week 17 is current. 240 final, 0 with a Game Book, 16 with lines, 16 early. 44 reports. 1254 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 16; player stats through week 16; weekly rosters through week 17
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
-    Data freshness NBA: OK - games final through 2026-12-29; 491/491 with box scores; 491/491 with shot charts
+    Data freshness NBA: OK - games final through 2026-12-30; 497/497 with box scores; 497/497 with shot charts
 hub copied to the site

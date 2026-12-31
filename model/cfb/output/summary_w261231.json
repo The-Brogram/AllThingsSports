@@ -1,0 +1,222 @@
+{
+"week": 261231,
+"built": "2026-12-31 09:07",
+"games": [
+{
+"id": "fla-neb",
+"espn": "401874429",
+"kick_utc": "2026-12-31T17:00Z",
+"conf_a": "SEC",
+"conf_h": "Big Ten",
+"spread_home": -2.5,
+"ml_a": -135,
+"ml_h": 114,
+"name_a": "Florida Gators",
+"name_h": "Nebraska Cornhuskers",
+"rec_a": "8-4",
+"rec_h": "7-5",
+"venue": "Raymond James Stadium",
+"neutral": true,
+"a": "FLA",
+"h": "NEB",
+"ra": 19,
+"rh": null,
+"line": "FLA -2.5",
+"total": 47.5,
+"ma": 21.689488810118462,
+"mh": 22.739529747679573,
+"pa": 25.05435,
+"ph": 22.369,
+"win": "FLA",
+"pw": 0.5779749999999999,
+"script": [
+0.2229,
+0.32485,
+0.45225
+],
+"td": [
+[
+"Jadan Baugh",
+"FLA",
+0.5834654639596071
+],
+[
+"Aaron Philo",
+"FLA",
+0.3873331461419434
+],
+[
+"Jamal Rule",
+"NEB",
+0.32622331889269063
+]
+],
+"notes": [
+"FLA",
+"NEB"
+]
+},
+{
+"id": "smu-ucla",
+"espn": "401874396",
+"kick_utc": "2026-12-31T19:00Z",
+"conf_a": "ACC",
+"conf_h": "Big Ten",
+"spread_home": 10.5,
+"ml_a": 295,
+"ml_h": -375,
+"name_a": "SMU Mustangs",
+"name_h": "UCLA Bruins",
+"rec_a": "7-5",
+"rec_h": "10-3",
+"venue": "Sun Bowl",
+"neutral": true,
+"a": "SMU",
+"h": "UCLA",
+"ra": null,
+"rh": 15,
+"line": "UCLA -10.5",
+"total": 48.5,
+"ma": 25.23208450709707,
+"mh": 25.827415687179904,
+"pa": 18.7199875,
+"ph": 29.7125375,
+"win": "UCLA",
+"pw": 0.77005,
+"script": [
+0.5726,
+0.09285,
+0.33455
+],
+"td": [
+[
+"Wayne Knight",
+"UCLA",
+0.5252112463572624
+],
+[
+"Kendrick Raphael",
+"SMU",
+0.34378896658994895
+],
+[
+"Semaj Morgan",
+"UCLA",
+0.307296185878026
+]
+],
+"notes": [
+"SMU",
+"UCLA"
+]
+},
+{
+"id": "usc-miss",
+"espn": "401874430",
+"kick_utc": "2026-12-31T20:45Z",
+"conf_a": "Big Ten",
+"conf_h": "SEC",
+"spread_home": 4.0,
+"ml_a": 154,
+"ml_h": -185,
+"name_a": "USC Trojans",
+"name_h": "Ole Miss Rebels",
+"rec_a": "9-3",
+"rec_h": "8-4",
+"venue": "Allegiant Stadium",
+"neutral": true,
+"a": "USC",
+"h": "MISS",
+"ra": 12,
+"rh": 21,
+"line": "MISS -4",
+"total": 69.5,
+"ma": 28.888098772344406,
+"mh": 27.765729430471882,
+"pa": 32.725075,
+"ph": 37.054375,
+"win": "MISS",
+"pw": 0.6275750000000001,
+"script": [
+0.3846,
+0.18505,
+0.43035
+],
+"td": [
+[
+"Waymond Jordan",
+"USC",
+0.6168841843607109
+],
+[
+"King Miller",
+"USC",
+0.4257338102715793
+],
+[
+"Joshua Dye",
+"MISS",
+0.4023580769379833
+]
+],
+"notes": [
+"USC",
+"MISS"
+]
+},
+{
+"id": "bay-miz",
+"espn": "401874431",
+"kick_utc": "2027-01-01T00:30Z",
+"conf_a": "Big 12",
+"conf_h": "SEC",
+"spread_home": 2.5,
+"ml_a": 120,
+"ml_h": -142,
+"name_a": "Baylor Bears",
+"name_h": "Missouri Tigers",
+"rec_a": "6-6",
+"rec_h": "7-5",
+"venue": "Reliant Stadium",
+"neutral": true,
+"a": "BAY",
+"h": "MIZ",
+"ra": null,
+"rh": null,
+"line": "MIZ -2.5",
+"total": 43.5,
+"ma": 25.04277652269806,
+"mh": 24.278421501189406,
+"pa": 20.4810875,
+"ph": 23.1429375,
+"win": "MIZ",
+"pw": 0.57905,
+"script": [
+0.3217,
+0.2214,
+0.4569
+],
+"td": [
+[
+"Jamal Roberts",
+"MIZ",
+0.4568806451530828
+],
+[
+"Cayden Lee",
+"MIZ",
+0.31953744702470255
+],
+[
+"Donovan Olugbode",
+"MIZ",
+0.27337287288279594
+]
+],
+"notes": [
+"BAY",
+"MIZ"
+]
+}
+]
+}
