@@ -1012,7 +1012,7 @@ h2,.phero h2,.cashtop h2,.cfhead h2{font-weight:600;font-size:clamp(24px,3vw,30p
 .tbs a:hover,.tbt a:hover{color:var(--fg);background:var(--pan2)}
 .tbs a[aria-current=true]{color:var(--hi);background:var(--pan2)}
 .tbs a i{width:7px;height:7px;border-radius:50%;background:var(--dim)}
-.tbs a.nfl i{background:#2fd27a}.tbs a.cfb i{background:#e0a043}.tbs a.nba i{background:#6b8cff}.tbs a.nhl i{background:#4cc3d9}.tbs a.ucl i{background:#9b8cff}.tbs a.fantasy i{background:#e3b341}
+.tbs a.nfl i{background:#2fd27a}.tbs a.cfb i{background:#e0a043}.tbs a.nba i{background:#6b8cff}.tbs a.nhl i{background:#4cc3d9}.tbs a.mlb i{background:#f07aa8}.tbs a.ucl i{background:#9b8cff}.tbs a.fantasy i{background:#e3b341}
 .tbs .sp{margin-left:auto}
 .tbs a.tracker{border:1px solid var(--line2)}
 .tbt{height:44px;gap:4px;overflow-x:auto;scrollbar-width:none}
@@ -1582,6 +1582,45 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 .pcpick a:hover{border-color:var(--line2)}.pcpick small{grid-column:2;color:var(--mut);font:500 12px var(--mono)}
 .pclink{margin:6px 0 0}
 @media (max-width:560px){.pctiles{gap:6px}.pctiles>div{padding:8px}.pctiles b{font-size:21px}.pchd h3{font-size:19px}}
+/* ===================== MLB (phase 1, Dec 30, 2026): reuses the Soccer (.ucv) game page, the NHL date rail and the game wheel; .mb* is MLB's own ===================== */
+.sport.mlb .sh i{background:#f07aa8;box-shadow:0 0 0 3px rgba(190,24,93,.16)}
+.mbv .cfhead{margin-bottom:4px}
+.mbv .mbrail{margin-top:14px}
+.mbyr{flex:0 0 auto;display:grid;align-content:center;justify-items:center;gap:1px;padding:0 10px;border-left:2px solid var(--line2);margin-left:6px;color:var(--mut)}.mbyr:first-child{border-left:0;margin-left:0}
+.mbyr b{font:600 16px/1 var(--disp)}.mbyr small{font:500 10px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--dim)}
+.mbord{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:6px}.mbord .eyebrow{font-size:10.5px}.mbord .chips{margin:0}
+.mbv .gday b{white-space:nowrap}
+.mbban{border:1px solid color-mix(in srgb,var(--red) 40%,transparent);background:color-mix(in srgb,var(--red) 8%,transparent);border-radius:12px;padding:12px 16px;margin:14px 0 0;font-size:14px;max-width:100ch}
+.mbdates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:12px}
+.mbdates>div{background:var(--pan);padding:12px 14px;min-width:0}.mbdates small{display:block;font:600 10.5px var(--mono);color:var(--mut);text-transform:uppercase;letter-spacing:.06em}.mbdates b{display:block;font:600 19px/1.2 var(--disp)}.mbdates span{display:block;font:500 12px var(--mono);color:var(--mut);margin-top:2px}
+.mbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}.mbgrid>.mblock,.mbgrid2>.mblock{margin:0;min-width:0}
+.mbgrid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:12px;margin-top:12px}
+.mbv .mblock h4 .lk{margin-left:auto;font-size:12.5px}
+.mbpills{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.mbpills span{font:500 12.5px var(--mono);color:var(--mut);background:var(--pan);border:1px solid var(--line);border-radius:999px;padding:4px 10px}.mbpills b{color:var(--fg)}
+.mbbar{display:flex;height:32px;border-radius:8px;overflow:hidden;background:var(--line);font:600 13px var(--mono);margin-top:10px}.mbbar i{display:flex;align-items:center;padding:0 10px;font-style:normal;white-space:nowrap;overflow:hidden;min-width:0}.mbbar i+i{border-left:2px solid var(--bg);justify-content:flex-end}
+.mbbar .g{background:var(--grn);color:#06240f}.mbbar .r{background:var(--red);color:#fff}
+.mblines{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:12px}
+.mblines>div{background:var(--bg);padding:12px 14px;display:grid;gap:5px;min-width:0;align-content:start}
+.mblines small{font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.mblines .lq{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:13.5px;min-width:0}.mblines .lq span{min-width:0;overflow-wrap:anywhere}.mblines .lq b{font:600 22px/1.15 var(--disp)}
+.mblines .lp{font:500 12px var(--mono);color:var(--mut)}.mblines .lp b{color:var(--fg)}
+.mblines .utb table{font-size:12.5px}.mblines .utb td,.mblines .utb th{padding:3px 6px}
+.mbrv .lq b{font-size:18px}
+.mbsim{border:1px dashed var(--line2);border-radius:14px;padding:2px 14px 14px;margin-top:22px}.mbsim .ush{margin-top:14px}
+.mbtag{display:inline-block;font:700 10px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:5px;background:color-mix(in srgb,#f07aa8 18%,transparent);color:#a3164f;margin-right:6px;vertical-align:1px}
+.mbv .uteams h3 .urt{vertical-align:.3em;margin:0 6px}.mbv .uteams h3 .tlg{vertical-align:.15em}
+.mbv td.nm small{display:block;font:500 11.5px var(--mono);color:var(--mut)}
+.mbv .mbls{margin-top:12px}.mbls table{font:500 13.5px var(--mono);width:auto;min-width:min(100%,520px)}.mbls th,.mbls td{text-align:center!important;font-family:var(--mono)!important;padding:6px 7px}.mbls td:first-child,.mbls th:first-child{text-align:left!important;white-space:nowrap;font-weight:700}.mbls td.t{font-weight:800}
+.mbls th:nth-last-child(-n+3),.mbls td:nth-last-child(-n+3){background:var(--pan)}
+.mbduo .mblock{margin:0}.mbpc{display:flex;gap:12px;align-items:center}.mbpc h4{margin:0}.mbpc small{display:block;font:500 12.5px var(--mono);color:var(--mut)}
+.mbpc .ini{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--pan2);border:1px solid var(--line2);font:700 14px var(--mono);color:var(--mut);flex:none}
+.mbbox{margin-top:8px}.mbbox tr.sub td:first-child{padding-left:20px}.mbbox td small{color:var(--mut);font:500 11px var(--mono)}.mbbox tr.tot td{font-weight:700;background:var(--pan)}
+.mbdec{display:inline-block;font:700 10px var(--mono);padding:0 5px;border-radius:4px;border:1px solid var(--line2);color:var(--mut)}
+.mbmore{margin-top:10px}.mbmore summary{cursor:pointer;font:600 13px var(--body);color:var(--mut)}
+.mbv .utbl tr.mbsep td{font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--mut);background:var(--pan);box-shadow:none}
+.mbv .utbl tr.mbcut td{border-bottom:2px solid var(--fg)}
+.mbtn{font:500 11.5px var(--body);color:var(--mut)}
+@media (max-width:720px){.mbtn{display:none}.mbv .uteams h3,.ucv.mbv .uteams h3{font-size:clamp(20px,6.2vw,26px)}}
 </style>
 <div class="shell">
 <aside id="side" aria-label="Sections">
@@ -1622,6 +1661,13 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
     <button data-v="nhl-goalies"><span class="ic">◐</span>Goalie lookup</button>
     <button data-v="nhl-leaders"><span class="ic">◎</span>Stat leaders</button>
     <button data-v="nhl-record"><span class="ic">✓</span>Track record</button></div>
+  </details>
+  <!-- MLB -->
+  <details class="sport mlb" id="sp-mlb" open><summary class="sh"><i></i>MLB<small>2027</small><span class="chev" aria-hidden="true"></span></summary>
+    <div class="spl"><button data-v="mlb"><span class="ic">▦</span>Games</button>
+    <button data-v="mlb-standings"><span class="ic">▤</span>Standings</button>
+    <button data-v="mlb-leaders"><span class="ic">◎</span>Stat leaders</button>
+    <button data-v="mlb-record"><span class="ic">✓</span>Track record</button></div>
   </details>
   <details class="sport ucl" id="sp-ucl" open><summary class="sh"><i></i>Soccer<small>2026-27</small><span class="chev" aria-hidden="true"></span></summary>
     <div class="spl"><button data-v="ucl"><span class="ic">◉</span>Overview</button>
@@ -1682,6 +1728,11 @@ body.ivon #ivabout:focus-visible{outline:2px solid var(--hi);outline-offset:2px}
 <section id="v-cfb-pc" hidden></section>
 <section id="v-nba-pc" hidden></section>
 <section id="v-nhl-record" class="nhv" hidden></section>
+<!-- MLB -->
+<section id="v-mlb" class="ucv mbv" hidden></section>
+<section id="v-mlb-standings" class="ucv mbv" hidden></section>
+<section id="v-mlb-leaders" class="ucv mbv" hidden></section>
+<section id="v-mlb-record" class="ucv mbv" hidden></section>
 <section id="v-ucl" hidden></section>
 <section id="v-ucl-md" hidden></section>
 <section id="v-ucl-pl" hidden></section>
@@ -1888,8 +1939,8 @@ $('#live').lastChild.textContent=`${wname(D.week)} · now`;
 $('#upd').textContent=`Updated ${D.built} ET`;
 
 /* ---- views ---- */
-const VIEWS=['home','weeks','cash','tracker','compare','nfl-team','nfl-standings','nfl-race','nfl-leaders','record','players','nfl-sl','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-compare','nhl-teampos','nhl-shots','nhl-players','nhl-goalies','nhl-leaders','nhl-record','nfl-pc','cfb-pc','nba-pc','nhl-pc','ucl','ucl-md','ucl-pl','ucl-record','about','investing','inv-news','inv-big','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn','inv-about'];let cur=D.week;
-const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-big':'Big Picture','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','inv-about':'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup','nfl-sl':'Stat leaders',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-compare':'Compare teams','nhl-teampos':'Team vs position','nhl-shots':'Shot map','nhl-players':'Player lookup','nhl-goalies':'Goalie lookup','nhl-leaders':'Stat leaders','nfl-pc':'Player charts','cfb-pc':'Player charts','nba-pc':'Player charts','nhl-pc':'Player charts','nhl-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
+const VIEWS=['home','weeks','cash','tracker','compare','nfl-team','nfl-standings','nfl-race','nfl-leaders','record','players','nfl-sl','wrcb','teampos','fantasy','cfb-weeks','cfb-record','cfb-teampos','cfb-leaders','nba','nba-record','nba-weeks','nba-leaders','nhl','nhl-weeks','nhl-standings','nhl-teams','nhl-compare','nhl-teampos','nhl-shots','nhl-players','nhl-goalies','nhl-leaders','nhl-record','mlb','mlb-standings','mlb-leaders','mlb-record','nfl-pc','cfb-pc','nba-pc','nhl-pc','ucl','ucl-md','ucl-pl','ucl-record','about','investing','inv-news','inv-big','inv-markets','inv-grader','inv-stock','inv-portfolio','inv-record','inv-learn','inv-about'];let cur=D.week;
+const VNAME={home:'Home',about:'About',investing:'Investing','inv-news':'News','inv-big':'Big Picture','inv-markets':'Markets','inv-grader':'Grader','inv-stock':'Grader','inv-portfolio':'Portfolio','inv-record':'Track record','inv-learn':'Learn','inv-about':'About','nba-weeks':'Previous weeks','nhl-weeks':'Previous weeks',weeks:'Weeks',cash:'Picks',tracker:'Bet Tracker',compare:'Compare teams','nfl-standings':'Standings','nfl-race':'Playoff race','nfl-leaders':'Leaders',record:'Track record',players:'Player lookup','nfl-sl':'Stat leaders',wrcb:'WR / CB matchups',teampos:'Team vs position',fantasy:'Fantasy','cfb-weeks':'Weeks','cfb-record':'Track record','cfb-teampos':'Team vs position','cfb-leaders':'Season leaders',nba:'Tonight','nba-record':'Track record','nba-leaders':'Season leaders',nhl:'Games','nhl-standings':'Standings','nhl-teams':'Teams','nhl-compare':'Compare teams','nhl-teampos':'Team vs position','nhl-shots':'Shot map','nhl-players':'Player lookup','nhl-goalies':'Goalie lookup','nhl-leaders':'Stat leaders','nfl-pc':'Player charts','cfb-pc':'Player charts','nba-pc':'Player charts','nhl-pc':'Player charts','nhl-record':'Track record',mlb:'Games','mlb-standings':'Standings','mlb-leaders':'Stat leaders','mlb-record':'Track record',ucl:'Overview','ucl-md':'Matchdays','ucl-record':'Track record'};
 function menu(o){document.body.classList.toggle('menu',o);$('#menu').setAttribute('aria-expanded',String(o))}
 /* ---- Top navigation: sports across the top; inside every sport the same tabs in the same order (Games · Picks · Teams · Players · Track record), shown when that sport has them ---- */
 const NAV=[
@@ -1898,6 +1949,7 @@ const NAV=[
  {k:'cfb',n:'CFB',tabs:[{n:'Games',v:['cfb-weeks']},{n:'Picks',v:['cash-cfb']},{n:'Players',v:['cfb-leaders','cfb-pc','cfb-teampos'],subs:[['Season leaders','cfb-leaders'],['Player charts','cfb-pc'],['Team vs position','cfb-teampos']]},{n:'Track record',v:['cfb-record']}]},
  {k:'nba',n:'NBA',tabs:[{n:'Games',v:['nba','nba-weeks'],subs:[['Tonight','nba'],['Previous weeks','nba-weeks']]},{n:'Picks',v:['cash-nba']},{n:'Players',v:['nba-leaders','nba-pc'],subs:[['Season leaders','nba-leaders'],['Player charts','nba-pc']]},{n:'Track record',v:['nba-record']}]},
  {k:'nhl',n:'NHL',tabs:[{n:'Games',v:['nhl','nhl-weeks'],subs:[['Tonight','nhl'],['Previous weeks','nhl-weeks']]},{n:'Teams',v:['nhl-standings','nhl-teams','nhl-compare','nhl-teampos','nhl-shots'],subs:[['Standings','nhl-standings'],['Teams','nhl-teams'],['Compare teams','nhl-compare'],['Team vs position','nhl-teampos'],['Shot map','nhl-shots']]},{n:'Players',v:['nhl-players','nhl-pc','nhl-goalies','nhl-leaders'],subs:[['Player lookup','nhl-players'],['Player charts','nhl-pc'],['Goalie lookup','nhl-goalies'],['Stat leaders','nhl-leaders']]},{n:'Track record',v:['nhl-record']}]},
+ {k:'mlb',n:'MLB',tabs:[{n:'Games',v:['mlb']},{n:'Standings',v:['mlb-standings']},{n:'Players',v:['mlb-leaders']},{n:'Track record',v:['mlb-record']}]},
  {k:'ucl',n:'Soccer',tabs:[{n:'Games',v:['ucl-md']},{n:'Teams',v:['ucl']},{n:'Players',v:['ucl-pl']},{n:'Track record',v:['ucl-record'],lg:'ucl'}]},
  {k:'about',n:'About',v:['about'],hide:true},
  {k:'investing',n:'Investing',v:['investing'],hide:true},
@@ -1918,7 +1970,7 @@ function navsync(v){const key=navkey(v);let S=NAV[0],T=null;
   if(S.k==='ucl'){const box=$('#v-'+key);if(box){const sub=key==='ucl'?'':key==='ucl-pl'?'-pl':'-md',d=document.createElement('div');d.className='tbsub lgsw';d.setAttribute('role','group');d.setAttribute('aria-label','League');
     d.innerHTML=Object.entries(LGN).map(([k,n])=>`<a href="#${k}${sub}" aria-current="${k===ULG}">${n}</a>`).join('');box.before(d)}}
   const a=$('#tbs [aria-current=true]');if(a&&a.scrollIntoView&&innerWidth<960)a.scrollIntoView({block:'nearest',inline:'center'});
-  const PF={nfl:'nfl/',cfb:'college-football/',nba:'nba/',nhl:'nhl/',ucl:LGS[ULG],fantasy:'fantasy/',inv:'investing/',investing:'investing/'};
+  const PF={nfl:'nfl/',cfb:'college-football/',nba:'nba/',nhl:'nhl/',mlb:'mlb/',ucl:LGS[ULG],fantasy:'fantasy/',inv:'investing/',investing:'investing/'};
   if(SITEPATH){try{const want=new URL((key==='fantasy'?'fantasy/':PF[S.k])||'',ROOTURL).pathname,have=location.pathname.replace(/index\.html$/,'');if(want!==have)history.replaceState(null,'',want+location.search+location.hash)}catch(e){}}
   progsync(S.k==='investing'||S.k==='inv');document.body.classList.toggle('ivon',S.k==='inv');
   document.title=(S.k==='home'?'AllThingsSports · Sports predictions, picks and a free bet tracker':(S.k==='ucl'?UNM():S.n)+(T?' '+(T.n===T.n.toUpperCase()?T.n:T.n.toLowerCase()):'')+' · AllThingsSports');if(S.k==='investing')document.title='Investing · TheBrogram';if(S.k==='inv')document.title=(T?T.n:'Markets')+' · AllThingsInvesting'}
@@ -1929,13 +1981,14 @@ function railrows(h){let m;
   if((m=h.match(/^nba-game-(\d+)$/))&&typeof NB!=='undefined'&&NB&&NB.tonight){const T=NB.tonight;return{id:m[1],sp:'nba',head:'Tonight',back:'#nba',rows:[...T.games].sort((x,y)=>x.t.localeCompare(y.t)).map(g=>{const fin=g.state==='post',pre=g.state!=='in'&&!fin;
     return{id:g.id,href:'#nba-game-'+g.id,a:g.away,h:g.home,sa:pre?'':g.as_,sh:pre?'':g.hs,meta:fin?'Final':g.state==='in'?'Live':nbtime(g.t)+' '+TZL,live:g.state==='in',ph:g.ph}})}}
   if(m=h.match(/^nhl-game-(\d+)/)){const r=NHL.rail&&NHL.rail(m[1]);return r?{id:m[1],sp:'nhl',...r}:null}
+  if(m=h.match(/^mlb-game-(\d+)/)){const r=MLB&&MLB.rail(m[1]);return r?{id:m[1],sp:'mlb',...r}:null}
   if((m=h.match(/^cfb-game-(\d+)$/))&&typeof CF!=='undefined'&&CF){const g0=CF.games.find(g=>g.id===m[1]);if(!g0)return null;
     return{id:m[1],sp:'cfb',head:(CF.weeks.find(x=>x.n===g0.wk)||{}).lab||'Week '+g0.wk,back:'#cfb-week-'+g0.wk,rows:CF.games.filter(g=>g.wk===g0.wk).sort((x,y)=>x.kick.localeCompare(y.kick)).map(g=>({id:g.id,href:'#cfb-game-'+g.id,a:g.a,h:g.h,sa:g.sa??'',sh:g.sh??'',meta:g.done?'Final':g.live?'Live':cfday(g).replace(/,.*/,'')+' '+cftime(g),live:g.live,ph:g.pw==null?null:(g.pick===g.h?g.pw:1-g.pw)}))}}
   if((m=h.match(/^(ucl|epl|lal)-match-(\d+)/))&&LGD[m[1]]){const lg=m[1],D=LGD[lg],f0=D.byId[m[2]];if(!f0)return null;
     return{id:m[2],sp:'ucl',head:f0.stage||'Matchday',back:'#'+lg+'-md-'+ukey(f0),rows:D.fx.filter(f=>f.md===f0.md&&f.stage===f0.stage&&(f.wk||'')===(f0.wk||'')).sort((x,y)=>x.date.localeCompare(y.date)).map(f=>({id:f.id,href:'#'+lg+'-match-'+f.id,a:f.h.ab||ush(f.h.name),h:f.a.ab||ush(f.a.name),ka:f.h.id,kh:f.a.id,sa:f.hs??'',sh:f.as??'',meta:f.fin?'Final':f.st==='in'?'Live':uet(f.date,{weekday:'short'})+' '+utime(f.date),live:f.st==='in',ph:null,home1:true}))}}
   return null}
 let RAILT=0;
-function railsync(tries){clearTimeout(RAILT);const h=location.hash.slice(1),on=/^(nba-game|nhl-game|cfb-game|ucl-match|epl-match|lal-match)-/.test(h),box=$('#grail');
+function railsync(tries){clearTimeout(RAILT);const h=location.hash.slice(1),on=/^(nba-game|nhl-game|mlb-game|cfb-game|ucl-match|epl-match|lal-match)-/.test(h),box=$('#grail');
   if(!on||innerWidth<1200){document.body.classList.remove('split');box.innerHTML='';if(on)addEventListener('resize',railsync,{once:true});return}
   const R=railrows(h);if(!R){if((tries||0)<24)RAILT=setTimeout(()=>railsync((tries||0)+1),250);return}
   const n=+R.sa,row=g=>{const sa=g.sa===''||g.sa==null?'':g.sa,sh=g.sh===''||g.sh==null?'':g.sh,fin=/final/i.test(g.meta)&&sa!==''&&sh!=='',aw=fin&&+sa>+sh,hw=fin&&+sh>+sa,fav=g.ph==null?null:g.ph>=.5?g.h:g.a,pw=g.ph==null?null:Math.max(g.ph,1-g.ph);
@@ -1950,6 +2003,7 @@ function about(){$('#v-about').innerHTML=`<div class="ab"><div class="eyebrow"><
   <div><h3>NFL and college football</h3><p>Every game is simulated thousands of times from opponent-adjusted team ratings and player history. Each game gets a Game Book: win chances, projected score, player lines and the matchups behind them.</p><a href="#record">NFL track record</a> · <a href="#cfb-record">College track record</a></div>
   <div><h3>NBA</h3><p>Each game is simulated 10,000 times from team and player data, giving win chances, a margin range and every player line, next to DraftKings' prices where they exist.</p><a href="#nba-record">NBA track record</a></div>
   <div><h3>NHL</h3><p>Who wins starts from the market's no-vig price, because nothing we tested beat it. The model adds how a game splits: regulation, overtime or a shootout, plus goalie news.</p><a href="#nhl-record">NHL track record</a></div>
+  <div><h3>MLB</h3><p>Who wins and whether the total goes over come from DraftKings' prices with the bookmaker margin removed, because no simple model we tested beat the closing price. A run simulation fitted to those two prices adds team totals, the first five innings and extra innings, labelled as ours.</p><a href="#mlb-record">MLB track record</a></div>
   <div><h3>Champions League</h3><p>Expected goals for both sides give the chances of each result, the total and both teams scoring, with scouting notes for each matchday.</p><a href="#ucl-record">Champions League track record</a></div>
   <div><h3>Premier League and La Liga</h3><p>Fixtures, results, the table, box scores and every club's form in all competitions, with the chances DraftKings' prices imply once the bookmaker margin is removed. There is no model of our own for these leagues yet: a simple one we tested did not beat the closing price.</p><a href="#epl">Premier League</a> · <a href="#lal">La Liga</a></div>
  </div>
@@ -1960,9 +2014,9 @@ function about(){$('#v-about').innerHTML=`<div class="ab"><div class="eyebrow"><
  <li><b>Nothing is guaranteed.</b> A 90% chance still loses one time in ten.</li></ul>
  <p class="note">AllThingsSports is for information. Nothing on this site places a bet; the bet tracker only records bets you place yourself.</p></div>`}
 function foot(){const b=D.built?`Updated ${esc(D.built)} ET`:'';$('#foot').innerHTML=`<div class="ftin"><div class="ftb"><a class="brand" href="#home" aria-label="AllThingsSports home"><span>AllThings</span><b>Sports</b></a><p>Sports predictions you can check: chances first, every pick graded.</p><small>${b}</small></div>
- <div><h4>Sports</h4><a href="#week-${cur}">NFL</a><a href="#cfb">College football</a><a href="#nba">NBA</a><a href="#nhl">NHL</a><a href="#epl-md">Premier League</a><a href="#ucl-md">Champions League</a><a href="#lal-md">La Liga</a></div>
+ <div><h4>Sports</h4><a href="#week-${cur}">NFL</a><a href="#cfb">College football</a><a href="#nba">NBA</a><a href="#nhl">NHL</a><a href="#mlb">MLB</a><a href="#epl-md">Premier League</a><a href="#ucl-md">Champions League</a><a href="#lal-md">La Liga</a></div>
  <div><h4>Tools</h4><a href="#home">Picks of the day</a><a href="#tracker">Bet Tracker</a><a href="#tracker-build">Parlay builder</a><a href="#fantasy">Fantasy</a></div>
- <div><h4>Track records</h4><a href="#record">NFL</a><a href="#cfb-record">College</a><a href="#nba-record">NBA</a><a href="#nhl-record">NHL</a><a href="#ucl-record">Champions League</a></div>
+ <div><h4>Track records</h4><a href="#record">NFL</a><a href="#cfb-record">College</a><a href="#nba-record">NBA</a><a href="#nhl-record">NHL</a><a href="#mlb-record">MLB</a><a href="#ucl-record">Champions League</a></div>
  <div><h4>AllThingsSports</h4><a href="#about">How it works</a></div></div><p class="ftfine">For information only. Nothing here places a bet, and nothing is guaranteed.</p>`}
 /* ---- filters as one row of choices: short dropdowns in filter bars become tap buttons (the dropdown stays underneath for the existing code) ---- */
 function chipify(){document.querySelectorAll('.nbctl select:not([data-chipped])').forEach(sel=>{if(sel.options.length>7)return;sel.dataset.chipped=1;
@@ -1972,7 +2026,7 @@ function chipify(){document.querySelectorAll('.nbctl select:not([data-chipped])'
 new MutationObserver(chipify).observe(document.body,{childList:true,subtree:true});
 function show(v){const was=VIEWS.find(x=>!$('#v-'+x).hidden);VIEWS.forEach(x=>$('#v-'+x).hidden=x!==v);
   document.querySelectorAll('#side [data-v]').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.v===v);if(b.dataset.v===v){const d=b.closest('details');if(d&&!d.open)d.open=true}});
-  $('.top').hidden=v!=='weeks';$('#mtitle').textContent=v==='home'?'AllThingsSports':v==='cash'?'Picks':v==='tracker'?'Bet Tracker':(v.startsWith('cfb')?'College Football · ':v.startsWith('nba')?'NBA · ':v.startsWith('nhl')?'NHL · ':v.startsWith('ucl')?'Champions League · ':'NFL · ')+VNAME[v];menu(false);navsync(v);if(was&&was!==v)scrollTo(0,0)}
+  $('.top').hidden=v!=='weeks';$('#mtitle').textContent=v==='home'?'AllThingsSports':v==='cash'?'Picks':v==='tracker'?'Bet Tracker':(v.startsWith('cfb')?'College Football · ':v.startsWith('nba')?'NBA · ':v.startsWith('nhl')?'NHL · ':v.startsWith('mlb')?'MLB · ':v.startsWith('ucl')?'Champions League · ':'NFL · ')+VNAME[v];menu(false);navsync(v);if(was&&was!==v)scrollTo(0,0)}
 /* ---- Champions League: ucl.json (ESPN season data, refreshed on every hub build, plus the soccer model's analysed matchdays) and uclh.json (every UCL result since 2003) ---- */
 /* Soccer: the same pages serve three competitions. ULG is the one on screen (ucl = Champions League, epl = Premier League, lal = La Liga);
    UCL and UCLH always point at that competition's season data (<key>.json) and head-to-head history (<key>h.json). */
@@ -3901,6 +3955,271 @@ function route(h){let m;
  else go('markets',()=>{title('Page not found');box('markets').innerHTML='<div class="empty"><b>That page does not exist.</b> <a href="#inv-markets">Go to Markets</a></div>'})}
 return{route,A}})();
 /* ===================== end AllThingsInvesting ===================== */
+/* ===================== MLB (phase 1, Dec 30, 2026) =====================
+   mlb.json (program/mlb/hub_mlb.py, run by season.py): season dates, the day index, one slim row per game (last season's finals and
+   this season's schedule), last season's standings and leaders, and how the market's chances did. mlbg/<id>.json: one game's tabs,
+   loaded when that game opens. Win and over chances are DraftKings prices with the margin removed (the market's, not ours). The run
+   simulation, fitted to those two prices, adds team totals, first five innings and extra innings, always labelled as ours.
+   Routes: #mlb, #mlb-day-YYYYMMDD, #mlb-game-<id>(-rev|-over|-pitch|-hist|-box), #mlb-standings, #mlb-leaders, #mlb-record.
+   Phase 2 (not built): Teams pages, Player lookup, Player charts, Lineups, Side by side, Props. */
+var MLB=(()=>{
+let D=null,P=null;const GF={},ST={sort:'time',tab:null,gid:null,sel:{},sv:'div',lt:'bat'};
+const NM={ARI:'Arizona Diamondbacks',ATH:'Athletics',ATL:'Atlanta Braves',BAL:'Baltimore Orioles',BOS:'Boston Red Sox',CHC:'Chicago Cubs',CHW:'Chicago White Sox',CIN:'Cincinnati Reds',CLE:'Cleveland Guardians',COL:'Colorado Rockies',DET:'Detroit Tigers',HOU:'Houston Astros',KC:'Kansas City Royals',LAA:'Los Angeles Angels',LAD:'Los Angeles Dodgers',MIA:'Miami Marlins',MIL:'Milwaukee Brewers',MIN:'Minnesota Twins',NYM:'New York Mets',NYY:'New York Yankees',PHI:'Philadelphia Phillies',PIT:'Pittsburgh Pirates',SD:'San Diego Padres',SEA:'Seattle Mariners',SF:'San Francisco Giants',STL:'St. Louis Cardinals',TB:'Tampa Bay Rays',TEX:'Texas Rangers',TOR:'Toronto Blue Jays',WSH:'Washington Nationals'};
+const p1=v=>v==null||!isFinite(v)?'–':(Math.round(v*1000+1e-9)/10).toFixed(1)+'%';/* one decimal, half up */
+const nm=t=>NM[t]||t,bd=(t,c)=>slg('mlb',t,c);
+function load(box,fn){if(D)return fn();box.innerHTML='<p class="empty">Loading MLB games…</p>';
+  P=P||fetch('mlb.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(j=>{j.byId={};j.byDay={};j.g.forEach(g=>{j.byId[g.id]=g;(j.byDay[g.d]=j.byDay[g.d]||[]).push(g)});
+    Object.values(j.byDay).forEach(L=>{L.sort((x,y)=>x.t.localeCompare(y.t));const c={};L.forEach(g=>{const k=[g.h,g.a].sort().join();(c[k]=c[k]||[]).push(g)});Object.values(c).forEach(x=>{if(x.length>1)x.forEach((g,i)=>g.dh=i+1)})});
+    j.dv={};Object.entries(j.div||{}).forEach(([n,L])=>L.forEach(t=>j.dv[t]=n));D=j;return j});
+  P.then(()=>fn()).catch(e=>{P=null;box.innerHTML=`<p class="empty">MLB data could not load (${esc(e.message)}). Try again in a minute; the rest of the hub still works.</p>`})}
+const gget=id=>GF[id]||(GF[id]=fetch('mlbg/'+id+'.json').then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{if(!j)delete GF[id];return j}));
+/* dates and times: game days are ET dates (ESPN's), times show in the reader's own time zone */
+const TD=()=>{try{return new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}};
+const etH=iso=>{try{return +new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',hourCycle:'h23'}).format(new Date(iso))%24}catch(e){return 19}};
+const addd=(d,n)=>new Date(Date.parse(d+'T00:00:00Z')+n*864e5).toISOString().slice(0,10),ddiff=(a,b)=>Math.round((Date.parse(b+'T00:00:00Z')-Date.parse(a+'T00:00:00Z'))/864e5);
+const tm=g=>g.tbc?'Time TBC':new Date(g.t).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})+' '+TZL;
+const tm0=g=>g.tbc?'TBC':new Date(g.t).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});
+const dlong=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'});
+const dmd=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}),dwk=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'short'});
+const dfull=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'});
+const ymd=d=>d.replace(/-/g,''),unymd=s=>s.slice(0,4)+'-'+s.slice(4,6)+'-'+s.slice(6,8);
+const part=g=>{if(g.tbc)return'Time TBC';const h=etH(g.t);return h>=5&&h<17?'Afternoon':h>=17&&h<21?'Evening':'Late'};
+/* prices and numbers */
+const am=v=>v==null||v===''?'–':(+v>0?'+':'')+(+v);
+const imp=a=>{a=+String(a).replace('+','');return isNaN(a)||!a?null:a>0?100/(a+100):-a/(-a+100)};
+const nv=(x,y)=>{const a=imp(x),b=imp(y);return a==null||b==null?null:a/(a+b)};
+const ipf=o=>o==null?'–':Math.floor(o/3)+'.'+(o%3),f2=(v,d=2)=>v==null||!isFinite(v)?'–':v.toFixed(d),avg=v=>v==null?'–':(+v).toFixed(3).replace(/^0/,'');
+const ini=n=>String(n||'').split(/\s+/).filter(w=>/^[A-Za-z]/.test(w)&&!/^(Jr|Sr|II|III|IV)\.?$/.test(w)).map(w=>w[0]).slice(0,2).join('').toUpperCase();
+const fin=g=>g.s==='post',HS=g=>g.hs||0,AS=g=>g.as||0,win=g=>fin(g)?(HS(g)>AS(g)?'h':'a'):null;
+const fav=g=>g.ph==null?null:g.ph>=.5?'h':'a',T=(g,k)=>k==='h'?g.h:g.a;
+const rlf=g=>g.rl?(g.rl[0]<0?'h':'a'):null,rlh=g=>g.rl?nv(g.rl[1],g.rl[2]):null;/* rl = [home point, home price, away price]: the side at -1.5 and DraftKings' no-vig home chance */
+const stat=g=>g.s==='post'?(g.det||'Final'):g.s==='in'?(g.det||'Live'):g.s==='ppd'?(g.det||'Postponed'):'';
+const offs=()=>{if(D.off)return true;const t=TD(),lim=addd(t,7);return!D.days.some(([x])=>x>=t&&x<=lim)};
+const head=(eb,title,sub)=>`<div class="cfhead"><div><div class="eyebrow"><span>MLB${eb?' · '+eb:''}</span><span class="upd">Updated ${esc(D.built)} ET</span></div>${title?`<h2>${title}</h2>`:''}${sub?`<p class="note">${sub}</p>`:''}</div></div>`;
+const MKT=`There is no model of our own for MLB win and over chances: they are DraftKings prices with the bookmaker margin removed (the market's estimates, not certainties). The run simulation, fitted to those two prices, adds team totals, first five innings and extra innings. The run line shows DraftKings' own price, because the simulation only tied it in a backtest.`;
+
+/* ---------- one game tile in the wheel ---------- */
+function tile(g){const pre=g.s==='pre',F=fin(g),live=g.s==='in',pp=g.s==='ppd',ph=g.ph,pa=ph==null?null:1-ph,f=fav(g),w=win(g),sc=!pre&&!pp;
+  const row=(t,v,on,lost)=>`<span class="tr2${lost?' lost':''}"><b>${bd(t)}${esc(t)}</b><em class="${on?'on':''}">${v}</em></span>`;
+  const rf=rlf(g),line=[rf?esc(T(g,rf))+' −1.5':'',g.ou!=null?'O/U '+g.ou:''].filter(Boolean).join(' · ');
+  const foot=F?(f?`<span class="tf ${f===w?'good':'bad'}">${f===w?'✓':'✗'} market favourite</span>`:`<span class="tf">${esc(stat(g))}</span>`)
+   :live||pp?`<span class="tf bad">${esc(stat(g))}</span>`
+   :ph!=null?`<span class="wtrack"><i class="${pa>ph?'f':''}" style="flex:${pa.toFixed(3)}"></i><i class="${ph>=pa?'f':''}" style="flex:${ph.toFixed(3)}"></i></span><span class="tf">${line}</span>`:'<span class="tf">No prices yet</span>';
+  return`<button class="gt2 ugt mbgt${live?' s-early':''}" data-mg="${g.id}" aria-pressed="false" aria-label="${esc(nm(g.a))} at ${esc(nm(g.h))}"><span class="th"><span>${g.dh?'G'+g.dh+' · ':''}${esc(tm0(g))}</span><span class="sd ${F?'final':live||pp?'early':ph!=null?'lines':''}">${F?'Final':live?'Live':pp?'Off':ph!=null?'Odds':'Soon'}</span></span>
+   ${row(g.a,sc?AS(g):pa!=null?pc(pa):'–',sc?AS(g)>HS(g):pa!=null&&pa>ph,w==='h')}${row(g.h,sc?HS(g):ph!=null?pc(ph):'–',sc?HS(g)>AS(g):ph!=null&&ph>=pa,w==='a')}<span class="tfoot">${foot}</span></button>`}
+function order(L){const A=[...L],big=g=>g.ph==null?-1:Math.max(g.ph,1-g.ph);
+  if(ST.sort==='fav')A.sort((x,y)=>big(y)-big(x));else if(ST.sort==='tot')A.sort((x,y)=>(y.ou??-1)-(x.ou??-1));else A.sort((x,y)=>(x.tbc?1:0)-(y.tbc?1:0)||x.t.localeCompare(y.t));return A}
+function wheel(L){const A=order(L);let h='',last=null;
+  A.forEach(g=>{if(ST.sort==='time'){const p=part(g);if(p!==last){last=p;const n=A.filter(x=>part(x)===p).length;h+=`<div class="gday"><b>${p}</b><small>${n} game${n>1?'s':''}</small></div>`}}h+=tile(g)});return h}
+/* the date rail: every date of last season and this one, a dashed button for a date with no games, a year marker between seasons */
+function rail(d){const t=TD();let h='',prev=null;
+  const btn=(x,n,dh)=>`<button data-md="${x}" class="${n?'':'none'} ${x<t?'done':''} ${x===t?'today':''}" aria-pressed="${x===d}"><small>${x===t?'Today':dwk(x)}</small><b>${dmd(x)}</b><small>${n?n+' game'+(n>1?'s':'')+(dh?' · DH':''):'No games'}</small></button>`;
+  D.days.forEach(([x,n,dh])=>{const gap=prev?ddiff(prev,x):99;if(gap>7)h+=`<span class="mbyr" aria-hidden="true"><b>${x.slice(0,4)}</b><small>season</small></span>`;else for(let i=1;i<gap;i++)h+=btn(addd(prev,i),0,0);h+=btn(x,n,dh);prev=x});
+  return`<div class="wstrip nhrail mbrail" id="mbrail" role="group" aria-label="Game day">${h}</div>`}
+const mid=(st,el,smooth)=>{if(st&&el)st.scrollTo({left:el.offsetLeft-st.offsetLeft-(st.clientWidth-el.offsetWidth)/2,behavior:smooth?'smooth':'auto'})};
+
+/* ---------- Games: one date (or the off-season page) ---------- */
+function day(d0){const box=$('#v-mlb');load(box,()=>{
+  const t=TD(),OFF=offs(),home=!d0;let d=d0;
+  if(!d)d=(D.days.find(([x])=>x>=t)||D.days[D.days.length-1]||[t])[0];
+  const L=D.byDay[d]||[],cy=String(D.cur),open=(D.days.find(([x])=>x.startsWith(cy))||[])[0];
+  const nf=L.filter(fin).length,nl=L.filter(g=>g.s==='in').length,fg=L.filter(g=>fin(g)&&fav(g)),fw=fg.filter(g=>fav(g)===win(g)).length;
+  const yr=L[0]?L[0].yr:+d.slice(0,4),post=L.length&&L.every(g=>g.st===3),first=order(L.filter(g=>!g.tbc))[0];
+  const ban=OFF&&D.note&&d.startsWith(cy)?`<div class="mbban" role="note">${esc(D.note)}</div>`:'';
+  let top='';
+  if(home&&OFF){const n=open?ddiff(t,open):null,ds=D.dates||{};
+    top=head(`${D.cur} · Off-season`,n==null?'Off-season':n>1?`${n} days to Opening Night`:n===1?'Opening Night is tomorrow':'Opening Night is today','')+ban+
+     `<div class="mbdates">${ds.spring?`<div><small>Spring training</small><b>${esc(dmd(ds.spring))}</b></div>`:''}${open?`<div><small>Opening Night</small><b>${esc(dwk(open)+' '+dmd(open))}</b>${D.next?`<span>${esc(D.next.a)} at ${esc(D.next.h)} · ${esc(new Date(D.next.t).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})+' '+TZL)}</span>`:''}</div>`:''}${ds.end?`<div><small>Regular season ends</small><b>${esc(dwk(ds.end)+' '+dmd(ds.end))}</b></div>`:''}<div><small>Postseason</small><b>${ds.post&&ds.post.length?esc(ds.post.map(dmd).join(' – ')):'Not posted yet'}</b></div></div>`+
+     `<h3 class="ush">Opening Night <small>${esc(dlong(d))} · ${L.length} game${L.length===1?'':'s'} · scroll the dates left for last season</small></h3>`}
+  else top=head(`${yr} · ${post?'Postseason':'Regular season'}`,esc(dlong(d)),L.length?`${L.length} game${L.length>1?'s':''}${first?' · first pitch '+esc(tm(first)):''}${nf?` · ${nf} final`:''}${nl?` · ${nl} live`:''}${fg.length?` · market favourites won ${fw} of ${fg.length}`:''}`:'')+ban;
+  const nxt=D.days.find(([x])=>x>d);
+  const games=L.length?`<div class="mbord"><span class="eyebrow">Order</span><span class="chips" role="group" aria-label="Order games">${[['time','Start time'],['fav','Biggest favourite'],['tot','Highest total']].map(([k,l])=>`<button class="chip" data-ms="${k}" aria-pressed="${ST.sort===k}">${l}</button>`).join('')}</span></div>
+     <div class="gwrap"><div class="gstrip" id="mbwheel" role="group" aria-label="Games on ${esc(dmd(d))}">${wheel(L)}</div></div><div id="mbdpane"></div>`
+   :`<p class="empty">No MLB games on ${esc(dlong(d))}.${nxt?` <a class="lk" href="#mlb-day-${ymd(nxt[0])}">Next games: ${esc(dlong(nxt[0]))} →</a>`:''}</p>`;
+  box.innerHTML=top+rail(d)+games+(home&&OFF?lastseason():'')+(L.length?`<p class="note" style="margin-top:18px">${MKT}</p>`:'');
+  box.querySelectorAll('[data-md]').forEach(b=>b.onclick=()=>{location.hash='mlb-day-'+ymd(b.dataset.md)});
+  mid($('#mbrail'),box.querySelector('#mbrail [aria-pressed=true]'));
+  if(!L.length)return;
+  const pick=(id,smooth)=>{const g=D.byId[id];if(!g)return;ST.sel[d]=id;box.querySelectorAll('#mbwheel [data-mg]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mg===id));
+    mid($('#mbwheel'),box.querySelector(`#mbwheel [data-mg="${id}"]`),smooth);
+    $('#mbdpane').innerHTML=`<div class="gdbar umbar"><span>${gline(g)}</span><a class="lk" href="#mlb-game-${id}">Open as its own page ↗</a></div><div id="mbhost"></div>`;body($('#mbhost'),g)};
+  const bind=()=>box.querySelectorAll('#mbwheel [data-mg]').forEach(b=>b.onclick=()=>pick(b.dataset.mg,1));bind();
+  box.querySelectorAll('[data-ms]').forEach(b=>b.onclick=()=>{ST.sort=b.dataset.ms;box.querySelectorAll('[data-ms]').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#mbwheel').innerHTML=wheel(L);bind();
+    const s=ST.sel[d];box.querySelectorAll('#mbwheel [data-mg]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.mg===s));$('#mbwheel').scrollLeft=0});
+  const s0=ST.sel[d]&&L.some(g=>g.id===ST.sel[d])?ST.sel[d]:(L.find(g=>g.s==='in')||order(L).find(g=>g.s==='pre')||order(L)[0]).id;pick(s0)})}
+const gline=g=>[esc(dlong(g.d)),esc(tm(g)),g.v?esc(g.v):'',g.v?(g.ind?'indoor':'open air'):'',g.tv?esc(g.tv):'',g.st===3?'postseason':''].filter(Boolean).join(' · ');
+/* off-season: last season's division winners, leaders and what usually happens */
+function lastseason(){const S=D.stand||{divs:[]},Lb=(D.lead||{}).bat||{},Lp=(D.lead||{}).pit||{},R=D.rec||{},B=R.base||{};
+  const wins=S.divs.map(v=>({n:v.n,r:v.rows.find(r=>r.gb==='-')||v.rows[0]})).filter(x=>x.r);
+  const one=(L,lab,f,sub)=>{const x=(L||[])[0];return x?`<tr><td class="nm">${lab}<small>${sub?sub+' · ':''}${esc(x[1])} · ${esc(x[2])}</small></td><td class="n"><b>${f(x[3])}</b></td></tr>`:''};
+  return`<h3 class="ush">Last season <small>${esc(S.yr||D.last)} final</small></h3><div class="mbgrid">
+   <div class="mblock"><h4>Division winners <a class="lk" href="#mlb-standings">Standings →</a></h4><div class="utb"><table><thead><tr><th>Division</th><th>Team</th><th class="n">W-L</th><th class="n">Diff</th></tr></thead><tbody>${wins.map(x=>`<tr><td>${esc(x.n)}</td><td><b>${bd(x.r.t)}${esc(x.r.t)}</b></td><td class="n">${x.r.w}-${x.r.l}</td><td class="n">${esc(x.r.diff)}</td></tr>`).join('')}</tbody></table></div></div>
+   <div class="mblock"><h4>Leaders <a class="lk" href="#mlb-leaders">All leaders →</a></h4><div class="utb"><table><tbody>${one(Lb.hr,'Home runs',v=>v)}${one(Lb.avg,'Batting average',avg,`min ${D.lead.minpa} PA`)}${one(Lp.era,'ERA',v=>f2(+v),`min ${D.lead.minip} IP`)}${one(Lp.k,'Strikeouts',v=>v)}</tbody></table></div></div>
+   <div class="mblock"><h4>What usually happens</h4><div class="mbpills"><span>Home team won <b>${p1(B.home)}</b></span>${R.n?`<span>Market favourite won <b>${p1(R.fw/R.n)}</b></span>`:''}<span>Extra innings <b>${p1(B.xinn)}</b></span><span>One-run games <b>${p1(B.one)}</b></span></div>
+    <p class="note">2021-26 regular season and postseason, ${(B.n||0).toLocaleString()} games from ESPN. The favourite is the side DraftKings' closing price (margin removed) made likelier, in the ${(R.n||0).toLocaleString()} games with a price. Recomputed each season.</p></div></div>`}
+
+/* ---------- one game: the score or first pitch, the line score, then its tabs ---------- */
+const MTABS={rev:'Post-game review',over:'Overview',pitch:'Pitchers',hist:'History',box:'Box score'};
+function body(host,g,tab){const pre=g.s==='pre'||g.s==='ppd';
+  if(tab)ST.tab=tab;else if(ST.gid!==g.id)ST.tab=null;ST.gid=g.id;
+  const ctr=pre?`<span style="font-size:.55em">${esc(tm0(g))}</span><small>${g.s==='ppd'?esc(stat(g)):esc(dwk(g.d)+' '+dmd(g.d))+(g.tbc?'':' · '+TZL)}</small>`:`${AS(g)}<span style="color:var(--dim);padding-inline:6px">–</span>${HS(g)}<small>${esc(stat(g))}</small>`;
+  const w=win(g),tag=k=>w?`<i class="urt ${w===k?'rw':'rl'}">${w===k?'W':'L'}</i>`:'';
+  host.innerHTML=`<div class="uteams"><div class="h"><h3>${bd(g.a,'lgl')}${esc(nm(g.a))}${tag('a')}</h3><small data-mbrec="A">${esc(D.dv[g.a]||'')}</small></div><div class="uxg">${ctr}</div><div class="a"><h3>${tag('h')}${esc(nm(g.h))}${bd(g.h,'lgr')}</h3><small data-mbrec="H">${esc(D.dv[g.h]||'')}</small></div></div>
+   <div class="mbls"></div><div class="utabs" role="tablist" aria-label="Game sections"></div><div class="mbpane"><p class="note">Loading this game…</p></div>`;
+  gget(g.id).then(x0=>{if(ST.gid!==g.id||!host.isConnected)return;const x=x0||{};
+    if(x.rec)['A','H'].forEach(k=>{const r=x.rec[k],el=host.querySelector(`[data-mbrec="${k}"]`);if(r&&r[0]+r[1]>0&&el)el.textContent=`${r[0]}-${r[1]} ${g.st===3?"regular season":"before this game"} · ${D.dv[k==='A'?g.a:g.h]||''}`});
+    if(!pre&&x.ls)host.querySelector('.mbls').innerHTML=lscore(g,x);
+    const hasBox=x.box&&(x.box.H||x.box.A)&&((x.box.H||{}).bat||[]).length,hasSp=x.sp&&((x.sp.H||{}).n||(x.sp.A||{}).n);
+    const tabs=[fin(g)&&'rev','over',(hasSp||g.hp||g.ap)&&'pitch','hist',hasBox&&'box'].filter(Boolean);
+    if(!ST.tab||!tabs.includes(ST.tab))ST.tab=tabs[0];
+    const tb=host.querySelector('.utabs'),pane=host.querySelector('.mbpane');
+    tb.innerHTML=tabs.map(k=>`<button role="tab" data-mt="${k}" aria-selected="${k===ST.tab}">${MTABS[k]}</button>`).join('');
+    const draw=()=>{try{pane.innerHTML=({rev,over,pitch,hist,box:bx})[ST.tab](g,x)+(x0?'':'<p class="note">This game\'s details did not load, so only the prices are shown.</p>')}catch(e){console.error(e);pane.innerHTML='<p class="empty">This tab could not be drawn.</p>'}};
+    tb.querySelectorAll('[data-mt]').forEach(b=>b.onclick=()=>{ST.tab=b.dataset.mt;tb.querySelectorAll('[data-mt]').forEach(y=>y.setAttribute('aria-selected',y===b));draw()});draw()})}
+/* line score: innings, then R H E; away on top */
+function lscore(g,x){const [lh,la]=x.ls,n=Math.max(9,la.length,lh.length),B=x.box||{},e=k=>B[k]?B[k]:{};
+  const cells=(L,home)=>Array.from({length:n},(_,i)=>`<td>${i<L.length?L[i]:home&&fin(g)&&i===L.length&&HS(g)>AS(g)?'x':''}</td>`).join('');
+  return`<div class="utb mbls"><table><thead><tr><th></th>${Array.from({length:n},(_,i)=>`<th>${i+1}</th>`).join('')}<th>R</th><th>H</th><th>E</th></tr></thead><tbody>
+   <tr><td>${bd(g.a)}${esc(g.a)}</td>${cells(la,0)}<td class="t">${AS(g)}</td><td>${e('A').h??'–'}</td><td>${e('A').e??'–'}</td></tr><tr><td>${bd(g.h)}${esc(g.h)}</td>${cells(lh,1)}<td class="t">${HS(g)}</td><td>${e('H').h??'–'}</td><td>${e('H').e??'–'}</td></tr></tbody></table></div>`}
+/* Overview: market chances first, then DraftKings' run line and total, then the simulation (ours) */
+function over(g,x){const ph=g.ph;
+  if(ph==null)return`<p class="empty">No prices posted yet. DraftKings' moneyline, run line and total show here, with the bookmaker margin removed, once they are posted.</p>`;
+  const pa=1-ph,f=fav(g),pf=Math.max(ph,pa),ml=g.ml||[],rf=rlf(g),rh=rlh(g),rfp=rh==null?null:rf==='h'?rh:1-rh,dog=rf==='h'?'a':'h';
+  let h=`<h3 class="ush">Market chances <small>DraftKings moneyline with the bookmaker margin removed${g.s!=='pre'?' · closing prices, set before first pitch':''}</small></h3>
+   <div class="mbbar" role="img" aria-label="${esc(nm(g.a))} ${pc(pa)}, ${esc(nm(g.h))} ${pc(ph)}"><i class="${pa>ph?'g':'r'}" style="width:${pa*100}%">${esc(g.a)} ${pc(pa)}</i><i class="${ph>=pa?'g':'r'}" style="width:${ph*100}%">${pc(ph)} ${esc(g.h)}</i></div>
+   <div class="mblines"><div><small>Moneyline · to win</small><div class="lq"><span>${esc(T(g,f))}</span><b>${pc(pf)}</b></div><div class="lp">${esc(g.a)} <b>${am(ml[1])}</b> · ${esc(g.h)} <b>${am(ml[0])}</b></div></div>`;
+  if(g.rl&&rfp!=null)h+=`<div><small>Run line · DraftKings' price</small><div class="lq"><span>${esc(T(g,rf))} −1.5</span><b>${pc(rfp)}</b></div><div class="lp">${esc(T(g,rf))} −1.5 <b>${esc(rf==='h'?g.rl[1]:g.rl[2])}</b> · ${esc(T(g,dog))} +1.5 <b>${esc(rf==='h'?g.rl[2]:g.rl[1])}</b></div><div class="lp">${esc(T(g,dog))} +1.5 covers <b>${pc(1-rfp)}</b> (margin removed)</div></div>`;
+  if(g.ou!=null&&g.po!=null)h+=`<div><small>Total ${g.ou} runs</small><div class="lq"><span>${g.po>=.5?'Over':'Under'}</span><b>${pc(Math.max(g.po,1-g.po))}</b></div><div class="lp">Over <b>${pc(g.po)}</b> · Under <b>${pc(1-g.po)}</b> (margin removed)</div></div>`;
+  h+='</div>';
+  const s=x.sim,B=(D.rec||{}).base||{},S=(D.rec||{}).sim||{};
+  if(s){const f5=s.f5||[],ln=Object.keys(s.tth||{}).sort((a,b)=>a-b);
+    h+=`<div class="mbsim"><h3 class="ush">From the run simulation <small><span class="mbtag">Our simulation, not a DraftKings price</span> fitted to the two market prices above</small></h3><div class="mblines">
+     <div><small>Team totals · chance of more than</small><div class="utb"><table><thead><tr><th>Runs</th><th class="n">${esc(g.a)}</th><th class="n">${esc(g.h)}</th></tr></thead><tbody>${ln.map(k=>`<tr><td>Over ${esc(k)}</td><td class="n">${pc((s.tta||{})[k])}</td><td class="n">${pc(s.tth[k])}</td></tr>`).join('')}</tbody></table></div><div class="lp">Average runs: ${esc(g.a)} <b>${f2(s.ea)}</b> · ${esc(g.h)} <b>${f2(s.eh)}</b></div></div>
+     <div><small>First five innings</small><div class="lq"><span>${esc(f5[0]>=f5[2]?g.h:g.a)} leads after 5</span><b>${pc(Math.max(f5[0],f5[2]))}</b></div><div class="lp">Tied after 5 <b>${pc(f5[1])}</b> · ${esc(f5[0]>=f5[2]?g.a:g.h)} leads <b>${pc(Math.min(f5[0],f5[2]))}</b></div><div class="lp">Average first-5 runs <b>${f2(f5[3],1)}</b> · over 4.5 <b>${pc(f5[4])}</b></div></div>
+     <div><small>Extra innings</small><div class="lq"><span>Goes past 9</span><b>${pc(s.x)}</b></div><div class="lp">League rate 2021-26 <b>${p1(B.xinn)}</b></div>${S.xp!=null?`<div class="lp">Runs high: in the ${esc(S.test||'')} backtest the simulation said ${p1(S.xp)}, games went to extras ${p1(S.xa)}</div>`:''}</div></div>
+     ${(s.sc||[]).length?`<div class="mbpills"><span>Most likely scores (${esc(g.a)}–${esc(g.h)})</span>${s.sc.map(([k,p])=>{const[hh,aa]=k.split('-');return`<span><b>${esc(aa)}–${esc(hh)}</b> ${p1(p)}</span>`}).join('')}</div>`:''}</div>`}
+  if(fin(g)&&x.ump)h+=`<p class="note">Home plate umpire: ${esc(x.ump)}.</p>`;
+  h+=`<p class="note">DraftKings rules: the moneyline stands once the game is official (15 outs by the visitors with the home team ahead, or 15 outs by the home team); the run line and total need 9 innings, or 8.5 if the home team leads. Bets stand if the starting pitcher changes, unless the market says "Pitcher Must Start".</p>`;
+  return h}
+/* Post-game review (finals): what the market said and what happened */
+function rev(g,x){const s=x.sim||{},f=fav(g),w=win(g),hm=HS(g)-AS(g),pf=g.ph==null?null:Math.max(g.ph,1-g.ph);const it=[];
+  const ok=(b,y,n)=>b?`<span class="hit">${y}</span>`:`<span class="miss">${n}</span>`;
+  if(f)it.push(['Moneyline',`${esc(T(g,f))} ${f===w?'won':'lost'}`,`Market favourite ${esc(T(g,f))} at ${pc(pf)}: ${ok(f===w,'won','lost')}`]);
+  if(g.rl){const rf=rlf(g),rh=rlh(g),cov=rf==='h'?hm>=2:hm<=-2,p=rh==null?null:rf==='h'?rh:1-rh;
+    it.push(['Run line',`${esc(T(g,rf))} −1.5 ${cov?'covered':'did not cover'}`,`DraftKings had ${esc(T(g,rf))} −1.5 at ${pc(p)} · won by ${Math.abs(hm)} (${esc(T(g,w))})`])}
+  if(g.ou!=null){const tot=HS(g)+AS(g),r=tot>g.ou?'Over':tot<g.ou?'Under':'Push';
+    it.push([`Total ${g.ou}`,`${r} · ${tot} runs`,r==='Push'?'Push: stakes returned':`Over chance was ${pc(g.po)}: ${ok((r==='Over')===(g.po>=.5),'the likelier side hit','the less likely side hit')}`])}
+  if(x.ls&&x.ls[0].length>=5&&x.ls[1].length>=5){const h5=x.ls[0].slice(0,5).reduce((a,b)=>a+(+b||0),0),a5=x.ls[1].slice(0,5).reduce((a,b)=>a+(+b||0),0),k=h5>a5?0:h5===a5?1:2,f5=s.f5||[];
+    it.push(['First five innings',k===1?`Tied ${a5}–${h5}`:`${esc(k===0?g.h:g.a)} led ${Math.max(h5,a5)}–${Math.min(h5,a5)}`,f5.length?`Our simulation gave that ${pc(f5[k])}`:''])}
+  if(g.inn){const xi=g.inn>9;it.push(['Extra innings',xi?`Went ${g.inn} innings`:g.inn<9&&!(g.inn===8&&w==='h')?`Ended after ${g.inn}`:'Nine innings',s.x!=null?`Our simulation gave extras ${pc(s.x)} · league rate ${pc(((D.rec||{}).base||{}).xinn,1)}`:''])}
+  const P=[];['A','H'].forEach(k=>((x.box||{})[k]||{pit:[]}).pit.forEach(p=>{if(/^[WLS]$/.test(p[10]))P.push([p[10],p,k])}));
+  const lab={W:'Win',L:'Loss',S:'Save'},pl=P.sort((a,b)=>'WLS'.indexOf(a[0])-'WLS'.indexOf(b[0])).map(([d,p,k])=>`${lab[d]}: ${esc(p[1])} (${esc(T(g,k==='H'?'h':'a'))}, ${ipf(p[2])} IP, ${p[5]} ER, ${p[7]} K)`);
+  const hr=[];['A','H'].forEach(k=>((x.box||{})[k]||{bat:[]}).bat.forEach(b=>{if(b[9]>0)hr.push(`${esc(b[1])}${b[9]>1?' ('+b[9]+')':''}`)}));
+  return`<div class="ufb"><b>Final ${esc(g.a)} ${AS(g)}–${HS(g)} ${esc(g.h)}</b>${g.det?`<span>${esc(g.det)}</span>`:''}${x.dur?`<span>${esc(x.dur)}</span>`:''}${x.att?`<span>attendance ${(+x.att).toLocaleString()}</span>`:''}</div>
+   <div class="mblines mbrv">${it.map(([l,r,s2])=>`<div><small>${l}</small><div class="lq"><b>${r}</b></div>${s2?`<div class="lp">${s2}</div>`:''}</div>`).join('')}</div>
+   ${pl.length||hr.length?`<p class="note">${pl.join(' · ')}${hr.length?`${pl.length?'. ':''}Home runs: ${hr.join(', ')}`:''}.</p>`:''}
+   <p class="note">Chances are the closing DraftKings prices with the margin removed (the market's), and the simulation's numbers where shown are ours.</p>`}
+/* Pitchers: each starter's season line before this game and last three starts */
+function pitch(g,x){const S=x.sp||{},hand=x.hand||{},F=fin(g)||g.s==='in';
+  const card=(k,t)=>{const p=S[k];if(!p||!p.n){const pr=k==='A'?g.ap:g.hp;return pr?`<div class="mblock mbpc"><span class="ini">${ini(pr[1])}</span><div><h4>${esc(pr[1])}</h4><small>${esc(t)} · probable</small></div></div>`:`<div class="mblock mbpc"><span class="ini">–</span><div><h4>TBD</h4><small>${esc(t)} · no probable starter posted yet</small></div></div>`}
+    const thr=(hand[p.id]||[])[1],era=p.outs?p.er*27/p.outs:null;
+    return`<div class="mblock mbpc"><span class="ini">${ini(p.n)}</span><div><h4>${esc(p.n)}</h4><small>${esc(t)}${thr?' · throws '+esc(thr):''} · ${p.w}-${p.l}${era!=null?', '+f2(era)+' ERA':''}</small><small>${F?'Started this game':'Probable starter'}</small></div></div>`};
+  const A=S.A||{},H=S.H||{},r=(p,f)=>p&&p.outs?f(p):null;
+  const rows=A.outs||H.outs?`<h3 class="ush">Side by side <small>season before this game · ${esc(g.a)} left, ${esc(g.h)} right · the green bar is the better number</small></h3><div class="utape">
+    ${utrow('Starts · games',`${A.gs??'–'} · ${A.g??'–'}`,`${H.gs??'–'} · ${H.g??'–'}`)}
+    ${urow('Innings','IP',r(A,p=>p.outs),r(H,p=>p.outs),'hi',ipf)}
+    ${urow('ERA','earned runs per 9',r(A,p=>p.er*27/p.outs),r(H,p=>p.er*27/p.outs),'lo',v=>f2(v))}
+    ${urow('WHIP','walks + hits per inning',r(A,p=>(p.h+p.bb)*3/p.outs),r(H,p=>(p.h+p.bb)*3/p.outs),'lo',v=>f2(v))}
+    ${urow('Strikeouts per 9','K/9',r(A,p=>p.k*27/p.outs),r(H,p=>p.k*27/p.outs),'hi',v=>f2(v,1))}
+    ${urow('Walks per 9','BB/9',r(A,p=>p.bb*27/p.outs),r(H,p=>p.bb*27/p.outs),'lo',v=>f2(v,1))}
+    ${urow('Home runs per 9','HR/9',r(A,p=>p.hr*27/p.outs),r(H,p=>p.hr*27/p.outs),'lo',v=>f2(v,2))}</div>`
+   :`<p class="empty">Neither starter had pitched this season before this game, so there is no season line yet.</p>`;
+  const last=(p,t)=>{const L=(p&&p.last)||[];return`<div class="mblock"><h4>${bd(t)}${esc(p&&p.n?p.n:t)} <small>last ${L.length||''} start${L.length===1?'':'s'}</small></h4>${L.length?`<div class="utb"><table><thead><tr><th>Date</th><th>Opp</th><th class="n">IP</th><th class="n">ER</th><th class="n">K</th></tr></thead><tbody>${L.slice().reverse().map(s=>`<tr><td>${esc(dmd(s[0]))}</td><td>${s[2]==='H'?'vs':'@'} ${esc(s[1])}</td><td class="n">${ipf(s[3])}</td><td class="n">${s[4]}</td><td class="n">${s[5]}</td></tr>`).join('')}</tbody></table></div>`:'<p class="note">No starts this season before this game.</p>'}</div>`};
+  return`<div class="uduo mbduo">${card('A',g.a)}${card('H',g.h)}</div>${rows}<div class="uduo mbduo" style="margin-top:12px">${last(A,g.a)}${last(H,g.h)}</div>
+   <p class="note">From ESPN box scores. ERA = earned runs × 27 ÷ outs; WHIP = (hits + walks) × 3 ÷ outs; IP shows thirds of an inning after the point (6.2 = 6⅔).</p>`}
+/* History: every meeting on file, by season, newest first */
+function hist(g,x){const R=x.h2h||[];if(!R.length)return'<p class="empty">No earlier meetings on file (ESPN results since 2021).</p>';
+  const yrs={};R.forEach(r=>{const y=r[0].slice(0,4),w=r[3]>r[4]?r[1]:r[2];yrs[y]=yrs[y]||{};yrs[y][w]=(yrs[y][w]||0)+1});
+  const row=r=>{const[d,h,a,hs,as,ph]=r,w=hs>as?h:a,f=ph==null?null:ph>=.5?h:a;return`<tr><td>${esc(dfull(d))}</td><td>${bd(a)}${esc(a)} @ ${bd(h)}${esc(h)}</td><td class="n"><b>${as}–${hs}</b></td><td><b>${esc(w)}</b></td><td class="n">${f?`${esc(f)} ${pc(Math.max(ph,1-ph))} ${f===w?'<span class="hit">✓</span>':'<span class="miss">✗</span>'}`:'–'}</td></tr>`};
+  const th=`<thead><tr><th>Date</th><th>Game</th><th class="n">Final</th><th>Won</th><th class="n">Market favourite</th></tr></thead>`;
+  return`<h3 class="ush">Season series</h3><div class="mbpills">${Object.keys(yrs).sort().reverse().map(y=>`<span>${y}: ${esc(g.a)} <b>${yrs[y][g.a]||0}-${yrs[y][g.h]||0}</b> ${esc(g.h)}</span>`).join('')}</div>
+   <h3 class="ush">Meetings <small>${R.length} since 2021 · newest first</small></h3><div class="utb"><table>${th}<tbody>${R.slice(0,10).map(row).join('')}</tbody></table></div>
+   ${R.length>10?`<details class="mbmore"><summary>${R.length-10} earlier meetings</summary><div class="utb"><table>${th}<tbody>${R.slice(10).map(row).join('')}</tbody></table></div></details>`:''}
+   <p class="note">Results from ESPN. Market favourite: DraftKings' closing price with the margin removed; ✓ means the favourite won.</p>`}
+/* Box score: batting and pitching for both teams, away first */
+function bx(g,x){const B=x.box||{};
+  const side=(k,t)=>{const b=B[k];if(!b)return'';const bat=b.bat||[],pit=b.pit||[],sum=i=>bat.reduce((s,r)=>s+(+r[i]||0),0),ps=i=>pit.reduce((s,r)=>s+(+r[i]||0),0);
+    return`<h3 class="ush">${bd(t)}${esc(nm(t))}</h3><div class="utb mbbox"><table><thead><tr><th>Batting</th><th class="n">AB</th><th class="n">R</th><th class="n">H</th><th class="n">RBI</th><th class="n">HR</th><th class="n">BB</th><th class="n">K</th></tr></thead><tbody>
+     ${bat.map(r=>`<tr class="${r[4]?'sub':''}"><td><b>${esc(r[1])}</b> <small>${esc(r[2]||'')}</small></td>${[5,6,7,8,9,10,11].map(i=>`<td class="n">${r[i]}</td>`).join('')}</tr>`).join('')}
+     <tr class="tot"><td>Team</td>${[5,6,7,8,9,10,11].map(i=>`<td class="n">${sum(i)}</td>`).join('')}</tr></tbody></table></div>
+     <div class="utb mbbox"><table><thead><tr><th>Pitching</th><th class="n">IP</th><th class="n">H</th><th class="n">R</th><th class="n">ER</th><th class="n">BB</th><th class="n">K</th><th class="n">HR</th><th class="n">Pitches</th></tr></thead><tbody>
+     ${pit.map(r=>`<tr><td><b>${esc(r[1])}</b>${r[10]?` <span class="mbdec">${esc(r[10])}</span>`:''}</td><td class="n">${ipf(r[2])}</td>${[3,4,5,6,7,8,9].map(i=>`<td class="n">${r[i]??'–'}</td>`).join('')}</tr>`).join('')}
+     <tr class="tot"><td>Team</td><td class="n">${ipf(ps(2))}</td>${[3,4,5,6,7,8,9].map(i=>`<td class="n">${ps(i)}</td>`).join('')}</tr></tbody></table></div>`};
+  return side('A',g.a)+side('H',g.h)+`<p class="note">From ESPN. Indented rows came off the bench. Pitching decisions: W win, L loss, S save, H hold, BS blown save.${x.ump?` Home plate umpire: ${esc(x.ump)}.`:''}${x.dur?` Time ${esc(x.dur)}.`:''}</p>`}
+/* the game as its own page */
+function game(id,tab){const box=$('#v-mlb');load(box,()=>{const g=D.byId[id];if(!g){box.innerHTML='<p class="empty">That game is not on file. <a class="lk" href="#mlb">All MLB games →</a></p>';return}
+  box.innerHTML=`<div class="gdbar"><a class="lk" href="#mlb-day-${ymd(g.d)}">← All games, ${esc(dlong(g.d))}</a></div>`+head(`${g.yr} · ${g.st===3?'Postseason':'Regular season'}`,`${esc(nm(g.a))} at ${esc(nm(g.h))}`,gline(g))+'<div id="mbhost"></div>';
+  ST.gid=null;body($('#mbhost'),g,tab)})}
+/* slim slate list beside an open game on wide screens (railsync) */
+function railList(id){if(!D||!D.byId[id])return null;const g0=D.byId[id];
+  return{head:dlong(g0.d),back:'#mlb-day-'+ymd(g0.d),rows:[...(D.byDay[g0.d]||[])].sort((x,y)=>x.t.localeCompare(y.t)).map(g=>({id:g.id,href:'#mlb-game-'+g.id,a:g.a,h:g.h,sa:g.s==='pre'||g.s==='ppd'?'':AS(g),sh:g.s==='pre'||g.s==='ppd'?'':HS(g),meta:g.s==='pre'?tm(g):stat(g),live:g.s==='in',ph:g.ph??null}))}}
+
+/* ---------- Standings: last season's final (or this season's) divisions, wild card, league ---------- */
+function stand(){const box=$('#v-mlb-standings');load(box,()=>{const S=D.stand||{divs:[]},yr=S.yr||D.last,lg=['AL','NL'];
+  const pct=r=>r.w/((r.w+r.l)||1),th=`<th class="n">W</th><th class="n">L</th><th class="n">PCT</th><th class="n">GB</th><th class="n">L10</th><th class="n">STRK</th><th class="n">DIFF</th><th class="n">Home</th><th class="n">Road</th>`;
+  const tr=(r,gb,cls)=>`<tr class="${r.seed?'z1':''} ${cls||''}"><td><b>${bd(r.t)}${esc(r.t)}</b> <small class="mbtn">${esc(nm(r.t))}</small></td><td class="n">${r.w}</td><td class="n">${r.l}</td><td class="n">${esc(r.pct)}</td><td class="n">${esc(gb)}</td><td class="n">${esc(r.l10)}</td><td class="n">${esc(r.strk)}</td><td class="n">${esc(r.diff)}</td><td class="n">${esc(r.home)}</td><td class="n">${esc(r.road)}</td></tr>`;
+  const tbl=(t,rows,first='Team',extra='')=>`<div class="mblock"><h4>${t}${extra}</h4><div class="utb"><table class="utbl"><thead><tr><th>${first}</th>${th}</tr></thead><tbody>${rows}</tbody></table></div></div>`;
+  let body='';
+  if(ST.sv==='div')body=`<div class="mbgrid2">${S.divs.map(v=>tbl(esc(v.n),v.rows.map(r=>tr(r,r.gb)).join(''))).join('')}</div>`;
+  else if(ST.sv==='wc')body=`<div class="mbgrid2">${lg.map(L=>{const R=S.divs.filter(v=>v.lg===L).flatMap(v=>v.rows),dw=R.filter(r=>r.gb==='-'),wc=R.filter(r=>r.gb!=='-').sort((a,b)=>pct(b)-pct(a)||b.w-a.w),c=wc[2];
+    const gb=r=>{if(!c)return'–';const v=((c.w-r.w)+(r.l-c.l))/2;return v===0?'-':(v>0?'':'+')+Math.abs(v).toFixed(1).replace(/\.0$/,'')};
+    return tbl(`${L} wild card`,`<tr class="mbsep"><td colspan="10">Division winners</td></tr>${dw.sort((a,b)=>pct(b)-pct(a)).map(r=>tr(r,'–')).join('')}<tr class="mbsep"><td colspan="10">Wild card · top three go in</td></tr>${wc.map((r,i)=>tr(r,gb(r),i===2?'mbcut':'')).join('')}`)}).join('')}</div><p class="note">Wild-card GB counts games behind the third wild card; + means ahead of it. The line under the third wild card is the cut.</p>`;
+  else body=`<div class="mbgrid2">${lg.map(L=>tbl(L==='AL'?'American League':'National League',S.divs.filter(v=>v.lg===L).flatMap(v=>v.rows).sort((a,b)=>pct(b)-pct(a)||b.w-a.w).map(r=>tr(r,r.gb)).join(''))).join('')}</div><p class="note">GB in this view is each team's games behind its own division leader.</p>`;
+  box.innerHTML=head(`${yr} final`,'Standings',`${D.off?`The ${D.cur} season has not started; these are the ${yr} final standings. `:''}Records from ESPN.`)+
+   `<div class="chips" role="group" aria-label="Standings view">${[['div','Divisions'],['wc','Wild card'],['lg','League']].map(([k,l])=>`<button class="chip" data-sv="${k}" aria-pressed="${ST.sv===k}">${l}</button>`).join('')}</div>`+body+
+   `<p class="note"><span class="uzk z1"></span>Green rule: made the playoffs (three division winners and three wild cards per league). Tables scroll sideways on a phone.</p>`;
+  box.querySelectorAll('[data-sv]').forEach(b=>b.onclick=()=>{ST.sv=b.dataset.sv;stand()})})}
+
+/* ---------- Stat leaders ---------- */
+function leaders(){const box=$('#v-mlb-leaders');load(box,()=>{const L=D.lead||{},bat=L.bat||{},pit=L.pit||{},tg=L.tg||162;
+  const BAT=[['avg','Batting average',avg,1],['hr','Home runs'],['rbi','Runs batted in'],['h','Hits'],['r','Runs'],['bb','Walks']];
+  const PIT=[['era','ERA',v=>f2(+v),1],['whip','WHIP',v=>f2(+v),1],['k','Strikeouts'],['w','Wins'],['sv','Saves'],['ip','Innings pitched',v=>esc(v)]];
+  const isb=ST.lt==='bat',defs=isb?BAT:PIT,src=isb?bat:pit,min=isb?`min ${L.minpa} PA`:`min ${L.minip} IP`;
+  const card=([k,t,f,rate])=>{const R=src[k]||[];return`<div class="uldc"><h4>${t}</h4>${rate?`<small>${min}</small>`:''}${R.length?`<ol>${R.slice(0,10).map(r=>`<li><span>${esc(r[1])} <em>${esc(r[2])}</em></span><b>${f?f(r[3]):esc(r[3])}</b></li>`).join('')}</ol>`:'<p class="note">None on file.</p>'}</div>`};
+  box.innerHTML=head(`${D.last} season`,'Stat leaders',`${D.off?`The ${D.cur} season has not started; these are ${D.last}'s leaders. `:''}Rate stats need ${L.minpa} plate appearances (${f2(L.minpa/tg,1)} per team game; plate appearances counted as AB + BB) or ${L.minip} innings pitched (${f2(L.minip/tg,1)} per team game). Built from ESPN box scores.`)+
+   `<div class="chips" role="group" aria-label="Leaders">${[['bat','Batting'],['pit','Pitching']].map(([k,l])=>`<button class="chip" data-lt="${k}" aria-pressed="${ST.lt===k}">${l}</button>`).join('')}</div><div class="uld">${defs.map(card).join('')}</div>`;
+  box.querySelectorAll('[data-lt]').forEach(b=>b.onclick=()=>{ST.lt=b.dataset.lt;leaders()})})}
+
+/* ---------- Track record: how the market's chances did (there are no MLB picks of our own) ---------- */
+function record(){const box=$('#v-mlb-record');load(box,()=>{const R=D.rec||{},B=R.base||{},S=R.sim,by=R.by||{},yrs=Object.keys(by).sort();
+  const span=yrs.length?`${yrs[0]}-${yrs[yrs.length-1].slice(2)}`:'';
+  const open=(D.days.find(([x])=>x.startsWith(String(D.cur)))||[])[0];
+  box.innerHTML=head(span?`${span} replay`:'','Track record',`There are no MLB picks of our own, so this page grades the market's chances the hub shows: DraftKings' closing prices with the margin removed, over ${(R.n||0).toLocaleString()} games${span?' from '+span:''}.${D.off&&open?` The ${D.cur} record starts on Opening Night, ${esc(dlong(open))}.`:''}`)+
+   `<div class="ustat"><div><span>Market favourite won</span><b>${(R.fw||0).toLocaleString()} of ${(R.n||0).toLocaleString()}</b><small>${p1(R.fw/R.n)} · the prices expected ${p1(R.exp)}</small></div>
+    <div><span>Over hit</span><b>${(R.ow||0).toLocaleString()} of ${(R.on||0).toLocaleString()}</b><small>${p1(R.ow/R.on)} · the prices expected ${p1(R.oexp)} · pushes left out</small></div>
+    <div><span>Home team won</span><b>${p1(B.home)}</b><small>${(B.n||0).toLocaleString()} games</small></div>
+    <div><span>Extra innings</span><b>${p1(B.xinn)}</b><small>one-run games ${p1(B.one)}</small></div></div>
+   <h3 class="ush">Were the chances right? <small>games grouped by the favourite's chance</small></h3><div class="utb"><table><thead><tr><th>Favourite's chance</th><th class="n">Games</th><th class="n">Expected win rate</th><th class="n">Actual win rate</th><th class="n">Expected wins</th><th class="n">Actual wins</th></tr></thead><tbody>
+    ${(R.bands||[]).map(b=>`<tr><td>${esc(b.b)}</td><td class="n">${b.n.toLocaleString()}</td><td class="n">${p1(b.exp)}</td><td class="n"><b>${p1(b.act)}</b></td><td class="n">${Math.round(b.exp*b.n).toLocaleString()}</td><td class="n">${Math.round(b.act*b.n).toLocaleString()}</td></tr>`).join('')}</tbody></table></div>
+   <h3 class="ush">By season</h3><div class="utb"><table><thead><tr><th>Season</th><th class="n">Games</th><th class="n">Favourite won</th><th class="n">Win rate</th><th class="n">Expected</th></tr></thead><tbody>
+    ${yrs.slice().reverse().map(y=>{const v=by[y];return`<tr><td>${y}</td><td class="n">${v.n.toLocaleString()}</td><td class="n">${v.fw.toLocaleString()}</td><td class="n"><b>${p1(v.fw/v.n)}</b></td><td class="n">${p1(v.exp)}</td></tr>`}).join('')}</tbody></table></div>
+   ${S?`<div class="mbsim"><h3 class="ush">The run simulation, tested <small><span class="mbtag">Our simulation</span> fitted on ${esc(S.fit)}, tested on ${esc(S.test)} · ${(S.n||0).toLocaleString()} games</small></h3><div class="utb"><table><thead><tr><th>What it predicts</th><th class="n">Simulation</th><th class="n">Actual or DraftKings</th><th>Verdict</th></tr></thead><tbody>
+    <tr><td>Run line (log loss, lower is better)</td><td class="n">${f2(S.sim_ll,4)}</td><td class="n">${f2(S.dk_ll,4)} DraftKings</td><td>${Math.abs(S.sim_ll-S.dk_ll)<.0005?'A tie: the hub shows DraftKings\' run line':S.sim_ll<S.dk_ll?'Simulation lower':'DraftKings lower'}</td></tr>
+    <tr><td>Extra innings</td><td class="n">${p1(S.xp)}</td><td class="n">${p1(S.xa)}</td><td>Runs high by ${f2((S.xp-S.xa)*100,1)} points</td></tr>
+    ${S.f5?`<tr><td>Home team leads after 5</td><td class="n">${p1(S.f5[0])}</td><td class="n">${p1(S.f5[1])}</td><td>${f2(Math.abs(S.f5[0]-S.f5[1])*100,1)} points apart</td></tr><tr><td>Tied after 5</td><td class="n">${p1(S.f5[2])}</td><td class="n">${p1(S.f5[3])}</td><td>${f2(Math.abs(S.f5[2]-S.f5[3])*100,1)} points apart</td></tr>`:''}
+    ${S.tt?`<tr><td>Home team scores 4 or more (over 3.5)</td><td class="n">${p1(S.tt[0])}</td><td class="n">${p1(S.tt[1])}</td><td>${f2(Math.abs(S.tt[0]-S.tt[1])*100,1)} points apart</td></tr><tr><td>Away team scores 4 or more (over 3.5)</td><td class="n">${p1(S.tt[2])}</td><td class="n">${p1(S.tt[3])}</td><td>${f2(Math.abs(S.tt[2]-S.tt[3])*100,1)} points apart</td></tr>`:''}
+    </tbody></table></div><p class="note">Average predicted chance against how often it happened. The simulation's numbers on game pages are labelled as ours and are not prices.</p></div>`:''}
+   <h3 class="ush">At real prices</h3><p class="empty">No MLB picks have been posted, so there is nothing to grade against closing prices. If MLB picks are added, each one is graded here at the price it was posted.</p>`})}
+
+function route(h){let m;
+  if(h==='mlb-standings'){show(h);stand()}
+  else if(h==='mlb-leaders'){show(h);leaders()}
+  else if(h==='mlb-record'){show(h);record()}
+  else if(m=h.match(/^mlb-game-(\d+)(?:-(rev|over|pitch|hist|box))?$/)){show('mlb');game(m[1],m[2]);scrollTo(0,0)}
+  else if(m=h.match(/^mlb-day-(\d{8})$/)){show('mlb');day(unymd(m[1]))}
+  else{show('mlb');day(null)}}
+return{route,rail:railList}})();
+/* ===================== end MLB ===================== */
 function route(){const h=location.hash.slice(1)||(window.HUBSTART||''),m=h.match(/^week-(\d+)$/),p=h.match(/^player-([\w-]+)$/),gm=h.match(/^game-([\w-]+)$/),gg=gm&&G.find(x=>slug(x.id)===gm[1]);
   if(h===''||h==='home'){show('home');home()}
   else if(h==='about'){show('about');about()}
@@ -3920,6 +4239,7 @@ function route(){const h=location.hash.slice(1)||(window.HUBSTART||''),m=h.match
   else if(/^nba(-game-\d+)?$/.test(h)){show('nba');const ng=h.match(/^nba-game-(\d+)$/);nbtonight(ng?ng[1]:null)}
   else if(/^nhl-week(s|-\d+)$/.test(h)){show('nhl-weeks');nhlweeks(h==='nhl-weeks'?null:+h.slice(9))}
   else if(/^nhl(-[\w-]+)?$/.test(h)){NHL.route(h)}
+  else if(/^mlb(-[\w-]+)?$/.test(h)){MLB.route(h)}
   else if(/^nba-week(s|-\d+)$/.test(h)){show('nba-weeks');nbaweeks(h==='nba-weeks'?null:+h.slice(9))}
   else if(/^(ucl|epl|lal)$/.test(h)){lgset(h);show('ucl');uclhome()}else if(/^(ucl|epl|lal)-md(-[\w-]+)?$/.test(h)){lgset(h.slice(0,3));show('ucl-md');uclmd(h.slice(7))}else if(/^(ucl|epl|lal)-match-\d+$/.test(h)){lgset(h.slice(0,3));show('ucl-md');uclmatch(h.slice(10))}else if(/^(ucl|epl|lal)-pl$/.test(h)){lgset(h.slice(0,3));show('ucl-pl');uclplayers()}else if(h==='ucl-record'){lgset('ucl');show('ucl-record');uclrecord()}
   else if(h==='nba-record'){show('nba-record');nbarecord()}else if(h==='nba-leaders'||h==='nba-players'||/^nba-player-\d+$/.test(h)){show('nba-leaders');nbaleaders()}

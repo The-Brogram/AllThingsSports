@@ -63,7 +63,7 @@ def get_json(url):
 def season_on(sport, d=None):
     m = (d or NOW.astimezone(ET)).month
     return {"nfl": m in (9, 10, 11, 12, 1, 2), "cfb": m in (8, 9, 10, 11, 12, 1), "nba": m in (10, 11, 12, 1, 2, 3, 4, 5, 6),
-            "nhl": m in (10, 11, 12, 1, 2, 3, 4, 5, 6), "ucl": m in (9, 10, 11, 12, 1, 2, 3, 4, 5)}[sport]
+            "nhl": m in (10, 11, 12, 1, 2, 3, 4, 5, 6), "ucl": m in (9, 10, 11, 12, 1, 2, 3, 4, 5), "mlb": m in (3, 4, 5, 6, 7, 8, 9, 10)}[sport]
 
 
 def when(s):
@@ -159,7 +159,7 @@ def pages(base):
 # ---------------------------------------------------------------- data files
 def data(base):
     urls = ["nba.json", "nhl.json", "cfb.json", "nflleaders.json", "nflst.json", "nflteam.json", "players.json", "tonight.json",
-            "scores.json", "ucl.json", "epl.json", "lal.json", "investing.json", "fantasy.json", "picks.json", "teampos.json", "wrcb.json", "cfbl.json",
+            "scores.json", "ucl.json", "epl.json", "lal.json", "mlb.json", "investing.json", "fantasy.json", "picks.json", "teampos.json", "wrcb.json", "cfbl.json",
             "nbl.json", "nhlx.json", "nhls.json", "nhlw.json", "nbw.json"] + [f"pc_{s}.json" for s in ("nfl", "cfb", "nba", "nhl")]
     with ThreadPoolExecutor(8) as ex:
         got = dict(zip(urls, ex.map(lambda u: get_json(base + u), urls)))
@@ -215,6 +215,17 @@ def data(base):
             need(f"data · {name}", len(d.get("table") or []) == 20, f"table has {len(d.get('table') or [])} teams, expected 20")
             need(f"data · {name}", len(d.get("fx") or []) == 380, f"{len(d.get('fx') or [])} fixtures, expected 380", "WARN")
             fresh(f"data · {name}", d.get("built"), 24 * 2, "ucl")
+    if (d := J.get("mlb.json")):
+        divs = (d.get("stand") or {}).get("divs") or []
+        need("data · MLB", len(divs) == 6 and all(len(x.get("rows") or []) == 5 for x in divs), f"{len(divs)} divisions in the standings, expected 6 of 5")
+        need("data · MLB", len(d.get("g") or []) >= 2400, f"{len(d.get('g') or [])} games, expected a full season or more")
+        fin = [g for g in d.get("g") or [] if g.get("s") == "post"]
+        if fin:
+            g = random.choice(fin)
+            code, f = get_json(f"{base}mlbg/{g['id']}.json")
+            need("data · MLB game files", code == 200 and f is not None and "h2h" in f, f"mlbg/{g['id']}.json: HTTP {code}")
+        if not d.get("off"):  # in season the GitHub run rebuilds it daily; off-season nothing changes
+            fresh("data · MLB", d.get("built"), 30, "mlb")
     if (d := J.get("investing.json")):
         need("data · Investing", len(d.get("companies") or []) >= 400, f"{len(d.get('companies') or [])} companies")
         fresh("data · Investing", d.get("built"), 24 * 4)

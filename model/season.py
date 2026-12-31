@@ -373,6 +373,12 @@ def main():
         files.update(hub_nhl.build(HUB))
     except Exception as e:  # noqa: BLE001  an NHL data problem must not stop the hub from building
         print("NHL hub data skipped:", repr(e))
+    try:  # MLB pages: mlb.json (seasons, standings, date rail, game rows, leaders, track record) and mlbg/<id>.json per game
+        sys.path.insert(0, os.path.join(ROOT, "mlb"))
+        import hub_mlb
+        files.update(hub_mlb.build(HUB))
+    except Exception as e:  # noqa: BLE001  an MLB data problem must not stop the hub from building
+        print("MLB hub data skipped:", repr(e))
     try:  # Players -> Player charts for the NFL and college (NBA and NHL build theirs in hub_nba / hub_nhl)
         import hub_pcharts
         files.update(hub_pcharts.nfl(HUB))

@@ -17,6 +17,8 @@ PAGES = [
      "Win chances for every NBA game tonight from 10,000 simulations, plus player lines next to DraftKings' prices."),
     ("nhl", "nhl", "NHL predictions today",
      "Who wins every NHL game today, how it splits between regulation, overtime and a shootout, and goalie news."),
+    ("mlb", "mlb", "MLB odds, chances and results",
+     "Every MLB game with the win and over chances DraftKings' prices imply, run line, first five innings, box scores, standings and leaders."),
     ("champions-league", "ucl-md", "Champions League predictions",
      "Chances for every Champions League match from expected goals, with the table, results and scouting notes."),
     ("premier-league", "epl-md", "Premier League odds, chances and table",
