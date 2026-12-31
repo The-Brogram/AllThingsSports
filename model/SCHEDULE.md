@@ -133,6 +133,15 @@ The site repository holds the NHL code, data and outputs under `model/nhl`. Its 
 - The morning run also adds last night's full box scores and shot locations to the Teams and Players history (`fetch_hub.py` -> `nhl/data/hub/<players|teams|shots>_<season>.csv.gz`, 2021-22 on; only the current season's files change). `hub_nhl.py` then builds the depth pages' files with `hub_nhldepth.py`: `nhlx.json`, `nhls.json`, `nhlp/<player id>.json` and `nhlsh/<team>.json` (Player and Goalie lookup, filtered Stat leaders, team pages with every game's box score and the injury report, Compare teams, Team vs position, Shot map). Facts for reading; the model does not use them.
 - No desktop job: GitHub is the only scheduler. Check the workflow's first morning and pregame runs.
 
+## MLB runs on GitHub (set up Dec 31, 2026)
+
+The site repository holds the MLB code and data under `model/mlb`. Its "mlb" workflow runs `cloud_mlb.py`:
+- **10 AM ET** (`morning`): last night's finals with closing prices (`fetch_history.py`), their box scores (`fetch_box.py`), then `hub_mlb.py` (prices, the run simulation, standings, teams, players, Player charts, injuries).
+- **Every 30 minutes, 11:15 AM to 10:45 PM ET** (`pregame`): rebuilds only when a game starts in the next 3 hours, for moved prices, posted lineups (both teams, never projected) and DraftKings props.
+- Off-season (no game within 7 days either way) only the Monday morning run rebuilds, for rosters and the injury report. MLB has been locked out since Dec 2, 2026; the note on the Games page is `mlb/status.json` (edit it by hand when that changes).
+- The same "newest run wins" sync as the NBA and NHL applies (`mlb/output/cloud_stamp.json`; this computer's side is the date of `mlb/data/games.json` and `mlb/data/box/`).
+- No picks and no model of our own: chances are DraftKings' no-vig prices; the simulation adds team totals, first five innings and extra innings.
+
 ## AllThingsInvesting (since Dec 3, 2026)
 
 News: cloud routine "TheBrogram · Investing news", weekdays about 8:00 AM and 5:00 PM ET (cron `0 13,22 * * 1-5`

@@ -42,14 +42,17 @@ STATE = {"model": [("output", ["hub", "fs", "fantasy_bt_rows.pkl", "fantasy_bt_d
                    ("cfb/output", []),
                    ("cfb/data", ["*.pkl", "games"])],
          "nba": [("nba/output", ["bt_rows.csv.gz"]), ("nba/data", [])],
-         "nhl": [("nhl/output", ["backtest_log.txt"]), ("nhl/data", ["raw"])]}
+         "nhl": [("nhl/output", ["backtest_log.txt"]), ("nhl/data", ["raw"])],
+         "mlb": [("mlb/output", []), ("mlb/data", ["cache"])]}
 MARK = {"model": ["output/predictions_*.csv", "output/track_record.csv", "output/odds_log.csv", "cfb/output/predictions_w*.csv", "cfb/output/review_w*.json"],
         "nba": ["nba/output/predictions_*.csv", "nba/output/review_*.json"],
-        "nhl": ["nhl/output/slate_*.json", "nhl/output/review_*.json"]}
-STAMP = {"model": "output/cloud_model.json", "nba": "nba/output/cloud_stamp.json", "nhl": "nhl/output/cloud_stamp.json"}
+        "nhl": ["nhl/output/slate_*.json", "nhl/output/review_*.json"],
+        "mlb": ["mlb/data/games.json", "mlb/data/box/*.json"]}
+STAMP = {"model": "output/cloud_model.json", "nba": "nba/output/cloud_stamp.json", "nhl": "nhl/output/cloud_stamp.json", "mlb": "mlb/output/cloud_stamp.json"}
 NHL_HUB = ("nhl.json", "nhlw.json", "nhlx.json", "nhls.json", "nhlp", "nhlsh", "pc_nhl.json", "pc_nhl")
+MLB_HUB = ("mlb.json", "mlbg", "mlbt", "mlbp", "mlbpl.json", "pc_mlb.json", "pc_mlb")
 NBA_HUB = ("nba.json", "nbap.json", "nbl.json", "nbm.json", "nbw.json", "pc_nba.json", "pc_nba")
-IGNORE = "\n".join(["__pycache__/", "*.pyc", "*.part", "*.tmp", ".DS_Store", "model/output/hub/", "model/data/slate_*.pkl", "model/cfb/data/*.pkl", "model/cfb/data/games/", "model/nhl/data/raw/", "soccer/data/"]
+IGNORE = "\n".join(["__pycache__/", "*.pyc", "*.part", "*.tmp", ".DS_Store", "model/output/hub/", "model/data/slate_*.pkl", "model/cfb/data/*.pkl", "model/cfb/data/games/", "model/nhl/data/raw/", "model/mlb/data/cache/", "soccer/data/"]
                    + ["model/data/" + v for v in VOLATILE]) + "\n"
 
 SCORES_FLOW = """name: scores
@@ -177,6 +180,32 @@ jobs:
     steps:
 """ + SETUP + """      - run: python cloud_nhl.py "${{ github.event.schedule == '0 15 * * *' && 'morning' || (github.event.inputs.mode || 'pregame') }}"
 """ + SAVE % ("nhl-bot", "nhl-bot", "nhl run")
+MLB_FLOW = """name: mlb
+on:
+  schedule:
+    # times are UTC (Eastern is 4 hours behind in season)
+    - cron: "0 14 * * *"            # 10 AM ET: last night's finals and box scores, then every page (off-season: Mondays only)
+    - cron: "15,45 15-23 * * *"     # 11:15 AM to 7:45 PM ET, every 30 minutes: prices, lineups, props for games starting within 3 hours
+    - cron: "15,45 0-2 * * *"       # 8:15 PM to 10:45 PM ET: West Coast games
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "morning or pregame"
+        default: morning
+permissions:
+  contents: write
+concurrency:
+  group: mlb
+  cancel-in-progress: false
+jobs:
+  mlb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      TZ: America/New_York
+    steps:
+""" + SETUP + """      - run: python cloud_mlb.py "${{ github.event.schedule == '0 14 * * *' && 'morning' || (github.event.inputs.mode || 'pregame') }}"
+""" + SAVE % ("mlb-bot", "mlb-bot", "mlb run")
 CHECK_FLOW = """name: site check
 # Reads the live site and its outside sources (site_check.py). Never commits. A red run means something on the
 # public site is broken, empty or stale: GitHub emails the owner. Runs every 3 hours and after each publish from
@@ -297,7 +326,7 @@ def pull():
     if r.returncode:
         return "pull failed: " + r.stderr.strip()[:200]
     said = []
-    for which, name in (("model", "NFL + college"), ("nba", "NBA"), ("nhl", "NHL")):
+    for which, name in (("model", "NFL + college"), ("nba", "NBA"), ("nhl", "NHL"), ("mlb", "MLB")):
         ran, mine = cloud_ran(which), newest(ROOT, which)
         if not ran:
             said.append(f"{name}: GitHub has not run yet")
@@ -358,12 +387,13 @@ pull_nba = pull  # older name, still imported by season.py copies
 def push_model():
     """Code and settings always go up. Outputs and data go up for each part where this computer ran more recently (or GitHub never has)."""
     os.makedirs(MODEL, exist_ok=True)
-    for sub in ("", "cfb", "nba", "nhl") if FOOTBALL_PUBLIC else ("nba", "nhl"):
+    for sub in ("", "cfb", "nba", "nhl", "mlb") if FOOTBALL_PUBLIC else ("nba", "nhl", "mlb"):
         for f in glob.glob(os.path.join(ROOT, sub, "*.py")):
             mirror(f, os.path.join(MODEL, sub, os.path.basename(f)))
     for f in ["hub_template.html", "README.md", "SCHEDULE.md"] + SETTINGS:
         if FOOTBALL_PUBLIC and os.path.exists(os.path.join(ROOT, f)):
             mirror(os.path.join(ROOT, f), os.path.join(MODEL, f))
+    mirror(os.path.join(ROOT, "mlb", "status.json"), os.path.join(MODEL, "mlb", "status.json"))  # the MLB season note (lockout etc.)
     if os.path.isdir(SOCCER):  # the Champions League model, public since Dec 2, 2026 (Josh's choice), so cloud runs can use it
         mirror(SOCCER, os.path.join(SITE, "soccer"), ("data",))
     newer = {}
@@ -426,6 +456,8 @@ def main():
         keep |= {n for n in NBA_HUB if os.path.exists(os.path.join(SITE, n))}
     if not newer["nhl"]:
         keep |= {n for n in NHL_HUB if os.path.exists(os.path.join(SITE, n))}
+    if not newer["mlb"]:
+        keep |= {n for n in MLB_HUB if os.path.exists(os.path.join(SITE, n))}
     if keep_fantasy(HUB, SITE):
         keep.add("fantasy.json")
         print("site: kept the published Fantasy page (it covers game days this computer has not simulated)")
@@ -441,9 +473,9 @@ def main():
     big_local = os.path.join(ROOT, "investing", "data", "big.json")
     if not os.path.exists(os.path.join(SITE, BIG)) and os.path.exists(big_local):  # first fill only; after that the routine owns it
         shutil.copy2(big_local, os.path.join(SITE, BIG))
-    for f in ("cloud_scores.py", "cloud_lineups.py", "cloud_nba.py", "cloud_nhl.py", "site_check.py") + (("cloud_model.py",) if FOOTBALL_PUBLIC else ()):
+    for f in ("cloud_scores.py", "cloud_lineups.py", "cloud_nba.py", "cloud_nhl.py", "cloud_mlb.py", "site_check.py") + (("cloud_model.py",) if FOOTBALL_PUBLIC else ()):
         shutil.copy2(os.path.join(ROOT, f), os.path.join(SITE, f))
-    for name, text in (("scores.yml", SCORES_FLOW), ("lineups.yml", LINEUPS_FLOW), ("nba.yml", NBA_FLOW), ("nhl.yml", NHL_FLOW), ("site-check.yml", CHECK_FLOW)) + ((("football.yml", MODEL_FLOW),) if FOOTBALL_PUBLIC else ()):
+    for name, text in (("scores.yml", SCORES_FLOW), ("lineups.yml", LINEUPS_FLOW), ("nba.yml", NBA_FLOW), ("nhl.yml", NHL_FLOW), ("mlb.yml", MLB_FLOW), ("site-check.yml", CHECK_FLOW)) + ((("football.yml", MODEL_FLOW),) if FOOTBALL_PUBLIC else ()):
         open(os.path.join(SITE, ".github", "workflows", name), "w").write(text)
     open(os.path.join(SITE, ".nojekyll"), "w").write("")
     open(os.path.join(SITE, ".gitignore"), "w").write(IGNORE)
