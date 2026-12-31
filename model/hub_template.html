@@ -340,6 +340,10 @@ main{padding-block:18px 72px}
 .dl2 div+div{border-left:0;padding-left:0}
 .gbhost{min-height:200px}
 @media (max-width:640px){.gt2{flex-basis:140px}.gdbar .lk{margin-left:0}}
+/* college: each day's game cards in one sideways scroll */
+.cfrow{gap:12px;scroll-snap-type:x mandatory}.cfrow>.gc{flex:0 0 340px;scroll-snap-align:start;margin:0}
+.cfdn{font:500 11px var(--mono);color:var(--dim);letter-spacing:.06em}
+@media (max-width:640px){.cfrow>.gc{flex-basis:min(86vw,340px)}}
 /* WR / CB matchups */
 .wcpick{display:flex;gap:6px;overflow-x:auto;padding-block:4px 10px;margin-block:10px 4px;scrollbar-width:thin}
 .wcpick .chip{flex:none;font-family:var(--mono);font-size:12.5px}
@@ -5374,13 +5378,14 @@ function cfdraw(gid){const wk=CS.wk,all=CF.games.filter(g=>g.wk===wk),gs=all.fil
   <div class="wstrip cfrail" role="group" aria-label="Week">${rail}</div>
   ${g0?cfgame(g0):`<div class="wsum">${stat(all.length,'Games','book','Games in scope this week')}${books?stat(books,'Game Books','book','Full Game Books for this week'):''}${graded.length?stat(`${right}-${graded.length-right}`,'Picks','pk',`Pre-game winner picks: ${right} right, ${graded.length-right} wrong`):''}</div>
   <div class="chips cffilt" role="group" aria-label="Filter">${CFILT.map(([k,l])=>`<button class="chip" data-cf="${k}" aria-pressed="${CS.filt===k}">${l}</button>`).join('')}</div>
-  ${gs.length?days.map(d=>`<h3 class="day">${d}</h3><div class="grid">${gs.filter(g=>cfday(g)===d).map(cfcard).join('')}</div>`).join(''):`<p class="empty">No games match this filter in ${esc(cfwl(wk))}.</p>`}
+  ${gs.length?days.map(d=>{const dg=gs.filter(g=>cfday(g)===d);return`<h3 class="day">${d} <small class="cfdn">${dg.length} game${dg.length===1?'':'s'}${dg.every(g=>g.done)?' · all final':''}</small></h3><div class="gwrap"><div class="gstrip cfrow" role="group" aria-label="${esc(d)} games">${dg.map(cfcard).join('')}</div></div>`}).join(''):`<p class="empty">No games match this filter in ${esc(cfwl(wk))}.</p>`}
   ${CF.qb_checked&&wk===CF.week&&Object.keys(CF.qb_notes).length?`<details class="cfqb"><summary>Quarterback notes (checked ${esc(CF.qb_checked)})</summary><ul>${Object.entries(CF.qb_notes).map(([t,n])=>`<li><b>${esc(cft(t).short||t)}:</b> ${esc(n)}</li>`).join('')}</ul></details>`:''}`}
   `;
   document.querySelectorAll('[data-cw]').forEach(b=>b.onclick=()=>{location.hash='cfb-week-'+b.dataset.cw});
   document.querySelectorAll('[data-cf]').forEach(b=>b.onclick=()=>{CS.filt=b.dataset.cf;cfdraw()});
   document.querySelectorAll('[data-cg]').forEach(b=>b.onclick=()=>{location.hash='cfb-game-'+b.dataset.cg});
   const r=document.querySelector('.cfrail [aria-pressed=true]');if(r)r.scrollIntoView({block:'nearest',inline:'center'});
+  document.querySelectorAll('.cfrow').forEach(row=>{const c=[...row.children],i=c.findIndex(x=>!x.querySelector('.sd.final'));if(i>0)row.scrollLeft=c[i].offsetLeft-row.offsetLeft});
   if(g0&&g0.report)book(g0,$('#cfbhost'))}
 const cfwl=wk=>(CF.weeks.find(x=>x.n===wk)||{}).lab||'Week '+wk;
 function cfcard(g){const s=cfst(g),A=cft(g.a),H=cft(g.h),pk=g.pick,fin=g.done;
