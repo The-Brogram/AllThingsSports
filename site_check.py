@@ -159,7 +159,7 @@ def pages(base):
 # ---------------------------------------------------------------- data files
 def data(base):
     urls = ["nba.json", "nhl.json", "cfb.json", "nflleaders.json", "nflst.json", "nflteam.json", "players.json", "tonight.json",
-            "scores.json", "ucl.json", "investing.json", "fantasy.json", "picks.json", "teampos.json", "wrcb.json", "cfbl.json",
+            "scores.json", "ucl.json", "epl.json", "lal.json", "investing.json", "fantasy.json", "picks.json", "teampos.json", "wrcb.json", "cfbl.json",
             "nbl.json", "nhlx.json", "nhls.json", "nhlw.json", "nbw.json"] + [f"pc_{s}.json" for s in ("nfl", "cfb", "nba", "nhl")]
     with ThreadPoolExecutor(8) as ex:
         got = dict(zip(urls, ex.map(lambda u: get_json(base + u), urls)))
@@ -210,6 +210,11 @@ def data(base):
     if (d := J.get("ucl.json")):
         need("data · Champions League", len(d.get("table") or []) == 36, f"table has {len(d.get('table') or [])} teams, expected 36")
         fresh("data · Champions League", d.get("built"), 24 * 8, "ucl")
+    for key, name in (("epl.json", "Premier League"), ("lal.json", "La Liga")):
+        if (d := J.get(key)):
+            need(f"data · {name}", len(d.get("table") or []) == 20, f"table has {len(d.get('table') or [])} teams, expected 20")
+            need(f"data · {name}", len(d.get("fx") or []) == 380, f"{len(d.get('fx') or [])} fixtures, expected 380", "WARN")
+            fresh(f"data · {name}", d.get("built"), 24 * 2, "ucl")
     if (d := J.get("investing.json")):
         need("data · Investing", len(d.get("companies") or []) >= 400, f"{len(d.get('companies') or [])} companies")
         fresh("data · Investing", d.get("built"), 24 * 4)

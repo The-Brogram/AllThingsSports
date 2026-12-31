@@ -384,6 +384,11 @@ def main():
         files.update(hub_ucl.build(HUB))
     except Exception as e:  # noqa: BLE001  a soccer data problem must not stop the hub from building
         print("UCL hub data skipped:", repr(e))
+    try:  # Premier League and La Liga pages in the Soccer section (ESPN, here and on GitHub)
+        import hub_soccer
+        files.update(hub_soccer.build(HUB))
+    except Exception as e:  # noqa: BLE001
+        print("Soccer league data skipped:", repr(e))
     try:  # AllThingsInvesting: economy, company grades, value stories, filings (SEC and US agency data only, no share prices).
         # Built on this computer (needs the SEC contact line in investing/data/sec_contact.txt); GitHub's runs skip it and keep
         # the last published copy.

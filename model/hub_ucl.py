@@ -46,31 +46,31 @@ def get(url):
 STAMPS = os.path.join(CACHE, "stamps.json")
 
 
-def _stamps():
+def _stamps(cache=None):
     try:
-        return json.load(open(STAMPS))
+        return json.load(open(os.path.join(cache, "stamps.json") if cache else STAMPS))
     except (OSError, ValueError):
         return {}
 
 
-def fetched_at(name):
+def fetched_at(name, cache=None):
     """When a cache file was last fetched from ESPN. Kept in stamps.json, not the file's modified time:
     a fresh GitHub checkout gives every file the checkout time, which made week-old results look new."""
-    return _stamps().get(name, 0)
+    return _stamps(cache).get(name, 0)
 
 
-def _stamp(name):
-    s = _stamps()
+def _stamp(name, cache=None):
+    s = _stamps(cache)
     s[name] = round(time.time())
-    os.makedirs(CACHE, exist_ok=True)
-    json.dump(s, open(STAMPS, "w"), separators=(",", ":"), sort_keys=True)
+    os.makedirs(cache or CACHE, exist_ok=True)
+    json.dump(s, open(os.path.join(cache, "stamps.json") if cache else STAMPS, "w"), separators=(",", ":"), sort_keys=True)
 
 
-def kept(name, max_age, make):
-    """A compact result kept in ucl/cache. max_age None = keep for good. If a refresh fails, the kept copy is used."""
-    path = os.path.join(CACHE, name)
+def kept(name, max_age, make, cache=None):
+    """A compact result kept in ucl/cache (or another league's cache). max_age None = keep for good. If a refresh fails, the kept copy is used."""
+    path = os.path.join(cache or CACHE, name)
     have = os.path.exists(path)
-    if have and (max_age is None or time.time() - fetched_at(name) < max_age):
+    if have and (max_age is None or time.time() - fetched_at(name, cache) < max_age):
         return json.load(open(path))
     try:
         data = make()
@@ -84,7 +84,7 @@ def kept(name, max_age, make):
     if not have or open(path).read() != txt:
         open(path, "w").write(txt)
     if max_age is not None:
-        _stamp(name)
+        _stamp(name, cache)
     return data
 
 
@@ -168,8 +168,8 @@ def table():
     return kept("table.json", 60 if live_window() else 1800, _table) or []
 
 
-def _table():
-    d = get(SITE.replace("/site/v2/", "/v2/") + "uefa.champions/standings")
+def _table(slug="uefa.champions"):
+    d = get(SITE.replace("/site/v2/", "/v2/") + f"{slug}/standings")
     if not d or "children" not in d:
         return None
     rows = []
@@ -213,17 +213,33 @@ def events(d):
     return out
 
 
-def box(fx):
+def closing(d):
+    """DraftKings' closing prices from an ESPN summary's pickcenter: [home, draw, away] moneylines, the total and its over / under prices."""
+    for p in d.get("pickcenter") or []:
+        if (p.get("provider") or {}).get("name") != "DraftKings":
+            continue
+        ml = [num((p.get("homeTeamOdds") or {}).get("moneyLine")), num((p.get("drawOdds") or {}).get("moneyLine")), num((p.get("awayTeamOdds") or {}).get("moneyLine"))]
+        if None in ml:
+            return None
+        am = lambda v: None if v is None else f"{'+' if v > 0 else ''}{int(v)}"
+        return {"ml": [am(v) for v in ml], "ou": p.get("overUnder"), "o": am(num(p.get("overOdds"))), "u": am(num(p.get("underOdds"))), "by": "DraftKings", "close": 1}
+    return None
+
+
+def box(fx, slug="uefa.champions", cache=None):
     """Team and player stats for one finished match (ESPN summary, cached for good once the match is final)."""
-    path = os.path.join(CACHE, "box", fx["id"] + ".json")
+    path = os.path.join(cache or CACHE, "box", fx["id"] + ".json")
     if os.path.exists(path):
         kept_box = json.load(open(path))
         if "ev" in kept_box:  # boxes saved before goals and red cards were kept are fetched once more
             return kept_box
-    d = get(SITE + f"uefa.champions/summary?event={fx['id']}")
+    d = get(SITE + f"{slug}/summary?event={fx['id']}")
     if not d or "boxscore" not in d:
         return None
     out = {"t": {}, "p": {}, "ev": events(d)}
+    cl = closing(d)
+    if cl:
+        out["cl"] = cl
     for t in d["boxscore"].get("teams", []):
         out["t"][t["team"]["id"]] = {TEAM_KEYS[s["name"]]: num(s.get("displayValue")) for s in t.get("statistics", []) if s["name"] in TEAM_KEYS}
     for r in d.get("rosters", []):
@@ -290,9 +306,12 @@ def split_ucl(fx_list, boxes):
     return teams, players
 
 
-def all_comps(team_ids, names):
+def all_comps(team_ids, names, cache=None):
     """Each club's results in every competition this season, for home / away splits (ESPN team schedules, refreshed every 6 hours)."""
-    return {tid: kept(f"sched/{tid}.json", 6 * 3600, lambda tid=tid: _sched(tid)) or [] for tid in team_ids}
+    return {tid: kept(f"sched/{tid}.json", 6 * 3600, lambda tid=tid: _sched(tid), cache) or [] for tid in team_ids}
+
+
+FRIENDLY = re.compile(r"Friendl|Trofeo|Summer Series|Emirates Cup|Audi Cup|Asia Trophy|Champions Cup|Joan Gamper|Exhibition", re.I)
 
 
 def _sched(tid):
@@ -308,6 +327,9 @@ def _sched(tid):
             t = {x["homeAway"]: x for x in c["competitors"]}
             if "home" not in t or "away" not in t:
                 continue
+            comp = (e.get("league") or {}).get("abbreviation") or (e.get("league") or {}).get("name", "")
+            if FRIENDLY.search(comp or ""):
+                continue  # pre-season friendlies and exhibition trophies are not competitive games
             me = "home" if t["home"]["team"]["id"] == tid else "away"
             op = "away" if me == "home" else "home"
             sc = lambda x: int(num((x.get("score") or {}).get("value") if isinstance(x.get("score"), dict) else x.get("score")) or 0)
