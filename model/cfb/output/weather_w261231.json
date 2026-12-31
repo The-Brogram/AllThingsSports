@@ -1,21 +1,14 @@
 {
  "NEB": {
-  "temp": 58,
-  "wind": "8 mph",
-  "dir": "NNE",
-  "rain": 0,
-  "short": "Sunny",
-  "temp_end": 65,
-  "wind_end": "8 mph",
-  "rain_end": 0
+  "error": "ValueError('kickoff is past the hourly forecast window')"
  },
  "UCLA": {
-  "temp": 60,
+  "temp": 62,
   "wind": "2 mph",
-  "dir": "S",
+  "dir": "SW",
   "rain": 0,
-  "short": "Mostly Sunny",
-  "temp_end": 65,
+  "short": "Partly Sunny",
+  "temp_end": 66,
   "wind_end": "2 mph",
   "rain_end": 0
  },
