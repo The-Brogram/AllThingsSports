@@ -1,0 +1,16 @@
+date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
+20261231,401873156,BAL@CIN,prop,Tee Higgins,4239993.0,Total Receiving Yards (incl. overtime),under,68.5,,0.581694562170842,0.0578850383613182,True
+20261231,401873156,BAL@CIN,prop,Chase Brown,4362238.0,Total Receiving Yards (incl. overtime),under,21.5,,0.5659099066442768,0.042100382834752925,True
+20261231,401873156,BAL@CIN,prop,Justice Hill,4038441.0,Total Receiving Yards (incl. overtime),under,19.5,,0.5310554259543017,0.007245902144777827,False
+20261231,401873156,BAL@CIN,prop,Ja'Kobi Lane,4870847.0,Total Receiving Yards (incl. overtime),under,50.5,,0.530142201211294,0.006332677401770126,True
+20261231,401873156,BAL@CIN,prop,Zay Flowers,4429615.0,Total Receiving Yards (incl. overtime),under,78.5,,0.5292690901339371,0.005459566324413245,False
+20261231,401873156,BAL@CIN,prop,Samaje Perine,3116389.0,Total Rushing Yards (incl. overtime),over,29.5,,0.5291008887514126,0.005291364941888754,False
+20261231,401873156,BAL@CIN,prop,Mike Gesicki,3116164.0,Total Receiving Yards (incl. overtime),under,16.5,,0.5232409239230988,-0.0005685998864249919,False
+20261231,401873156,BAL@CIN,prop,Mark Andrews,3116365.0,Total Receiving Yards (incl. overtime),under,26.5,,0.523055116617999,-0.000754407191524864,False
+20261231,401873156,BAL@CIN,prop,Justice Hill,4038441.0,Total Rushing Yards (incl. overtime),under,37.5,,0.5215288450931599,-0.0022806787163639486,False
+20261231,401873156,BAL@CIN,prop,Joe Burrow,3915511.0,Total Passing Yards (incl. overtime),under,280.5,,0.5165649007166435,-0.00724462309288032,False
+20261231,401873156,BAL@CIN,prop,Derrick Henry,3043078.0,Total Rushing Yards (incl. overtime),over,42.5,,0.513499071252391,-0.01031045255713281,False
+20261231,401873156,BAL@CIN,prop,Jacoby Brissett,2578570.0,Total Passing Yards (incl. overtime),under,237.5,,0.5084070536149992,-0.015402470194524676,False
+20261231,401873156,BAL@CIN,prop,Ja'Marr Chase,4362628.0,Total Receiving Yards (incl. overtime),under,85.5,,0.5055543847061625,-0.018255139103361295,False
+20261231,401873156,BAL@CIN,prop,Chase Brown,4362238.0,Total Rushing Yards (incl. overtime),over,44.5,,0.500036980808594,-0.02377254300092979,False
+20261231,401873156,BAL@CIN,game,,,BAL moneyline,,,451.0,,0.15462050000000005,False
