@@ -10,8 +10,110 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-30T17:20:00-05:00",
+ "updated": "2026-12-31T08:10:07-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2026-12-31T08:10:07-05:00",
+   "items": [
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed minutes: almost all officials expect more rate hikes",
+     "summary": "Notes from the Fed's December 8-9 meeting came out Wednesday. Officials voted 12-0 to raise rates by 0.25 percentage points, to 4% to 4.25%. Almost all expect more hikes. A couple of them thought a bigger 0.5 point move made sense. Traders see an 85% chance of another hike on January 27.",
+     "why": "Higher Fed rates tend to make loans, credit cards and mortgages cost more, and the minutes suggest the Fed is not done raising them.",
+     "companies": [],
+     "official": true,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+       "published": "2026-12-30"
+      },
+      {
+       "outlet": "Federal Reserve",
+       "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+       "published": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil jumps nearly 6% on report of possible new US strikes on Iran",
+     "summary": "Oil prices rose sharply early Thursday after the New York Times reported that President Trump is weighing a new round of strikes on Iran. The Times said no final decision has been made. Brent crude, the global price, rose about 5.9% to roughly $89 a barrel. Brent is up about 47% this year.",
+     "why": "Higher oil prices can push up gas and shipping costs, and energy stocks have been the year's strongest part of the market.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "US sets 15% tariff on refined copper starting January 1",
+     "summary": "The US will tax refined copper imports at 15% from January 1. The tax rises to 30% a year later. Copper ore and scrap are left out. Global copper prices rose 2.6%, after jumping as much as 9% earlier. Before the open, Freeport-McMoRan, a big copper miner, rose nearly 13%, and Southern Copper rose 6.7%.",
+     "why": "Copper is used in wiring, cars and homes, so a tariff can raise costs for builders and factories while helping copper miners' shares.",
+     "companies": [
+      "FCX",
+      "SCCO"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Reuters (via Yahoo Finance)",
+       "url": "https://finance.yahoo.com/markets/commodities/articles/copper-miners-rise-trump-announces-103355577.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Markets",
+     "headline": "Stocks fall for a third day; Dow drops almost 1% as tech slides",
+     "summary": "The Dow fell 493 points, or 0.98%, to 49,962 on Wednesday. The S&P 500 lost 0.84% and the Nasdaq lost 0.83%. Tech led the drop, with Nvidia and Meta each down 2%. The S&P 500 is on track for a fourth losing month in a row. Stocks are still up for 2026.",
+     "why": "The slide hits many retirement and index fund balances. Today is the last trading day of 2026, and markets are closed tomorrow for New Year's Day.",
+     "companies": [
+      "NVDA",
+      "META"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+       "published": "2026-12-30"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield stays above 5% as bond sales draw weak demand",
+     "summary": "The 10-year Treasury yield, a key rate that sets the tone for mortgage rates, rose to about 5.06% on Tuesday and was little changed Wednesday. A $44 billion sale of 7-year government notes drew soft demand. Worries about heavy government borrowing next year also weighed on bonds.",
+     "why": "Higher Treasury yields usually mean higher borrowing costs for home buyers and companies, and they make stocks less attractive next to safe bonds.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+       "published": "2026-12-29"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+       "published": "2026-12-30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-30T17:20:00-05:00",
@@ -511,123 +613,6 @@
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
        "published": "2026-12-28"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-28T08:09:47-05:00",
-   "items": [
-    {
-     "topic": "Policy & trade",
-     "headline": "Trump won't sign chip export bill; chip stocks fall before the open",
-     "summary": "President Trump said he will not sign a bill that tightens sales of advanced computer chips to China. He said it hurts ties with China. It becomes law anyway without his signature. Early Monday, Nvidia fell more than 2% and Micron fell 3.3%. China has warned it could hit back.",
-     "why": "Chip companies are among the biggest stocks in the market, so new limits on sales to China can pull down the major stock indexes.",
-     "companies": [
-      "NVDA",
-      "MU",
-      "AMD"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-       "published": "2026-12-28"
-      },
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slips-below-48-500-063059664.html",
-       "published": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "topic": "World",
-     "headline": "US strike on Cuba sends stock futures lower before Monday's open",
-     "summary": "President Trump said the US struck a military site and shipyard in Havana's port on Monday. He said the target was Cuba's drone and missile program and that no ground troops were used. Futures, which are bets on where stocks open, fell. Dow futures lost about 0.4% and S&P 500 futures about 0.6%.",
-     "why": "Military action can make investors nervous and push stocks lower at the open, though Trump told reporters no more strikes are planned for now.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html",
-       "published": "2026-12-28"
-      },
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html",
-       "published": "2026-12-27"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "Trump calls the Federal Reserve the country's \"most dangerous enemy\"",
-     "summary": "On Sunday night, Trump wrote online that the Fed is the country's biggest and most dangerous enemy. He wants lower interest rates. The Fed raised rates by 0.25 percentage points on December 9 to a range of 4% to 4.25%. Inflation was 3.7% in November. CNBC did not report a market reaction.",
-     "why": "Public pressure on the Fed matters because its rate choices set the cost of mortgages and other loans, and investors watch whether it stays on its path.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-       "published": "2026-12-27"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "10-year Treasury yield holds near 5% as Fed minutes loom Wednesday",
-     "summary": "The 10-year Treasury yield was about 5.02% early Monday, on track for its biggest yearly rise since 2022. The 30-year was about 5.43%. Traders put about an 87% chance on another 0.25 point Fed rate rise in January. The Fed releases notes from its December meeting on Wednesday.",
-     "why": "Treasury yields guide rates on mortgages and other loans, and the Fed notes could show how much its officials disagree about raising rates further.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
-       "published": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks rise in short Christmas Eve session and finish a second weekly gain",
-     "summary": "The Dow rose 0.9% to 50,539 on Thursday, in a session that ended early for the holiday. The S&P 500 rose 0.7% to 7,431 and the Nasdaq rose 0.6%. Reports tied the gains to the six-month extension of the US-China trade truce. Markets were closed Friday.",
-     "why": "Easing trade tension lowers worry about tariffs, and the S&P 500 ended within 5% of its all-time high, which helps retirement and index fund balances.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html",
-       "published": "2026-12-24"
-      },
-      {
-       "outlet": "Yahoo Finance (Motley Fool)",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-215702860.html",
-       "published": "2026-12-24"
-      }
-     ]
-    },
-    {
-     "topic": "Crypto",
-     "headline": "Coinbase says a bug let hackers take some of its own cash",
-     "summary": "Coinbase said hackers used a bug in its deposit system on Christmas Day to take a small amount of the company's own money. It says customer funds were not touched and the bug is fixed. Outside trackers guessed about $80 million, but that is unconfirmed. Shares fell over 4% before the open Monday.",
-     "why": "Coinbase is the largest US-listed crypto company, so a security breach there can shake trust in crypto firms and drag on their shares.",
-     "companies": [
-      "COIN"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Fox Business (via Yahoo Finance)",
-       "url": "https://finance.yahoo.com/markets/crypto/articles/hackers-exploit-coinbase-platform-bug-041502807.html",
-       "published": "2026-12-26"
       }
      ]
     }
