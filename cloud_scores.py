@@ -1,8 +1,12 @@
 """Live scores and finals for the hub, light enough to run every few minutes on GitHub's servers (no installs, no project data).
 
 Run: python3 cloud_scores.py [output folder, default docs]   -> <folder>/scores.json
-Also writes reviews.json: a post-game review of every final (NFL, college, NBA for three weeks; Champions League all season).
-Reads ESPN's public scoreboards for the NFL, college football (FBS), the NBA and the Champions League (yesterday and today).
+Also writes reviews.json: a post-game review of every final (NFL, college, NBA for three weeks; Champions League all season),
+and rev_epl.json / rev_lal.json: the same review for every Premier League and La Liga final this season. They are kept in
+their own files, loaded only on those leagues' match pages, so the main page does not grow by ~1 MB over a season.
+Reads ESPN's public scoreboards for the NFL, college football (FBS), the NBA, the Champions League, the Premier League and
+La Liga (yesterday and today). When a league match has gone final since epl.json / lal.json was built, it rebuilds that
+league's page with model/hub_soccer.py, as it does the Champions League with model/hub_ucl.py.
 The hub page loads scores.json when it opens and overlays live scores and finals on games its own data does not have yet.
 When a Champions League match has gone final since ucl.json was built, it also rebuilds ucl.json (score, table, box score,
 player stats) with model/hub_ucl.py, which needs nothing beyond Python and curl.
@@ -42,7 +46,10 @@ def games(d, fix=None):
     return out
 
 
-PATH = {"nfl": "football/nfl", "cfb": "football/college-football", "nba": "basketball/nba", "ucl": "soccer/uefa.champions"}
+PATH = {"nfl": "football/nfl", "cfb": "football/college-football", "nba": "basketball/nba", "ucl": "soccer/uefa.champions",
+        "epl": "soccer/eng.1", "lal": "soccer/esp.1"}
+SOCCER = ("ucl", "epl", "lal")
+LEAGUES = ("epl", "lal")  # reviews in rev_<key>.json, pages rebuilt by hub_soccer.py
 
 
 def review(sport, g, fix=None):
@@ -64,7 +71,7 @@ def review(sport, g, fix=None):
     if ou is not None:
         t = g["hs"] + g["as_"]
         r["ou"] = "push" if t == ou else ("over" if t > ou else "under")
-    if sport == "ucl":  # soccer: three-way price, the draw, goals and red cards in order
+    if sport in SOCCER:  # soccer: three-way price, the draw, goals and red cards in order
         r["ml_d"] = ((p.get("drawOdds") or {}).get("moneyLine"))
         r["o_odds"], r["u_odds"] = p.get("overOdds"), p.get("underOdds")
         r["btts"] = bool(g["hs"] and g["as_"])
@@ -125,6 +132,54 @@ def reviews(out, res):
     print(f"reviews: {n} new, {sum(not isinstance(v, str) for v in keep.values())} on file")
 
 
+def league_reviews(out, res, cap=40):
+    """Premier League and La Liga: a review for every final this season, in rev_<key>.json keyed by match id (at most cap new per run,
+    so the season's backlog fills in over a few runs)."""
+    for lg in LEAGUES:
+        f = os.path.join(out, f"rev_{lg}.json")
+        try:
+            R = json.load(open(f))
+        except (OSError, ValueError):
+            R = {}
+        try:
+            fx = json.load(open(os.path.join(out, f"{lg}.json")))["fx"]
+            extra = [dict(id=x["id"], date=x["date"], home=x["h"].get("ab") or x["h"]["name"], away=x["a"].get("ab") or x["a"]["name"], hs=x.get("hs"),
+                          as_=x.get("as"), final=bool(x.get("fin")), detail=x.get("detail")) for x in fx if x.get("fin")]
+        except (OSError, ValueError, KeyError):
+            extra = []
+        live = res.get(lg, [])
+        ids = {g["id"] for g in live}
+        todo = [g for g in live + sorted((x for x in extra if x["id"] not in ids), key=lambda x: x["date"], reverse=True) if g["final"] and g["id"] not in R]
+        n = 0
+        for g in todo[:cap]:
+            r = review(lg, g)
+            if r:
+                R[g["id"]] = r
+                n += 1
+        if n:
+            json.dump(R, open(f, "w"), separators=(",", ":"))
+        print(f"reviews {lg}: {n} new, {len(R)} on file, {max(0, len(todo) - n)} still to write")
+
+
+def league_rebuild(out, live, lg):
+    """Rebuild one league's pages (epl.json / lal.json) when ESPN shows a final the page does not have yet."""
+    f, code = os.path.join(out, f"{lg}.json"), os.path.join(out, "model", "hub_soccer.py")
+    if not os.path.exists(code):
+        return
+    try:
+        fx = json.load(open(f))["fx"]
+    except (OSError, ValueError, KeyError):
+        fx = []
+    have = {x["id"]: x.get("fin") for x in fx}
+    now = datetime.now(timezone.utc)
+    new = [g for g in live if g["final"] and not have.get(g["id"])]
+    late = [x for x in fx if not x.get("fin") and timedelta(hours=2.5) < now - datetime.fromisoformat(x["date"].replace("Z", "+00:00")) < timedelta(days=10)]
+    if not new and not late:
+        return
+    r = subprocess.run([sys.executable, code, out, lg], capture_output=True, text=True, timeout=200)
+    print(f"{lg} rebuild:", len(new) + len(late), "new final(s);", (r.stdout.strip().splitlines() or [r.stderr.strip()[-300:]])[0])
+
+
 def ucl_rebuild(out, live):
     """Rebuild the Champions League pages when ESPN shows a final that ucl.json does not have yet (box score, table, leaders)."""
     f, code = os.path.join(out, "ucl.json"), os.path.join(out, "model", "hub_ucl.py")
@@ -158,13 +213,21 @@ def main():
     for d in (et - timedelta(days=1), et):
         ucl += games(get(f"{API}/soccer/uefa.champions/scoreboard?dates={d:%Y%m%d}"))
     res["ucl"] = ucl
+    for lg in LEAGUES:
+        L = []
+        for d in (et - timedelta(days=1), et):
+            L += games(get(f"{API}/{PATH[lg]}/scoreboard?dates={d:%Y%m%d}"))
+        res[lg] = L
     os.makedirs(out, exist_ok=True)
     reviews(out, res)
     ucl_rebuild(out, ucl)
+    for lg in LEAGUES:
+        league_rebuild(out, res[lg], lg)
+    league_reviews(out, res)
     f = os.path.join(out, "scores.json")
     try:  # leave the file alone when nothing but the timestamp would change, so GitHub only records real changes
         old = json.load(open(f))
-        if all(old.get(k) == res[k] for k in ("nfl", "cfb", "nba", "ucl")):
+        if all(old.get(k) == res[k] for k in ("nfl", "cfb", "nba", "ucl") + LEAGUES):
             print("scores: no change")
             return
     except (OSError, ValueError):

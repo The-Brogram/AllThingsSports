@@ -1977,6 +1977,10 @@ const LGN={epl:'Premier League',ucl:'Champions League',lal:'La Liga'},LGS={epl:'
 let ULG=(()=>{try{const k=localStorage.getItem('soccer-lg');return LGN[k]?k:'epl'}catch(e){return'epl'}})();
 let UCL=null,UCLH=null,UTAB='over';const UDAY={},LGD={},LGP={},LGH={},LGHP={};
 const UNM=()=>LGN[ULG],ULGE=()=>ULG!=='ucl';
+/* Premier League and La Liga post-game reviews: rev_<key>.json (written on GitHub by cloud_scores.py), loaded only when a match page opens */
+const LREV={};
+function lrevload(k){if(k in LREV)return;LREV[k]=null;fetch('rev_'+k+'.json?t='+Math.floor(Date.now()/300000)).then(r=>r.ok?r.json():{}).then(j=>{LREV[k]=j||{};if(ULG===k&&location.hash.includes('-match-'))route()}).catch(()=>{LREV[k]={}})}
+const urev=id=>ULGE()?(LREV[ULG]||{})[id]:revget('ucl:'+id);
 function lgset(k){if(!LGN[k])return;ULG=k;try{localStorage.setItem('soccer-lg',k)}catch(e){}UCL=LGD[k]||null;UCLH=LGH[k]||null}
 function uclload(box,fn){const k=ULG;if(LGD[k]){UCL=LGD[k];UCLH=LGH[k]||null;return fn()}box.innerHTML=`<p class="note">Loading the ${esc(LGN[k])}…</p>`;
   LGP[k]=LGP[k]||fetch(k+'.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});
@@ -2094,7 +2098,7 @@ function uclmd(k){const box=$('#v-ucl-md');box.classList.add('ucv');uclload(box,
 /* ---------- one match, in tabs ---------- */
 const UTABS=[['rev','Post-game review'],['over','Overview'],['line','Lineups'],['side','Side by side'],['hist','History'],['ha','Home vs away'],['play','Players'],['notes','Scouting notes']];
 function uclmatch(id,tab){const box=$('#v-ucl-md');box.classList.add('ucv');uclload(box,()=>{const f=UCL.byId[id];if(!f){box.innerHTML='<p class="empty">That match is not on file.</p>';return}
-  const rv=!ULGE()&&f.fin&&revget('ucl:'+id);if(tab)UTAB=tab;else if(ULID!==id)UTAB=rv?'rev':'over';ULID=id;const M=UCL.mod[id],tabs=UTABS.filter(t=>(t[0]!=='notes'||M)&&(t[0]!=='rev'||rv)&&(t[0]!=='line'||!ULGE()));if(!tabs.some(t=>t[0]===UTAB))UTAB='over';
+  if(ULGE())lrevload(ULG);const rv=f.fin&&urev(id);if(tab)UTAB=tab;else if(ULID!==id)UTAB=rv?'rev':'over';ULID=id;const M=UCL.mod[id],tabs=UTABS.filter(t=>(t[0]!=='notes'||M)&&(t[0]!=='rev'||rv));if(!tabs.some(t=>t[0]===UTAB))UTAB='over';
   const rH=UCL.rank[f.h.id],rA=UCL.rank[f.a.id],o=f.odds;
   box.innerHTML=`<div class="gdbar"><a class="lk" href="#${ULG}-md-${ukey(f)}">← All ${ULGE()?'games, week of ':''}${esc(f.stage)}${ULGE()?'':' matches'}</a></div>`+uclhead(ULGE()?'Week of '+esc(f.stage):esc(f.stage),'',`${esc(uday(f.day))} · ${f.tbc?'kickoff time to be confirmed':utime(f.date)} · ${esc(f.venue)}`)+
    `<div class="uteams"><div class="h"><h3>${esc(f.h.name)}</h3><small>${rH?`${uord(rH.rank)} · ${rH.pts} pts · ${rH.w}-${rH.d}-${rH.l}`:''}</small></div>
@@ -2152,7 +2156,7 @@ function utLine(f,M,pane){
   const ko=new Date(f.date),chk=new Date(ko-55*6e4),tm=d=>d.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});
   pane.innerHTML='<p class="note" style="margin-top:14px">Loading lineups…</p>';
   ulget(f.id).then(L=>{if(UTAB!=='line'||!pane.isConnected)return;
-    if(!L){pane.innerHTML=`<div class="ulwait"><b>Lineups are not out yet.</b><p>Clubs name their starting XIs about an hour before kickoff. This page checks ESPN automatically from 55 minutes before kickoff (${tm(chk)} ${TZL}) and every 5 minutes after that until both are posted.</p>${f.fin?'<p class="note">No lineup was saved for this match (lineups are kept from Dec 8, 2026 on).</p>':''}</div>`;return}
+    if(!L){pane.innerHTML=`<div class="ulwait"><b>Lineups are not out yet.</b><p>Clubs name their starting XIs about an hour before kickoff. This page checks ESPN automatically from 55 minutes before kickoff (${tm(chk)} ${TZL}) and every 5 minutes after that until both are posted.</p>${f.fin?`<p class="note">No lineup was saved for this match (lineups are kept from ${ULGE()?'Dec 31':'Dec 8'}, 2026 on).</p>`:''}</div>`;return}
     const side=k=>{const S=L.sides[k],t=k==='H'?f.h:f.a;
       return`<div class="ulside ${k==='H'?'h':'a'}"><div class="ulban">${slg('ucl',t.id,'lgl')}<div><h4>${esc(S.team||t.name)}</h4><small>${esc(S.form||'Formation not given')}${k==='H'?' · home':' · away'}${S.kit&&ULKIT[S.kit.type]?' · '+ULKIT[S.kit.type].toLowerCase():''}</small></div></div>
        ${ulpitch(L,k)}${ulchg(S)}
@@ -2184,7 +2188,7 @@ function ulpop(id,k,i){ulget(id).then(L=>{if(!L)return;const f=UCL.byId[id],S=L.
   ${(p.season||[]).length?`<div class="utb"><table class="ult"><thead><tr><th>Competition</th><th class="n">Starts</th>${gk?'<th class="n">Clean sheets</th><th class="n">Saves</th><th class="n">Conceded</th>':'<th class="n">Goals</th><th class="n">Assists</th><th class="n">Shots</th><th class="n">On target</th>'}<th class="n">Yellows</th></tr></thead><tbody>${p.season.map(s=>`<tr><td>${esc(s.comp)}${s.nat?' <small>(country)</small>':''}</td><td class="n">${ulv(s.st)}</td>${gk?`<td class="n">${ulv(s.cs)}</td><td class="n">${ulv(s.sv)}</td><td class="n">${ulv(s.ga)}</td>`:`<td class="n">${ulv(s.g)}</td><td class="n">${ulv(s.a)}</td><td class="n">${ulv(s.sh)}</td><td class="n">${ulv(s.sot)}</td>`}<td class="n">${ulv(s.yc)}</td></tr>`).join('')}</tbody></table></div><p class="note">Starts only: ESPN does not count substitute appearances here.</p>`:'<p class="note">No stats for this season on file.</p>'}
   <p class="note">Source: ESPN. Scores are listed home team first.</p></div>`;
   sh.hidden=false;sh.scrollTop=0;document.body.classList.add('noscroll');sh.querySelector('.nbsh').focus()})}
-function utRev(f,M){const r=revget('ucl:'+f.id);if(!r)return`<p class="empty" style="margin-top:14px">${f.fin?'The review is written automatically a few minutes after the final whistle.':'The review is written automatically a few minutes after the final whistle.'}</p>`;
+function utRev(f,M){const r=urev(f.id);if(!r)return`<p class="empty" style="margin-top:14px">${f.fin?'The review is written automatically a few minutes after the final whistle.':'The review is written automatically a few minutes after the final whistle.'}</p>`;
   const am=a=>a==null?'–':(a>0?'+':'')+Math.round(a),H=ush(f.h.name),A=ush(f.a.name),o=r.hs>r.as_?'H':r.hs<r.as_?'A':'D',wp=o==='H'?r.ml_h:o==='A'?r.ml_a:r.ml_d,tot=r.hs+r.as_;
   const t=(a,b,c)=>`<div><small>${a}</small><b>${b}</b><span class="note" style="display:block;margin-top:2px;font-size:12.5px">${c}</span></div>`;
   const p=uprob(f),b=p&&ubest(p),q=M&&M.m.p;

@@ -171,9 +171,9 @@ def build_one(key, hub):
     return {f"{key}.json": out, f"{key}h.json": hist}
 
 
-def build(hub):
+def build(hub, keys=None):
     files = {}
-    for key in LEAGUES:
+    for key in keys or LEAGUES:
         t0 = time.time()
         try:
             files.update(build_one(key, hub))
@@ -184,4 +184,5 @@ def build(hub):
 
 
 if __name__ == "__main__":
-    print(build(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "output", "hub")))
+    # python hub_soccer.py [hub folder] [epl|lal ...]: cloud_scores.py rebuilds just the league with a new final
+    print(build(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "output", "hub"), [k for k in sys.argv[2:] if k in LEAGUES] or None))

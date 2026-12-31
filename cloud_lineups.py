@@ -1,4 +1,4 @@
-"""Champions League starting lineups for the hub's match pages (Lineups tab).
+"""Starting lineups for the hub's Soccer match pages (Lineups tab): Champions League, Premier League and La Liga.
 
 Run: python3 cloud_lineups.py <site folder> [--event ID ...] [--force]
 
@@ -8,7 +8,9 @@ it ends so the substitutes and minutes are final. It writes ucll/<ESPN event id>
 - each side's formation, starting XI (with ESPN's position label and formation slot) and bench
 - changes from that club's previous match (who came in, who dropped out)
 - for every starter: age, nationality, height, last 5 matches in all competitions, this season by competition, and every
-  game against today's opponent since 2024-25 (Champions League, plus the domestic league when both clubs play in it)
+  game against today's opponent since 2024-25 (Champions League, plus the domestic league when both clubs play in it;
+  for a league match, that league)
+Fixtures come from ucl.json, epl.json and lal.json in the site folder (Premier League and La Liga since Dec 31, 2026).
 
 Source: ESPN's public JSON (the same feeds hub_ucl.py uses). FotMob was the first choice, but its data feed refuses outside
 requests (checked Dec 8, 2026). Standard library and curl only, like cloud_scores.py.
@@ -25,6 +27,7 @@ SITE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 WEB = "https://site.web.api.espn.com/apis/common/v3/sports/soccer/athletes"
 LEAD = timedelta(minutes=55)  # first look this long before kickoff
 VS_SEASONS = (2026, 2025, 2024)  # 2026 = the 2026-27 season
+COMPS = (("ucl.json", "uefa.champions"), ("epl.json", "eng.1"), ("lal.json", "esp.1"))
 
 
 def get(url):
@@ -164,10 +167,10 @@ def previous(side, ko):
     return None
 
 
-def bench_roles(sides):
+def bench_roles(sides, league="uefa.champions"):
     """Goalkeeper / Defender / Midfielder / Forward for every bench player: ESPN lists them only as "SUB" in the match feed."""
     for s in sides.values():
-        sq = (get(f"{SITE}/uefa.champions/teams/{s['tid']}/roster") or {}).get("athletes") or []
+        sq = (get(f"{SITE}/{league}/teams/{s['tid']}/roster") or {}).get("athletes") or []
         role = {a.get("id"): (a.get("position") or {}).get("displayName") for a in sq}
         for p in s["bench"]:
             p["role"] = role.get(p["id"]) or ((get(f"{WEB}/{p['id']}") or {}).get("athlete") or {}).get("position", {}).get("displayName")
@@ -181,8 +184,8 @@ def kit(ro):
     return {"type": u.get("type") or ("home" if home else "away"), "c": c.lower(), "c2": (u.get("alternateColor") or "").lower() or None}
 
 
-def build(eid, ko, prev_file=None):
-    j = summary(eid)
+def build(eid, ko, prev_file=None, league="uefa.champions"):
+    j = summary(eid, league)
     R = (j or {}).get("rosters") or []
     if len(R) != 2:
         return None
@@ -197,7 +200,7 @@ def build(eid, ko, prev_file=None):
                                                                 "form": ro.get("formation"), "xi": st, "bench": bn, "kit": kit(ro)}
     if set(sides) != {"H", "A"}:
         return None
-    bench_roles(sides)
+    bench_roles(sides, league)
     state = ((j.get("header") or {}).get("competitions") or [{}])[0].get("status", {}).get("type", {}).get("state", "pre")
     k = when(ko)
     season_label = f"{k.year if k.month >= 7 else k.year - 1}-{str((k.year if k.month >= 7 else k.year - 1) + 1)[2:]}"
@@ -221,7 +224,10 @@ def build(eid, ko, prev_file=None):
             s["xi"][i] = f.result()
     # leagues to search for past meetings: the Champions League, plus the domestic league if both clubs play in the same one
     dom = {k2: next((p.get("_dom") for p in s["xi"] if p.get("_dom")), None) for k2, s in sides.items()}
-    leagues = ["uefa.champions"] + ([dom["H"]] if dom["H"] and dom["H"] == dom["A"] else [])
+    if league == "uefa.champions":
+        leagues = ["uefa.champions"] + ([dom["H"]] if dom["H"] and dom["H"] == dom["A"] else [])
+    else:  # a league match: meetings in that league
+        leagues = [league]
     with ThreadPoolExecutor(10) as ex:
         fut = []
         for k2, s in sides.items():
@@ -246,10 +252,12 @@ def main():
     want = [a for a in sys.argv[2:] if a.isdigit()]
     out = os.path.join(site, "ucll")
     os.makedirs(out, exist_ok=True)
-    try:
-        fx = json.load(open(os.path.join(site, "ucl.json")))["fx"]
-    except (OSError, ValueError, KeyError):
-        fx = []
+    fx = []
+    for name, league in COMPS:
+        try:
+            fx += [dict(f, lg=league) for f in json.load(open(os.path.join(site, name)))["fx"]]
+        except (OSError, ValueError, KeyError):
+            pass
     now = datetime.now(timezone.utc)
     todo = []
     for f in fx:
@@ -269,7 +277,7 @@ def main():
         print("lineups: nothing due")
         return
     for f, have in todo:
-        r = build(f["id"], f["date"], have)
+        r = build(f["id"], f["date"], have, f["lg"])
         if not r:
             print(f"lineups: {f['h']['name']} v {f['a']['name']}: not posted yet")
             continue

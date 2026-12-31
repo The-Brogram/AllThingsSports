@@ -60,6 +60,8 @@ on:
     - cron: "*/15 17-23 * * 6,0"  # Saturday and Sunday noon to 7 PM ET: college and NFL afternoons
     - cron: "5 15,20 * * 1-5"     # weekday catch-up at 10 AM and 3 PM ET (holiday or early games)
     - cron: "*/10 16-22 * * 2,3,4"  # Tuesday to Thursday 11 AM to 6 PM ET: Champions League matches, every 10 minutes
+    - cron: "*/15 11-16 * * 6,0"  # Saturday and Sunday 6 to 11 AM ET: Premier League and La Liga early kickoffs
+    - cron: "*/15 17-22 * * 1,5"  # Monday and Friday noon to 5 PM ET: Premier League and La Liga evening matches
   workflow_dispatch:
 permissions:
   contents: write
@@ -74,10 +76,11 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 cloud_scores.py .
       - run: |
-          if [ -n "$(git status --porcelain scores.json reviews.json ucl.json uclh.json model/ucl)" ]; then
+          if [ -n "$(git status --porcelain scores.json reviews.json rev_epl.json rev_lal.json ucl.json uclh.json epl.json eplh.json lal.json lalh.json model/ucl model/leagues)" ]; then
             git config user.name "scores-bot"
             git config user.email "scores-bot@users.noreply.github.com"
             git add scores.json reviews.json ucl.json uclh.json model/ucl
+            for f in rev_epl.json rev_lal.json epl.json eplh.json lal.json lalh.json model/leagues; do if [ -e "$f" ]; then git add "$f"; fi; done
             git commit -m "scores"
             for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
           fi
@@ -85,10 +88,11 @@ jobs:
 LINEUPS_FLOW = """name: lineups
 on:
   schedule:
-    # Champions League starting lineups (cloud_lineups.py). Kickoffs are 16:45, 17:45, 19:00 or 20:00 UTC on Tuesday, Wednesday or
-    # Thursday (the final is a Saturday). Every 5 minutes in those hours, a match is checked once it is within 55 minutes of kickoff
-    # and again until ESPN posts both XIs; runs with nothing due stop in seconds.
-    - cron: "*/5 15-21 * * 2,3,4,6"
+    # Starting lineups (cloud_lineups.py) for the Champions League, Premier League and La Liga. European kickoffs run from about
+    # 11:30 to 20:00 UTC on any day of the week (Premier League and La Liga weekends and holidays, Champions League Tue-Thu).
+    # Every 5 minutes from 10:00 to 21:55 UTC, a match is checked once it is within 55 minutes of kickoff and again until ESPN
+    # posts both XIs; runs with nothing due stop in seconds.
+    - cron: "*/5 10-21 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -399,7 +403,7 @@ def copy_hub(hub, site, skip=()):
     """Put a built hub folder at the site root: the page (wrapped as a full HTML document), its data files and the Game Books."""
     for name in os.listdir(hub):
         src = os.path.join(hub, name)
-        if name in ("files.json", "scores.json", "reviews.json", "ucll", NEWS, BIG) or name.startswith("_") or name in skip:
+        if name in ("files.json", "scores.json", "reviews.json", "rev_epl.json", "rev_lal.json", "ucll", NEWS, BIG) or name.startswith("_") or name in skip:
             continue
         if os.path.isdir(src):
             shutil.copytree(src, os.path.join(site, name), dirs_exist_ok=True)

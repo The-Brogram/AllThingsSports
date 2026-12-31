@@ -1,10 +1,11 @@
 name: lineups
 on:
   schedule:
-    # Champions League starting lineups (cloud_lineups.py). Kickoffs are 16:45, 17:45, 19:00 or 20:00 UTC on Tuesday, Wednesday or
-    # Thursday (the final is a Saturday). Every 5 minutes in those hours, a match is checked once it is within 55 minutes of kickoff
-    # and again until ESPN posts both XIs; runs with nothing due stop in seconds.
-    - cron: "*/5 15-21 * * 2,3,4,6"
+    # Starting lineups (cloud_lineups.py) for the Champions League, Premier League and La Liga. European kickoffs run from about
+    # 11:30 to 20:00 UTC on any day of the week (Premier League and La Liga weekends and holidays, Champions League Tue-Thu).
+    # Every 5 minutes from 10:00 to 21:55 UTC, a match is checked once it is within 55 minutes of kickoff and again until ESPN
+    # posts both XIs; runs with nothing due stop in seconds.
+    - cron: "*/5 10-21 * * *"
   workflow_dispatch:
 permissions:
   contents: write
