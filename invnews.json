@@ -10,8 +10,111 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-31T08:10:07-05:00",
+ "updated": "2026-12-31T17:09:41-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2026-12-31T17:09:41-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "US stocks end 2026 with a fourth straight loss, still up for the year",
+     "summary": "The S&P 500 fell about 0.9% on the last trading day of 2026, closing at 7,265.61. The Dow also fell about 0.9%. The Nasdaq dropped about 1%. For the full year, the S&P 500 gained about 6%. Reports blame higher oil, rising yields and worry about more Fed rate hikes.",
+     "why": "Four losing days in a row ended the year with no year-end rally, though the major indexes still finished 2026 higher.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil jumps about 6% on report the US may strike Iran again",
+     "summary": "Oil prices rose sharply Thursday after the New York Times reported the White House is weighing new strikes on Iran. Brent crude, the world price, rose about 7% at the close. US oil rose nearly 6%. Iran's foreign minister said Tehran is \"ready for war.\"",
+     "why": "Higher oil can push up gas and shipping costs, which adds to inflation worries and can weigh on airlines and other fuel users.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed minutes show nearly all officials expect more rate hikes",
+     "summary": "Notes from the Fed's December meeting came out Wednesday. The Fed raised its key rate by 0.25 percentage points to 4% to 4.25%. Almost all officials expect more increases. A couple liked a bigger 0.5 point move. Most said progress on lowering inflation has stalled.",
+     "why": "More rate hikes could keep borrowing costs for mortgages, car loans and credit cards high, and traders now see about an 85% chance of another hike in January.",
+     "companies": [],
+     "official": true,
+     "sources": [
+      {
+       "outlet": "Federal Reserve",
+       "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+       "published": "2026-12-30"
+      },
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+       "published": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Trump orders 15% tariff on refined copper; copper miners jump",
+     "summary": "President Trump announced a 15% tariff, a tax on imports, on refined copper starting January 1. It rises to 30% on January 1, 2028. US copper futures were up about 11% in early trading. Freeport-McMoRan rose 14% in after-hours trading.",
+     "why": "A tariff can raise copper costs for US builders and factories, while miners such as Freeport-McMoRan gained on the news.",
+     "companies": [
+      "FCX"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Economy",
+     "headline": "New jobless claims edge up to 188,000, a bit below forecasts",
+     "summary": "About 188,000 people filed first-time claims for unemployment benefits last week. That is up 6,000 from the week before. Economists had expected 190,000. Cyberattacks have blocked new filings in about 15 states, so the number may look lower than the real picture.",
+     "why": "Low claims suggest few layoffs, but the cyberattack problem means this data may be unreliable and could jump when states catch up.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance (Reuters)",
+       "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-edged-140924925.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield holds near 5.06% as Fed minutes land",
+     "summary": "The 10-year Treasury yield stayed at about 5.06% Wednesday. The 2-year yield slipped to 4.845%. The 30-year yield rose to 5.479%. A yield is the return investors get for lending to the government. CNBC says minutes strengthened bets that the Fed's next move is a hike.",
+     "why": "The 10-year yield is the benchmark for mortgages, car loans and credit cards, so a level above 5% keeps those loan rates high.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+       "published": "2026-12-30"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2026-12-31T08:10:07-05:00",
@@ -514,104 +617,6 @@
       {
        "outlet": "CNBC",
        "url": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html",
-       "published": "2026-12-28"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-28T17:09:52-05:00",
-   "items": [
-    {
-     "topic": "World",
-     "headline": "US strike on Cuba rattles travel stocks and weighs on the market",
-     "summary": "President Trump said the US hit Cuba's drone and missile program with a strike on a Havana port facility. Cuba cut ties with the US. American Airlines canceled 24 flights to Cuba. Airline shares fell more than 2% early in the day, and stocks ended slightly lower.",
-     "why": "Fighting near US shores can hurt travel companies first, and it adds to worries that already weigh on stocks.",
-     "companies": [
-      "AAL",
-      "DAL",
-      "UAL",
-      "JBLU"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-       "published": "2026-12-28"
-      },
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-       "published": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Trump won't sign chip export bill but lets it become law",
-     "summary": "Trump said he will not sign a bill that tightens AI chip sales to China, but he will let it become law. He said it hurts ties with China. The bill bans sales of Nvidia's top Blackwell chips to China. China's Commerce Ministry threatened to hit back.",
-     "why": "The law could cut chip sales to China, and China's threats raise worries about supply chains and trade for chipmakers like Nvidia.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-       "published": "2026-12-27"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks slip a bit as Big Tech and travel shares fall",
-     "summary": "The S&P 500 fell 0.2% to 7,418.97. The Dow lost 0.1% to 50,481.92. The Nasdaq, heavy with tech stocks, dropped 0.4%. Several large tech companies fell, and travel companies dropped after the US strike on Cuba. Treasury yields were mixed.",
-     "why": "The small drop shows investors are cautious about world news and tech stocks as the year ends.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance (AP)",
-       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
-       "published": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "topic": "Fed & rates",
-     "headline": "10-year Treasury yield sits near 5% before Fed meeting notes",
-     "summary": "The yield on the 10-year US Treasury note was about 5.03% on Monday. Traders see nearly an 83% chance of another 0.25 percentage point Fed rate hike in January. The Fed will release notes from its December meeting on Wednesday.",
-     "why": "A yield near 5% keeps loan rates high, and the Fed notes may show how many officials want more hikes.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
-       "published": "2026-12-28"
-      },
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/crypto/articles/5-events-could-move-bitcoin-210000235.html",
-       "published": "2026-12-27"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Natural gas futures plunge about 14% in one day",
-     "summary": "US natural gas futures fell nearly 14% to $2.96 per million British thermal units, a unit of energy. That was heading for the biggest one-day drop since February. Brent oil ended 0.7% lower after briefly topping $82. Gold fell about 1%, to over $3,600.",
-     "why": "Sharp drops in energy prices can change costs for utilities and gas producers, and gold slipped as the dollar gained.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
        "published": "2026-12-28"
       }
      ]
