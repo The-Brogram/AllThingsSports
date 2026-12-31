@@ -640,7 +640,7 @@ body.noscroll{overflow:hidden}
 .hit{color:var(--grn);font-weight:700}.miss{color:var(--red);font-weight:700}
 @media(max-width:720px){.uduo{grid-template-columns:1fr}.uteams{grid-template-columns:1fr 1fr}.uxg{grid-column:1/-1;grid-row:2}.urow{grid-template-columns:1fr 1fr;gap:2px 10px;padding:8px 12px}.urow .l{grid-column:1/-1;grid-row:1}.umini{grid-template-columns:1fr}.us .v{min-width:40px;font-size:13px}}
 .ucv{--ug:#16a34a;--ur:#dc2626;--uy:#eab308}
-.tbsub.lgsw{flex-wrap:nowrap}.tbsub.lgsw a{white-space:nowrap}@media(max-width:460px){.tbsub.lgsw a{padding:6px 9px;font-size:12.5px}}.uwk{display:inline-flex;align-items:center;gap:8px;font:600 13px var(--body);color:var(--mut);margin:6px 0 4px}.uwk select{font:600 14px var(--body);color:var(--fg);background:var(--pan);border:1px solid var(--line);border-radius:9px;padding:7px 10px;max-width:70vw}
+.uwstrip{margin-top:12px}.uwstrip button{min-width:64px}.ugt .tr2 b{display:inline-flex;align-items:center;gap:6px;font-size:18px}.ugt .tr2 b .tlg{flex:none}.tbsub.lgsw{flex-wrap:nowrap}.tbsub.lgsw a{white-space:nowrap}@media(max-width:460px){.tbsub.lgsw a{padding:6px 9px;font-size:12.5px}}.uwk{display:inline-flex;align-items:center;gap:8px;font:600 13px var(--body);color:var(--mut);margin:6px 0 4px}.uwk select{font:600 14px var(--body);color:var(--fg);background:var(--pan);border:1px solid var(--line);border-radius:9px;padding:7px 10px;max-width:70vw}
 .uptbl th[data-upk]{cursor:pointer;user-select:none;white-space:nowrap}.uptbl td.upclub{white-space:nowrap}.uptbl td.upclub .tlg{margin-right:6px;vertical-align:middle}.upctl input[type=search]{min-width:160px}
 .ucl-rows{display:grid;gap:8px;margin-top:12px}.udtabs button small{font:500 11.5px var(--mono);color:var(--mut);margin-left:4px}
 .ucr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:12px 18px;color:var(--fg);text-decoration:none;background:var(--bg)}
@@ -1975,7 +1975,7 @@ function show(v){const was=VIEWS.find(x=>!$('#v-'+x).hidden);VIEWS.forEach(x=>$(
    UCL and UCLH always point at that competition's season data (<key>.json) and head-to-head history (<key>h.json). */
 const LGN={epl:'Premier League',ucl:'Champions League',lal:'La Liga'},LGS={epl:'premier-league/',ucl:'champions-league/',lal:'la-liga/'};
 let ULG=(()=>{try{const k=localStorage.getItem('soccer-lg');return LGN[k]?k:'epl'}catch(e){return'epl'}})();
-let UCL=null,UCLH=null,UTAB='over';const UDAY={},LGD={},LGP={},LGH={},LGHP={};
+let UCL=null,UCLH=null,UTAB='over';const UDAY={},USEL={},LGD={},LGP={},LGH={},LGHP={};
 const UNM=()=>LGN[ULG],ULGE=()=>ULG!=='ucl';
 /* Premier League and La Liga post-game reviews: rev_<key>.json (written on GitHub by cloud_scores.py), loaded only when a match page opens */
 const LREV={};
@@ -2074,6 +2074,16 @@ function uclmd(k){const box=$('#v-ucl-md');box.classList.add('ucv');uclload(box,
   const F=UCL.fx,keys=[...new Set(F.map(ukey))],nx=F.find(f=>!f.fin);if(!keys.includes(k))k=nx?ukey(nx):keys[keys.length-1];
   const L=F.filter(f=>ukey(f)===k),i=keys.indexOf(k),done=L.filter(f=>f.fin),hit=done.filter(f=>{const M=UCL.mod[f.id];return M&&ubest(M.m.p)===uout(f)}).length,nm=done.filter(f=>UCL.mod[f.id]).length;
   const days=[...new Set(L.map(f=>f.day))];let sel=UDAY[k]&&days.includes(UDAY[k])?UDAY[k]:(days.find(d=>L.some(f=>f.day===d&&!f.fin))||days[0]);const pk=(UCL.model||[]).filter(d=>days.includes(d.day)&&d.pick);
+  const KO={'Knockout playoffs':'Playoff','Round of 16':'R16','Quarterfinals':'QF','Semifinals':'SF','Final':'Final'};
+  const wbtn=x=>{const Lx=F.filter(f=>ukey(f)===x),f0=Lx[0],dn=Lx.every(f=>f.fin),isn=nx&&ukey(nx)===x,big=f0.wk?uld(f0.wk):f0.md?'MD'+f0.md:KO[f0.stage]||f0.stage;
+    return`<button data-uw="${x}" class="${dn?'done':''} ${isn?'cur':''}" aria-pressed="${x===k}" title="${esc(f0.wk?'Week of '+f0.stage:f0.stage)}">${esc(big)}<small>${isn?'now':dn?'final':f0.wk?Lx.length+' games':uld(f0.day)}</small></button>`};
+  const utile=f=>{const p=uprob(f),pl=f.st!=='pre',live=pl&&!f.fin,r=f.fin?uout(f):null,b=p&&ubest(p);
+    const row=(t,v,on,lost)=>`<span class="tr2${lost?' lost':''}"><b>${slg('ucl',t.id,'lgl')}${esc(t.ab||ush(t.name).slice(0,3).toUpperCase())}</b><em class="${on?'on':''}">${v}</em></span>`;
+    const foot=f.fin?(p?`<span class="tf ${b===r?'good':'bad'}">${b===r?'✓':'✗'} ${p.src==='model'?'model':'market'} favorite</span>`:'<span class="tf">Final</span>')
+      :live?`<span class="tf bad">${esc(f.detail||'Live')}</span>`
+      :p?`<span class="wtrack"><i class="${p.H>=p.A?'f':''}" style="flex:${p.H.toFixed(3)}"></i><i style="flex:${p.D.toFixed(3)};background:var(--pb)"></i><i class="${p.A>p.H?'f':''}" style="flex:${p.A.toFixed(3)}"></i></span><span class="tf">Draw ${pc(p.D)}</span>`:'<span class="tf">No prices yet</span>';
+    return`<button class="gt2 ugt${live?' s-early':''}" data-uf="${f.id}" aria-pressed="false" aria-label="${esc(f.h.name)} v ${esc(f.a.name)}"><span class="th"><span>${f.tbc?'Time TBC':uet(f.date,{hour:'numeric',minute:'2-digit'})}</span><span class="sd ${f.fin?'final':live?'early':'lines'}">${f.fin?'Final':live?'Live':p?'Odds':'Soon'}</span></span>
+      ${row(f.h,pl?f.hs:p?pc(p.H):'–',pl?f.hs>f.as:p&&p.H>=p.A,f.fin&&r==='A')}${row(f.a,pl?f.as:p?pc(p.A):'–',pl?f.as>f.hs:p&&p.A>p.H,f.fin&&r==='H')}<span class="tfoot">${foot}</span></button>`};
   const card=f=>{const p=uprob(f),M=UCL.mod[f.id],pick=M&&M.d.pick&&M.d.pick.eid===f.id,o=f.odds,pl=f.st!=='pre',r=pl?uout(f):null;
     const res=side=>!f.fin?'':r==='D'?'rd':(r===side?'rw':'rl'),tag=side=>!f.fin?'':`<i class="urt ${res(side)}">${r==='D'?'D':r===side?'W':'L'}</i>`;
     const tm=(t,side)=>{const R=UCL.rank[t.id];return`<div class="ut ${side==='H'?'h':'a'} ${res(side)}"><b>${side==='A'?tag(side):slg('ucl',t.id,'lgl')}${esc(ush(t.name))}${side==='H'?tag(side):slg('ucl',t.id,'lgr')}</b><small>${R?`${uord(R.rank)} · ${R.pts} pts`:''}</small></div>`};
@@ -2085,20 +2095,22 @@ function uclmd(k){const box=$('#v-ucl-md');box.classList.add('ucv');uclload(box,
      ${tm(f.a,'A')}</a>`};
   box.innerHTML=`<div class="gdbar"><a class="lk" href="#${ULG}">← ${esc(UNM())} overview</a></div>`+uclhead(L.some(f=>f.md)?'League phase':'',ULGE()?'Week of '+esc(L[0].stage):esc(L[0].stage),
      `${days.length>2?uday(days[0])+' to '+uday(days[days.length-1]):days.map(uday).join(' and ')} · ${done.length} of ${L.length} played${nm?` · the model's most likely result hit in ${hit} of ${nm}`:''}`)+
-   (ULGE()?`<label class="uwk">Week <select id="uwksel">${keys.map(x=>`<option value="${x}"${x===k?' selected':''}>${esc(F.find(f=>ukey(f)===x).stage)}${nx&&ukey(nx)===x?' (next up)':''}</option>`).join('')}</select></label>`:'')+
-   `<div class="chips udays" role="group" aria-label="Matchday"${ULGE()?' hidden':''}>${keys.map(x=>{const f0=F.find(f=>ukey(f)===x);return`<a class="chip" href="#${ULG}-md-${x}" aria-pressed="${x===k}" style="text-decoration:none">${f0.md?'MD'+f0.md:esc(f0.stage)}</a>`}).join('')}</div>
-   <div class="unav">${i>0?`<a class="lk" href="#${ULG}-md-${keys[i-1]}">← ${esc(F.find(f=>ukey(f)===keys[i-1]).stage)}</a>`:'<span></span>'}${i<keys.length-1?`<a class="lk" href="#${ULG}-md-${keys[i+1]}">${esc(F.find(f=>ukey(f)===keys[i+1]).stage)} →</a>`:''}</div>`+
+   `<div class="wstrip uwstrip" id="uwstrip" role="group" aria-label="${ULGE()?'Week':'Matchday'}">${keys.map(wbtn).join('')}</div>`+
    pk.map(d=>{const f=UCL.byId[d.pick.eid],M=UCL.mod[d.pick.eid],g=M.m.dog,o=f&&f.fin?uout(f):null;return`<div class="upick"><small>Favorite underdog · ${esc(udays(d.day))}</small><b>${esc(d.pick.team)}<span>${pc(g.win)} to win · ${pc(g.dc)} win or draw · DraftKings ${esc(g.price)}</span></b><p>${esc(d.pick.why)}</p>${o?`<p class="ufin">Final ${esc(ush(f.h.name))} ${f.hs}–${f.as} ${esc(ush(f.a.name))} · ${o===g.side?'<span class="w">won</span>':o==='D'?'drew (win or draw <span class="w">hit</span>)':'<span class="l">lost</span>'}</p>`:''}<a class="lk" href="#${ULG}-match-${d.pick.eid}">Open the match →</a></div>`}).join('')+
-   `<div class="utabs udtabs" role="tablist" aria-label="Day">${days.map(d=>{const n=L.filter(f=>f.day===d),dn=n.filter(f=>f.fin).length;return`<button role="tab" data-ud="${d}" aria-selected="${d===sel}">${esc(new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'long'}))} <small>${esc(new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}))} · ${n.length} game${n.length===1?'':'s'}${dn===n.length?' · final':''}</small></button>`}).join('')}</div><div id="udpane"></div>`+
+   `<div class="gwrap"><div class="gstrip" id="ugstrip" role="group" aria-label="Matches">${days.map(d=>`<div class="gday"><b>${new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'short'})}</b><small>${uld(d)}</small></div>`+L.filter(f=>f.day===d).map(utile).join('')).join('')}</div></div><div id="udpane"></div>`+
    `<p class="note" style="margin-top:16px">${ULGE()?`There is no model of our own for the ${esc(UNM())}: chances are DraftKings prices with the bookmaker margin removed (the closing price once a match has been played). They are the market's estimates, not certainties.`:`${L.some(f=>UCL.mod[f.id])?'Chances come from my model (blended with no-vig DraftKings and Bet365 prices) where a match was analysed; otherwise ':'Chances '}${L.some(f=>!UCL.mod[f.id]&&f.odds)?'are DraftKings prices with the bookmaker margin removed (the market, not my model).':'appear once DraftKings posts prices.'} The model runs on this computer on a matchday. Estimates, not certainties.`}</p>`;
-  const dd=()=>{$('#udpane').innerHTML=`<div class="ucl-rows">${L.filter(f=>f.day===sel).map(card).join('')}</div>`};
-  const ws=$('#uwksel');if(ws)ws.onchange=()=>{location.hash=ULG+'-md-'+ws.value};
-  box.querySelectorAll('[data-ud]').forEach(b=>b.onclick=()=>{sel=UDAY[k]=b.dataset.ud;box.querySelectorAll('[data-ud]').forEach(x=>x.setAttribute('aria-selected',x===b));dd()});dd()})}
+  const mid=(st,el,smooth)=>{if(st&&el)st.scrollTo({left:el.offsetLeft-st.offsetLeft-(st.clientWidth-el.offsetWidth)/2,behavior:smooth?'smooth':'auto'})};
+  const pickf=id=>{const f=UCL.byId[id];if(!f)return;USEL[k]=id;box.querySelectorAll('#ugstrip [data-uf]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.uf===id));
+    mid($('#ugstrip'),box.querySelector(`#ugstrip [data-uf="${id}"]`),1);$('#udpane').innerHTML=`<div class="ucl-rows">${card(f)}</div><p class="note" style="margin-top:6px"><a class="lk" href="#${ULG}-match-${id}">Open the match: ${ULGE()?'':'review, '}lineups, side by side, history and players →</a></p>`};
+  box.querySelectorAll('#uwstrip [data-uw]').forEach(b=>b.onclick=()=>{location.hash=ULG+'-md-'+b.dataset.uw});
+  box.querySelectorAll('#ugstrip [data-uf]').forEach(b=>b.onclick=()=>pickf(b.dataset.uf));
+  mid($('#uwstrip'),box.querySelector(`#uwstrip [data-uw="${k}"]`));
+  const s0=USEL[k]&&L.some(f=>f.id===USEL[k])?USEL[k]:(L.find(f=>f.st==='in')||L.find(f=>!f.fin)||L[0]).id;pickf(s0)})}
 
 /* ---------- one match, in tabs ---------- */
 const UTABS=[['rev','Post-game review'],['over','Overview'],['line','Lineups'],['side','Side by side'],['hist','History'],['ha','Home vs away'],['play','Players'],['notes','Scouting notes']];
 function uclmatch(id,tab){const box=$('#v-ucl-md');box.classList.add('ucv');uclload(box,()=>{const f=UCL.byId[id];if(!f){box.innerHTML='<p class="empty">That match is not on file.</p>';return}
-  if(ULGE())lrevload(ULG);const rv=f.fin&&urev(id);if(tab)UTAB=tab;else if(ULID!==id)UTAB=rv?'rev':'over';ULID=id;const M=UCL.mod[id],tabs=UTABS.filter(t=>(t[0]!=='notes'||M)&&(t[0]!=='rev'||rv));if(!tabs.some(t=>t[0]===UTAB))UTAB='over';
+  if(ULGE())lrevload(ULG);USEL[ukey(f)]=id;const rv=f.fin&&urev(id);if(tab)UTAB=tab;else if(ULID!==id)UTAB=rv?'rev':'over';ULID=id;const M=UCL.mod[id],tabs=UTABS.filter(t=>(t[0]!=='notes'||M)&&(t[0]!=='rev'||rv));if(!tabs.some(t=>t[0]===UTAB))UTAB='over';
   const rH=UCL.rank[f.h.id],rA=UCL.rank[f.a.id],o=f.odds;
   box.innerHTML=`<div class="gdbar"><a class="lk" href="#${ULG}-md-${ukey(f)}">← All ${ULGE()?'games, week of ':''}${esc(f.stage)}${ULGE()?'':' matches'}</a></div>`+uclhead(ULGE()?'Week of '+esc(f.stage):esc(f.stage),'',`${esc(uday(f.day))} · ${f.tbc?'kickoff time to be confirmed':utime(f.date)} · ${esc(f.venue)}`)+
    `<div class="uteams"><div class="h"><h3>${esc(f.h.name)}</h3><small>${rH?`${uord(rH.rank)} · ${rH.pts} pts · ${rH.w}-${rH.d}-${rH.l}`:''}</small></div>
