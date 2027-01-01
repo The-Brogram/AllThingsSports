@@ -12,6 +12,49 @@
  ],
  "events": [
   {
+   "id": "2026-12-31-oil-jumps-7-percent-iran-strike-report",
+   "date": "2026-12-31",
+   "topic": "Energy & commodities",
+   "level": "notable",
+   "headline": "Oil jumps 7% on a report the US may strike Iran again, ending 2026 far higher",
+   "summary": "Brent crude, the world price, rose 7% to $90.33 a barrel on Dec. 31. U.S. crude rose 5.9% to $80.87. The jump followed a New York Times report that President Trump was weighing new strikes on Iran. For the year, Brent gained 48% and U.S. crude nearly 41%.",
+   "why": "Oil prices feed into gasoline and shipping costs, so big moves can push up prices across the economy.",
+   "companies": [],
+   "official": false,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+     "published": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-copper-tariff-signed",
+   "date": "2026-12-30",
+   "topic": "Policy & trade",
+   "level": "notable",
+   "headline": "Trump signs a 15% tariff on refined copper, and copper prices jump",
+   "summary": "President Trump signed an order on Dec. 30 that puts a 15% tariff on imported refined copper starting Jan. 1, 2027. The rate doubles to 30% on Jan. 1, 2028. Copper futures rose 10% on Dec. 31, their best day since July 2025, and Freeport-McMoRan shares rose 12.5%.",
+   "why": "A tariff makes imported copper cost more in the US, and copper is used in wiring, buildings and many other products.",
+   "companies": [
+    "FCX"
+   ],
+   "official": true,
+   "sources": [
+    {
+     "outlet": "White House",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+     "published": "2026-12-30"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+     "published": "2026-12-31"
+    }
+   ]
+  },
+  {
    "id": "2026-12-23-us-china-extend-trade-truce",
    "date": "2026-12-23",
    "topic": "Policy & trade",
@@ -3923,15 +3966,13 @@
    "written": "2026-12-03"
   },
   "2026-Q4": {
-   "text": "The fourth quarter began with the 10-year Treasury yield at its highest since 2002, yet the S&P 500 closed at a record on October 6. Inflation reached 3.7% and oil neared $118 a barrel. The Fed held rates in October. After Democrats won Congress in the midterm elections, the Dow jumped about 1,570 points, but AI chip stocks crashed the next day. Nvidia's chief executive resigned, Anthropic had one of the largest stock market debuts ever, and by November 20 the S&P 500 and Dow were 10% below their records. Warren Buffett died on December 1. Jobs fell by 6,000 in November and bitcoin fell below $50,000. On December 9 the Fed raised its key rate to 4% to 4.25%, and on December 10 stocks fell about 3%. On December 23 the US and China extended their trade truce to July 10.",
-   "written": "2026-12-25",
-   "so_far": true
+   "text": "The fourth quarter began with the 10-year Treasury yield at its highest since 2002, yet the S&P 500 closed at a record on October 6. Inflation reached 3.7% and oil neared $118 a barrel. The Fed held rates in October. After Democrats won Congress, the Dow jumped about 1,570 points, but AI chip stocks crashed the next day. By November 20 the S&P 500 and Dow were 10% below their records. Warren Buffett died on December 1. Jobs fell by 6,000 in November and bitcoin fell below $50,000. On December 9 the Fed raised its key rate to 4% to 4.25%, and on December 10 stocks fell about 3%. The US and China extended their trade truce on December 23. Trump signed a 15% copper tariff, and oil jumped 7% on December 31.",
+   "written": "2027-01-01"
   },
   "2026": {
-   "text": "War and interest rates shaped 2026. US and Israeli strikes on Iran in late February halted most shipping through the Strait of Hormuz, and oil later rose above $100 a barrel. Kevin Warsh became Fed chair in May. Fuel costs pushed inflation above 4% in May, and it stayed between 3.4% and 3.7% after that. In September the Fed raised its key rate for the first time since 2023, and raised it again in December, to 4% to 4.25%. The 10-year Treasury yield rose to its highest since 2002. Stocks set records on AI profits into early October, then fell 10% in November as AI chip stocks slid. Warren Buffett died on December 1. In December, jobs fell by 6,000, bitcoin dropped below $50,000 and stocks fell about 3% in one day. The US and China extended their trade truce on December 23.",
-   "written": "2026-12-25",
-   "so_far": true
+   "text": "War and interest rates shaped 2026. US and Israeli strikes on Iran in late February halted most shipping through the Strait of Hormuz, and oil later rose above $100 a barrel. Kevin Warsh became Fed chair in May. Inflation topped 4% in May and stayed between 3.4% and 3.7% after that. In September the Fed raised its key rate for the first time since 2023, and it raised it again in December, to 4% to 4.25%. The 10-year Treasury yield hit its highest since 2002. Stocks set records into early October, then fell 10% in November as AI chip stocks slid. Warren Buffett died on December 1. Bitcoin dropped below $50,000 in December. On December 31, oil jumped 7% and ended the year up 48%.",
+   "written": "2027-01-01"
   }
  },
- "updated": "2026-12-25T23:34:57+00:00"
+ "updated": "2027-01-01T23:34:28+00:00"
 }
