@@ -1,39 +1,17 @@
-football run Thu Dec 31 2026 04:31 PM ET: cfb-day (schedule 40 15 * * *)
-== cfb-day
+football run Thu Dec 31 2026 07:05 PM ET: nfl-today
+== nfl-today
 [nflverse refresh] ok in 1s
-[fetch_cfb.py] ok in 11s
-    postseason slate 2026-12-31: 4 games
-    1873 games on file; 4 fetched
-[parse_cfb.py] ok in 20s
-    1870 games {2025: 934, 2026: 936} 0.5502673796791444 243797 plays 102665 targets 118152 passes 121570 rushes
-    target parse rate 0.9364754098360656 rec tie 0.6809915745385478
-[weather_cfb.py] ok in 0s
-    Week 261231: 1 forecasts, 2 indoor, 1 unavailable
-[run_cfb.py] ok in 9s
-    kept pre-kick forecast: FLA @ NEB Final
-    kept pre-kick forecast: SMU @ UCLA In Progress
-    kept pre-kick forecast: USC @ MISS End of Period
-    BAY @ MIZ MIZ -3.5 46.5 | ours 25.0 24.3 | sim 21.5 25.1 | QB ['DJ Lagway'] ['Matt Zollers'] {'MIZ': np.float64(0.05)}
-        Gavin Freeman WR 7.6t 52y 0.1c 1r 18% | Ryelan Morris RB 0.7t 3y 6.3c 33r 23% | Caden Knighten RB 0.6t 3y 6.0c 33r 23% | DJ Lagway QB 0.0t 0y 7.8c 29r 26% | Jadon Porter WR 3.0t 25y 0.1c 1r 10% | Louis Brown IV WR 3.0t 23y 0.2c 1r 11%
-        Jamal Roberts RB 1.0t 6y 20.4c 88r 49% | Cayden Lee WR 6.2t 48y 0.2c 1r 35% | Donovan Olugbode WR 5.0t 40y 0.2c 1r 29% | Naeshaun Montgomery WR 3.3t 27y 0.2c 1r 21% | Caleb Goodie Sr. WR 2.3t 21y 0.4c 2r 11% | Ahmad Hardy RB 0.3t 1y 3.8c 15r 8%
-    Week 261231: 4 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w261231.pkl
-[report_cfb.py] ok in 6s
-    rendered fla-neb
-    rendered smu-ucla
-    rendered usc-miss
-    rendered bay-miz
-    output/cfb_w261231_report.html 0.38 MB
-[season.py] ok in 134s
-    Player charts nfl: 718 players, seasons [2025, 2026]
-    Player charts cfb: 2848 players, seasons [2025, 2026]
-    UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
+[run today] ok in 200s
     Premier League: 380 fixtures (180 final, 180 box scores, 200 with DraftKings prices), 20 in the table
-      (3s)
+      (1s)
     La Liga: 380 fixtures (172 final, 172 box scores, 192 with DraftKings prices), 20 in the table
-      (3s)
+      (1s)
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
-    Hub: Week 17 is current. 240 final, 0 with a Game Book, 16 with lines, 16 early. 44 reports. 1254 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Hub: Week 17 is current. 240 final, 1 with a Game Book, 15 with lines, 16 early. 45 reports. 1255 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 16; player stats through week 16; weekly rosters through week 17
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
-    Data freshness NBA: OK - games final through 2026-12-31; 498/498 with box scores; 498/498 with shot charts
+    Data freshness NBA: OK - games final through 2026-12-31; 501/501 with box scores; 501/501 with shot charts
+       done in 144s
+    Report: output/nfl_20261231_report.html
+    Hub: output/hub/index.html
 hub copied to the site

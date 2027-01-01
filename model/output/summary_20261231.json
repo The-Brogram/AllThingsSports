@@ -1,7 +1,7 @@
 {
  "date": "20261231",
  "week": 17,
- "built": "2026-12-31 18:00",
+ "built": "2026-12-31 19:06",
  "games": [
   {
    "id": "bal-cin",
@@ -11,7 +11,7 @@
    "pw": 0.79045,
    "pa": 20.85438682642964,
    "ph": 30.848387575419096,
-   "ma": 22.516878290621303,
+   "ma": 22.5168782906213,
    "mh": 27.653885780515896,
    "line": "CIN -10.5",
    "total": 51.5,
@@ -20,7 +20,7 @@
      "player": "Mark Andrews",
      "team": "BAL",
      "outcome": "10+ receiving yds",
-     "prob": 0.7756434962308599
+     "prob": 0.7756434962308602
     },
     {
      "player": "Ja'Marr Chase",
@@ -50,7 +50,7 @@
      "player": "Chase Brown",
      "team": "CIN",
      "outcome": "30+ rushing yds",
-     "prob": 0.7140612957913756
+     "prob": 0.7140612957913757
     },
     {
      "player": "Justice Hill",
