@@ -845,6 +845,20 @@
       "hold_rushing": [
         "CIN"
       ]
+    },
+    "20270103": {
+      "qb": {
+        "NYG": "00-0031503",
+        "NE": "00-0038476"
+      },
+      "notes": {
+        "NYG_": "J.J. McCarthy (fractured thumb) is out and Jameis Winston starts at Dallas; coach John Harbaugh said he is confident in Winston (Giants site and The Fantasy Footballers, Dec 29-30; ESPN feed lists McCarthy out).",
+        "NE_": "Drake Maye (fibula) is out; coach Mike Vrabel said Dec 28 he won't practice, which rules him out for Sunday night, with a possible return in the finale (ESPN, Dec 28). Tommy DeVito (ribs) is listed questionable in the ESPN feed (Dec 30) and is expected to start; if he can't go the starter is unconfirmed. RB TreVeyon Henderson is on IR and Rhamondre Stevenson is questionable (ESPN feed, Dec 31).",
+        "PIT_": "Drew Allar starts at Tennessee after Will Howard was benched following four interceptions; coach Mike McCarthy announced it Dec 28 (CBS Sports, Dec 28). Mason Rudolph (hamstring) is out per the ESPN feed. Allar has almost no NFL sample, so Pittsburgh passing and receiving lines are low confidence.",
+        "PHI_": "Jalen Hurts is out for the season; coach Nick Sirianni said Monday Dec 28 that Tanner McKee starts at San Francisco, with Cole Payton possibly in some packages (NBC Sports Philadelphia, Dec 28-29). WR DeVonta Smith is questionable in the ESPN feed (Dec 31), so his final status is unconfirmed until inactives post.",
+        "MIA_": "Malik Willis is shut down (core muscle surgery), so Kyle McCord starts against Buffalo with Brady Cook as backup (TheScore and CBS Sports, Dec 28-29). McCord has limited 2026 starts, so Miami passing lines rest on a small sample.",
+        "NYJ_": "Geno Smith (low-grade MCL sprain) is listed questionable and coach Aaron Glenn said he starts if his knee allows, otherwise Cade Klubnik (Fox Sports and ESPN feed, Dec 30-31). His final status is unconfirmed until inactives post."
+      }
     }
   }
 }
