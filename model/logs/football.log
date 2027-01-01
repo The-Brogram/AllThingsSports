@@ -1,41 +1,17 @@
-football run Fri Jan 01 2027 09:06 AM ET: cfb-run
-== cfb-run
+football run Fri Jan 01 2027 10:05 AM ET: nfl-next
+== nfl-next
 [nflverse refresh] ok in 1s
-[fetch_cfb.py] ok in 14s
-    postseason slate 2027-01-01: 3 games
-    1876 games on file; 6 fetched
-[parse_cfb.py] ok in 22s
-    1873 games {2025: 934, 2026: 939} 0.5509877202349173 244192 plays 102855 targets 118366 passes 121745 rushes
-    target parse rate 0.9365251853745845 rec tie 0.6810072432064557
-[weather_cfb.py] ok in 0s
-    Week 270101: 1 forecasts, 2 indoor, 0 unavailable
-[run_cfb.py] ok in 12s
-    IOWA @ ND ND -10.5 44.5 | ours 19.7 24.4 | sim 16.7 27.8 | QB ['Hank Brown'] ['CJ Carr'] {}
-        L.J. Phillips Jr. RB 1.2t 6y 12.7c 60r 28% | Xavier Williams RB 0.6t 3y 6.8c 34r 19% | Tony Diaz WR 4.0t 28y 1.3c 6r 13% | Reece Vander Zee WR 4.3t 30y 0.1c 1r 11% | DJ Vonnahme WR 4.5t 28y 0.3c 1r 13% | Braeden Jackson RB 1.9t 12y 2.4c 12r 12%
-        Nolan James Jr. RB 0.8t 5y 10.4c 48r 39% | Jonaz Walton RB 0.7t 5y 8.5c 43r 42% | Jordan Faison WR 4.2t 39y 0.3c 1r 20% | Micah Gilbert WR 3.0t 29y 0.1c 1r 19% | Aneyas Williams RB 0.5t 4y 3.5c 15r 14% | Jaden Greathouse WR 1.9t 18y 0.2c 1r 10%
-    BYU @ UGA UGA -17.5 49.5 | ours 19.0 29.8 | sim 16.0 34.7 | QB ['Bear Bachmeier'] ['Gunner Stockton'] {}
-        Legend Glasker WR 6.1t 53y 1.0c 4r 14% | LJ Martin RB 1.7t 7y 7.7c 42r 22% | Kyler Kasper WR 5.6t 39y 0.1c 0r 16% | Walker Lyons WR 5.7t 38y 0.1c 0r 14% | Bear Bachmeier QB 0.0t 0y 7.5c 29r 31% | Sione Moa RB 2.1t 8y 5.2c 20r 18%
-        Dwight Phillips Jr. RB 1.1t 7y 5.6c 34r 19% | Nate Frazier RB 0.8t 5y 7.8c 37r 45% | Talyn Taylor WR 2.5t 32y 0.2c 1r 14% | Jae Lamar RB 0.4t 3y 4.4c 23r 26% | Craig Dandridge WR 2.0t 22y 0.6c 3r 17% | Bo Walker RB 0.3t 2y 4.6c 23r 23%
-    TEX @ WAKE TEX -3.5 44.5 | ours 22.3 29.2 | sim 24.1 20.4 | QB ['Arch Manning'] ['Gio Lopez'] {}
-        Raleek Brown RB 2.4t 13y 8.2c 38r 34% | Ryan Wingo WR 6.4t 44y 0.5c 3r 27% | Emmett Mosley V WR 3.8t 35y 0.1c 1r 16% | Cam Coleman WR 4.3t 31y 0.1c 1r 22% | Michael Terry III RB 0.8t 4y 4.8c 23r 21% | Sterling Berkhalter WR 2.5t 20y 0.6c 3r 11%
-        Carlos Hernandez WR 8.0t 75y 0.1c 1r 25% | Deuce Lawrence RB 2.1t 13y 9.1c 42r 32% | Ty Clark III RB 1.0t 4y 9.5c 42r 35% | Jack Foley WR 4.1t 41y 0.2c 1r 14% | Gio Lopez QB 0.0t 0y 9.1c 37r 25% | Antonio Meeks WR 3.3t 27y 0.2c 1r 10%
-    Week 270101: 3 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w270101.pkl
-[report_cfb.py] ok in 6s
-    rendered iowa-nd
-    rendered byu-uga
-    rendered tex-wake
-    output/cfb_w270101_report.html 0.29 MB
-[season.py] ok in 150s
-    Player charts nfl: 718 players, seasons [2025, 2026]
-    Player charts cfb: 2851 players, seasons [2025, 2026]
-    UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
+[run] ok in 216s
     Premier League: 380 fixtures (180 final, 180 box scores, 200 with DraftKings prices), 20 in the table
-      (2s)
+      (0s)
     La Liga: 380 fixtures (172 final, 172 box scores, 192 with DraftKings prices), 20 in the table
-      (2s)
+      (0s)
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
-    Hub: Week 17 is current. 241 final, 0 with a Game Book, 15 with lines, 16 early. 46 reports. 1255 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Hub: Week 17 is current. 241 final, 2 with a Game Book, 13 with lines, 16 early. 47 reports. 1256 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 17; player stats through week 17; weekly rosters through week 17
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
     Data freshness NBA: OK - games final through 2026-12-31; 506/506 with box scores; 506/506 with shot charts
+       done in 140s
+    Report: output/nfl_20270102_report.html
+    Hub: output/hub/index.html
 hub copied to the site
