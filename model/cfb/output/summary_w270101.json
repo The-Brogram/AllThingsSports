@@ -1,0 +1,168 @@
+{
+"week": 270101,
+"built": "2027-01-01 09:07",
+"games": [
+{
+"id": "iowa-nd",
+"espn": "401874320",
+"kick_utc": "2027-01-01T17:00Z",
+"conf_a": "Big Ten",
+"conf_h": null,
+"spread_home": 10.5,
+"ml_a": 320,
+"ml_h": -410,
+"name_a": "Iowa Hawkeyes",
+"name_h": "Notre Dame Fighting Irish",
+"rec_a": "11-2",
+"rec_h": "11-1",
+"venue": "AT&T Stadium",
+"neutral": true,
+"a": "IOWA",
+"h": "ND",
+"ra": 11,
+"rh": 3,
+"line": "ND -10.5",
+"total": 44.5,
+"ma": 19.660452559237367,
+"mh": 24.363208131680658,
+"pa": 16.748875,
+"ph": 27.789025,
+"win": "ND",
+"pw": 0.77105,
+"script": [
+0.5736,
+0.0945,
+0.3319
+],
+"td": [
+[
+"Jonaz Walton",
+"ND",
+0.4198196350414719
+],
+[
+"Nolan James Jr.",
+"ND",
+0.39368660555552853
+],
+[
+"L.J. Phillips Jr.",
+"IOWA",
+0.28475053914459914
+]
+],
+"notes": [
+"IOWA",
+"ND"
+]
+},
+{
+"id": "byu-uga",
+"espn": "401874342",
+"kick_utc": "2027-01-01T21:00Z",
+"conf_a": "Big 12",
+"conf_h": "SEC",
+"spread_home": 17.5,
+"ml_a": 600,
+"ml_h": -900,
+"name_a": "BYU Cougars",
+"name_h": "Georgia Bulldogs",
+"rec_a": "11-2",
+"rec_h": "12-1",
+"venue": "Mercedes-Benz Stadium",
+"neutral": true,
+"a": "BYU",
+"h": "UGA",
+"ra": 8,
+"rh": 1,
+"line": "UGA -17.5",
+"total": 49.5,
+"ma": 18.981206738665946,
+"mh": 29.8438766417205,
+"pa": 15.9532625,
+"ph": 34.7329125,
+"win": "UGA",
+"pw": 0.9124,
+"script": [
+0.7333,
+0.0335,
+0.2332
+],
+"td": [
+[
+"Nate Frazier",
+"UGA",
+0.44976518024732515
+],
+[
+"Bear Bachmeier",
+"BYU",
+0.30659640586236914
+],
+[
+"Gunner Stockton",
+"UGA",
+0.2650649995499772
+]
+],
+"notes": [
+"BYU",
+"UGA"
+]
+},
+{
+"id": "tex-wake",
+"espn": "401874321",
+"kick_utc": "2027-01-02T01:00Z",
+"conf_a": "SEC",
+"conf_h": "ACC",
+"spread_home": -3.5,
+"ml_a": -175,
+"ml_h": 145,
+"name_a": "Texas Longhorns",
+"name_h": "Wake Forest Demon Deacons",
+"rec_a": "11-3",
+"rec_h": "12-1",
+"venue": "Rose Bowl",
+"neutral": true,
+"a": "TEX",
+"h": "WAKE",
+"ra": 5,
+"rh": 4,
+"line": "TEX -3.5",
+"total": 44.5,
+"ma": 22.27364376842557,
+"mh": 29.234468647683993,
+"pa": 24.1353,
+"ph": 20.427,
+"win": "TEX",
+"pw": 0.6012,
+"script": [
+0.1964,
+0.36005,
+0.44355
+],
+"td": [
+[
+"Ty Clark III",
+"WAKE",
+0.3451147183227125
+],
+[
+"Raleek Brown",
+"TEX",
+0.34357678165330713
+],
+[
+"Deuce Lawrence",
+"WAKE",
+0.3193767665511139
+]
+],
+"notes": [
+"TEX",
+"WAKE"
+]
+}
+]
+}

@@ -1,0 +1,18 @@
+{
+ "ND": {
+  "indoor": true
+ },
+ "UGA": {
+  "indoor": true
+ },
+ "WAKE": {
+  "temp": 59,
+  "wind": "10 mph",
+  "dir": "SW",
+  "rain": 100,
+  "short": "Rain",
+  "temp_end": 57,
+  "wind_end": "10 mph",
+  "rain_end": 100
+ }
+}
