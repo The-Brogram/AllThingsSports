@@ -257,5 +257,17 @@
    "MISS": "Trinidad Chambliss starts his final game for Ole Miss (Yahoo Sports Las Vegas Bowl previews). Modeled starter stands. Not in the model: WR Traylon Ray (knee) and RB Makhi Frazier (portal) are reported out but still projected (Rebel Walk, Dec 31).",
    "UCLA": "Ty Dieffenbach starts because Nico Iamaleava is out with a knee injury (SI and El Balad Sun Bowl reports, Dec 2026). Modeled starter stands."
   }
+ },
+ "270101": {
+  "checked": "Fri Jan 1, 2027",
+  "pick": {},
+  "note": {
+   "ND": "CJ Carr said on Dec. 31 he is 100 percent with no restrictions and he was not on Notre Dame's injury report (On3 and ESPN, Dec 30-31). Back-injury chatter came from a podcast comment, not a report. Modeled starter stands.",
+   "IOWA": "Hank Brown is listed as Iowa's starting quarterback and no injury was reported (Cotton Bowl previews, Dec 2026). Modeled starter stands.",
+   "UGA": "Gunner Stockton is Georgia's starter and no injury was reported (ESPN and SI Peach Bowl previews, Dec 2026). Modeled starter stands.",
+   "BYU": "Bear Bachmeier is BYU's starter and no injury was reported; BYU's injuries are other positions (Peach Bowl previews, Dec 2026). Modeled starter stands.",
+   "TEX": "Arch Manning is not on Texas' availability report (On3, Dec 31). Modeled starter stands.",
+   "WAKE": "Gio Lopez is not on Wake Forest's out list (On3 availability report, Dec 31), though he was banged up earlier in the season and missed one game. Modeled starter stands; no official confirmation seen, so status is lightly unconfirmed."
+  }
  }
 }
