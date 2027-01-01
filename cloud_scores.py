@@ -1,6 +1,7 @@
 """Live scores and finals for the hub, light enough to run every few minutes on GitHub's servers (no installs, no project data).
 
 Run: python3 cloud_scores.py [output folder, default docs]   -> <folder>/scores.json
+     python3 cloud_scores.py <folder> --watch <minutes>   (GitHub: repeat every 5 minutes through game hours, committing each change)
 Also writes reviews.json: a post-game review of every final (NFL, college, NBA for three weeks; Champions League all season),
 and rev_epl.json / rev_lal.json: the same review for every Premier League and La Liga final this season. They are kept in
 their own files, loaded only on those leagues' match pages, so the main page does not grow by ~1 MB over a season.
@@ -15,6 +16,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 
 API = "https://site.api.espn.com/apis/site/v2/sports"
@@ -201,8 +203,8 @@ def ucl_rebuild(out, live):
     print("ucl rebuild:", len(new), "new final(s);", (r.stdout.strip().splitlines() or [r.stderr.strip()[-300:]])[0])
 
 
-def main():
-    out = sys.argv[1] if len(sys.argv) > 1 else "docs"
+def main(out=None):
+    out = out or (sys.argv[1] if len(sys.argv) > 1 else "docs")
     et = datetime.now(timezone.utc) - timedelta(hours=5)
     nba = []
     for d in (et - timedelta(days=1), et):
@@ -229,12 +231,77 @@ def main():
         old = json.load(open(f))
         if all(old.get(k) == res[k] for k in ("nfl", "cfb", "nba", "ucl") + LEAGUES):
             print("scores: no change")
-            return
+            return res
     except (OSError, ValueError):
         pass
     json.dump(res, open(f, "w"), separators=(",", ":"))
     print("scores:", {k: f"{sum(g['final'] for g in v)}/{len(v)} final" for k, v in res.items() if k != "updated"})
+    return res
+
+
+SAVED = ["scores.json", "reviews.json", "rev_epl.json", "rev_lal.json", "ucl.json", "uclh.json", "epl.json", "eplh.json",
+         "lal.json", "lalh.json", "model/ucl", "model/leagues"]
+
+
+def save(out):
+    """Commit and push whatever this pass changed (GitHub only), retrying over other runs' pushes."""
+    git = lambda *a: subprocess.run(["git", "-C", out, *a], capture_output=True, text=True)
+    paths = [x for x in SAVED if os.path.exists(os.path.join(out, x))]
+    if not git("status", "--porcelain", *paths).stdout.strip():
+        return
+    git("config", "user.name", "scores-bot")
+    git("config", "user.email", "scores-bot@users.noreply.github.com")
+    git("add", *paths)
+    git("commit", "-q", "-m", "scores")
+    for _ in range(4):
+        if git("pull", "--rebase", "--autostash", "-q").returncode == 0 and git("push", "-q").returncode == 0:
+            print("saved and pushed")
+            return
+        git("rebase", "--abort")
+        time.sleep(8)
+    print("push failed; the next pass tries again")
+
+
+def when(g):
+    try:
+        return datetime.fromisoformat(g["date"].replace("Z", "+00:00"))
+    except (KeyError, ValueError):
+        return None
+
+
+def watch(out, minutes):
+    """GitHub drops most scheduled runs when it is busy (1 in 8 started, Dec 31 2026 - Jan 1 2027), so each run that does start
+    keeps going: a pass every 5 minutes while a game is live or about to start, longer sleeps until the next kickoff inside the
+    window, and it stops when nothing is left before the deadline."""
+    end = time.time() + minutes * 60
+    while True:
+        res = main(out)
+        save(out)
+        now = datetime.now(timezone.utc)
+        left = (end - time.time()) / 60
+        gs = [g for k, v in res.items() if k != "updated" for g in v if not g["final"]]
+        # live, or past its start time but not begun (a late start; postponed games turn "post" and drop out)
+        live = [g for g in gs if g["state"] == "in" or (g["state"] == "pre" and when(g) and now - timedelta(hours=1) <= when(g) <= now)]
+        nxt = sorted(w for w in (when(g) for g in gs if g["state"] == "pre") if w and w > now)
+        if live or (nxt and (nxt[0] - now).total_seconds() < 35 * 60):
+            wait = 5
+        elif nxt and (nxt[0] - now).total_seconds() / 60 < left - 5:
+            wait = min(15, (nxt[0] - now).total_seconds() / 60 - 5)
+        else:
+            print("watch: nothing live or due before the deadline; done")
+            return
+        if left < wait + 1:
+            print("watch: out of time; the next scheduled run carries on")
+            return
+        print(f"watch: {len(live)} live, next kickoff {nxt[0]:%H:%M}Z" if nxt else f"watch: {len(live)} live", f"- sleeping {wait:.0f} min")
+        time.sleep(wait * 60)
 
 
 if __name__ == "__main__":
-    main()
+    if "--watch" in sys.argv:
+        i = sys.argv.index("--watch")
+        mins = float(sys.argv[i + 1])
+        del sys.argv[i:i + 2]
+        watch(sys.argv[1] if len(sys.argv) > 1 else "docs", mins)
+    else:
+        main()

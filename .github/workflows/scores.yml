@@ -1,13 +1,11 @@
 name: scores
 on:
   schedule:
-    # game hours only, every 15 minutes (times are UTC; Eastern is 5 hours behind in winter, 4 in summer)
-    - cron: "*/15 0-6 * * *"      # every night 7 PM to 2 AM ET: NBA, weeknight football
-    - cron: "*/15 17-23 * * 6,0"  # Saturday and Sunday noon to 7 PM ET: college and NFL afternoons
-    - cron: "5 15,20 * * 1-5"     # weekday catch-up at 10 AM and 3 PM ET (holiday or early games)
-    - cron: "*/10 16-22 * * 2,3,4"  # Tuesday to Thursday 11 AM to 6 PM ET: Champions League matches, every 10 minutes
-    - cron: "*/15 11-16 * * 6,0"  # Saturday and Sunday 6 to 11 AM ET: Premier League and La Liga early kickoffs
-    - cron: "*/15 17-22 * * 1,5"  # Monday and Friday noon to 5 PM ET: Premier League and La Liga evening matches
+    # GitHub drops most scheduled starts when it is busy (only 7 of about 50 ran Dec 31 - Jan 1), so each start that does run
+    # keeps watching (cloud_scores.py --watch): a pass every 5 minutes while any game is live or about to start, up to 5 hours
+    # 40 minutes, and it stops early when nothing is left. Starts twice an hour at odd minutes (GitHub is busiest on the hour);
+    # a start while another run is watching waits its turn and carries on after it.
+    - cron: "17,47 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,16 +15,7 @@ concurrency:
 jobs:
   scores:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-      - run: python3 cloud_scores.py .
-      - run: |
-          if [ -n "$(git status --porcelain scores.json reviews.json rev_epl.json rev_lal.json ucl.json uclh.json epl.json eplh.json lal.json lalh.json model/ucl model/leagues)" ]; then
-            git config user.name "scores-bot"
-            git config user.email "scores-bot@users.noreply.github.com"
-            git add scores.json reviews.json ucl.json uclh.json model/ucl
-            for f in rev_epl.json rev_lal.json epl.json eplh.json lal.json lalh.json model/leagues; do if [ -e "$f" ]; then git add "$f"; fi; done
-            git commit -m "scores"
-            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
-          fi
+      - run: python3 cloud_scores.py . --watch 340

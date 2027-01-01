@@ -206,7 +206,11 @@ def data(base):
         probs("data · home page board", d)
         need("data · home page board", bool(d.get("games")), "no games listed", "WARN")
     if (d := J.get("scores.json")):
-        fresh("data · live scores", d.get("updated"), 12)
+        fresh("data · live scores", d.get("updated"), 36)
+        stuck = [g for k, v in d.items() if isinstance(v, list) for g in v
+                 if isinstance(g, dict) and not g.get("final") and g.get("state") != "post" and when(g.get("date")) and (NOW - when(g.get("date"))).total_seconds() > 4 * 3600]
+        need("data · live scores", not stuck, f"{len(stuck)} game(s) started over 4 hours ago still not final (scores run stalled?): "
+             + ", ".join(f"{g.get('away')}@{g.get('home')}" for g in stuck[:5]), "WARN")
     if (d := J.get("ucl.json")):
         need("data · Champions League", len(d.get("table") or []) == 36, f"table has {len(d.get('table') or [])} teams, expected 36")
         fresh("data · Champions League", d.get("built"), 24 * 8, "ucl")
