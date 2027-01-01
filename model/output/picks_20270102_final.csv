@@ -1,0 +1,31 @@
+date,event,game,kind,player,athlete,market,side,line,price,prob,edge,flagged
+20270102,401873160,WAS@JAX,prop,Brenton Strange,4430539.0,Total Receiving Yards (incl. overtime),under,34.5,,0.6277094731261489,0.10389994931662505,True
+20270102,401873160,WAS@JAX,prop,Jayden Daniels,4426348.0,Total Rushing Yards (incl. overtime),under,30.5,,0.6270790331196094,0.1032695093100856,True
+20270102,401873160,WAS@JAX,prop,Parker Washington,4432620.0,Total Receiving Yards (incl. overtime),under,71.5,,0.6051608220253177,0.0813512982157939,True
+20270102,401873160,WAS@JAX,prop,J.K. Dobbins,4241985.0,Total Rushing Yards (incl. overtime),under,37.5,,0.5901942439842391,0.0663847201747153,True
+20270102,401873160,WAS@JAX,prop,Bhayshul Tuten,4882093.0,Total Rushing Yards (incl. overtime),under,50.5,,0.5812700770995715,0.05746055329004762,False
+20270102,401873160,WAS@JAX,prop,Josh Cameron,4879194.0,Total Receiving Yards (incl. overtime),under,24.5,,0.5636071915874761,0.03979766777795224,True
+20270102,401873160,WAS@JAX,prop,Stefon Diggs,2976212.0,Total Receiving Yards (incl. overtime),under,44.5,,0.549631513844123,0.025821990034599174,True
+20270102,401873160,WAS@JAX,prop,Antonio Williams,5081432.0,Total Receiving Yards (incl. overtime),under,53.5,,0.5361892444471558,0.01237972063763193,False
+20270102,401873160,WAS@JAX,prop,Trevor Lawrence,4360310.0,Total Passing Yards (incl. overtime),under,231.5,,0.5266000697671382,0.00279054595761441,False
+20270102,401873160,WAS@JAX,prop,Jayden Daniels,4426348.0,Total Passing Yards (incl. overtime),over,205.5,,0.5123689066390963,-0.011440617170427547,False
+20270102,401873160,WAS@JAX,prop,Jakobi Meyers,3916433.0,Total Receiving Yards (incl. overtime),over,45.5,,0.5116532872746711,-0.01215623653485276,False
+20270102,401873160,WAS@JAX,prop,Jacory Croskey-Merritt,4575131.0,Total Rushing Yards (incl. overtime),over,44.5,,0.5005232755632398,-0.023286248246284003,True
+20270102,401873160,WAS@JAX,prop,Chig Okonkwo,4360635.0,Total Receiving Yards (incl. overtime),over,30.5,,0.5,-0.023809523809523836,False
+20270102,401873160,WAS@JAX,game,,,WAS moneyline,,,254.0,,0.07031900000000002,False
+20270102,401873158,KC@LAC,prop,Ladd McConkey,4612826.0,Total Receiving Yards (incl. overtime),under,58.5,,0.6239005418969077,0.10009101808738385,True
+20270102,401873158,KC@LAC,prop,Charlie Kolar,4241263.0,Total Receiving Yards (incl. overtime),under,21.5,,0.6145424423879722,0.09073291857844834,True
+20270102,401873158,KC@LAC,prop,Kenneth Walker III,4567048.0,Total Rushing Yards (incl. overtime),under,87.5,,0.613847864617008,0.09003834080748419,False
+20270102,401873158,KC@LAC,prop,David Njoku,3123076.0,Total Receiving Yards (incl. overtime),under,25.5,,0.5869143184584407,0.06310479464891683,True
+20270102,401873158,KC@LAC,prop,Justin Herbert,4038941.0,Total Passing Yards (incl. overtime),under,221.5,,0.581831250108987,0.05802172629946312,False
+20270102,401873158,KC@LAC,prop,Justin Herbert,4038941.0,Total Rushing Yards (incl. overtime),under,24.5,,0.5755204895531306,0.051710965743606785,True
+20270102,401873158,KC@LAC,prop,Cyrus Allen,4912218.0,Total Receiving Yards (incl. overtime),under,22.5,,0.5517165836549318,0.027907059845407978,True
+20270102,401873158,KC@LAC,prop,Quentin Johnston,4429025.0,Total Receiving Yards (incl. overtime),under,44.5,,0.5461182123024282,0.02230868849290435,True
+20270102,401873158,KC@LAC,prop,Josh Downs,4688813.0,Total Receiving Yards (incl. overtime),under,38.5,,0.5416782928215595,0.017868769012035712,False
+20270102,401873158,KC@LAC,prop,Noah Gray,4240472.0,Total Receiving Yards (incl. overtime),under,15.5,,0.5309456435658009,0.007136119756277037,True
+20270102,401873158,KC@LAC,prop,Omarion Hampton,4685382.0,Total Rushing Yards (incl. overtime),under,53.5,,0.5247442572944407,0.0009347334849169053,True
+20270102,401873158,KC@LAC,prop,Patrick Mahomes,3139477.0,Total Passing Yards (incl. overtime),under,248.5,,0.524172053387695,0.0003625295781711779,False
+20270102,401873158,KC@LAC,prop,Rashee Rice,4428331.0,Total Receiving Yards (incl. overtime),under,47.5,,0.5111430610055256,-0.01266646280399819,False
+20270102,401873158,KC@LAC,prop,Kenneth Walker III,4567048.0,Total Receiving Yards (incl. overtime),over,15.5,,0.5025813778435849,-0.021228145965938916,False
+20270102,401873158,KC@LAC,prop,Travis Kelce,15847.0,Total Receiving Yards (incl. overtime),over,58.5,,0.5019907083941859,-0.021818815415337922,False
+20270102,401873158,KC@LAC,game,,,LAC moneyline,,,311.0,,0.08832799999999985,False

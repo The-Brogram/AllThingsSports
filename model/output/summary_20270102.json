@@ -1,7 +1,7 @@
 {
  "date": "20270102",
  "week": 17,
- "built": "2027-01-01 10:06",
+ "built": "2027-01-01 16:46",
  "games": [
   {
    "id": "was-jax",
@@ -20,60 +20,60 @@
      "player": "Chig Okonkwo",
      "team": "WAS",
      "outcome": "15+ receiving yds",
-     "prob": 0.7672806745301334
-    },
-    {
-     "player": "Jakobi Meyers",
-     "team": "JAX",
-     "outcome": "25+ receiving yds",
-     "prob": 0.760836709196854
+     "prob": 0.7665713951847166
     },
     {
      "player": "Antonio Williams",
      "team": "WAS",
      "outcome": "25+ receiving yds",
-     "prob": 0.7553218861804629
+     "prob": 0.7591560461658345
     },
     {
-     "player": "Trevor Lawrence",
+     "player": "Jakobi Meyers",
      "team": "JAX",
-     "outcome": "180+ passing yds",
-     "prob": 0.737390263635418
+     "outcome": "25+ receiving yds",
+     "prob": 0.7560392836896506
     },
     {
      "player": "Jayden Daniels",
      "team": "WAS",
      "outcome": "170+ passing yds",
-     "prob": 0.7372934484516467
+     "prob": 0.7406777131894001
     },
     {
-     "player": "Parker Washington",
+     "player": "Trevor Lawrence",
      "team": "JAX",
-     "outcome": "30+ receiving yds",
-     "prob": 0.7241092183608191
+     "outcome": "180+ passing yds",
+     "prob": 0.7325407591070056
     },
     {
      "player": "Bhayshul Tuten",
      "team": "JAX",
      "outcome": "25+ rushing yds",
-     "prob": 0.7240566928067563
+     "prob": 0.727376120239037
+    },
+    {
+     "player": "Parker Washington",
+     "team": "JAX",
+     "outcome": "30+ receiving yds",
+     "prob": 0.7245880580192142
     }
    ],
    "td": [
     {
      "player": "Bhayshul Tuten",
      "team": "JAX",
-     "prob": 0.45005344695437355
+     "prob": 0.44973226679834605
     },
     {
      "player": "Jacory Croskey-Merritt",
      "team": "WAS",
-     "prob": 0.42578285855433007
+     "prob": 0.4182502724018249
     },
     {
      "player": "Jakobi Meyers",
      "team": "JAX",
-     "prob": 0.3142940167793501
+     "prob": 0.3247406657334609
     }
    ]
   },
@@ -82,84 +82,84 @@
    "a": "KC",
    "h": "LAC",
    "win": "KC",
-   "pw": 0.7402,
-   "pa": 25.72992640292105,
-   "ph": 18.2916873555131,
+   "pw": 0.7352000000000001,
+   "pa": 25.257766756094487,
+   "ph": 18.504127708686532,
    "ma": 24.40716018783628,
    "mh": 17.178519713756792,
-   "line": "KC -7.5",
+   "line": "KC -7",
    "total": 43.5,
    "likely": [
     {
      "player": "Kenneth Walker III",
      "team": "KC",
      "outcome": "40+ rushing yds",
-     "prob": 0.806645393179665
+     "prob": 0.8025174160083365
+    },
+    {
+     "player": "Travis Kelce",
+     "team": "KC",
+     "outcome": "30+ receiving yds",
+     "prob": 0.7972193016367242
     },
     {
      "player": "Ladd McConkey",
      "team": "LAC",
      "outcome": "20+ receiving yds",
-     "prob": 0.7515576344260069
+     "prob": 0.749436636305117
     },
     {
      "player": "Josh Downs",
      "team": "KC",
      "outcome": "15+ receiving yds",
-     "prob": 0.745511091116566
-    },
-    {
-     "player": "Justin Herbert",
-     "team": "LAC",
-     "outcome": "160+ passing yds",
-     "prob": 0.7296712147712081
+     "prob": 0.7399795191553632
     },
     {
      "player": "Rashee Rice",
      "team": "KC",
      "outcome": "25+ receiving yds",
-     "prob": 0.7270223190706838
+     "prob": 0.7345921525345872
+    },
+    {
+     "player": "Justin Herbert",
+     "team": "LAC",
+     "outcome": "160+ passing yds",
+     "prob": 0.7295738341258309
     },
     {
      "player": "Quentin Johnston",
      "team": "LAC",
      "outcome": "20+ receiving yds",
-     "prob": 0.7157151229594656
+     "prob": 0.7165049837353563
     },
     {
      "player": "Emmett Johnson",
      "team": "KC",
      "outcome": "15+ rushing yds",
-     "prob": 0.7152051432767527
-    },
-    {
-     "player": "Travis Kelce",
-     "team": "KC",
-     "outcome": "40+ receiving yds",
-     "prob": 0.7022834829404266
+     "prob": 0.7121838092493278
     },
     {
      "player": "Patrick Mahomes",
      "team": "KC",
      "outcome": "200+ passing yds",
-     "prob": 0.7011391666420229
+     "prob": 0.7017353256847098
     }
    ],
    "td": [
     {
      "player": "Kenneth Walker III",
      "team": "KC",
-     "prob": 0.5628900622608094
+     "prob": 0.5644104012147367
     },
     {
      "player": "Omarion Hampton",
      "team": "LAC",
-     "prob": 0.3840794896760005
+     "prob": 0.3933676006384499
     },
     {
      "player": "Travis Kelce",
      "team": "KC",
-     "prob": 0.36656180835981744
+     "prob": 0.35572453058736103
     }
    ]
   }
