@@ -441,6 +441,7 @@ main{padding-block:18px 72px}
 .cfhead h2{font:600 clamp(36px,6vw,64px)/.95 var(--disp);margin:10px 0 6px}
 .cfrail{margin-block:14px 6px}
 .cffilt{margin-block:10px 0}
+.cfdays{margin-block:8px 0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.cfdays::-webkit-scrollbar{display:none}.cfdays .chip{flex:none;white-space:nowrap}.cfdays .chip small{font:500 10px var(--mono);color:var(--dim);margin-left:4px}
 .cfrk{display:inline-block;font:700 10.5px var(--mono);color:var(--mut);margin-right:4px;vertical-align:3px;letter-spacing:0}
 #v-cfb-weeks .tr{grid-template-columns:112px minmax(0,1fr) auto}#v-cfb-weeks .tr b{white-space:nowrap;font-size:22px}.tr b .cfrk{font-size:11px}
 .cfconf{font:500 11.5px var(--mono);color:var(--dim)}
@@ -5940,16 +5941,23 @@ function cfdraw(gid){const wk=CS.wk,all=CF.games.filter(g=>g.wk===wk),gs=all.fil
   const graded=all.filter(g=>'right' in g),right=graded.filter(g=>g.right).length,books=all.filter(g=>g.report).length;
   const rail=CF.weeks.map(x=>{const done=CF.games.filter(g=>g.wk===x.n).every(g=>g.done);return`<button data-cw="${x.n}" class="${done?'done':''} ${x.n===CF.week?'cur':''}" aria-pressed="${x.n===wk}">${x.short?esc(x.short):'W'+x.n}<small>${x.n===CF.week?'now':new Date(x.start+'T12:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'})}</small></button>`}).join('');
   const days=[...new Set(gs.map(cfday))];
+  if(CS.dwk!==wk){CS.dwk=wk;const nx=gs.find(g=>!g.done);CS.day=wk===CF.week&&nx&&days.length>1?cfday(nx):'all'}
+  if(CS.day!=='all'&&!days.includes(CS.day))CS.day='all';
+  const shown=CS.day==='all'?days:[CS.day];
+  const dtabs=days.length>1?`<div class="chips cfdays" role="group" aria-label="Day"><button class="chip" data-cday="all" aria-pressed="${CS.day==='all'}">All days <small>${gs.length}</small></button>${days.map(d=>{const n=gs.filter(g=>cfday(g)===d).length;return`<button class="chip" data-cday="${esc(d)}" aria-pressed="${CS.day===d}">${esc(d)} <small>${n}</small></button>`}).join('')}</div>`:'';
   const g0=gid&&all.find(g=>g.id===gid);
   $('#v-cfb-weeks').innerHTML=`<div class="cfhead"><div><div class="eyebrow"><span>College football · ${CF.season}</span><span class="upd">Updated ${esc(CF.built)} ET</span></div><h2>${esc(cfwl(wk))}</h2><p class="note">${cfrange(wk)} · ${all.length} games with a Top 25 team or an SEC, ACC, Big Ten or Big 12 team</p></div></div>
   <div class="wstrip cfrail" role="group" aria-label="Week">${rail}</div>
   ${g0?cfgame(g0):`<div class="wsum">${stat(all.length,'Games','book','Games in scope this week')}${books?stat(books,'Game Books','book','Full Game Books for this week'):''}${graded.length?stat(`${right}-${graded.length-right}`,'Picks','pk',`Pre-game winner picks: ${right} right, ${graded.length-right} wrong`):''}</div>
   <div class="chips cffilt" role="group" aria-label="Filter">${CFILT.map(([k,l])=>`<button class="chip" data-cf="${k}" aria-pressed="${CS.filt===k}">${l}</button>`).join('')}</div>
-  ${gs.length?days.map(d=>{const dg=gs.filter(g=>cfday(g)===d);return`<h3 class="day">${d} <small class="cfdn">${dg.length} game${dg.length===1?'':'s'}${dg.every(g=>g.done)?' · all final':''}</small></h3><div class="gwrap"><div class="gstrip cfrow" role="group" aria-label="${esc(d)} games">${dg.map(cfcard).join('')}</div></div>`}).join(''):`<p class="empty">No games match this filter in ${esc(cfwl(wk))}.</p>`}
+  ${dtabs}
+  ${gs.length?shown.map(d=>{const dg=gs.filter(g=>cfday(g)===d);return`<h3 class="day">${d} <small class="cfdn">${dg.length} game${dg.length===1?'':'s'}${dg.every(g=>g.done)?' · all final':''}</small></h3><div class="gwrap"><div class="gstrip cfrow" role="group" aria-label="${esc(d)} games">${dg.map(cfcard).join('')}</div></div>`}).join(''):`<p class="empty">No games match this filter in ${esc(cfwl(wk))}.</p>`}
   ${CF.qb_checked&&wk===CF.week&&Object.keys(CF.qb_notes).length?`<details class="cfqb"><summary>Quarterback notes (checked ${esc(CF.qb_checked)})</summary><ul>${Object.entries(CF.qb_notes).map(([t,n])=>`<li><b>${esc(cft(t).short||t)}:</b> ${esc(n)}</li>`).join('')}</ul></details>`:''}`}
   `;
   document.querySelectorAll('[data-cw]').forEach(b=>b.onclick=()=>{location.hash='cfb-week-'+b.dataset.cw});
   document.querySelectorAll('[data-cf]').forEach(b=>b.onclick=()=>{CS.filt=b.dataset.cf;cfdraw()});
+  document.querySelectorAll('[data-cday]').forEach(b=>b.onclick=()=>{CS.day=b.dataset.cday;cfdraw()});
+  {const dr=document.querySelector('.cfdays'),db=dr&&dr.querySelector('[aria-pressed=true]');if(db)dr.scrollLeft=db.offsetLeft-dr.offsetLeft-(dr.clientWidth-db.offsetWidth)/2}
   document.querySelectorAll('[data-cg]').forEach(b=>b.onclick=()=>{location.hash='cfb-game-'+b.dataset.cg});
   const r=document.querySelector('.cfrail [aria-pressed=true]');if(r)r.scrollIntoView({block:'nearest',inline:'center'});
   document.querySelectorAll('.cfrow').forEach(row=>{const c=[...row.children],i=c.findIndex(x=>!x.querySelector('.sd.final'));if(i>0)row.scrollLeft=c[i].offsetLeft-row.offsetLeft});

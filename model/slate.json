@@ -852,12 +852,53 @@
         "NE": "00-0038476"
       },
       "notes": {
-        "NYG_": "J.J. McCarthy (fractured thumb) is out and Jameis Winston starts at Dallas; coach John Harbaugh said he is confident in Winston (Giants site and The Fantasy Footballers, Dec 29-30; ESPN feed lists McCarthy out).",
-        "NE_": "Drake Maye (fibula) is out; coach Mike Vrabel said Dec 28 he won't practice, which rules him out for Sunday night, with a possible return in the finale (ESPN, Dec 28). Tommy DeVito (ribs) is listed questionable in the ESPN feed (Dec 30) and is expected to start; if he can't go the starter is unconfirmed. RB TreVeyon Henderson is on IR and Rhamondre Stevenson is questionable (ESPN feed, Dec 31).",
-        "PIT_": "Drew Allar starts at Tennessee after Will Howard was benched following four interceptions; coach Mike McCarthy announced it Dec 28 (CBS Sports, Dec 28). Mason Rudolph (hamstring) is out per the ESPN feed. Allar has almost no NFL sample, so Pittsburgh passing and receiving lines are low confidence.",
-        "PHI_": "Jalen Hurts is out for the season; coach Nick Sirianni said Monday Dec 28 that Tanner McKee starts at San Francisco, with Cole Payton possibly in some packages (NBC Sports Philadelphia, Dec 28-29). WR DeVonta Smith is questionable in the ESPN feed (Dec 31), so his final status is unconfirmed until inactives post.",
-        "MIA_": "Malik Willis is shut down (core muscle surgery), so Kyle McCord starts against Buffalo with Brady Cook as backup (TheScore and CBS Sports, Dec 28-29). McCord has limited 2026 starts, so Miami passing lines rest on a small sample.",
-        "NYJ_": "Geno Smith (low-grade MCL sprain) is listed questionable and coach Aaron Glenn said he starts if his knee allows, otherwise Cade Klubnik (Fox Sports and ESPN feed, Dec 30-31). His final status is unconfirmed until inactives post."
+        "NYG": "Jameis Winston starts at QB: J.J. McCarthy fractured his right thumb Monday and is out (coach John Harbaugh, Giants.com, Dec 30). It is Winston's first start since Week 6; the depth chart still lists McCarthy, so the starter is set by hand. WR Darnell Mooney (knee) was limited Thursday (ESPN feed, Dec 31).",
+        "PIT": "Drew Allar makes his first NFL start; coach Mike McCarthy named him after Will Howard was benched (FOX Sports, Dec 27). Mason Rudolph (hamstring) did not practice Wednesday or Thursday (Steelers.com, Dec 31). Allar has only 7 NFL attempts, so Pittsburgh passing and receiving numbers rest almost entirely on a prior. TE Pat Freiermuth (knee/hamstring) was limited both days.",
+        "NYJ": "QB is unconfirmed. Geno Smith (knee, MCL sprain) was limited Wednesday and Thursday; coach Aaron Glenn says Smith starts if healthy, otherwise rookie Cade Klubnik does (Yahoo Sports, Dec 31). The model uses Smith. Recheck Friday's game status.",
+        "DAL": "WR CeeDee Lamb (concussion) did not practice Wednesday or Thursday and is still in the protocol, but has not been ruled out (ESPN feed, Dec 31). MODEL GAP: the game feed omits him, so the sim may treat him as fully available. TE Luke Schoonmaker and WR Jonathan Mingo (ankles) went on injured reserve Thursday (Cowboys' official site via ESPN feed, Dec 31). RB Tyler Goodson (knee/ankle, illness) did not practice Thursday.",
+        "SF": "RB Christian McCaffrey (kidney) is expected to miss Sunday but is not officially ruled out; Kaelon Black and Jordan James would share the work (ESPN, Dec 31), so San Francisco rushing is held. WRs Mike Evans (Achilles) and Deebo Samuel Sr. (shoulder) did not practice Wednesday or Thursday (Eagles.com, Dec 31), and coach Kyle Shanahan would be very surprised if they played (ESPN feed, Dec 31). MODEL GAP: the game feed omits Samuel, so the sim may treat him as fully available.",
+        "PHI": "Tanner McKee starts at QB with Jalen Hurts and Joe Milton III on injured reserve; coach Nick Sirianni said rookie Cole Payton could also get some plays (Eagles.com, Dec 28). WR DeVonta Smith (calf) and RB Will Shipley (abdomen) did not practice Wednesday or Thursday (Eagles.com, Dec 31). MODEL GAP: the game feed omits Smith, so the sim may treat him as fully available.",
+        "NE_": "Tommy DeVito (chest, limited) is slated to start: coach Mike Vrabel said Monday that Drake Maye (fibula) would not practice this week (Boston Herald via ESPN feed, Dec 28 and Dec 30). The depth chart still lists Maye, so the starter is set by hand. RB Rhamondre Stevenson (knee) did not practice Thursday and TreVeyon Henderson is on IR (ESPN feed, Dec 31), so New England rushing is held.",
+        "CHI_": "RB Kyle Monangai (MCL sprain) is out (coach Ben Johnson via ESPN feed, Dec 29; ESPN, Jan 1). D'Andre Swift leads, but how the other carries are split is unknown, so Chicago rushing is held. The game feed omits Monangai, so he is removed by hand. TE Sam Roush (kidney) did not practice Thursday (ESPN feed, Dec 31).",
+        "DET_": "RB Jahmyr Gibbs (ankle) did not practice Thursday (ESPN feed, Dec 31), though ESPN reporters called him likely to play (Jan 1). Isiah Pacheco (ankle) practiced fully Wednesday and Thursday after missing two games and Sione Vaki (ribs) was limited Thursday (NFL.com), so Detroit rushing is held. WR Amon-Ra St. Brown is playing through two broken ribs (ESPN, Jan 1).",
+        "ATL_": "Daniel Jones starts again and was signed to the active roster Wednesday (ESPN feed, Dec 30). RB Bijan Robinson (knee) practiced fully Wednesday and Thursday and says he will play after missing one game (Yahoo Sports, Dec 30-31); his first-game workload is uncertain, so Atlanta rushing is held. WR Drake London (concussion) practiced fully Thursday but still needs final clearance; TE Kyle Pitts (foot) was limited (ESPN feed, Dec 31).",
+        "SEA_": "RB Zach Charbonnet (concussion) practiced fully Wednesday and Thursday but still needs clearance; Emanuel Wilson (shoulder) was full Thursday and returns to the reserve role if Charbonnet plays (ESPN feed, Dec 31), so Seattle rushing is held.",
+        "NO_": "Spencer Rattler starts the rest of the season; Tyler Shough (shoulder) is going on injured reserve (ESPN feed, Dec 30). RB Audric Estime (illness), who led with 15 carries last week, did not practice Wednesday or Thursday (ESPN feed, Dec 31), so New Orleans rushing is held.",
+        "ARI_": "Carson Beck starts at QB; coach Mike LaFleur confirmed it Monday (ESPN feed, Dec 28). RB Jeremiyah Love had 13 carries to Tyler Allgeier's 10 in his first game since Week 8, so the split is still settling and Arizona rushing is held. TE Trey McBride (knee) was limited Wednesday and Thursday; LaFleur tied it to his snap count (ESPN feed, Dec 31).",
+        "CLE_": "Shedeur Sanders stays the starter; coach Todd Monken said so Monday, Dec 28 (Newsweek). RB Quinshon Judkins returned last week with 9 carries to Dylan Sampson's 8, so the split is unsettled and Cleveland rushing is held. WR Denzel Boston (hamstring) was added to the report Thursday as limited (ESPN feed, Dec 31).",
+        "MIA_": "Kyle McCord starts with Malik Willis (core/groin) on injured reserve (Miami Herald via ESPN feed, Dec 28 and Dec 30). RB Ollie Gordon II (ankle) and WR Jalen Reagor (groin) practiced fully Thursday (ESPN feed, Dec 31).",
+        "BUF_": "Josh Allen and the starters are expected to play whatever happens Saturday (NBC Sports, Dec 28). WR DJ Moore (knee) has not practiced this week, and TEs Dalton Kincaid (hip) and Dawson Knox (ankle) did not practice Thursday (ESPN feed and NFL.com, Dec 31).",
+        "TB_": "RB Bucky Irving (personal/ankle) is on track to miss a third straight game; Sean Tucker led with 21 and 30 carries in the last two (ESPN feed, Dec 31).",
+        "LV_": "RB Mike Washington Jr. and TE Ian Thomas (concussions) did not practice Thursday and are trending toward missing the game; Ashton Jeanty would have less competition for carries (ESPN feed, Dec 31). TE Michael Mayer (knee) is on IR.",
+        "TEN_": "WR Carnell Tate (ankle) did not practice Wednesday or Thursday (Steelers.com, Dec 31). RB Tony Pollard's missed practice Thursday was rest.",
+        "LA_": "WR Davante Adams (hamstring) remains on injured reserve and will not practice this week; TE Colby Parkinson (hip) did not practice Thursday (ESPN feed, Dec 30-31). Ty Simpson is the backup QB while Stetson Bennett is suspended.",
+        "CAR_": "TE Darren Waller (knee), out the last three games, did not practice Thursday (ESPN feed, Dec 31)."
+      },
+      "hold_rushing": [
+        "ARI",
+        "ATL",
+        "CHI",
+        "CLE",
+        "DET",
+        "NE",
+        "NO",
+        "SEA",
+        "SF"
+      ],
+      "out": {
+        "CHI": [
+          "00-0040236"
+        ],
+        "DAL": [
+          "00-0038547",
+          "00-0039062"
+        ],
+        "NE": [
+          "00-0039851"
+        ],
+        "NYG": [
+          "00-0039923"
+        ]
       }
     }
   }
