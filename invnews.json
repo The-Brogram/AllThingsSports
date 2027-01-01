@@ -10,8 +10,95 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2026-12-31T17:09:41-05:00",
+ "updated": "2027-01-01T08:09:44-05:00",
  "editions": [
+  {
+   "edition": "morning",
+   "written": "2027-01-01T08:09:44-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks end 2026 with a fourth straight daily loss",
+     "summary": "US stocks fell on the last trading day of 2026. The S&P 500 dropped 0.9% to 7,265.61, the Dow fell 0.88% and the Nasdaq fell 0.96%. For the year, the S&P 500 gained 6.1%. Markets are closed today for New Year's Day. Reporters pointed to higher interest rates, oil and doubts about AI stocks.",
+     "why": "A weak finish to a year that began with big hopes shows how much rate and oil worries are weighing on stock prices right now.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "Fed notes show most officials expect more rate hikes in 2027",
+     "summary": "Notes from the Fed's December meeting came out Wednesday. Everyone backed the 0.25 percentage point hike that put the main rate at 4% to 4.25%. Almost all officials expect more hikes. Most said progress on inflation had stalled. Two would have liked a bigger hike. Traders see a high chance of another hike on Jan. 26-27.",
+     "why": "Higher Fed rates push up costs for mortgages, car loans and credit cards, and they tend to weigh on stock prices.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+       "published": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield ends 2026 above 5%",
+     "summary": "The yield on the 10-year US Treasury note jumped more than 0.14 percentage points on Thursday to 5.20%, CNBC reported. It is the first year-end above 5% since 2001. The 30-year yield rose to 5.58%. Trading was thin because of the holidays. Another report showed the 10-year slightly lower late in the day, at 5.06%.",
+     "why": "The 10-year yield is a guide for mortgage and business loan rates, so a higher level can make borrowing more expensive.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil jumps about 6% on report the US may strike Iran again",
+     "summary": "Oil prices rose sharply Thursday after the New York Times reported the White House is weighing new major strikes on Iran. CNBC could not confirm the report, and the Pentagon declined comment. US crude rose 5.9% to $80.87 a barrel. Brent, the world benchmark, rose 7% to $90.33.",
+     "why": "Higher oil prices can raise gasoline and shipping costs, and airline stocks fell as fuel costs rose.",
+     "companies": [
+      "JBLU",
+      "ULCC"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-214941736.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "Trump sets 15% tariff on refined copper starting today",
+     "summary": "The White House announced a 15% tax on imported refined copper, starting Jan. 1, 2027. It rises to 30% on Jan. 1, 2028. US copper futures jumped 10% to $6.031 a pound, their best day since July 2025. Freeport-McMoRan shares rose about 12.5%. The White House said deals or exemptions with other countries are possible.",
+     "why": "The tariff could raise copper costs for US builders and manufacturers, while copper miners like Freeport stand to gain.",
+     "companies": [
+      "FCX",
+      "SCCO"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+       "published": "2026-12-31"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "evening",
    "written": "2026-12-31T17:09:41-05:00",
@@ -515,102 +602,6 @@
      "headline": "Oil dips Monday as Hormuz tanker attacks keep supply worries alive",
      "summary": "Brent crude settled down 0.87% at $89.37 a barrel, and U.S. crude fell 1.2% to $78.93. Prices rose early after tankers were hit near the Strait of Hormuz. Iran says it will not talk with the U.S. yet. U.S. crude stocks in the emergency reserve hit a record low.",
      "why": "Oil that stays near $90 keeps gasoline and shipping costs high, which feeds the inflation that has pushed interest rates up.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html",
-       "published": "2026-12-28"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "written": "2026-12-29T08:09:40-05:00",
-   "items": [
-    {
-     "topic": "Fed & rates",
-     "headline": "10-year Treasury yield climbs above 5.08% before Fed minutes",
-     "summary": "The 10-year Treasury yield rose to about 5.09% on Tuesday. The 30-year yield hit 5.48%. Weak demand at Monday's bond sales added to the rise. Traders see an 83% chance the Fed raises rates by 0.25 percentage points in January. The Fed shares notes from its December meeting on Wednesday.",
-     "why": "Higher Treasury yields push up borrowing costs such as mortgage rates, and the Fed notes may show how many officials want more increases.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-       "published": "2026-12-29"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
-       "published": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks slip as Cuba strike and chip worries weigh on tech",
-     "summary": "Wall Street ended Monday slightly lower. The S&P 500 fell 0.2%, the Nasdaq fell 0.4% and the Dow lost about 57 points. Reports tied the drop to the US strike on Cuba, a tech sell-off and new worries about limits on chip sales to China. Stock futures were a little lower early Tuesday.",
-     "why": "Small daily drops show investors are nervous about world events and tech stocks, which make up a big part of the major stock indexes.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-       "published": "2026-12-29"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Trump won't sign AI chip export bill, hitting chip stocks",
-     "summary": "President Trump said he will not sign a new law that tightens limits on selling advanced AI chips to China. It is still expected to become law without his signature. Nvidia fell about 2% and Micron about 3% on Monday. US rare earth miners rose on fears China may hit back.",
-     "why": "Tighter chip export rules could cut sales for chip makers and raise the risk of Chinese trade retaliation, which is why chip stocks reacted.",
-     "companies": [
-      "NVDA",
-      "MU"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-       "published": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "topic": "World",
-     "headline": "US strikes Cuba; cruise stocks fall and oil spike fades",
-     "summary": "US warplanes bombed military sites in Havana on Monday. Trump said he was not finished with Cuba. Cruise-line stocks were among the biggest movers, and gold and bitcoin fell. Oil jumped for a short time, then ended lower, since Cuba is not a big oil buyer.",
-     "why": "Travel companies reacted first because trips near Cuba could be disrupted, while the muted oil move shows traders see little direct supply risk.",
-     "companies": [
-      "RCL"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/29/cuba-strike-markets-muted-trump.html",
-       "published": "2026-12-29"
-      },
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
-       "published": "2026-12-28"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil steadies near $90 as tanker attacks rattle Hormuz",
-     "summary": "Brent crude traded near $90 a barrel and US crude near $80 early Tuesday. Two tankers were struck near Oman on Monday in the Strait of Hormuz, a key oil shipping route. Iran says it will not talk with the US until sanctions end. Brent is up nearly 50% this year.",
-     "why": "Attacks on oil tankers keep supply worries alive, and oil prices feed into gasoline costs and company expenses.",
      "companies": [],
      "official": false,
      "sources": [
