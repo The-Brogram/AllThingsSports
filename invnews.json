@@ -10,8 +10,101 @@
   "Policy & trade",
   "World"
  ],
- "updated": "2027-01-01T08:09:44-05:00",
+ "updated": "2027-01-01T17:09:44-05:00",
  "editions": [
+  {
+   "edition": "evening",
+   "written": "2027-01-01T17:09:44-05:00",
+   "items": [
+    {
+     "topic": "Markets",
+     "headline": "Stocks end 2026 with a fourth straight loss, capping the weakest year since 2022",
+     "summary": "U.S. stocks fell about 0.9% on Thursday, the last trading day of 2026. The S&P 500 closed at 7,265.61. The Dow closed at 49,520.78 and the Nasdaq at 24,493.17. For the year, the S&P 500 gained about 6.1%, the Nasdaq 5.4% and the Dow 3%. Markets were closed Friday for New Year's Day.",
+     "why": "Gains in 2026 were far smaller than in 2025, and reports point to oil, high interest rates and doubts about the AI boom as the reasons.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+       "published": "2026-12-31"
+      },
+      {
+       "outlet": "Yahoo Finance (AP)",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Fed & rates",
+     "headline": "10-year Treasury yield jumps to 5.20%, highest year-end level since 2000",
+     "summary": "The 10-year Treasury yield rose more than 0.14 percentage points on Thursday to 5.20%. That is the first year-end close above 5.1% since 2000. The 2-year yield rose to 4.983%. Minutes from the Fed's December meeting, out Wednesday, pointed to more rate hikes in 2027.",
+     "why": "The 10-year yield helps set mortgage and other long-term loan rates, so a higher yield can make borrowing more costly.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Energy & commodities",
+     "headline": "Oil jumps about 7% on Thursday and ends 2026 up sharply for the year",
+     "summary": "Brent crude, the world price, rose 7% to $90.33 a barrel on Thursday. U.S. crude rose 5.9% to $80.87. Prices jumped after the New York Times reported the White House was weighing new strikes on Iran. Brent gained 48% in 2026 and U.S. crude nearly 41%.",
+     "why": "Higher oil tends to raise gasoline and shipping costs, which can push up prices across the economy and worry investors about inflation.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "Policy & trade",
+     "headline": "New 15% tariff on refined copper starts Jan. 1 and lifts Freeport-McMoRan",
+     "summary": "A White House order signed Dec. 30 puts a 15% tariff on imported refined copper starting Jan. 1, 2027. It rises to 30% on Jan. 1, 2028. Copper prices jumped on Thursday, and Freeport-McMoRan, the largest U.S. copper producer, rose more than 12%.",
+     "why": "A tariff makes imported copper cost more, which helps U.S. copper producers but could raise costs for makers of cars and electrical equipment.",
+     "companies": [
+      "FCX"
+     ],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "White House",
+       "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+       "published": "2026-12-30"
+      },
+      {
+       "outlet": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/why-freeport-mcmoran-stock-crushed-235241157.html",
+       "published": "2026-12-31"
+      }
+     ]
+    },
+    {
+     "topic": "World",
+     "headline": "UK pulls embassy staff from Iran as Trump weighs new strikes",
+     "summary": "Britain moved its embassy staff out of Iran as a precaution. President Trump said Thursday that nothing was imminent, but he was reported to be weighing new major strikes. He is expected to meet his security team Friday. December was the worst month for attacks on ships in the region since the war began.",
+     "why": "Fears of renewed war pushed oil up 7% on Thursday, and shipping attacks near the Strait of Hormuz keep energy supply worries alive.",
+     "companies": [],
+     "official": false,
+     "sources": [
+      {
+       "outlet": "CNBC",
+       "url": "https://cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+       "published": "2027-01-01"
+      }
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "written": "2027-01-01T08:09:44-05:00",
@@ -497,118 +590,6 @@
        "outlet": "Yahoo Finance",
        "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
        "published": "2026-12-29"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "evening",
-   "written": "2026-12-29T17:09:46-05:00",
-   "items": [
-    {
-     "topic": "Fed & rates",
-     "headline": "10-year Treasury yield tops 5.06% after weak bond auction",
-     "summary": "The yield on the 10-year U.S. Treasury, a key rate for home loans, rose to about 5.06%. A $44 billion sale of 7-year government bonds drew weak demand. Investors are waiting for notes from the Fed's December meeting, due Wednesday. Traders see an 85% chance of another rate hike in January.",
-     "why": "Higher Treasury yields tend to push up rates on mortgages and other loans, and they can pull money away from stocks.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-       "published": "2026-12-29"
-      }
-     ]
-    },
-    {
-     "topic": "Markets",
-     "headline": "Stocks slip as chip shares fall; Nasdaq drops 0.6%",
-     "summary": "The S&P 500 fell 0.34% to 7,393.40. The Nasdaq lost 0.61%, and the Dow slipped 0.05%. Chip stocks led the drop, with Micron down about 4.8%. Rising Treasury yields also weighed on stocks. The reports say the S&P 500's short-term trend line fell below its long-term line.",
-     "why": "Falling chip and tech shares weigh on the big stock indexes, which many retirement accounts and index funds follow.",
-     "companies": [
-      "MU",
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
-       "published": "2026-12-29"
-      }
-     ]
-    },
-    {
-     "topic": "Policy & trade",
-     "headline": "Trump lets chip export bill become law without his signature",
-     "summary": "President Trump said he will not sign a bill that tightens limits on selling advanced AI chips to China, but he will not veto it. It bans sales of Nvidia's top Blackwell chips to China. China's Commerce Ministry threatened to hit back. Trump warned it could cause a large trade war.",
-     "why": "The law could cut sales for U.S. chip makers like Nvidia and raise the risk of China hitting back on trade, which is why chip shares have been under pressure.",
-     "companies": [
-      "NVDA"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-       "published": "2026-12-27"
-      }
-     ]
-    },
-    {
-     "topic": "World",
-     "headline": "US strike on Cuba hits cruise and airline shares",
-     "summary": "The U.S. struck a military site and shipyard in Havana on Monday. Cuba then cut diplomatic ties. Cruise lines and airlines fell: Norwegian Cruise Line dropped almost 3% and Carnival about 1.9%. The S&P 500 fell less than 0.2%. Trump said he is not looking for more strikes.",
-     "why": "Travel companies with Caribbean routes can lose business when tensions rise, though the wider market's reaction was mild.",
-     "companies": [
-      "CCL",
-      "NCLH",
-      "RCL"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-       "published": "2026-12-28"
-      },
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/investors-dumped-travel-tourism-cruise-085002068.html",
-       "published": "2026-12-29"
-      }
-     ]
-    },
-    {
-     "topic": "Crypto",
-     "headline": "Judge freezes stock-linked crypto contracts; Coinbase shares fall",
-     "summary": "A New York federal judge put on hold U.S. regulator approvals for single-stock perpetual contracts at Coinbase, Kalshi and Bitnomial. These are leveraged bets on stock prices that never expire. The judge said the regulator likely acted unlawfully. The ruling is preliminary. Coinbase shares fell about 2% to 3%.",
-     "why": "It slows a new product that Coinbase had launched, and it shows how unsettled the rules for crypto-style trading still are.",
-     "companies": [
-      "COIN"
-     ],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "Yahoo Finance",
-       "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
-       "published": "2026-12-29"
-      }
-     ]
-    },
-    {
-     "topic": "Energy & commodities",
-     "headline": "Oil dips Monday as Hormuz tanker attacks keep supply worries alive",
-     "summary": "Brent crude settled down 0.87% at $89.37 a barrel, and U.S. crude fell 1.2% to $78.93. Prices rose early after tankers were hit near the Strait of Hormuz. Iran says it will not talk with the U.S. yet. U.S. crude stocks in the emergency reserve hit a record low.",
-     "why": "Oil that stays near $90 keeps gasoline and shipping costs high, which feeds the inflation that has pushed interest rates up.",
-     "companies": [],
-     "official": false,
-     "sources": [
-      {
-       "outlet": "CNBC",
-       "url": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html",
-       "published": "2026-12-28"
       }
      ]
     }
