@@ -839,9 +839,12 @@
     },
     "20261231": {
       "notes": {
-        "BAL_": "Jacoby Brissett starts at QB (ESPN depth chart and previews; no report of injury). Lamar Jackson (thumb, IR) will not play either of the final two games (Brian Wacker, Baltimore Sun via ESPN feed, Dec 28; Ravens site Dec 29); Tyler Huntley is on season-ending IR. Ruled out: S Kyle Hamilton (groin), CB Marlon Humphrey (stinger), CB Chidobe Awuzie (neck), LT Ronnie Stanley (ankle); Carson Vinson starts at left tackle (Ravens site, Dec 30-31). CB Nate Wiggins cleared from concussion.",
-        "CIN_": "Joe Burrow (ribs) was a full participant all week and has no designation (CBS, Dec 30). RB Chase Brown (ankle) returns after missing Week 16, full practice all week, expected to resume the lead role over Samaje Perine (CBS, Dec 31). Ruled out: DB Dax Hill (concussion/shoulder), DE Cedric Johnson (shoulder), DE Shemar Stewart (knee), LB Swayze Bozeman (neck), G Dalton Risner (illness/knee) (CBS, Dec 30; ESPN feed)."
-      }
+        "BAL_": "Official inactives (NFL.com, Dec 31, 6:51 PM ET; BaltimoreRavens.com, 7:02 PM ET): S Kyle Hamilton (groin), CB Marlon Humphrey (stinger), CB Chidobe Awuzie (neck), CB Keyon Martin, LT Ronnie Stanley (ankle), DT Aeneas Peebles, DE Rayshaun Benny. Jacoby Brissett is not on the inactive list and is the expected starter at QB (ESPN depth chart and previews); Lamar Jackson (thumb) is on IR. Derrick Henry, Justice Hill and Rasheen Ali are all active, and rookie RB Adam Randall makes his NFL debut as a fourth back. Carson Vinson starts at left tackle; CB Nate Wiggins is back from a concussion and CB Bilhal Kone makes his NFL debut.",
+        "CIN_": "Official inactives (Bengals.com, Dec 31, 6:45 PM ET; NFL.com, 6:51 PM ET): CB Dax Hill, LB Swayze Bozeman, DE Cedric Johnson, DE Shemar Stewart, DT Landon Robinson, G Dalton Risner, G Brian Parker II. Joe Burrow (ribs) had no designation, is not on the inactive list and is the expected starter. RB Chase Brown (ankle) is active after missing Week 16 and is expected to resume the lead role (CBS, Dec 31). His split with Samaje Perine in his first game back is uncertain, so Bengals rushing lines are held."
+      },
+      "hold_rushing": [
+        "CIN"
+      ]
     }
   }
 }

@@ -1,97 +1,85 @@
 {
  "date": "20261231",
  "week": 17,
- "built": "2026-12-31 19:06",
+ "built": "2026-12-31 20:03",
  "games": [
   {
    "id": "bal-cin",
    "a": "BAL",
    "h": "CIN",
    "win": "CIN",
-   "pw": 0.79045,
+   "pw": 0.8183,
    "pa": 20.85438682642964,
-   "ph": 30.848387575419096,
-   "ma": 22.5168782906213,
+   "ph": 31.748387575419095,
+   "ma": 22.516878290621303,
    "mh": 27.653885780515896,
-   "line": "CIN -10.5",
-   "total": 51.5,
+   "line": "CIN -11.5",
+   "total": 52.5,
    "likely": [
     {
      "player": "Mark Andrews",
      "team": "BAL",
      "outcome": "10+ receiving yds",
-     "prob": 0.7756434962308602
-    },
-    {
-     "player": "Ja'Marr Chase",
-     "team": "CIN",
-     "outcome": "50+ receiving yds",
-     "prob": 0.7749662854731854
-    },
-    {
-     "player": "Jacoby Brissett",
-     "team": "BAL",
-     "outcome": "190+ passing yds",
-     "prob": 0.7437641839110203
-    },
-    {
-     "player": "Samaje Perine",
-     "team": "CIN",
-     "outcome": "20+ rushing yds",
-     "prob": 0.7264218489850823
-    },
-    {
-     "player": "Derrick Henry",
-     "team": "BAL",
-     "outcome": "30+ rushing yds",
-     "prob": 0.7234649139993846
-    },
-    {
-     "player": "Chase Brown",
-     "team": "CIN",
-     "outcome": "30+ rushing yds",
-     "prob": 0.7140612957913757
-    },
-    {
-     "player": "Justice Hill",
-     "team": "BAL",
-     "outcome": "20+ rushing yds",
-     "prob": 0.7132372747039595
-    },
-    {
-     "player": "Tee Higgins",
-     "team": "CIN",
-     "outcome": "30+ receiving yds",
-     "prob": 0.710963238764317
-    },
-    {
-     "player": "Zay Flowers",
-     "team": "BAL",
-     "outcome": "50+ receiving yds",
-     "prob": 0.7079600922179109
+     "prob": 0.7802884001908017
     },
     {
      "player": "Joe Burrow",
      "team": "CIN",
      "outcome": "230+ passing yds",
-     "prob": 0.7009900889226496
+     "prob": 0.7191134995430499
+    },
+    {
+     "player": "Zay Flowers",
+     "team": "BAL",
+     "outcome": "50+ receiving yds",
+     "prob": 0.7142654735325528
+    },
+    {
+     "player": "Derrick Henry",
+     "team": "BAL",
+     "outcome": "30+ rushing yds",
+     "prob": 0.7126877175062224
+    },
+    {
+     "player": "Tee Higgins",
+     "team": "CIN",
+     "outcome": "30+ receiving yds",
+     "prob": 0.70955107556851
+    },
+    {
+     "player": "Justice Hill",
+     "team": "BAL",
+     "outcome": "20+ rushing yds",
+     "prob": 0.7072288466176369
+    },
+    {
+     "player": "Jacoby Brissett",
+     "team": "BAL",
+     "outcome": "200+ passing yds",
+     "prob": 0.704067938900124
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "team": "CIN",
+     "outcome": "60+ receiving yds",
+     "prob": 0.702950311317944
     }
    ],
    "td": [
     {
      "player": "Derrick Henry",
      "team": "BAL",
-     "prob": 0.5311007414481287
+     "prob": 0.5392754610567506
     },
     {
      "player": "Ja'Marr Chase",
      "team": "CIN",
-     "prob": 0.4613720734918023
+     "prob": 0.4734272414356572
     },
     {
      "player": "Samaje Perine",
      "team": "CIN",
-     "prob": 0.45224693943687133
+     "prob": 0.4583345489554508
     }
    ]
   }
