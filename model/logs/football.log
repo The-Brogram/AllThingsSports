@@ -1,17 +1,41 @@
-football run Fri Jan 01 2027 04:44 PM ET: nfl-next (schedule 20 15 * * 5)
-== nfl-next
-[nflverse refresh] ok in 2s
-[run] ok in 246s
-    Premier League: 380 fixtures (180 final, 181 box scores, 199 with DraftKings prices), 20 in the table
-      (4s)
-    La Liga: 380 fixtures (172 final, 172 box scores, 192 with DraftKings prices), 20 in the table
-      (3s)
+football run Sat Jan 02 2027 09:07 AM ET: cfb-run
+== cfb-run
+[nflverse refresh] ok in 1s
+[fetch_cfb.py] ok in 22s
+    postseason slate 2027-01-02: 5 games
+    1880 games on file; 6 fetched
+[parse_cfb.py] ok in 29s
+    1875 games {2025: 934, 2026: 941} 0.5514666666666667 244449 plays 102963 targets 118492 passes 121871 rushes
+    target parse rate 0.9365102532292199 rec tie 0.6810698988957198
+[weather_cfb.py] ok in 1s
+    Week 270102: 3 forecasts, 0 indoor, 0 unavailable
+[run_cfb.py] ok in 18s
+    OU @ WIS OU -1.5 38.5 | ours 19.2 20.2 | sim 20.2 18.9 | QB ['John Mateer'] ['Colton Joseph'] {}
+        Isaiah Sategna III WR 5.7t 42y 1.0c 5r 25% | Lloyd Avant RB 1.5t 7y 8.5c 35r 31% | Rocky Beers WR 4.7t 40y 0.1c 1r 18% | John Mateer QB 0.0t 0y 11.1c 34r 28% | Tory Blaylock RB 0.9t 4y 5.2c 23r 14% | Parker Livingstone WR 3.7t 24y 0.2c 1r 13%
+        Darrion Dupree RB 1.8t 10y 9.6c 43r 35% | Colton Joseph QB 0.0t 0y 9.0c 46r 29% | Jacob Harris WR 3.7t 33y 0.1c 1r 13% | Jaylon Domingeaux WR 3.7t 29y 0.1c 1r 10% | Abu Sama III RB 0.7t 3y 4.9c 22r 19% | Eugene Hilton Jr. WR 2.5t 17y 1.1c 6r 10%
+    TEX @ WAKE TEX -3.5 49.5 | ours 22.3 29.2 | sim 26.7 23.0 | QB ['Arch Manning'] ['Gio Lopez'] {}
+        Raleek Brown RB 2.3t 13y 8.3c 39r 39% | Ryan Wingo WR 6.5t 47y 0.5c 2r 30% | Emmett Mosley V WR 3.8t 36y 0.1c 1r 17% | Cam Coleman WR 4.3t 33y 0.1c 1r 23% | Michael Terry III RB 0.8t 4y 4.9c 23r 23% | Sterling Berkhalter WR 2.5t 21y 0.6c 3r 12%
+        Carlos Hernandez WR 8.0t 80y 0.1c 1r 28% | Deuce Lawrence RB 2.1t 14y 9.2c 43r 36% | Ty Clark III RB 1.0t 5y 9.6c 42r 39% | Jack Foley WR 4.1t 42y 0.2c 1r 16% | Gio Lopez QB 0.0t 0y 9.1c 37r 28% | Antonio Meeks WR 3.3t 28y 0.2c 1r 11%
+    ISU @ LSU LSU -6.5 53.5 | ours 23.1 29.9 | sim 23.6 30.1 | QB ['Jaylen Raynor'] ['Sam Leavitt'] {}
+        Aiden Flora RB 2.6t 16y 16.9c 108r 57% | Jamal Polite Jr. WR 4.6t 40y 0.2c 1r 14% | Omari Hayes WR 3.9t 26y 0.2c 1r 20% | Cameron Pettaway RB 2.4t 22y 0.9c 4r 12% | Jaylen Raynor QB 0.0t 0y 6.8c 20r 29% | Tyler Fortenberry WR 2.5t 19y 0.2c 1r 10%
+        Dilin Jones RB 3.0t 17y 19.5c 112r 60% | Jackson Harris WR 5.2t 53y 0.2c 1r 25% | Trey'Dez Green WR 5.4t 47y 0.2c 1r 32% | Eugene Wilson III WR 4.4t 33y 1.4c 8r 25% | Sam Leavitt QB 0.0t 0y 10.5c 39r 42% | Tre' Brown WR 3.7t 32y 0.6c 3r 15%
+    Week 270102: 3 games -> /home/runner/work/AllThingsSports/AllThingsSports/model/cfb/data/cfb_slate_w270102.pkl
+[report_cfb.py] ok in 8s
+    rendered ou-wis
+    rendered tex-wake
+    rendered isu-lsu
+    output/cfb_w270102_report.html 0.29 MB
+[season.py] ok in 221s
+    Player charts nfl: 718 players, seasons [2025, 2026]
+    Player charts cfb: 2851 players, seasons [2025, 2026]
+    UCL: 144 fixtures (108 final, 108 box scores), 36 in the table, 5 analysed matchdays
+    Premier League: 380 fixtures (181 final, 182 box scores, 199 with DraftKings prices), 20 in the table
+      (6s)
+    La Liga: 380 fixtures (172 final, 173 box scores, 191 with DraftKings prices), 20 in the table
+      (5s)
     Investing data skipped: ModuleNotFoundError("No module named 'hub_investing'")
-    Hub: Week 17 is current. 241 final, 14 with a Game Book, 1 with lines, 16 early. 48 reports. 1266 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
+    Hub: Week 17 is current. 241 final, 14 with a Game Book, 1 with lines, 16 early. 49 reports. 1266 KB -> /home/runner/work/AllThingsSports/AllThingsSports/model/output/hub/index.html
     Data freshness NFL: OK - games final through week 17; player stats through week 17; weekly rosters through week 17
     Data freshness CFB: STALE - games final through week 15; player stats through week 15; forecasts never graded: week 15
-    Data freshness NBA: OK - games final through 2026-12-31; 506/506 with box scores; 506/506 with shot charts
-       done in 169s
-    Report: output/nfl_20270102_report.html
-    Hub: output/hub/index.html
+    Data freshness NBA: OK - games final through 2027-01-01; 512/512 with box scores; 512/512 with shot charts
 hub copied to the site

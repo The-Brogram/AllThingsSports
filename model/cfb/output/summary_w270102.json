@@ -1,0 +1,168 @@
+{
+"week": 270102,
+"built": "2027-01-02 09:08",
+"games": [
+{
+"id": "ou-wis",
+"espn": "401874432",
+"kick_utc": "2027-01-02T17:00Z",
+"conf_a": "SEC",
+"conf_h": "Big Ten",
+"spread_home": -1.5,
+"ml_a": -115,
+"ml_h": -105,
+"name_a": "Oklahoma Sooners",
+"name_h": "Wisconsin Badgers",
+"rec_a": "8-4",
+"rec_h": "8-4",
+"venue": "Camping World Stadium",
+"neutral": true,
+"a": "OU",
+"h": "WIS",
+"ra": 14,
+"rh": 25,
+"line": "OU -1.5",
+"total": 38.5,
+"ma": 19.241262474305127,
+"mh": 20.163940569741346,
+"pa": 20.1854875,
+"ph": 18.9169125,
+"win": "OU",
+"pw": 0.5292250000000001,
+"script": [
+0.25535,
+0.3057,
+0.43895
+],
+"td": [
+[
+"Darrion Dupree",
+"WIS",
+0.3499874989833148
+],
+[
+"Lloyd Avant",
+"OU",
+0.3106846466233351
+],
+[
+"Colton Joseph",
+"WIS",
+0.29483220192982823
+]
+],
+"notes": [
+"OU",
+"WIS"
+]
+},
+{
+"id": "tex-wake",
+"espn": "401874321",
+"kick_utc": "2027-01-02T21:00Z",
+"conf_a": "SEC",
+"conf_h": "ACC",
+"spread_home": -3.5,
+"ml_a": -185,
+"ml_h": 154,
+"name_a": "Texas Longhorns",
+"name_h": "Wake Forest Demon Deacons",
+"rec_a": "11-3",
+"rec_h": "12-1",
+"venue": "Rose Bowl",
+"neutral": true,
+"a": "TEX",
+"h": "WAKE",
+"ra": 5,
+"rh": 4,
+"line": "TEX -3.5",
+"total": 49.5,
+"ma": 22.273643768425572,
+"mh": 29.234468647683993,
+"pa": 26.677925,
+"ph": 22.95335,
+"win": "TEX",
+"pw": 0.598525,
+"script": [
+0.1932,
+0.357,
+0.4498
+],
+"td": [
+[
+"Ty Clark III",
+"WAKE",
+0.3896784725707962
+],
+[
+"Raleek Brown",
+"TEX",
+0.3863422507504284
+],
+[
+"Deuce Lawrence",
+"WAKE",
+0.35901964634221284
+]
+],
+"notes": [
+"TEX",
+"WAKE"
+]
+},
+{
+"id": "isu-lsu",
+"espn": "401874395",
+"kick_utc": "2027-01-03T00:50Z",
+"conf_a": "Big 12",
+"conf_h": "SEC",
+"spread_home": 6.5,
+"ml_a": 210,
+"ml_h": -258,
+"name_a": "Iowa State Cyclones",
+"name_h": "LSU Tigers",
+"rec_a": "6-6",
+"rec_h": "7-5",
+"venue": "Simmons Bank Liberty Stadium",
+"neutral": true,
+"a": "ISU",
+"h": "LSU",
+"ra": null,
+"rh": null,
+"line": "LSU -6.5",
+"total": 53.5,
+"ma": 23.079373983329123,
+"mh": 29.886465629039467,
+"pa": 23.5910625,
+"ph": 30.1183875,
+"win": "LSU",
+"pw": 0.6742,
+"script": [
+0.4463,
+0.1613,
+0.3924
+],
+"td": [
+[
+"Dilin Jones",
+"LSU",
+0.6020289917901485
+],
+[
+"Aiden Flora",
+"ISU",
+0.5702728445238301
+],
+[
+"Sam Leavitt",
+"LSU",
+0.4212608572171358
+]
+],
+"notes": [
+"ISU",
+"LSU"
+]
+}
+]
+}

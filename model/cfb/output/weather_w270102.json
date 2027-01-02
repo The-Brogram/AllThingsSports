@@ -1,0 +1,32 @@
+{
+ "WIS": {
+  "temp": 62,
+  "wind": "5 mph",
+  "dir": "NNW",
+  "rain": 0,
+  "short": "Sunny",
+  "temp_end": 66,
+  "wind_end": "5 mph",
+  "rain_end": 0
+ },
+ "WAKE": {
+  "temp": 59,
+  "wind": "5 mph",
+  "dir": "WNW",
+  "rain": 1,
+  "short": "Sunny",
+  "temp_end": 60,
+  "wind_end": "5 mph",
+  "rain_end": 0
+ },
+ "LSU": {
+  "temp": 60,
+  "wind": "5 mph",
+  "dir": "E",
+  "rain": 9,
+  "short": "Mostly Cloudy",
+  "temp_end": 58,
+  "wind_end": "5 mph",
+  "rain_end": 15
+ }
+}
