@@ -269,5 +269,17 @@
    "TEX": "Arch Manning is not on Texas' availability report (On3, Dec 31). Modeled starter stands.",
    "WAKE": "Gio Lopez is not on Wake Forest's out list (On3 availability report, Dec 31), though he was banged up earlier in the season and missed one game. Modeled starter stands; no official confirmation seen, so status is lightly unconfirmed."
   }
+ },
+ "270102": {
+  "checked": "Sat Jan 2, 2027",
+  "pick": {},
+  "note": {
+   "OU": "CBS Sports' Citrus Bowl preview says John Mateer is set to play his final game for Oklahoma (cbssports.com, Jan 2). Modeled starter stands.",
+   "WIS": "Citrus Bowl previews say Colton Joseph is expected to start, though one report says he may be limited to one half, with freshman Ryan Hopkins as backup (CBS Sports and VSiN, Jan 2). Modeled starter stands; a Hopkins share of snaps is possible, so passing numbers are lower confidence.",
+   "TEX": "Arch Manning is the Texas starter for the Rose Bowl quarterfinal (Fox Sports/AP preview, Dec 2026); no injury reported. Modeled starter stands.",
+   "WAKE": "Gio Lopez is the Wake Forest starter for the Rose Bowl quarterfinal (AP and SI previews, Dec 2026); no new injury report found. Modeled starter stands.",
+   "LSU": "Sam Leavitt has practiced and is expected to start the Liberty Bowl; backup Landen Clark is opting out for the portal (CBS Sports and News Tribune, Dec 31-Jan 2). Modeled starter stands.",
+   "ISU": "Unconfirmed: no report found on Jaylen Raynor's availability, and none names a different starter. Modeled starter left as is."
+  }
  }
 }
